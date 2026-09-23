@@ -46,7 +46,7 @@ class PopulationInPolity(BaseModel):
     """How many a group numbers within one polity, e.g. slaves in Classical Athens, 0.16 million."""
 
     polity: Polity = Field(..., description="The polity the number is for, 'Classical Athens'.")
-    population_millions: float | None = Field(None, description="The group's population there, in millions, 0.16. For the archetypes, an illustrative demographic prior written by hand in notebook 29, not corpus data; notebook 29 gives no unit, and its numbers are read as thousands — about 600 000 people in Attica in all.")
+    population_millions: float | None = Field(None, description="The group's population there, in millions.")
     field_provenance: dict[str, Provenance] = Field({}, description="Where the number came from.")
 
 
@@ -54,20 +54,20 @@ class Criterion(BaseModel):
     """A criterion that divides groups and the value it takes, e.g. Sex: male, Ownership status: enslaved, Ancestry: foreign."""
 
     name: str = Field(..., description="The criterion that draws a boundary between groups: 'Sex', 'Age', 'Ownership status', 'Ancestry', 'Residence', 'Wealth', 'Kinship role', 'Occupation'.")
-    value: str | None = Field(None, description="The value the criterion takes, as prompt_group_criteria.md fixes them — for Sex: 'male', 'female', 'any', 'unspecified'. Free text for Occupation.")
+    value: str | None = Field(None, description="The value the criterion takes, as prompt_group_criteria.md lets the model answer — for Sex: 'male', 'female', 'any', 'unspecified'. Free text for Occupation.")
     field_provenance: dict[str, Provenance] = Field({}, description="Where this criterion value came from, keyed by field name — the raw answer or file it was read from, the rule that computed it, and for a value a language model produced, which model, which prompt and the reasoning it gave.")
 
 
 class Group(BaseModel):
-    """A social group defined by its criteria, e.g. Slaves, Metics, Citizens of Greek city-states, Poor citizen man."""
+    """A social group defined by its criteria, e.g. Slaves, Metics, Citizens of Greek city-states, Women in Classical Athens."""
 
     name: str = Field(..., description="The group the rule applies to, in the text's own general terms, 'Slaves', 'Magi'.")
     emic_label: str | None = Field(None, description="The group's own-language name, 'Graeci', 'politai'.")
     canonical_groups: tuple[str, ...] = Field((), description="The canonical groups the group label falls under, one per axis — 'High-born men' gives ['Nobles', 'Men']. Answered once per distinct group label.")
-    criteria: tuple[Criterion, ...] = Field((), description="The criterion values that define the group — the group is this list, an intersectional cell of the criteria. For an archetype, written by hand: 'Poor citizen man' is Ownership status free, Ancestry native, Residence resident, Sex male, Age adult; a slave only Residence resident; a criterion left out is not part of the group's definition. For a rule's group, the eight criteria a model judged for the group label within its polity from background knowledge, the resource and verbatim withheld; notebooks 27 and 28 analyse these through rules_with_criteria.tsv. On 2 rules the model's answer differs from that file, whose group_criterion_vectors.tsv was edited after the run: Ancestry 'foreign' became 'native' for Athenians in Archaic Aegina and in Syracuse.")
+    criteria: tuple[Criterion, ...] = Field((), description="The criterion values that define the group — the group is this list, an intersectional cell of the criteria: the eight criteria a model judged for the group label within its polity from background knowledge, the resource and verbatim withheld. Notebooks 27 and 28 analyse these through rules_with_criteria.tsv. On 2 rules the model\'s answer differs from that file, whose group_criterion_vectors.tsv was edited after the run: Ancestry \'foreign\' became \'native\' for Athenians in Archaic Aegina and in Syracuse.")
     immutability: int | None = Field(None, description="How hard it is to leave the group, 1 easy to 5 impossible.")
-    polity: Polity | None = Field(None, description="The polity the group is defined within: 'Classical Athens' for the archetypes, the rule polity for a rule's group — the criteria of 'Athenians' differ in Athens and in Syracuse.")
-    population_in_polity: tuple[PopulationInPolity, ...] = Field((), description="How many the group numbers, polity by polity, 'Slave': Classical Athens, 0.16 million. Empty for a rule's groups.")
+    polity: Polity | None = Field(None, description="The polity the group is defined within, the rule polity — the criteria of 'Athenians' differ in Athens and in Syracuse.")
+    population_in_polity: tuple[PopulationInPolity, ...] = Field((), description="How many the group numbers, polity by polity. Not filled yet: no source of the database gives it.")
     requires_rights_definition: bool | None = Field(None, description="True when the group cannot be defined without naming a right — 'citizens' — which makes a rule about it circular.")
     field_provenance: dict[str, Provenance] = Field({}, description="Where each value on this row came from, keyed by field name — the raw answer or file it was read from, the rule that computed it, and for a value a language model produced, which model, which prompt and the reasoning it gave.")
 
@@ -109,7 +109,6 @@ class Right(BaseModel):
     name: str | None = Field(None, description="The right, at a finer grain than Resource.canonical_resource, 'Eligibility for public office'.")
     canonical_resource: str | None = Field(None, description="The canonical resource that right sits under.")
     is_new_right: bool | None = Field(None, description="True when the model coined the right rather than picking an existing one. Missing from 424 of 1 011 answers.")
-    category: str | None = Field(None, description="Its category — 'Political', 'Legal', 'Economic', 'Religious & family' or 'Military' — for the 19 rights notebook 29 draws, from its RIGHTS_CATEGORIES; empty for any other right.")
     field_provenance: dict[str, Provenance] = Field({}, description="Where each value on this row came from, keyed by field name — the raw answer or file it was read from, the rule that computed it, and for a value a language model produced, which model, which prompt and the reasoning it gave.")
 
 

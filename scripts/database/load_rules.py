@@ -1,4 +1,5 @@
 import json
+from functools import lru_cache
 import sys
 from collections import Counter
 from pathlib import Path
@@ -11,7 +12,6 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 from database.datamodel import Rule
 from database.dates import date_from_year
-from database.definitions import RIGHTS_CATEGORIES
 from database.load_cultura import read_authors
 from database.polities import period_of_year, polity_named
 from database.schema import create_table, insert_rows
@@ -23,7 +23,6 @@ FINAL_WITH_CRITERIA_TSV = CLEAN / "final" / "rules_with_criteria.tsv"
 FINAL_GRANULAR_TSV = CLEAN / "final" / "rule_resource_granular.tsv"
 DB_PATH = ROOT / "data" / "database" / "human_rights.duckdb"
 
-CATEGORY_OF_RIGHT = {right: category for category, rights in RIGHTS_CATEGORIES.items() for right in rights}
 EXTRACTION_RUNS = ["core_v1", "core_v1_random100", "core_v1_random20"]
 EXTRACTION_FIELDS = {
     "rule": "rule_name",
@@ -159,10 +158,9 @@ def build_rule(rule_id: str, sources: dict) -> Rule:
 
     if rule_id in sources["granular"]:
         granular, answer_run, answer_where = sources["granular"][rule_id]
-        right = {"category": CATEGORY_OF_RIGHT.get(granular.get("right"))}
+        right = {}
         for key, field in [("right", "name"), ("parent_meta", "canonical_resource"), ("is_new", "is_new_right")]:
             put(right, field, granular.get(key), provenance(f"{answer_where}.{key}", answer_run, granular.get("reasoning")))
-        right["field_provenance"]["category"] = {"raw": ("database/definitions.py: RIGHTS_CATEGORIES",), "rule": "Looked up by the right's name among the 19 rights notebook 29 draws."}
         rule["right"] = right
 
     polity = None
@@ -241,7 +239,8 @@ def compare_with_final(rules: list[Rule]) -> Counter:
     return mismatches
 
 
-def read_rules() -> list[Rule]:
+@lru_cache(maxsize=1)
+def read_rules() -> tuple[Rule, ...]:
     sources = {
         "extractions": extractions(),
         "dimensions": answers_by_rule("core_v1*_dimensions", "rule_uids"),
@@ -254,7 +253,7 @@ def read_rules() -> list[Rule]:
         "authors": read_authors(),
     }
     final_ids = pd.read_csv(FINAL_RULES_TSV, sep="\t").rule_id.tolist()
-    return [build_rule(rule_id, sources) for rule_id in final_ids]
+    return tuple(build_rule(rule_id, sources) for rule_id in final_ids)
 
 
 def main() -> None:
