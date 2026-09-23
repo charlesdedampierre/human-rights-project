@@ -66,7 +66,8 @@ def read_rights(rules: tuple[Rule, ...]) -> list[Right]:
             name=name,
             canonical_resource=most_frequent([r.canonical_resource for r in rights]),
             is_new_right=most_frequent([r.is_new_right for r in rights]),
-            field_provenance={"name": source, "canonical_resource": most, "is_new_right": most},
+            category=rights[0].category,
+            field_provenance={"name": source, "canonical_resource": most, "is_new_right": most} | ({"category": rights[0].field_provenance["category"]} if "category" in rights[0].field_provenance else {}),
         )
         for name, rights in sorted(by_name.items())
     ]

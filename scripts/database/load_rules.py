@@ -106,6 +106,20 @@ def group_criteria_by_pair() -> dict[tuple[str, str], tuple[dict, dict, str]]:
     return found
 
 
+def right_categories() -> dict[str, tuple[str, dict, str, str]]:
+    folder = ANSWERS / "right_category"
+    if not (folder / "_run_log.json").exists():
+        return {}
+    run = run_log(folder)
+    found = {}
+    for path in sorted(folder.glob("_batch_*.json")):
+        batch = json.loads(path.read_text())
+        rights = {item["i"]: item["right"] for item in batch["items"]}
+        for index, answer in enumerate(batch["parsed"]):
+            found[rights[answer["i"]]] = (answer.get("category"), run, located(path, f"parsed[{index}].category"), answer.get("reasoning"))
+    return found
+
+
 def extractions() -> dict[str, tuple[dict, str, dict, str]]:
     found = {}
     for name in EXTRACTION_RUNS:
@@ -161,6 +175,9 @@ def build_rule(rule_id: str, sources: dict) -> Rule:
         right = {}
         for key, field in [("right", "name"), ("parent_meta", "canonical_resource"), ("is_new", "is_new_right")]:
             put(right, field, granular.get(key), provenance(f"{answer_where}.{key}", answer_run, granular.get("reasoning")))
+        if granular.get("right") in sources["right_category"]:
+            category, category_run, category_where, category_reasoning = sources["right_category"][granular.get("right")]
+            put(right, "category", category, provenance(category_where, category_run, category_reasoning))
         rule["right"] = right
 
     polity = None
@@ -251,6 +268,7 @@ def read_rules() -> tuple[Rule, ...]:
         "resource_type": answers_by_label("resource_type_v1", "resource_type"),
         "group_criteria": group_criteria_by_pair(),
         "authors": read_authors(),
+        "right_category": right_categories(),
     }
     final_ids = pd.read_csv(FINAL_RULES_TSV, sep="\t").rule_id.tolist()
     return tuple(build_rule(rule_id, sources) for rule_id in final_ids)

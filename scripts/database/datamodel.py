@@ -109,6 +109,7 @@ class Right(BaseModel):
     name: str | None = Field(None, description="The right, at a finer grain than Resource.canonical_resource, 'Eligibility for public office'.")
     canonical_resource: str | None = Field(None, description="The canonical resource that right sits under.")
     is_new_right: bool | None = Field(None, description="True when the model coined the right rather than picking an existing one. Missing from 424 of 1 011 answers.")
+    category: Literal["Political", "Legal", "Economic", "Religious & family", "Military"] | None = Field(None, description="The kind of right, one of five, as a model classified it from the right's name and canonical resource: voting or office is Political, standing before the law and protection of the body Legal, property and trade Economic, cult, marriage and household Religious & family, arms and service Military. prompt_right_category.md, one answer per distinct right. Empty either because none of the five fits — the model's answer and reasoning are then in field_provenance['category'] — or because the right has not been classified, with no field_provenance entry.")
     field_provenance: dict[str, Provenance] = Field({}, description="Where each value on this row came from, keyed by field name — the raw answer or file it was read from, the rule that computed it, and for a value a language model produced, which model, which prompt and the reasoning it gave.")
 
 
