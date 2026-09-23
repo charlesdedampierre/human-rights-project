@@ -1,4 +1,4 @@
-# Right category — one category per right
+# Right category — at most one category per right
 
 You classify **rights** extracted from ancient Greek and Roman texts. Each right names a
 resource, protection or capacity that a social group gains or loses — "Eligibility for
