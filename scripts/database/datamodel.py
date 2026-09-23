@@ -130,9 +130,28 @@ class Group(BaseModel):
     emic_label: AIAnswer | None = Field(None, description="The group's own-language name, 'Graeci', 'politai'.")
 
 
+class CriteriaFromText(BaseModel):
+    criterion_sex: AIAnswer | None = Field(None, description="male, female, any, unspecified — read from the verbatim alone, background knowledge of the polity excluded. prompt_rule_criteria_from_text.md, as are all the fields below, which share one reasoning. Notebooks 25 and 26 analyse these, through rule_criterion_vectors.tsv.")
+    criterion_sex_evidence: AIAnswer | None = Field(None, description="'stated' when the words of the verbatim say it, 'implied' when their meaning forces it, 'unspecified' otherwise — for criterion_sex, and likewise for each _evidence field below.")
+    criterion_age: AIAnswer | None = Field(None, description="adult, minor, elder, any, unspecified.")
+    criterion_age_evidence: AIAnswer | None = None
+    criterion_ownership_status: AIAnswer | None = Field(None, description="free, enslaved, freed, any, unspecified.")
+    criterion_ownership_status_evidence: AIAnswer | None = None
+    criterion_ancestry: AIAnswer | None = Field(None, description="native, foreign, mixed, any, unspecified.")
+    criterion_ancestry_evidence: AIAnswer | None = None
+    criterion_residence: AIAnswer | None = Field(None, description="resident, non_resident, any, unspecified.")
+    criterion_residence_evidence: AIAnswer | None = None
+    criterion_wealth: AIAnswer | None = Field(None, description="high, middle, low, any, unspecified.")
+    criterion_wealth_evidence: AIAnswer | None = None
+    criterion_occupation: AIAnswer | None = Field(None, description="A free string, or unspecified. On 9 answers the model gave a bare string with no evidence, 'Galles'; rule_criterion_vectors.tsv leaves those empty.")
+    criterion_occupation_evidence: AIAnswer | None = None
+    emic_label_in_text: AIAnswer | None = Field(None, description="The noun the verbatim itself uses for the group, 'citizens', 'metoikoi'.")
+
+
 class TargetedGroup(BaseModel):
     group: Group = Field(..., description="The group the rule applies to: its name, canonical groups, how hard it is to leave, and its criteria within the rule polity.")
     directionality: AIAnswer = Field(..., description="'MORE' or 'LESS': whether the group gets more or less of the resource, in the direction the text states.")
+    criteria_from_text: CriteriaFromText | None = Field(None, description="The group's criteria as this rule's verbatim alone states them — per rule, where Group's criteria are per group label and polity, from background knowledge.")
 
 class MentionedPolityTime(BaseModel):
     file_id: str | None = Field(None, description="Perseus.file_id of the translation the polity and time answers were keyed on, 'tlg0003.tlg001.1st1K-eng1' — perseus_id plus the version. One per work.")
@@ -185,9 +204,44 @@ class Rule(BaseModel):
 
 class Work(BaseModel):
     perseus_id: str = Field(..., description="The work, 'tlg0003.tlg001': Perseus.perseus_id. One row per work in the perseus table.")
+    title: str | None = Field(None, description="The work's English title as the project uses it, 'History of the Peloponnesian War': perseus_works_wikidata.tsv perseus_title of the selected English translation — the TEI title of that file, filled by hand for the public-domain texts Perseus does not ship.")
+    author_name: str | None = Field(None, description="The author's name as the project uses it, 'Thucydides': perseus_works_wikidata.tsv perseus_author, the TEI author, with notebook 05's corrections — tlg0062 is 'Lucian of Samosata', tlg0061 'Pseudo-Lucian'.")
+    author_impact_date: int | None = Field(None, description="The year the work is dated to: the author's impact date, checked by hand in perseus_authors_cleaned.tsv. Negative for BCE. Not Cultura's floruit, which creator carries.")
+    author_impact_date_precision: str | None = Field(None, description="How precisely that year is known: 'day', 'year', 'decade', 'century'. perseus_authors_cleaned.tsv.")
+    author_cliopatria_polity: str | None = Field(None, description="The author's Cliopatria polity as the project fixed it, 'Roman Empire;(Roman Empire)'. perseus_authors_cleaned.tsv, the old Cultura export, corrected by hand where it was missing.")
+    period: str | None = Field(None, description="The period author_impact_date falls in: 'Classical (500–360 BCE)', 'Late Classical (354–165 BCE)', 'Hellenistic & Early Roman (165 BCE – 105 CE)' or 'High Roman Empire (135–230 CE)', the windows of notebook 05. Empty for a year outside them.")
+    is_historian: bool | None = Field(None, description="True when the author writes as a historian or biographer — 12 authors. perseus_works_wikidata.tsv historian; the script that set it is not in the repository.")
+    is_scientific: bool | None = Field(None, description="True for a scientific or technical work. perseus_works_wikidata.tsv is_scientific; the script that set it is not in the repository.")
+    polity_group: str | None = Field(None, description="Cultural group of the polities the work documents — 'Greek', 'Greco-Roman', 'Roman', 'Persian', 'Ancient Near East' — polity_mentioned mapped through POLITY_TO_GROUP. Historians only. perseus_works_wikidata.tsv.")
+    keep_greek_focus: bool | None = Field(None, description="True when every polity the work documents is Greek or Greco-Roman. A historian's work failing it is left out of the final dataset. perseus_works_wikidata.tsv.")
+    selected_file_id: str | None = Field(None, description="Perseus.file_id of the one English translation kept for the work, the latest: perseus_works_wikidata.tsv selected_english_translation. The text the rules were extracted from. 581 works have one.")
+    in_final_dataset: bool = Field(False, description="True for the works of final_dataset_for_criteria.tsv, the corpus notebook 05 builds: a selected English translation, a dated author, not the New Testament, and for historians a Greek focus.")
+    source_type: str | None = Field(None, description="Kind of evidence the work is — legal_constitutional, oration, historical, contemporary_treatise, entertainment, religious_scriptural — set by hand-written rules on author, title and genre in classify_source_type.py, applied here to every work. The rules were written for the authors of the final dataset; for other authors they fall back on genre.")
+    source_type_description: str | None = Field(None, description="What that source type captures, in the words of classify_source_type.py.")
     creator: CulturaIndividual | None = Field(None, description="The author of the work, as Cultura records them. Matched from Perseus.author_code to a qid by match_authors_wikidata.py and checked by hand in perseus_authors_cleaned.tsv. Empty for an author with no person in Cultura — 'Anonymous', or the Didache, whose qid is a work.")
     wikidata_work: WikidataWork | None = Field(None, description="The work's Wikidata item. perseus_works_wikidata.tsv matches each file to an item; when the files of one work were matched to different items, the match with the highest confidence is kept, then the one most files share. Empty for a work no file was matched for.")
     rules_id: tuple[str, ...] = Field((), description="Rule.rule_id of every rule extracted from the work, in extraction order. The 1 011 final rules come from 122 works; every other work has none.")
     factuality: AIAnswer | None = Field(None, description="How directly the work documents the social rules of its author's era: 5 legal text, 4 legal oration, 3 contemporary treatise, 2 indirect inference, 1 mythic or speculative. 391 non-historian works. The model sees author, title and genre, not the text, as for every answer below.")
     is_mythological: AIAnswer | None = Field(None, description="0 or 1: 1 when the work is set in myth rather than history. 390 works. The script that produced it is not in the repository, so its model and prompt are unknown.")
     polity_mentioned: MentionedPolityTime | None = Field(None, description="The polities and the time the work documents, as a model judged them from author, title and genre, the text unseen. 181 works, historians and pseudo-authors only, so only 4 works carry both this and factuality.")
+
+
+class Criterion(BaseModel):
+    label: str = Field(..., description="The trait, 'Free', 'Native-born', 'Resident', 'Male', 'Adult', 'Wealthy'. What ArchetypeGroup.criteria lists.")
+    group_field: str = Field(..., description="The Group field the trait is read from, 'criterion_ownership_status' — notebook 29's axis 'c_ownership_status' with its prefix spelled out.")
+    positive_value: str = Field(..., description="The value of that field that satisfies the trait, 'free'.")
+    negative_values: tuple[str, ...] = Field((), description="The values that disqualify a holder, ['enslaved', 'freed']. Any other value — 'any', 'unspecified' — neither satisfies nor disqualifies.")
+    position: int = Field(..., description="Order of the criteria in notebook 29's figure, 1 to 6.")
+
+
+class RightCategory(BaseModel):
+    right: str = Field(..., description="A right, named as Right.name names it, 'Voting in the assembly'. The 19 rights notebook 29 draws.")
+    category: str = Field(..., description="Its category: 'Political', 'Legal', 'Economic', 'Religious & family' or 'Military'.")
+    position: int = Field(..., description="Order of the right in notebook 29's figure, categories in turn.")
+
+
+class ArchetypeGroup(BaseModel):
+    name: str = Field(..., description="A social group of the polity as notebook 29 draws it, 'Poor citizen man', 'Metic', 'Slave'.")
+    polity: str = Field(..., description="The polity the archetype belongs to, 'Classical Athens'.")
+    criteria: tuple[str, ...] = Field((), description="The criteria the group meets, as Criterion.label: 'Poor citizen man' is ['Free', 'Native-born', 'Resident', 'Male', 'Adult'], a slave only ['Resident']. The group is this list — an intersectional cell of the six criteria.")
+    population: int | None = Field(None, description="An illustrative demographic weight used to size the figure, 'Slave' 160, 'Wealthy citizen man' 30. A prior, not corpus data.")

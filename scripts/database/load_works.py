@@ -12,6 +12,7 @@ from database.load_cultura import AUTHORS_TSV, read_cultura_individuals
 from database.load_wikidata_works import read_wikidata_works
 from database.schema import create_table, insert_rows
 from database.datamodel import Work
+from classify_source_type import CATEGORIES as SOURCE_TYPES, classify as classify_source_type
 
 ANSWERS = ROOT / "data" / "clean" / "classifications"
 WORKS_WIKIDATA_TSV = ROOT / "data" / "clean" / "perseus" / "perseus_works_wikidata.tsv"
@@ -19,6 +20,15 @@ DB_PATH = ROOT / "data" / "database" / "human_rights.duckdb"
 FACTUALITY_RUN = {"model": "google/gemini-2.5-flash", "prompt": "classify_factuality_works.py, SYSTEM_PROMPT"}
 MYTHOLOGICAL_RUN = {"model": None, "prompt": None}
 POLITY_TIME_RUN = {"model": "google/gemini-3-flash-preview", "prompt": "prompt_work_polity_time.md"}
+FINAL_DATASET_TSV = ROOT / "data" / "clean" / "final" / "final_dataset_for_criteria.tsv"
+FINAL_RULES_TSV = ROOT / "data" / "rules_dataset_april_2026.tsv"
+CANONICAL_AUTHOR = {"tlg0062": "Lucian of Samosata", "tlg0061": "Pseudo-Lucian"}
+PERIODS = [
+    ("Classical (500–360 BCE)", -500, -360),
+    ("Late Classical (354–165 BCE)", -354, -165),
+    ("Hellenistic & Early Roman (165 BCE – 105 CE)", -165, 105),
+    ("High Roman Empire (135–230 CE)", 135, 230),
+]
 
 
 def perseus_works() -> list[tuple[str, str]]:
@@ -40,6 +50,57 @@ def wikidata_qid_by_work() -> dict[str, str]:
                      .reset_index()
                      .sort_values(["perseus_id", "best_confidence", "n_files"], ascending=[True, False, False]))
     return ranked.drop_duplicates("perseus_id").set_index("perseus_id").wikidata_work_id.to_dict()
+
+
+def period_of(year: int | None) -> str | None:
+    return next((name for name, start, end in PERIODS if year is not None and start <= year <= end), None)
+
+
+def curated_fields() -> dict[str, dict]:
+    authors = pd.read_csv(AUTHORS_TSV, sep="\t").set_index("author_code")
+    files = pd.read_csv(WORKS_WIKIDATA_TSV, sep="\t").sort_values(["perseus_id", "selected_english_translation", "file_id"], ascending=[True, False, True])
+    final = pd.read_csv(FINAL_DATASET_TSV, sep="\t")
+    fields = {}
+    for perseus_id, work_files in files.groupby("perseus_id", sort=False):
+        first = work_files.iloc[0]
+        author = authors.loc[first.author_code] if first.author_code in authors.index else None
+        impact_date = pd.to_numeric(author.impact_date, errors="coerce") if author is not None else None
+        year = None if impact_date is None or pd.isna(impact_date) else int(impact_date)
+        source_type = classify_source_type(first.replace({float("nan"): None}).fillna(""))
+        fields[perseus_id] = {
+            "title": first.perseus_title,
+            "author_name": CANONICAL_AUTHOR.get(first.author_code, first.perseus_author),
+            "author_impact_date": year,
+            "author_impact_date_precision": None if author is None or pd.isna(author.impact_date_precision) else author.impact_date_precision,
+            "author_cliopatria_polity": None if author is None or pd.isna(author.cliopatria_polity) else author.cliopatria_polity,
+            "period": period_of(year),
+            "is_historian": bool(first.historian),
+            "is_scientific": bool(first.is_scientific),
+            "polity_group": None if pd.isna(first.polity_group) else first.polity_group,
+            "keep_greek_focus": None if pd.isna(first.keep_greek_focus) else bool(first.keep_greek_focus),
+            "selected_file_id": first.file_id if first.selected_english_translation == 1 else None,
+            "in_final_dataset": perseus_id in set(final.perseus_id),
+            "source_type": source_type.split("_", 1)[1] if source_type else None,
+            "source_type_description": SOURCE_TYPES.get(source_type),
+        }
+    return fields
+
+
+def compare_with_notebook_inputs(works: list[Work]) -> dict[str, int]:
+    final = pd.read_csv(FINAL_DATASET_TSV, sep="\t").set_index("perseus_id")
+    rules = pd.read_csv(FINAL_RULES_TSV, sep="\t")
+    rules["perseus_id"] = rules.rule_id.str.split("::").str[0].str.rsplit(".", n=1).str[0]
+    by_work = rules.groupby("perseus_id")[["source_type", "period", "perseus_author"]].first()
+    mismatches = {}
+    for w in works:
+        if w.perseus_id in final.index:
+            row = final.loc[w.perseus_id]
+            for field, column in [("period", "period"), ("author_name", "perseus_author"), ("title", "perseus_title"), ("author_impact_date", "year"), ("selected_file_id", "file_id")]:
+                if str(getattr(w, field)) != str(row[column]):
+                    mismatches[field] = mismatches.get(field, 0) + 1
+        if w.perseus_id in by_work.index and w.source_type != by_work.at[w.perseus_id, "source_type"]:
+            mismatches["source_type"] = mismatches.get("source_type", 0) + 1
+    return mismatches
 
 
 def rules_by_work() -> dict[str, list[str]]:
@@ -82,10 +143,12 @@ def main() -> None:
     work_qids = wikidata_qid_by_work()
     answers = work_answers()
     rules = rules_by_work()
+    curated = curated_fields()
 
     works = [
         Work(
             perseus_id=perseus_id,
+            **curated.get(perseus_id, {}),
             creator=individuals.get(author_qids.get(author_code)),
             wikidata_work=wikidata_works.get(work_qids.get(perseus_id)),
             rules_id=rules.get(perseus_id, ()),
@@ -105,6 +168,8 @@ def main() -> None:
     print(f"work: {len(works)} works | creator {sum(w.creator is not None for w in works)} | wikidata_work {sum(w.wikidata_work is not None for w in works)} | with rules {sum(bool(w.rules_id) for w in works)}, {sum(len(w.rules_id) for w in works)} rules")
     print(f"answers: factuality {sum(w.factuality is not None for w in works)}, is_mythological {sum(w.is_mythological is not None for w in works)}, polity/time {sum(w.polity_mentioned is not None for w in works)} | answers for a work not in perseus: {orphan_answers}")
     print(f"creator is among the Wikidata item's P50 authors: {creator_in_p50} of {both}")
+    print(f"curated: in_final_dataset {sum(w.in_final_dataset for w in works)}, selected_file_id {sum(w.selected_file_id is not None for w in works)}, period {sum(w.period is not None for w in works)}, source_type {sum(w.source_type is not None for w in works)}")
+    print("mismatches with the notebook inputs:", compare_with_notebook_inputs(works) or "none")
 
 
 if __name__ == "__main__":

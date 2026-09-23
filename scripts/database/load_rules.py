@@ -37,6 +37,16 @@ RULE_DIMENSIONS = {
     "opinion_vs_fact": ("verbatim_opinion_vs_fact", "opinion_vs_fact_reasoning"),
     "tautology": ("rule_tautology", "tautology_reasoning"),
 }
+TEXT_CRITERIA = {
+    "c_sex": "criterion_sex",
+    "c_age": "criterion_age",
+    "c_ownership_status": "criterion_ownership_status",
+    "c_ancestry": "criterion_ancestry",
+    "c_residence": "criterion_residence",
+    "c_wealth": "criterion_wealth",
+    "c_occupation": "criterion_occupation",
+}
+FINAL_TEXT_CRITERIA_TSV = ROOT / "data" / "clean" / "final" / "rule_criterion_vectors.tsv"
 GROUP_CRITERIA = {
     "c_sex": "criterion_sex",
     "c_age": "criterion_age",
@@ -151,7 +161,21 @@ def build_rule(rule_id: str, sources: dict) -> Rule:
             group[field] = answer(criteria.get(key), criteria.get("criterion_reasoning"), run)
 
     targeted_group = {"group": group, "directionality": directionality}
+    if rule_id in sources["text_criteria"]:
+        criteria, run = sources["text_criteria"][rule_id]
+        targeted_group["criteria_from_text"] = criteria_from_text(criteria, run)
     return Rule(**fields, targeted_group=targeted_group, resource=resource)
+
+
+def criteria_from_text(criteria: dict, run: dict) -> dict:
+    reasoning = criteria.get("criterion_reasoning")
+    fields = {"emic_label_in_text": answer(criteria.get("emic_label_in_text"), reasoning, run)}
+    for key, field in TEXT_CRITERIA.items():
+        reading = criteria.get(key)
+        value, evidence = (reading.get("value"), reading.get("evidence")) if isinstance(reading, dict) else (reading, None)
+        fields[field] = answer(value, reasoning, run)
+        fields[f"{field}_evidence"] = answer(evidence, reasoning, run)
+    return fields
 
 
 def as_text(value) -> str:
@@ -169,6 +193,7 @@ def as_text(value) -> str:
 def compare_with_final(rules: list[Rule]) -> Counter:
     final = pd.read_csv(FINAL_WITH_CRITERIA_TSV, sep="\t").set_index("rule_id")
     granular = pd.read_csv(FINAL_GRANULAR_TSV, sep="\t").set_index("rule_id")
+    text_criteria = pd.read_csv(FINAL_TEXT_CRITERIA_TSV, sep="\t").set_index("rule_id")
     value = lambda ai: ai.value if ai is not None else None
     checks = {
         "rule": lambda r: value(r.rule_name),
@@ -193,6 +218,12 @@ def compare_with_final(rules: list[Rule]) -> Counter:
                 mismatches[column] += 1
         if as_text(value(rule.right.name if rule.right else None)) != as_text(granular.at[rule.rule_id, "resource_granular"]):
             mismatches["resource_granular"] += 1
+        from_text = rule.targeted_group.criteria_from_text
+        for key, field in TEXT_CRITERIA.items():
+            for suffix in ("", "_evidence"):
+                read = value(getattr(from_text, field + suffix)) if from_text else None
+                if as_text(read) != as_text(text_criteria.at[rule.rule_id, key + suffix]):
+                    mismatches[f"text_{key}{suffix}"] += 1
     return mismatches
 
 
@@ -202,6 +233,7 @@ def read_rules() -> list[Rule]:
         "dimensions": answers_by_rule("core_v1*_dimensions", "rule_uids"),
         "polity_time": answers_by_rule("rule_polity_time*", "rule_uids"),
         "granular": answers_by_rule("resource_granular", "rule_ids"),
+        "text_criteria": answers_by_rule("rule_criteria_text", "rule_ids"),
         "group_meta": answers_by_label("group_meta_v3", "group_meta"),
         "resource_meta": answers_by_label("resource_meta_v3", "resource_meta"),
         "resource_type": answers_by_label("resource_type_v1", "resource_type"),
