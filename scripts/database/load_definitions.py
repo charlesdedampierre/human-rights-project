@@ -50,11 +50,12 @@ def read_rights() -> list[Right]:
 def main() -> None:
     tables = {
         "criterion": (Criterion, read_criteria()),
-        "archetype_group": (Group, read_archetype_groups()),
+        "group": (Group, read_archetype_groups()),
         "right": (Right, read_rights()),
     }
     con = duckdb.connect(str(DB_PATH))
     con.execute("DROP TABLE IF EXISTS right_category")
+    con.execute("DROP TABLE IF EXISTS archetype_group")
     for table, (model, rows) in tables.items():
         create_table(con, f'"{table}"', model)
         insert_rows(con, f'"{table}"', rows)

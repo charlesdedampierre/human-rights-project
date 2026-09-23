@@ -140,12 +140,12 @@ step	source	table_name	field	method	origin	inputs	rule	model_names	prompt_ids
 4	Gemini classifier	work	polity_mentioned.time_reference	AI	classifications/works_polity_time_mapping_v2.json: <id>.mentioned_time_reference	""		google/gemini-3-flash-preview	prompt_work_polity_time.md
 4	Gemini classifier	work	polity_mentioned.time_start	AI	classifications/works_polity_time_mapping_v2.json: <id>.mentioned_time_start_in_work	""	Read as an integer.	google/gemini-3-flash-preview	prompt_work_polity_time.md
 4	The rule table	work	rules	read	""	Rule.perseus_id | Rule.rule_id	Every rule of the work, in extraction order.	""	""
-5	Hand-written definitions	archetype_group	criteria	computed	database/definitions.py: ARCHETYPE_GROUPS	""	Written by hand, copied from notebook 29.	""	""
-5	Hand-written definitions	archetype_group	criteria[].value	computed	database/definitions.py: ARCHETYPE_GROUPS	""	Written by hand, copied from notebook 29.	""	""
-5	Hand-written definitions	archetype_group	name	computed	database/definitions.py: ARCHETYPE_GROUPS	""	Written by hand, copied from notebook 29.	""	""
-5	Hand-written definitions	archetype_group	polity	computed	database/definitions.py: POLITY	""	Written by hand, copied from notebook 29.	""	""
-5	Hand-written definitions	archetype_group	polity.name	computed	database/definitions.py: POLITY	""	Written by hand, copied from notebook 29.	""	""
 5	Hand-written definitions	criterion	value	computed	database/definitions.py: CRITERIA	""	Written by hand, copied from notebook 29.	""	""
+5	Hand-written definitions	group	criteria	computed	database/definitions.py: ARCHETYPE_GROUPS	""	Written by hand, copied from notebook 29.	""	""
+5	Hand-written definitions	group	criteria[].value	computed	database/definitions.py: ARCHETYPE_GROUPS	""	Written by hand, copied from notebook 29.	""	""
+5	Hand-written definitions	group	name	computed	database/definitions.py: ARCHETYPE_GROUPS	""	Written by hand, copied from notebook 29.	""	""
+5	Hand-written definitions	group	polity	computed	database/definitions.py: POLITY	""	Written by hand, copied from notebook 29.	""	""
+5	Hand-written definitions	group	polity.name	computed	database/definitions.py: POLITY	""	Written by hand, copied from notebook 29.	""	""
 5	Hand-written definitions	right	category	computed	database/definitions.py: RIGHTS_CATEGORIES	""	Written by hand, copied from notebook 29.	""	""
 5	Hand-written definitions	right	name	computed	database/definitions.py: RIGHTS_CATEGORIES	""	Written by hand, copied from notebook 29.	""	""
 5	Hand-written definitions	rule	right.category	computed	database/definitions.py: RIGHTS_CATEGORIES	""	Looked up by the right's name among the 19 rights notebook 29 draws.	""	""

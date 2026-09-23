@@ -135,7 +135,7 @@ def main() -> None:
 
     works = read_works(rules)
     sources += rule_sources + from_provenance("work", works, steps)
-    sources += from_provenance("criterion", read_criteria(), steps) + from_provenance("archetype_group", read_archetype_groups(), steps) + from_provenance("right", read_rights(), steps)
+    sources += from_provenance("criterion", read_criteria(), steps) + from_provenance("group", read_archetype_groups(), steps) + from_provenance("right", read_rights(), steps)
 
     con = duckdb.connect(str(DB_PATH))
     create_table(con, "field_source", FieldSource)
