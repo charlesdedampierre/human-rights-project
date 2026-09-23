@@ -5,6 +5,8 @@ from pydantic import BaseModel, Field
 
 
 class PrintedSource(BaseModel):
+    """The printed book a Perseus text was keyed from, e.g. Plutarch's Moralia, Loeb Classical Library, vol. 1, 1927."""
+
     title: str | None = Field(None, description="<monogr>/<title> of the printed book, 'Plutarch\'s Moralia'.")
     authors: tuple[str, ...] = Field((), description="Every <monogr>/<author>.")
     editors: tuple[str, ...] = Field((), description="Every <monogr>/<editor>, translators included.")
@@ -20,12 +22,16 @@ class PrintedSource(BaseModel):
 
 
 class Revision(BaseModel):
+    """One change in the encoding history of a Perseus file, e.g. 'EpiDoc and CTS Conversion' by Lisa Cerrato, 2024-10-16."""
+
     when: str | None = Field(None, description="<change> when, '2024-10-16'.")
     who: str | None = Field(None, description="<change> who, 'Lisa Cerrato'.")
     change: str | None = Field(None, description="What was done, 'EpiDoc and CTS Conversion'.")
 
 
 class Perseus(BaseModel):
+    """One text file of the corpus, a Greek edition or a translation, e.g. tlg0003.tlg001.perseus-eng6 (Thucydides, History of the Peloponnesian War, Crawley 1914)."""
+
     file_id: str = Field(..., description="The text file, 'tlg0003.tlg001.perseus-eng6': the work id and the version id. The key every downstream table is joined on, one row per file.")
     perseus_id: str = Field(..., description="The work, 'tlg0003.tlg001': author_code and work_code joined by a dot. The file_id less its version, and the key Work is joined on.")
     author_code: str = Field(..., description="TLG code of the text group, 'tlg0003' — the author. The first folder of the path.")
@@ -80,6 +86,8 @@ class Perseus(BaseModel):
 
 
 class CulturaIndividual(BaseModel):
+    """A person as the Cultura database records them, e.g. Thucydides (Q41683), Plutarch (Q41523)."""
+
     wikidata_id: str = Field(..., description="The individual's qid. The key of every table read from cultura/cultura_database/data/humans_clean.duckdb.")
     name_en: str | None = Field(None, description="English label. Table individuals.")
     description_en: str | None = Field(None, description="English one-line Wikidata description. Table individuals.")
@@ -98,6 +106,8 @@ class CulturaIndividual(BaseModel):
 
 
 class WikidataWork(BaseModel):
+    """A work's item in Wikidata, e.g. Q639493 History of the Peloponnesian War, Q69539 Politics."""
+
     qid: str = Field(..., description="The work's Wikidata item, 'Q639493'.")
     label: str | None = Field(None, description="Its English label, 'History of the Peloponnesian War'. Falls back to the qid when the item has no English label.")
     instance_of: tuple[str, ...] = Field((), description="P31, English labels, 'historical non-fiction work', 'version, edition or translation'.")
@@ -108,12 +118,16 @@ class WikidataWork(BaseModel):
 
 
 class AIAnswer(BaseModel):
+    """Which model gave a value, with which prompt and why, e.g. google/gemini-3-flash-preview on prompt_polity_time.md."""
+
     model_name: str | None = Field(None, description="The exact model id that answered, 'google/gemini-3-flash-preview', read from the run log of the classifier. The same prompt to another model gives other answers.")
     prompt_id: str | None = Field(None, description="The prompt that was sent, by its file in scripts/classifiers/prompt/, 'core_prompt_V1.md'. The file is the prompt in full.")
     reasoning: str | None = Field(None, description="Why the model gave this value, in its own words. Empty when the prompt asks for no justification — the group, resource and resource-type categories. One reasoning often covers several fields of a row, the whole extracted rule for instance, and is then repeated on each.")
 
 
 class Provenance(BaseModel):
+    """Where one value came from: the source read, the rule applied, or the model that judged it."""
+
     raw: tuple[str, ...] = Field((), description="Where the value was read, as 'file: key' — 'classifications/core_v1_random100/tlg0004.tlg001.perseus-eng2.json: extracted_rules[0].group', 'perseus/perseus_authors_cleaned.tsv: impact_date'. Paths are under data/clean/.")
     inputs: tuple[str, ...] = Field((), description="For a value computed from other fields of this database, those fields — the period from author_impact_date.")
     rule: str | None = Field(None, description="For a computed value, what was done, in one sentence.")
@@ -122,12 +136,16 @@ class Provenance(BaseModel):
 
 
 class Criterion(BaseModel):
+    """A criterion that divides groups and the value it takes, e.g. Sex: male, Ownership status: enslaved, Ancestry: foreign."""
+
     name: str = Field(..., description="The criterion that draws a boundary between groups: 'Sex', 'Age', 'Ownership status', 'Ancestry', 'Residence', 'Wealth', 'Kinship role', 'Occupation'.")
     value: str | None = Field(None, description="The value the criterion takes, as prompt_group_criteria.md fixes them — for Sex: 'male', 'female', 'any', 'unspecified'. Free text for Occupation.")
     field_provenance: dict[str, Provenance] = Field({}, description="Where this criterion value came from, keyed by field name — the raw answer or file it was read from, the rule that computed it, and for a value a language model produced, which model, which prompt and the reasoning it gave.")
 
 
 class Group(BaseModel):
+    """A social group defined by its criteria, e.g. Slaves, Metics, Citizens of Greek city-states, Poor citizen man."""
+
     name: str = Field(..., description="The group the rule applies to, in the text's own general terms, 'Slaves', 'Magi'.")
     emic_label: str | None = Field(None, description="The group's own-language name, 'Graeci', 'politai'.")
     canonical_groups: tuple[str, ...] = Field((), description="The canonical groups the group label falls under, one per axis — 'High-born men' gives ['Nobles', 'Men']. Answered once per distinct group label.")
@@ -139,6 +157,8 @@ class Group(BaseModel):
 
 
 class TargetedGroup(BaseModel):
+    """The group a rule applies to and whether it gains or loses, e.g. Slaves LESS, Citizens MORE."""
+
     group: Group = Field(..., description="The group the rule applies to: its name, canonical groups, how hard it is to leave, and its criteria within the rule polity.")
     directionality: Literal["MORE", "LESS"] = Field(..., description="Whether the group gets more or less of the resource, in the direction the text states.")
     criteria_from_text: tuple[Criterion, ...] = Field((), description="The group's criteria as this rule's verbatim alone states them, background knowledge of the polity excluded — per rule, where Group.criteria are per group label and polity. Seven criteria, Kinship role aside; notebooks 25 and 26 analyse these through rule_criterion_vectors.tsv. The model also says whether the verbatim states or implies each value; that evidence is not kept here yet.")
@@ -147,6 +167,8 @@ class TargetedGroup(BaseModel):
 
 
 class MentionedPolityTime(BaseModel):
+    """The polities and years a work documents, e.g. Classical Athens and Classical Sparta, -431 to -411."""
+
     file_id: str | None = Field(None, description="Perseus.file_id of the translation the polity and time answers were keyed on, 'tlg0003.tlg001.1st1K-eng1' — perseus_id plus the version. One per work.")
     polities: tuple[str, ...] = Field((), description="Every polity the work documents, what it is about rather than where it was written, ['Classical Athens', 'Classical Sparta and Peloponnesian League'] — the model's semicolon-joined answer, split.")
     time_reference: Literal["contemporary", "past", "mixed"] | None = Field(None, description="Whether the work narrates its author's own time.")
@@ -156,6 +178,8 @@ class MentionedPolityTime(BaseModel):
 
 
 class Resource(BaseModel):
+    """What a rule gives or withholds, e.g. Protection from arbitrary dismissal, Right to citizenship, Access to education."""
+
     name: str = Field(..., description="What the group gains or loses, 'Protection from arbitrary dismissal'.")
     canonical_resource: str | None = Field(None, description="The canonical resource the resource label falls under — one of 39, named 'Right to X', 'Protection from X', or a new one when none fits. Answered once per distinct resource label.")
     resource_types: tuple[str, ...] = Field((), description="The broad kinds of resource canonical_resource is, from a fixed set of eight — Bodily Autonomy, Legal Standing, Household Authority, Material Wealth, Education, Political Power, Honor, Religious Standing — or ['UNCLASSIFIABLE']. Answered once per canonical resource.")
@@ -166,6 +190,8 @@ class Resource(BaseModel):
 
 
 class Right(BaseModel):
+    """A specific right, finer than a resource's category, e.g. Voting in the assembly, Eligibility for public office, Right to a dowry."""
+
     name: str | None = Field(None, description="The right, at a finer grain than Resource.canonical_resource, 'Eligibility for public office'.")
     canonical_resource: str | None = Field(None, description="The canonical resource that right sits under.")
     is_new_right: bool | None = Field(None, description="True when the model coined the right rather than picking an existing one. Missing from 424 of 1 011 answers.")
@@ -174,6 +200,8 @@ class Right(BaseModel):
 
 
 class Rule(BaseModel):
+    """A rule linking a group to a resource, extracted from a text, e.g. Slave dismissal at season end, Female exclusion from courts."""
+
     rule_id: str = Field(..., description="'<file_id>::<index>', the position of the rule in the extraction answer for its text. Every answer is joined on it, except the group and resource categories, joined on the label they classify, and the group criteria, joined on the pair of group label and rule polity.")
     perseus_id: str = Field(..., description="The work the rule comes from, Work.perseus_id, 'tlg0086.tlg035'.")
     file_id: str = Field(..., description="The text the rule was read from, Perseus.file_id — the one translation of the work that was sent to the model. It is cut into chunks of at most 15 pages of 1 000 characters, one call per chunk.")
@@ -201,6 +229,8 @@ class Rule(BaseModel):
 
 
 class Work(BaseModel):
+    """A work of the corpus with its author and its texts, e.g. tlg0003.tlg001 History of the Peloponnesian War, tlg0086.tlg035 Politics."""
+
     perseus_id: str = Field(..., description="The work, 'tlg0003.tlg001': Perseus.perseus_id. One row per work in the perseus table.")
     title: str | None = Field(None, description="The work's English title as the project uses it, 'History of the Peloponnesian War': perseus_works_wikidata.tsv perseus_title of the selected English translation — the TEI title of that file, filled by hand for the public-domain texts Perseus does not ship.")
     author_name: str | None = Field(None, description="The author's name as the project uses it, 'Thucydides': perseus_works_wikidata.tsv perseus_author, the TEI author, with notebook 05's corrections — tlg0062 is 'Lucian of Samosata', tlg0061 'Pseudo-Lucian'.")
