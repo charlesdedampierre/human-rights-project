@@ -28,7 +28,7 @@ from bs4 import BeautifulSoup
 from tqdm import tqdm
 
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 OUT_DIR = ROOT / "data" / "full_text_copyrights_added"
 CACHE_DIR = ROOT / "data" / "_fetch_cache"
 OUT_DIR.mkdir(parents=True, exist_ok=True)

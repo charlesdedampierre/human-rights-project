@@ -10,7 +10,7 @@ plus an augmented copy of each scored corpus with
 Reads:
   - data/processed_data/rules_all_scored_with_polity_time.tsv
   - data/processed_data/rules_random100_with_polity_time.tsv
-  - scripts/classifiers/prompt/prompt_meta_category.md
+  - scripts/classification/prompt/prompt_meta_category.md
 
 Writes:
   - data/processed_data/group_meta_category.tsv
@@ -36,7 +36,7 @@ from openai import OpenAI
 from tqdm import tqdm
 
 ROOT = Path(__file__).resolve().parents[2]
-PROMPT_FILE = ROOT / "scripts/classifiers/prompt/prompt_meta_category.md"
+PROMPT_FILE = ROOT / "scripts/classification/prompt/prompt_meta_category.md"
 SRC_MAIN = ROOT / "data/processed_data/rules_all_scored_with_polity_time.tsv"
 SRC_R100 = ROOT / "data/processed_data/rules_random100_with_polity_time.tsv"
 CACHE_DIR = ROOT / "data/llm_results/meta_category"

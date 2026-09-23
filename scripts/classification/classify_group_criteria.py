@@ -13,7 +13,7 @@ Operationalises the criterion-prior-to-rights workflow:
 Reads
 -----
   - data/rules_dataset_april_2026.tsv         (source rules)
-  - scripts/classifiers/prompt/prompt_group_criteria.md
+  - scripts/classification/prompt/prompt_group_criteria.md
 
 Writes
 ------
@@ -38,7 +38,7 @@ from tqdm import tqdm
 ROOT = Path(__file__).resolve().parents[2]
 
 SRC = ROOT / "data/rules_dataset_april_2026.tsv"
-PROMPT_FILE = ROOT / "scripts/classifiers/prompt/prompt_group_criteria.md"
+PROMPT_FILE = ROOT / "scripts/classification/prompt/prompt_group_criteria.md"
 CACHE_DIR = ROOT / "data/clean/classifications/group_criteria"
 OUT_TSV = ROOT / "data/clean/final/group_criterion_vectors.tsv"
 CACHE_DIR.mkdir(parents=True, exist_ok=True)

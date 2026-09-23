@@ -15,7 +15,7 @@ one future, never work-level).
 
 Reads:
   - data/llm_results/core_v1/tlg*.json     output of the core-prompt pass
-  - scripts/classifiers/prompt/dimension_prompt_V1.md
+  - scripts/classification/prompt/dimension_prompt_V1.md
 
 Writes:
   - data/llm_results/core_v1_dimensions/rules_scored.tsv
@@ -52,7 +52,7 @@ def _resolve(env_key: str, default: Path) -> Path:
 
 # Override via env vars: CORE_DIR=path OUT_DIR=path python classify_dimensions_v1.py
 CORE_DIR = _resolve("CORE_DIR", ROOT / "data/llm_results/core_v1")
-PROMPT_FILE = ROOT / "scripts/classifiers/prompt/dimension_prompt_V1.md"
+PROMPT_FILE = ROOT / "scripts/classification/prompt/dimension_prompt_V1.md"
 OUT_DIR = _resolve("OUT_DIR", ROOT / "data/llm_results/core_v1_dimensions")
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 

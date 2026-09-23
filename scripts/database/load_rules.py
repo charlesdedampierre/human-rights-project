@@ -130,6 +130,11 @@ def build_rule(rule_id: str, sources: dict) -> Rule:
     extracted, file_id, run, where = sources["extractions"][rule_id]
     reasoning = extracted.get("reasoning")
     rule = {"rule_id": rule_id, "perseus_id": file_id.rsplit(".", 1)[0], "file_id": file_id}
+    rule["field_provenance"] = {
+        "rule_id": {"raw": (where,), "rule": "'<file_id>::<index>', the rule's position in the extraction answer."},
+        "file_id": {"raw": (f"{where.split(':')[0]}: _file_id",)},
+        "perseus_id": {"inputs": ("Rule.file_id",), "rule": "file_id less its version."},
+    }
     for key, field in EXTRACTION_FIELDS.items():
         put(rule, field, extracted.get(key), provenance(f"{where}.{key}", run, reasoning))
 

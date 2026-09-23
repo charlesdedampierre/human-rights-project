@@ -14,8 +14,10 @@ data/
   clean/             Processed, analysis-ready tables
   annotation/        Manual annotation batches
 scripts/
-  dataset_cleaning/  Perseus XML → metadata tables
-  sample_building/   Annotation sample builders
-  classifiers/       LLM classifiers (Gemini via OpenRouter)
+  data_extraction/   Perseus XML, public-domain translations, Wikidata and Cultura → raw tables
+  classification/    LLM classifiers (Gemini via OpenRouter) and their prompts in prompt/
+  database/          Data models and loaders that build data/database/human_rights.duckdb
+  analysis/          Analysis tables and figures
+  sample_building/   Annotation sample builders and the annotation app
 analysis_notebooks/  Jupyter notebooks (01 – 12)
 ```

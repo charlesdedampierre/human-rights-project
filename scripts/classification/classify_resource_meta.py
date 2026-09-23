@@ -31,7 +31,7 @@ from openai import OpenAI
 from tqdm import tqdm
 
 ROOT = Path(__file__).resolve().parents[2]
-PROMPT_FILE = ROOT / "scripts/classifiers/prompt/prompt_resource_meta_V3.md"
+PROMPT_FILE = ROOT / "scripts/classification/prompt/prompt_resource_meta_V3.md"
 SRC_MAIN = ROOT / "data/processed_data/rules_all_scored_with_polity_time.tsv"
 SRC_R100 = ROOT / "data/processed_data/rules_random100_with_polity_time.tsv"
 CACHE_DIR = ROOT / "data/llm_results/resource_meta_v3"

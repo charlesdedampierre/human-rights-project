@@ -35,7 +35,7 @@ from openai import OpenAI
 from tqdm import tqdm
 
 ROOT = Path(__file__).resolve().parents[2]
-PROMPT_FILE = ROOT / "scripts/classifiers/prompt/prompt_resource_type_V1.md"
+PROMPT_FILE = ROOT / "scripts/classification/prompt/prompt_resource_type_V1.md"
 DATA_FILE = ROOT / "data/processed_data/rules_final_dataset_130works_april_2026.tsv"
 CACHE_DIR = ROOT / "data/llm_results/resource_type_v1"
 CACHE_DIR.mkdir(parents=True, exist_ok=True)

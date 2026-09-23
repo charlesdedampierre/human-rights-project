@@ -11,7 +11,7 @@ from pathlib import Path
 import pandas as pd
 import re
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 META = ROOT / "data/processed_data/perseus_works_wikidata.tsv"
 FACT = ROOT / "data/llm_results/works_factuality_v18.tsv"
 

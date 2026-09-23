@@ -21,7 +21,7 @@ from pathlib import Path
 
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 RULES_MAIN = ROOT / "data/processed_data/rules_all_scored_with_polity_time.tsv"
 RULES_R100 = ROOT / "data/processed_data/rules_random100_with_polity_time.tsv"
 GROUP_MAP = ROOT / "data/processed_data/group_meta_category_v3.tsv"

@@ -444,7 +444,7 @@ def main():
     )
     if total_in or total_out:
         update_gemini_log(
-            script_name="scripts/classifiers/classify_work_polity_time.py",
+            script_name="scripts/classification/classify_work_polity_time.py",
             purpose=f"Work-level polity/time/date annotation on {len(todo)} historian works",
             in_tok=total_in,
             out_tok=total_out,

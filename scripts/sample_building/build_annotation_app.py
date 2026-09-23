@@ -19,7 +19,7 @@ from pathlib import Path
 
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 RULES_SRC = ROOT / "data/clean/final/rules_with_criteria.tsv"
 OUT_HTML  = ROOT / "annotation/index.html"
 

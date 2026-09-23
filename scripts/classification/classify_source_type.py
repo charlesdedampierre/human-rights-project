@@ -12,7 +12,7 @@ Categories (see data/processed_data/source_type_taxonomy.md):
 from pathlib import Path
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 SRC = ROOT / "data/processed_data/final_dataset_for_criteria.tsv"
 OUT = ROOT / "data/processed_data/works_source_type.tsv"
 

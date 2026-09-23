@@ -1,0 +1,151 @@
+step	source	table_name	field	method	origin	inputs	rule	model_names	prompt_ids
+1	Perseus canonical-greekLit	perseus	author	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	author_code	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	authority	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	citation_scheme	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	creation_date	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	edition_statement	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	editor_roles	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	editorial_declaration	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	editors	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	encoding_description	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	extent	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	file_id	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	file_path	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	funder	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	groupname	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	idno	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	keywords	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	kind	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	languages	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	licence	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	licence_url	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	notes	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	other_header_elements	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	perseus_id	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	principal	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	printed_sources	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	pub_place	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Wikisource and Project Gutenberg	perseus	public_domain_label	read	perseus/public_domain_translations.tsv	""		""	""
+1	Wikisource and Project Gutenberg	perseus	public_domain_reason	read	perseus/public_domain_translations.tsv	""		""	""
+1	Wikisource and Project Gutenberg	perseus	public_domain_urls	read	perseus/public_domain_translations.tsv	""		""	""
+1	Perseus canonical-greekLit	perseus	publisher	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	release_date	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	release_date_when	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	responsibilities	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	revisions	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	source_bibl	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	speakers	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	sponsor	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	text	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	text_length	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Wikisource and Project Gutenberg	perseus	text_source	read	perseus/public_domain_translations.tsv	""		""	""
+1	Perseus canonical-greekLit	perseus	title	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	version_description	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	version_label	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	version_lang	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	version_urn	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	word_count	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	work_code	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	work_lang	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	work_title	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus canonical-greekLit	perseus	work_urn	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
+1	Perseus	work	perseus_id	computed	canonical-greekLit/data: __cts__.xml	""	One row per work of the perseus table.	""	""
+2	Cultura (Wikidata, Cliopatria)	cultura_individual	birthdate	read	cultura/cultura_database/data/humans_clean.duckdb	""		""	""
+2	Cultura (Wikidata, Cliopatria)	cultura_individual	birthdate_precision	read	cultura/cultura_database/data/humans_clean.duckdb	""		""	""
+2	Cultura (Wikidata, Cliopatria)	cultura_individual	deathdate	read	cultura/cultura_database/data/humans_clean.duckdb	""		""	""
+2	Cultura (Wikidata, Cliopatria)	cultura_individual	deathdate_precision	read	cultura/cultura_database/data/humans_clean.duckdb	""		""	""
+2	Cultura (Wikidata, Cliopatria)	cultura_individual	description_en	read	cultura/cultura_database/data/humans_clean.duckdb	""		""	""
+2	Cultura (Wikidata, Cliopatria)	cultura_individual	enwiki_url	read	cultura/cultura_database/data/humans_clean.duckdb	""		""	""
+2	Cultura (Wikidata, Cliopatria)	cultura_individual	floruit_method	read	cultura/cultura_database/data/humans_clean.duckdb	""		""	""
+2	Cultura (Wikidata, Cliopatria)	cultura_individual	floruit_period_end	read	cultura/cultura_database/data/humans_clean.duckdb	""		""	""
+2	Cultura (Wikidata, Cliopatria)	cultura_individual	floruit_period_start	read	cultura/cultura_database/data/humans_clean.duckdb	""		""	""
+2	Cultura (Wikidata, Cliopatria)	cultura_individual	name_en	read	cultura/cultura_database/data/humans_clean.duckdb	""		""	""
+2	Cultura (Wikidata, Cliopatria)	cultura_individual	occupations_en	read	cultura/cultura_database/data/humans_clean.duckdb	""		""	""
+2	Cultura (Wikidata, Cliopatria)	cultura_individual	polity_ids	read	cultura/cultura_database/data/humans_clean.duckdb	""		""	""
+2	Cultura (Wikidata, Cliopatria)	cultura_individual	polity_names	read	cultura/cultura_database/data/humans_clean.duckdb	""		""	""
+2	Cultura (Wikidata, Cliopatria)	cultura_individual	polity_overlap_years	read	cultura/cultura_database/data/humans_clean.duckdb	""		""	""
+2	Cultura (Wikidata, Cliopatria)	cultura_individual	wikidata_id	read	cultura/cultura_database/data/humans_clean.duckdb	""		""	""
+2	Wikidata	rule	rule_polity.cliopatria_id	computed	cultura humans_clean.duckdb: polities_cliopatria.id, polities_periods_cliopatria.from_year, .to_year	""	Found in Cliopatria by exact name.	""	""
+2	Wikidata	rule	rule_polity.dissolution_date	computed	cultura humans_clean.duckdb: polities_cliopatria.id, polities_periods_cliopatria.from_year, .to_year	""	Found in Cliopatria by exact name. Latest end of its periods.	""	""
+2	Wikidata	rule	rule_polity.inception_date	computed	cultura humans_clean.duckdb: polities_cliopatria.id, polities_periods_cliopatria.from_year, .to_year	""	Found in Cliopatria by exact name. Earliest start of its periods.	""	""
+2	Wikidata	rule	targeted_group.group.polity.cliopatria_id	computed	cultura humans_clean.duckdb: polities_cliopatria.id, polities_periods_cliopatria.from_year, .to_year	""	Found in Cliopatria by exact name.	""	""
+2	Wikidata	rule	targeted_group.group.polity.dissolution_date	computed	cultura humans_clean.duckdb: polities_cliopatria.id, polities_periods_cliopatria.from_year, .to_year	""	Found in Cliopatria by exact name. Latest end of its periods.	""	""
+2	Wikidata	rule	targeted_group.group.polity.inception_date	computed	cultura humans_clean.duckdb: polities_cliopatria.id, polities_periods_cliopatria.from_year, .to_year	""	Found in Cliopatria by exact name. Earliest start of its periods.	""	""
+2	Wikidata	wikidata_work	authors	read	wikidata/wikidata_works.json, from the Wikidata SPARQL endpoint	""		""	""
+2	Wikidata	wikidata_work	form_of_creative_work	read	wikidata/wikidata_works.json, from the Wikidata SPARQL endpoint	""		""	""
+2	Wikidata	wikidata_work	genre	read	wikidata/wikidata_works.json, from the Wikidata SPARQL endpoint	""		""	""
+2	Wikidata	wikidata_work	instance_of	read	wikidata/wikidata_works.json, from the Wikidata SPARQL endpoint	""		""	""
+2	Wikidata	wikidata_work	label	read	wikidata/wikidata_works.json, from the Wikidata SPARQL endpoint	""		""	""
+2	Wikidata	wikidata_work	qid	read	wikidata/wikidata_works.json, from the Wikidata SPARQL endpoint	""		""	""
+2	Wikidata	wikidata_work	retrieved_on	read	wikidata/wikidata_works.json, from the Wikidata SPARQL endpoint	""		""	""
+2	Wikidata	work	polity_mentioned.polities[].cliopatria_id	computed	cultura humans_clean.duckdb: polities_cliopatria.id, polities_periods_cliopatria.from_year, .to_year	""	Found in Cliopatria by exact name.	""	""
+2	Wikidata	work	polity_mentioned.polities[].dissolution_date	computed	cultura humans_clean.duckdb: polities_cliopatria.id, polities_periods_cliopatria.from_year, .to_year	""	Found in Cliopatria by exact name. Latest end of its periods.	""	""
+2	Wikidata	work	polity_mentioned.polities[].inception_date	computed	cultura humans_clean.duckdb: polities_cliopatria.id, polities_periods_cliopatria.from_year, .to_year	""	Found in Cliopatria by exact name. Earliest start of its periods.	""	""
+2	The wikidata_work table	work	wikidata_work	read	perseus/perseus_works_wikidata.tsv: wikidata_work_id, confidence	WikidataWork.qid	The item matched with the highest confidence among the work's files, then the one most files share.	""	""
+3	Project curation	cultura_individual	cliopatria_polity	read	perseus/perseus_authors_cleaned.tsv | perseus/perseus_works_wikidata.tsv	""		""	""
+3	Project curation	cultura_individual	impact_date	read	perseus/perseus_authors_cleaned.tsv | perseus/perseus_works_wikidata.tsv	""		""	""
+3	Project curation	cultura_individual	impact_date_precision	read	perseus/perseus_authors_cleaned.tsv | perseus/perseus_works_wikidata.tsv	""		""	""
+3	Project curation	cultura_individual	is_historian	read	perseus/perseus_authors_cleaned.tsv | perseus/perseus_works_wikidata.tsv	""		""	""
+3	Project curation	cultura_individual	perseus_author_code	read	perseus/perseus_authors_cleaned.tsv | perseus/perseus_works_wikidata.tsv	""		""	""
+3	Project curation	cultura_individual	perseus_name	read	perseus/perseus_authors_cleaned.tsv | perseus/perseus_works_wikidata.tsv	""		""	""
+3	Project curation	rule	perseus_id	computed	""	Rule.file_id	file_id less its version.	""	""
+3	Project curation	rule	targeted_group.group.polity	computed	""	Rule.rule_polity	The rule polity: the group's criteria were judged for the group label within it.	""	""
+3	Project curation	rule	targeted_group.group.polity.name	computed	""	Rule.rule_polity	The rule polity.	""	""
+3	The cultura_individual table	work	creator	read	perseus/perseus_authors_cleaned.tsv: author_code, wikidata_id	CulturaIndividual.perseus_author_code	The author of the work's text group: Cultura's record for the qid the project matched, with the project's author fields; only the latter for an author Cultura has no person for.	""	""
+3	Project curation	work	in_final_dataset	computed	final/final_dataset_for_criteria.tsv: perseus_id	""	True when the work is listed there.	""	""
+3	Project curation	work	is_scientific	read	perseus/perseus_works_wikidata.tsv: is_scientific	""		""	""
+3	Project curation	work	keep_greek_focus	read	perseus/perseus_works_wikidata.tsv: keep_greek_focus	""		""	""
+3	Project curation	work	period	computed	""	CulturaIndividual.impact_date	The window of notebook 05 the year falls in.	""	""
+3	Project curation	work	polity_group	read	perseus/perseus_works_wikidata.tsv: polity_group	""		""	""
+3	Project curation	work	selected_file_id	computed	perseus/perseus_works_wikidata.tsv: selected_english_translation	""	The file flagged as the selected English translation.	""	""
+3	Project curation	work	source_type	computed	perseus/perseus_works_wikidata.tsv: genre, form_of_creative_work, instance_of	CulturaIndividual.perseus_name | Work.title	classify_source_type.classify, hand-written rules on author, title and genre.	""	""
+3	Project curation	work	source_type_description	computed	""	Work.source_type	classify_source_type.CATEGORIES.	""	""
+3	Project curation	work	title	computed	perseus/perseus_works_wikidata.tsv: perseus_title	""	The row of the selected English translation, else the work's first file.	""	""
+4	Gemini classifier	rule	criteria	AI	classifications/core_v1*/<file_id>.json: extracted_rules[].criteria	""		google/gemini-3-flash-preview	core_prompt_V1.md
+4	AI	rule	file_id	read	classifications/core_v1*/<file_id>.json: _file_id	""		""	""
+4	Gemini classifier	rule	resource.canonical_resource	AI	classifications/resource_meta_v3/_batch_*.json: parsed[].resource_meta	""		google/gemini-3-flash-preview	prompt_resource_meta_V3.md
+4	Gemini classifier	rule	resource.generality	AI	classifications/core_v1*/_batch_*.json: scores[].resource_generality	""		google/gemini-3-flash-preview	dimension_prompt_V1.md
+4	Gemini classifier	rule	resource.materiality	AI	classifications/core_v1*/_batch_*.json: scores[].resource_materiality	""		google/gemini-3-flash-preview	dimension_prompt_V1.md
+4	Gemini classifier	rule	resource.name	AI	classifications/core_v1*/<file_id>.json: extracted_rules[].resource	""		google/gemini-3-flash-preview	core_prompt_V1.md
+4	Gemini classifier	rule	resource.persistence	AI	classifications/core_v1*/_batch_*.json: scores[].resource_persistence	""		google/gemini-3-flash-preview	dimension_prompt_V1.md
+4	Gemini classifier	rule	resource.resource_types	AI	classifications/resource_type_v1/_batch_*.json: parsed[].resource_type	""		google/gemini-3-flash-preview	prompt_resource_type_V1.md
+4	Gemini classifier	rule	right.canonical_resource	AI	classifications/resource_granular/_batch_*.json: scores[].parent_meta	""		google/gemini-3-flash-preview	prompt_resource_granular.md
+4	Gemini classifier	rule	right.is_new_right	AI	classifications/resource_granular/_batch_*.json: scores[].is_new	""		google/gemini-3-flash-preview	prompt_resource_granular.md
+4	Gemini classifier	rule	right.name	AI	classifications/resource_granular/_batch_*.json: scores[].right	""		google/gemini-3-flash-preview	prompt_resource_granular.md
+4	Gemini classifier	rule	rule_confidence	AI	classifications/core_v1*/<file_id>.json: extracted_rules[].confidence	""		google/gemini-3-flash-preview	core_prompt_V1.md
+4	Gemini classifier	rule	rule_contemporarity	AI	classifications/core_v1*/_batch_*.json: scores[].rule_contemporarity	""		google/gemini-3-flash-preview	dimension_prompt_V1.md
+4	Gemini classifier	rule	rule_date	AI	classifications/rule_polity_time*/_batch_*.json: scores[].rule_date	""		google/gemini-3-flash-preview	prompt_polity_time.md
+4	AI	rule	rule_id	computed	classifications/core_v1*/<file_id>.json: extracted_rules[]	""	'<file_id>::<index>', the rule's position in the extraction answer.	""	""
+4	Gemini classifier	rule	rule_name	AI	classifications/core_v1*/<file_id>.json: extracted_rules[].rule	""		google/gemini-3-flash-preview	core_prompt_V1.md
+4	Gemini classifier	rule	rule_polity	AI	classifications/rule_polity_time*/_batch_*.json: scores[].rule_polity	""		google/gemini-3-flash-preview	prompt_polity_time.md
+4	Gemini classifier	rule	rule_polity.name	AI	classifications/rule_polity_time*/_batch_*.json: scores[].rule_polity	""		google/gemini-3-flash-preview	prompt_polity_time.md
+4	Gemini classifier	rule	rule_tautology	AI	classifications/core_v1*/_batch_*.json: scores[].tautology	""		google/gemini-3-flash-preview	dimension_prompt_V1.md
+4	Gemini classifier	rule	targeted_group.directionality	AI	classifications/core_v1*/<file_id>.json: extracted_rules[].directionality	""		google/gemini-3-flash-preview	core_prompt_V1.md
+4	Gemini classifier	rule	targeted_group.group.canonical_groups	AI	classifications/group_meta_v3/_batch_*.json: parsed[].group_meta	""		google/gemini-3-flash-preview	prompt_group_meta_V3.md
+4	Gemini classifier	rule	targeted_group.group.criteria[].value	AI	classifications/group_criteria/_batch_*.json: scores[].c_age | classifications/group_criteria/_batch_*.json: scores[].c_ancestry | classifications/group_criteria/_batch_*.json: scores[].c_kinship_role | classifications/group_criteria/_batch_*.json: scores[].c_occupation | classifications/group_criteria/_batch_*.json: scores[].c_ownership_status | classifications/group_criteria/_batch_*.json: scores[].c_residence | classifications/group_criteria/_batch_*.json: scores[].c_sex | classifications/group_criteria/_batch_*.json: scores[].c_wealth	""		google/gemini-3-flash-preview	prompt_group_criteria.md
+4	Gemini classifier	rule	targeted_group.group.emic_label	AI	classifications/group_criteria/_batch_*.json: scores[].emic_label	""		google/gemini-3-flash-preview	prompt_group_criteria.md
+4	Gemini classifier	rule	targeted_group.group.immutability	AI	classifications/core_v1*/_batch_*.json: scores[].group_immutability	""		google/gemini-3-flash-preview	dimension_prompt_V1.md
+4	Gemini classifier	rule	targeted_group.group.name	AI	classifications/core_v1*/<file_id>.json: extracted_rules[].group	""		google/gemini-3-flash-preview	core_prompt_V1.md
+4	Gemini classifier	rule	targeted_group.group.requires_rights_definition	AI	classifications/group_criteria/_batch_*.json: scores[].requires_rights_definition	""		google/gemini-3-flash-preview	prompt_group_criteria.md
+4	Gemini classifier	rule	verbatim	AI	classifications/core_v1*/<file_id>.json: extracted_rules[].verbatim	""		google/gemini-3-flash-preview	core_prompt_V1.md
+4	Gemini classifier	rule	verbatim_contemporary	AI	classifications/core_v1*/<file_id>.json: extracted_rules[].contemporary	""		google/gemini-3-flash-preview	core_prompt_V1.md
+4	Gemini classifier	rule	verbatim_factuality	AI	classifications/core_v1*/<file_id>.json: extracted_rules[].factuality	""		google/gemini-3-flash-preview	core_prompt_V1.md
+4	Gemini classifier	rule	verbatim_opinion_vs_fact	AI	classifications/core_v1*/_batch_*.json: scores[].opinion_vs_fact	""		google/gemini-3-flash-preview	dimension_prompt_V1.md
+4	Gemini classifier	work	factuality	AI	classifications/factuality_works_mapping.json: <id>.factuality	""		google/gemini-2.5-flash	classify_factuality_works.py, SYSTEM_PROMPT
+4	Language model, unrecorded	work	is_mythological	AI	classifications/mythological_mapping.json: <id>.is_mythological	""		""	""
+4	Gemini classifier	work	polity_mentioned.polities	AI	classifications/works_polity_time_mapping_v2.json: <id>.mentioned_polities_in_work	""	Split on ';'.	google/gemini-3-flash-preview	prompt_work_polity_time.md
+4	AI	work	polity_mentioned.polities[].name	computed	classifications/works_polity_time_mapping_v2.json: <id>.mentioned_polities_in_work	""	Split on ';'.	""	""
+4	Gemini classifier	work	polity_mentioned.time_end	AI	classifications/works_polity_time_mapping_v2.json: <id>.mentioned_time_end_in_work	""	Read as an integer.	google/gemini-3-flash-preview	prompt_work_polity_time.md
+4	Gemini classifier	work	polity_mentioned.time_reference	AI	classifications/works_polity_time_mapping_v2.json: <id>.mentioned_time_reference	""		google/gemini-3-flash-preview	prompt_work_polity_time.md
+4	Gemini classifier	work	polity_mentioned.time_start	AI	classifications/works_polity_time_mapping_v2.json: <id>.mentioned_time_start_in_work	""	Read as an integer.	google/gemini-3-flash-preview	prompt_work_polity_time.md
+4	The rule table	work	rules	read	""	Rule.perseus_id | Rule.rule_id	Every rule of the work, in extraction order.	""	""
+5	Hand-written definitions	archetype_group	criteria	computed	database/definitions.py: ARCHETYPE_GROUPS	""	Written by hand, copied from notebook 29.	""	""
+5	Hand-written definitions	archetype_group	criteria[].value	computed	database/definitions.py: ARCHETYPE_GROUPS	""	Written by hand, copied from notebook 29.	""	""
+5	Hand-written definitions	archetype_group	name	computed	database/definitions.py: ARCHETYPE_GROUPS	""	Written by hand, copied from notebook 29.	""	""
+5	Hand-written definitions	archetype_group	polity	computed	database/definitions.py: POLITY	""	Written by hand, copied from notebook 29.	""	""
+5	Hand-written definitions	archetype_group	polity.name	computed	database/definitions.py: POLITY	""	Written by hand, copied from notebook 29.	""	""
+5	Hand-written definitions	criterion	value	computed	database/definitions.py: CRITERIA	""	Written by hand, copied from notebook 29.	""	""
+5	Hand-written definitions	right	category	computed	database/definitions.py: RIGHTS_CATEGORIES	""	Written by hand, copied from notebook 29.	""	""
+5	Hand-written definitions	right	name	computed	database/definitions.py: RIGHTS_CATEGORIES	""	Written by hand, copied from notebook 29.	""	""
+5	Hand-written definitions	rule	right.category	computed	database/definitions.py: RIGHTS_CATEGORIES	""	Looked up by the right's name among the 19 rights notebook 29 draws.	""	""

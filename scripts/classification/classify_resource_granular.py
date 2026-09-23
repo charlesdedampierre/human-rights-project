@@ -19,7 +19,7 @@ Follows MODEL.md: Gemini 3 Flash Preview via OpenRouter, key in .env as OPEN_ROU
 Reads
 -----
   - data/clean/final/rules_with_criteria.tsv
-  - scripts/classifiers/prompt/prompt_resource_granular.md
+  - scripts/classification/prompt/prompt_resource_granular.md
 
 Writes
 ------
@@ -44,7 +44,7 @@ from tqdm import tqdm
 
 ROOT = Path(__file__).resolve().parents[2]
 SRC = ROOT / "data/clean/final/rules_with_criteria.tsv"
-PROMPT_FILE = ROOT / "scripts/classifiers/prompt/prompt_resource_granular.md"
+PROMPT_FILE = ROOT / "scripts/classification/prompt/prompt_resource_granular.md"
 CACHE_DIR = ROOT / "data/clean/classifications/resource_granular"
 TAX_PATH = CACHE_DIR / "_taxonomy.json"
 OUT_TSV = ROOT / "data/clean/final/rule_resource_granular.tsv"

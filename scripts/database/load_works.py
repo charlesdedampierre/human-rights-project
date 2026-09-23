@@ -15,7 +15,7 @@ from database.schema import create_table, insert_rows
 from database.datamodel import Work
 from database.dates import date_from_year
 from database.polities import polity_named
-from classify_source_type import CATEGORIES as SOURCE_TYPES, classify as classify_source_type
+from classification.classify_source_type import CATEGORIES as SOURCE_TYPES, classify as classify_source_type
 
 ANSWERS = ROOT / "data" / "clean" / "classifications"
 WORKS_WIKIDATA_TSV = ROOT / "data" / "clean" / "perseus" / "perseus_works_wikidata.tsv"
@@ -26,6 +26,7 @@ POLITY_TIME_RUN = {"model_name": "google/gemini-3-flash-preview", "prompt_id": "
 WORKS_TSV = "perseus/perseus_works_wikidata.tsv"
 AUTHORS = "perseus/perseus_authors_cleaned.tsv"
 CURATED_PROVENANCE = {
+    "perseus_id": {"raw": ("canonical-greekLit/data: __cts__.xml",), "rule": "One row per work of the perseus table."},
     "title": {"raw": (f"{WORKS_TSV}: perseus_title",), "rule": "The row of the selected English translation, else the work's first file."},
     "period": {"inputs": ("CulturaIndividual.impact_date",), "rule": "The window of notebook 05 the year falls in."},
     "is_scientific": {"raw": (f"{WORKS_TSV}: is_scientific",)},
@@ -33,7 +34,7 @@ CURATED_PROVENANCE = {
     "keep_greek_focus": {"raw": (f"{WORKS_TSV}: keep_greek_focus",)},
     "selected_file_id": {"raw": (f"{WORKS_TSV}: selected_english_translation",), "rule": "The file flagged as the selected English translation."},
     "in_final_dataset": {"raw": ("final/final_dataset_for_criteria.tsv: perseus_id",), "rule": "True when the work is listed there."},
-    "source_type": {"inputs": ("Work.author_name", "Work.title"), "raw": (f"{WORKS_TSV}: genre, form_of_creative_work, instance_of",), "rule": "classify_source_type.classify, hand-written rules on author, title and genre."},
+    "source_type": {"inputs": ("CulturaIndividual.perseus_name", "Work.title"), "raw": (f"{WORKS_TSV}: genre, form_of_creative_work, instance_of",), "rule": "classify_source_type.classify, hand-written rules on author, title and genre."},
     "source_type_description": {"inputs": ("Work.source_type",), "rule": "classify_source_type.CATEGORIES."},
     "creator": {"raw": (f"{AUTHORS}: author_code, wikidata_id",), "inputs": ("CulturaIndividual.perseus_author_code",), "rule": "The author of the work's text group: Cultura's record for the qid the project matched, with the project's author fields; only the latter for an author Cultura has no person for."},
     "wikidata_work": {"raw": (f"{WORKS_TSV}: wikidata_work_id, confidence",), "inputs": ("WikidataWork.qid",), "rule": "The item matched with the highest confidence among the work's files, then the one most files share."},
@@ -115,9 +116,9 @@ def compare_with_notebook_inputs(works: list[Work]) -> dict[str, int]:
     return mismatches
 
 
-def rules_by_work() -> dict[str, list]:
+def rules_by_work(all_rules: list) -> dict[str, list]:
     rules: dict[str, list] = {}
-    for rule in sorted(read_rules(), key=lambda r: (r.file_id, int(r.rule_id.split("::")[1]))):
+    for rule in sorted(all_rules, key=lambda r: (r.file_id, int(r.rule_id.split("::")[1]))):
         rules.setdefault(rule.perseus_id, []).append(rule)
     return rules
 
@@ -156,12 +157,12 @@ def work_answers() -> dict[str, dict]:
     return answers
 
 
-def main() -> None:
+def read_works(all_rules: list | None = None) -> list[Work]:
     authors = read_authors()
     wikidata_works = {w.qid: w for w in read_wikidata_works()}
     work_qids = wikidata_qid_by_work()
     answers = work_answers()
-    rules = rules_by_work()
+    rules = rules_by_work(all_rules if all_rules is not None else read_rules())
     curated = curated_fields(authors)
 
     works = []
@@ -177,7 +178,12 @@ def main() -> None:
             **work_answer,
             field_provenance=field_provenance,
         ))
+    return works
 
+
+def main() -> None:
+    works = read_works()
+    answers = work_answers()
     con = duckdb.connect(str(DB_PATH))
     create_table(con, "work", Work)
     insert_rows(con, "work", works)

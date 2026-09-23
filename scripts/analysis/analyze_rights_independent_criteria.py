@@ -1,7 +1,7 @@
 """Operationalise the criterion-prior-to-rights framework on the rules dataset.
 
 After re-encoding every (group, rule_polity) pair along rights-independent
-criteria (see scripts/classifiers/classify_group_criteria.py), this script
+criteria (see scripts/classification/classify_group_criteria.py), this script
 joins those vectors back to the rules table and produces four analytical
 artefacts:
 

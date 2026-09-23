@@ -8,7 +8,7 @@ busy for the whole run.
 
 Reads:
   - data/processed_data/final_dataset_for_criteria_sample.tsv
-  - scripts/classifiers/prompt/core_prompt_V1.md
+  - scripts/classification/prompt/core_prompt_V1.md
   - data/full_text/{file_path}.txt   (or data/full_text_copyrights_added/...)
 
 Writes:
@@ -49,7 +49,7 @@ def _resolve(env_key: str, default: Path) -> Path:
 # Override via env vars: SAMPLE_TSV=path OUT_DIR=path python classify_core_v1.py
 SAMPLE_TSV = _resolve("SAMPLE_TSV",
                       ROOT / "data/processed_data/final_dataset_for_criteria_sample.tsv")
-PROMPT_FILE = ROOT / "scripts/classifiers/prompt/core_prompt_V1.md"
+PROMPT_FILE = ROOT / "scripts/classification/prompt/core_prompt_V1.md"
 TEXT_ROOT = ROOT / "data/full_text"
 COPYRIGHT_ROOT = ROOT / "data"  # for paths starting with full_text_copyrights_added/
 OUT_DIR = _resolve("OUT_DIR", ROOT / "data/llm_results/core_v1")

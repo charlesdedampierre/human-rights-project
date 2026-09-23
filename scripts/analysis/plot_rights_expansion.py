@@ -20,7 +20,7 @@ import pandas as pd
 
 # --- Config ---------------------------------------------------------------
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 DATA_PATH = ROOT / "data" / "rules_dataset_april_2026.tsv"
 OUT_PATH = ROOT / "notebooks" / "figure_rights_expansion.png"
 

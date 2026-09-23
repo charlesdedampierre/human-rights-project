@@ -1,31 +1,23 @@
-"""Per-rule, text-grounded criterion-vector classifier.
+"""Apply prompt_polity_time.md to every rule in rules_all_scored.tsv.
 
-Methodological correction to `classify_group_criteria.py`. There, the unit was
-the *group label* (e.g. `Citizens` in `Classical Athens`) and the criterion
-vector was derived from the LLM's background historical knowledge. Here, the
-unit is the **rule itself**: the LLM sees the verbatim text and must mark each
-criterion axis as `stated` / `implied` / `unspecified` *strictly on the basis
-of the words in the verbatim and the lexical presuppositions of those words*.
+For every extracted rule, produces four fields describing where and when
+the rule *itself* is set (as distinct from the work-level polity/time):
 
-The output adds an `evidence` level per axis, so downstream analysis can:
+  rule_polity            specific polity label
+  rule_polity_reasoning  ≤250-char sentence
+  rule_date              single integer year (BCE negative / CE positive)
+  rule_time_reasoning    ≤1-sentence date justification
 
-  - take the strict subset (only `stated` axes) for maximally text-grounded
-    cell signatures, or
-  - take `stated ∪ implied` for the standard analysis, or
-  - flag axes that *would* have been filled in by background knowledge but
-    are now left `unspecified`.
+Reads:
+  - data/processed_data/rules_all_scored.tsv
+  - scripts/classification/prompt/prompt_polity_time.md
 
-Reads
------
-  - data/rules_dataset_april_2026.tsv
-  - scripts/classifiers/prompt/prompt_rule_criteria_from_text.md
-
-Writes
-------
-  - data/clean/classifications/rule_criteria_text/_batch_NNNN.json   batch cache
-  - data/clean/classifications/rule_criteria_text/_run_log.json      run summary
-  - data/clean/final/rule_criterion_vectors.tsv                      merged TSV
+Writes:
+  - data/llm_results/rule_polity_time/_batch_NNNN.json   per-batch cache
+  - data/processed_data/rules_all_scored_with_polity_time.tsv  (merged TSV)
+  - data/llm_results/rule_polity_time/_run_log.json
 """
+
 from __future__ import annotations
 
 import json
@@ -42,17 +34,27 @@ from tqdm import tqdm
 
 ROOT = Path(__file__).resolve().parents[2]
 
-SRC = ROOT / "data/rules_dataset_april_2026.tsv"
-PROMPT_FILE = ROOT / "scripts/classifiers/prompt/prompt_rule_criteria_from_text.md"
-CACHE_DIR = ROOT / "data/clean/classifications/rule_criteria_text"
-OUT_TSV = ROOT / "data/clean/final/rule_criterion_vectors.tsv"
+
+def _resolve(env_key: str, default: Path) -> Path:
+    val = os.getenv(env_key)
+    if val is None:
+        return default
+    p = Path(val)
+    return p if p.is_absolute() else (ROOT / p)
+
+
+# Env overrides: SRC=... OUT_DIR=... OUT_TSV=... python classify_rule_polity_time.py
+SRC = _resolve("SRC", ROOT / "data/processed_data/rules_all_scored.tsv")
+PROMPT_FILE = ROOT / "scripts/classification/prompt/prompt_polity_time.md"
+CACHE_DIR = _resolve("OUT_DIR", ROOT / "data/llm_results/rule_polity_time")
+OUT_TSV = _resolve("OUT_TSV",
+                   ROOT / "data/processed_data/rules_all_scored_with_polity_time.tsv")
 CACHE_DIR.mkdir(parents=True, exist_ok=True)
-OUT_TSV.parent.mkdir(parents=True, exist_ok=True)
 
 MODEL = "google/gemini-3-flash-preview"
 PRICE_IN = 0.50
 PRICE_OUT = 3.00
-MAX_OUTPUT_TOKENS = 16_000
+MAX_OUTPUT_TOKENS = 8_000
 
 BATCH_SIZE = 20
 MAX_PARALLEL = 10
@@ -79,53 +81,51 @@ def lenient_json_loads(raw: str):
             return {"_parse_error": True, "_raw": raw}
 
 
-AXES = [
-    "c_sex",
-    "c_age",
-    "c_ownership_status",
-    "c_ancestry",
-    "c_residence",
-    "c_wealth",
-    "c_occupation",
-]
-
-
-def _verbatim_str(v) -> str:
-    """Verbatim can be a JSON-encoded list of strings or a plain string."""
-    if v is None or (isinstance(v, float) and pd.isna(v)):
-        return ""
-    s = str(v)
-    if s.startswith("[") and s.endswith("]"):
-        try:
-            arr = json.loads(s)
-            if isinstance(arr, list):
-                return " ".join(str(x) for x in arr)
-        except Exception:
-            pass
-    return s
-
-
 def build_payload(batch: list[dict]) -> list[dict]:
-    """Compact input for the prompt — verbatim + group_label + polity + rule + reasoning."""
-    return [
-        {
-            "i": i,
-            "verbatim": _verbatim_str(r.get("verbatim"))[:1200],
-            "rule": str(r.get("rule") or "")[:300],
-            "group_label": r.get("group"),
-            "rule_polity": r.get("rule_polity"),
-            "reasoning": str(r.get("reasoning") or "")[:400],
+    """Compact input the polity/time prompt needs per rule.
+
+    Includes optional work-level priors (from the work-level polity/time
+    annotation pass) when they are present in the merged TSV. The prompt
+    uses these as strong hints for historian works.
+    """
+    out = []
+    for r in batch:
+        item = {
+            "rule": r.get("rule"),
+            "group": r.get("group"),
+            "resource": r.get("resource"),
+            "directionality": r.get("directionality"),
+            "verbatim": r.get("verbatim"),
+            "reasoning": r.get("reasoning"),
+            "author": r.get("perseus_author"),
+            "work_title": r.get("perseus_title"),
+            "author_impact_date": r.get("author_impact_date"),
         }
-        for i, r in enumerate(batch)
-    ]
+        # Work-level priors — only attach when the row has them filled in
+        # (historian works have them via works_polity_time_dataset; others leave null).
+        for key in (
+            "work_polity",
+            "work_polity_reasoning",
+            "work_time_reference",
+            "work_time_start",
+            "work_time_end",
+            "work_time_reasoning",
+            "work_author_polity_cliopatria",
+        ):
+            val = r.get(key)
+            if val is not None and not (isinstance(val, float) and pd.isna(val)):
+                item[key] = val
+        out.append(item)
+    return out
 
 
 def call_model(batch: list[dict]) -> dict:
     payload = build_payload(batch)
     user_msg = (
-        "For each of the following rules, produce the text-grounded criterion "
-        "vector per the system prompt. Use the verbatim as the only evidence. "
-        "Return JSON only — a list of objects, one per input, keyed by `i`.\n\n"
+        "For each of the following rules, produce its `rule_polity`, "
+        "`rule_polity_reasoning`, `rule_date` (single integer year, BCE "
+        "negative / CE positive), and `rule_time_reasoning`. Return JSON "
+        "only — a list of objects with key `i` equal to the input index.\n\n"
         f"INPUT (list of {len(payload)} rules):\n"
         f"{json.dumps(payload, ensure_ascii=False)}"
     )
@@ -145,6 +145,7 @@ def call_model(batch: list[dict]) -> dict:
             raw = raw[:-3]
         raw = raw.strip()
     parsed = lenient_json_loads(raw)
+    # Accept both `[...]` and `{"results": [...]}` shapes.
     if isinstance(parsed, dict) and isinstance(parsed.get("results"), list):
         parsed = parsed["results"]
     return {
@@ -164,7 +165,7 @@ def run_batch(batch_idx: int, batch: list[dict]) -> dict:
         result = {
             "batch_idx": batch_idx,
             "n_rules": len(batch),
-            "rule_ids": [r["rule_id"] for r in batch],
+            "rule_uids": [r["rule_uid"] for r in batch],
             "scores": out["parsed"],
             "input_tokens": out["input_tokens"],
             "output_tokens": out["output_tokens"],
@@ -176,7 +177,7 @@ def run_batch(batch_idx: int, batch: list[dict]) -> dict:
         return {
             "batch_idx": batch_idx,
             "n_rules": len(batch),
-            "rule_ids": [r["rule_id"] for r in batch],
+            "rule_uids": [r["rule_uid"] for r in batch],
             "status": "error",
             "error": str(e),
         }
@@ -189,7 +190,7 @@ def estimate(rules: list[dict]) -> None:
     sample = build_payload(rules[:BATCH_SIZE] if n >= BATCH_SIZE else rules)
     content_tok = len(json.dumps(sample, ensure_ascii=False)) / 4
     in_per_batch = sys_tok + content_tok
-    out_per_batch = 320 * BATCH_SIZE  # verbose schema with evidence + reasoning
+    out_per_batch = 150 * BATCH_SIZE  # ~150 tokens/rule for 4 fields
     in_tot = in_per_batch * n_batches
     out_tot = out_per_batch * n_batches
     cost = in_tot / 1e6 * PRICE_IN + out_tot / 1e6 * PRICE_OUT
@@ -197,55 +198,42 @@ def estimate(rules: list[dict]) -> None:
     SEC_PER_CALL = 15
     eta = rounds * SEC_PER_CALL / 60
     print("--- pre-run estimate ---")
-    print(f"  rules:                        {n}")
-    print(f"  batches (B={BATCH_SIZE}):     {n_batches}")
-    print(f"  parallel workers:             {MAX_PARALLEL}  (~{rounds} rounds)")
-    print(f"  wall-clock (rough):           {eta:.1f} min  (~{SEC_PER_CALL}s/call)")
-    print(f"  input tokens (est.):          {in_tot:>10,.0f}  ({in_per_batch:.0f}/batch)")
-    print(f"  output tokens (est.):         {out_tot:>10,.0f}  ({out_per_batch:.0f}/batch)")
-    print(f"  cost (USD, est.):             ${cost:.4f}")
+    print(f"  rules:                 {n}")
+    print(f"  batches (B={BATCH_SIZE}):          {n_batches}")
+    print(f"  parallel workers:      {MAX_PARALLEL}  (~{rounds} rounds)")
+    print(f"  wall-clock (rough):    {eta:.1f} min  (~{SEC_PER_CALL}s/call)")
+    print(f"  input tokens (est.):   {in_tot:>12,.0f}  ({in_per_batch:.0f}/batch)")
+    print(f"  output tokens (est.):  {out_tot:>12,.0f}  ({out_per_batch:.0f}/batch)")
+    print(f"  cost (USD, est.):      ${cost:.4f}")
     print("------------------------\n")
 
 
-def _flatten_score(s: dict) -> dict:
-    """Flatten the per-rule score (with nested {value, evidence}) into columns."""
-    out = {}
-    for axis in AXES:
-        cell = s.get(axis) if isinstance(s, dict) else None
-        if isinstance(cell, dict):
-            out[axis] = cell.get("value")
-            out[f"{axis}_evidence"] = cell.get("evidence")
-        else:
-            out[axis] = None
-            out[f"{axis}_evidence"] = None
-    out["emic_label_in_text"] = s.get("emic_label_in_text") if isinstance(s, dict) else None
-    out["criterion_reasoning_text"] = s.get("criterion_reasoning") if isinstance(s, dict) else None
-    return out
-
-
 def assemble(rules: list[dict], batches: list[dict]) -> pd.DataFrame:
-    rid_to_score: dict[str, dict] = {}
+    uid_to_score = {}
     for b in batches:
         if b.get("status") not in ("ok", "cached"):
             continue
         scores = b.get("scores")
         if not isinstance(scores, list):
             continue
-        rids = b["rule_ids"]
+        uids = b["rule_uids"]
         for s in scores:
             if not isinstance(s, dict):
                 continue
             idx = s.get("i")
-            if idx is None or idx >= len(rids):
+            if idx is None or idx >= len(uids):
                 continue
-            rid_to_score[rids[idx]] = s
+            uid_to_score[uids[idx]] = s
 
     rows = []
     for r in rules:
-        rid = r["rule_id"]
-        s = rid_to_score.get(rid, {})
-        flat = _flatten_score(s)
-        rows.append({"rule_id": rid, **flat})
+        s = uid_to_score.get(r["rule_uid"], {})
+        out = dict(r)
+        out["rule_polity"] = s.get("rule_polity")
+        out["rule_polity_reasoning"] = s.get("rule_polity_reasoning")
+        out["rule_date"] = s.get("rule_date")
+        out["rule_time_reasoning"] = s.get("rule_time_reasoning")
+        rows.append(out)
     return pd.DataFrame(rows)
 
 
@@ -268,7 +256,7 @@ def main() -> None:
     outputs: list[dict] = []
     with ThreadPoolExecutor(max_workers=MAX_PARALLEL) as ex:
         futures = {ex.submit(run_batch, i, b): i for i, b in enumerate(batches)}
-        for fut in tqdm(as_completed(futures), total=len(futures), desc="rule_criteria"):
+        for fut in tqdm(as_completed(futures), total=len(futures), desc="polity_time"):
             outputs.append(fut.result())
     elapsed = time.time() - start
 
@@ -279,13 +267,14 @@ def main() -> None:
     cost = tin / 1e6 * PRICE_IN + tout / 1e6 * PRICE_OUT
 
     merged = assemble(rules, outputs)
-    missing = merged[merged["c_sex"].isna()]
+    missing = merged[merged["rule_polity"].isna()]
     merged.to_csv(OUT_TSV, sep="\t", index=False)
 
     print(f"\n{'=' * 60}")
     print(f"Done in {elapsed / 60:.1f} min  ({elapsed:.0f}s)")
     print(f"OK batches: {len(ok)}  |  Errored: {len(bad)}")
-    print(f"Rules scored: {len(merged) - len(missing)} / {len(merged)}  ({len(missing)} missing)")
+    print(f"Rules scored: {len(merged) - len(missing)} / {len(merged)}  "
+          f"({len(missing)} missing)")
     print(f"Input tokens:  {tin:>12,}")
     print(f"Output tokens: {tout:>12,}")
     print(f"Cost (USD):    ${cost:>12.4f}")

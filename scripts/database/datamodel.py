@@ -10,7 +10,7 @@ class AIAnswer(BaseModel):
     """Which model gave a value, with which prompt and why, e.g. google/gemini-3-flash-preview on prompt_polity_time.md."""
 
     model_name: str | None = Field(None, description="The exact model id that answered, 'google/gemini-3-flash-preview', read from the run log of the classifier. The same prompt to another model gives other answers.")
-    prompt_id: str | None = Field(None, description="The prompt that was sent, by its file in scripts/classifiers/prompt/, 'core_prompt_V1.md'. The file is the prompt in full.")
+    prompt_id: str | None = Field(None, description="The prompt that was sent, by its file in scripts/classification/prompt/, 'core_prompt_V1.md'. The file is the prompt in full.")
     reasoning: str | None = Field(None, description="Why the model gave this value, in its own words. Empty when the prompt asks for no justification — the group, resource and resource-type categories. One reasoning often covers several fields of a row, the whole extracted rule for instance, and is then repeated on each.")
 
 
@@ -153,3 +153,19 @@ class Work(BaseModel):
     is_mythological: int | None = Field(None, description="0 or 1: 1 when the work is set in myth rather than history. 390 works. The script that produced it is not in the repository, so its model and prompt are unknown.")
     polity_mentioned: MentionedPolityTime | None = Field(None, description="The polities and the time the work documents, as a model judged them from author, title and genre, the text unseen. 181 works, historians and pseudo-authors only, so only 4 works carry both this and factuality.")
     field_provenance: dict[str, Provenance] = Field({}, description="Where each value on this row came from, keyed by field name — the raw answer or file it was read from, the rule that computed it, and for a value a language model produced, which model, which prompt and the reasoning it gave.")
+
+
+class FieldSource(BaseModel):
+    """Where one field of the database comes from and when it was added, e.g. rule.rule_date: step 4, AI, prompt_polity_time.md."""
+
+    step: int = Field(..., description="The order in which the data was added: 1 Perseus, 2 Wikidata, 3 project curation, 4 AI, 5 hand-written definitions. A field computed from others takes the step of its latest input.")
+    source: str = Field(..., description="The source in words, 'Perseus canonical-greekLit', 'Cultura (Wikidata, Cliopatria)', 'Gemini classifier'.")
+    table_name: str = Field(..., description="The DuckDB table, 'rule'.")
+    field: str = Field(..., description="The field, as a path through nested models, 'targeted_group.group.criteria[].value'. [] marks a list.")
+    method: Literal["read", "computed", "AI"] = Field(..., description="'read' when the value is copied from its source, 'computed' when a rule derived it, 'AI' when a language model judged it.")
+    origin: tuple[str, ...] = Field((), description="Where the values are read, generalised over rows, 'classifications/rule_polity_time*/_batch_*.json: scores[].rule_date'. Paths are under data/clean/ unless they name another place.")
+    inputs: tuple[str, ...] = Field((), description="For a computed field, the fields it is computed from.")
+    rule: str | None = Field(None, description="For a computed field, how, in one sentence.")
+    model_names: tuple[str, ...] = Field((), description="For an AI field, every model that produced its values.")
+    prompt_ids: tuple[str, ...] = Field((), description="For an AI field, every prompt sent.")
+    description: str | None = Field(None, description="The field's own description from the data model.")
