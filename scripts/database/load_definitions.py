@@ -21,24 +21,10 @@ def defined_in(constant: str) -> dict:
 
 def read_criteria() -> list[Criterion]:
     return [
-        Criterion(
-            name=criterion["name"],
-            value=value,
-            label=criterion["positive_label"] if value == criterion["positive_value"] else None,
-            polarity=polarity(criterion, value),
-            field_provenance={"value": defined_in("CRITERIA"), "label": defined_in("CRITERIA"), "polarity": defined_in("CRITERIA")},
-        )
+        Criterion(name=criterion["name"], value=value, field_provenance={"value": defined_in("CRITERIA")})
         for criterion in definitions.CRITERIA
         for value in (criterion["values"] or [None])
     ]
-
-
-def polarity(criterion: dict, value: str | None) -> str | None:
-    if criterion["positive_value"] is None:
-        return None
-    if value == criterion["positive_value"]:
-        return "positive"
-    return "negative" if value in criterion["negative_values"] else "neutral"
 
 
 def population_in_athens(name: str) -> dict:
