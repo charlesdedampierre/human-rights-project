@@ -118,23 +118,19 @@ class Rule(BaseModel):
     criterion_reasoning: str | None = None
 
 
-class WorkFactualityAnswer(BaseModel):
-    perseus_id: str = Field(..., description="The work, 'tlg0627.tlg002'. The model sees the author, title and genre, not the text. google/gemini-2.5-flash, classify_factuality_works.py.")
-    factuality: int | None = Field(None, ge=1, le=5, description="5 legal text, 4 legal oration, 3 contemporary treatise, 2 indirect inference, 1 mythic or speculative.")
-    reason: str | None = None
+class Work(BaseModel):
+    perseus_id: str = Field(..., description="The work, 'tlg0003.tlg001': Perseus.author_code and .work_code. The key the three answers are joined on. None of them read the text: the model sees author, title and genre metadata only.")
 
+    factuality: int | None = Field(None, ge=1, le=5, description="How directly the work documents the social rules of its author's era: 5 legal text, 4 legal oration, 3 contemporary treatise, 2 indirect inference, 1 mythic or speculative. google/gemini-2.5-flash, classify_factuality_works.py; 391 non-historian works.")
+    factuality_reason: str | None = Field(None, description="Raw key 'reason' of the factuality answer.")
 
-class WorkMythologicalAnswer(BaseModel):
-    perseus_id: str = Field(..., description="The work. The script that produced it is not in the repository.")
-    is_mythological: Literal[0, 1] | None = Field(None, description="1 when the work is set in myth rather than history.")
-    reason: str | None = None
+    is_mythological: Literal[0, 1] | None = Field(None, description="1 when the work is set in myth rather than history. 390 works, the same as factuality less one. The script that produced it is not in the repository.")
+    mythological_reason: str | None = Field(None, description="Raw key 'reason' of the mythological answer.")
 
-
-class WorkPolityTimeAnswer(BaseModel):
-    file_id: str = Field(..., description="The text. The model sees title and author metadata, not the text. google/gemini-3-flash-preview, prompt_work_polity_time.md; historians and pseudo-authors only.")
+    polity_time_file_id: str | None = Field(None, description="The text file the polity and time answer is keyed on, 'tlg0003.tlg001.1st1K-eng1' — one per work. google/gemini-3-flash-preview, prompt_work_polity_time.md; 181 works, historians and pseudo-authors only, so only 4 works carry both this and factuality.")
     mentioned_polities_in_work: str | None = Field(None, description="Every polity the work documents, semicolon-joined, 'Classical Athens; Classical Sparta and Peloponnesian League'.")
     mentioned_polity_reasoning: str | None = None
-    mentioned_time_reference: Literal["contemporary", "past", "mixed"] | None = None
+    mentioned_time_reference: Literal["contemporary", "past", "mixed"] | None = Field(None, description="Whether the work narrates its author's own time.")
     mentioned_time_start_in_work: str | None = Field(None, description="Earliest year narrated, as a string, '-431'.")
     mentioned_time_end_in_work: str | None = Field(None, description="Latest year narrated, '-411'.")
     mentioned_time_reasoning: str | None = None
