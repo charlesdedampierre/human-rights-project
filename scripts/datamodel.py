@@ -114,16 +114,48 @@ class AIAnswer(BaseModel):
     prompt: str | None = Field(None, description="The prompt sent, by its file in scripts/classifiers/prompt/, 'core_prompt_V1.md'. The file is the prompt in full.")
 
 
+class Group(BaseModel):
+    label: AIAnswer = Field(..., description="The group the rule applies to, in the text's own general terms, 'Slaves', 'Magi'.")
+    meta: AIAnswer | None = Field(None, description="The canonical groups the group label falls under, a list, one per axis — 'High-born men' gives ['Nobles', 'Men']. Answered once per distinct group label, without reasoning. prompt_group_meta_V3.md.")
+    immutability: AIAnswer | None = Field(None, description="How hard it is to leave the group, 1 easy to 5 impossible. dimension_prompt_V1.md, as are the seven scores of the rule.")
+    criterion_sex: AIAnswer | None = Field(None, description="male, female, any, unspecified — for the group label within its rule polity, from background knowledge, the resource and verbatim withheld. prompt_group_criteria.md, as are the nine fields below; the reasoning is shared by all ten. These are the criteria notebooks 27 and 28 analyse, through rules_with_criteria.tsv. On 2 rules the model's answer differs from that file, whose group_criterion_vectors.tsv was edited after the run: c_ancestry 'foreign' became 'native' for Athenians in Archaic Aegina and in Syracuse.")
+    criterion_age: AIAnswer | None = Field(None, description="adult, minor, elder, any, unspecified.")
+    criterion_ownership_status: AIAnswer | None = Field(None, description="free, enslaved, freed, any, unspecified.")
+    criterion_ancestry: AIAnswer | None = Field(None, description="native, foreign, mixed, any, unspecified.")
+    criterion_residence: AIAnswer | None = Field(None, description="resident, non_resident, any, unspecified.")
+    criterion_wealth: AIAnswer | None = Field(None, description="high, middle, low, any, unspecified.")
+    criterion_kinship_role: AIAnswer | None = Field(None, description="The group's place in a household, or any, unspecified.")
+    criterion_occupation: AIAnswer | None = Field(None, description="A free string, or any, unspecified.")
+    requires_rights_definition: AIAnswer | None = Field(None, description="True when the group cannot be defined without naming a right — 'citizens' — which makes a rule about it circular.")
+    emic_label: AIAnswer | None = Field(None, description="The group's own-language name, 'Graeci', 'politai'.")
+
+
+class MentionedPolityTime(BaseModel):
+    file_id: str | None = Field(None, description="Perseus.file_id of the translation the polity and time answers were keyed on, 'tlg0003.tlg001.1st1K-eng1' — perseus_id plus the version. One per work.")
+    polities: AIAnswer | None = Field(None, description="Every polity the work documents, semicolon-joined, what it is about rather than where it was written, 'Classical Athens; Classical Sparta and Peloponnesian League'. google/gemini-3-flash-preview, prompt_work_polity_time.md, as are the three below.")
+    time_reference: AIAnswer | None = Field(None, description="'contemporary', 'past' or 'mixed': whether the work narrates its author's own time. Same prompt, as are the two below; the three share one reasoning, repeated on each.")
+    time_start: AIAnswer | None = Field(None, description="Earliest year narrated, '-431'.")
+    time_end: AIAnswer | None = Field(None, description="Latest year narrated, '-411'.")
+
+
 class Rule(BaseModel):
-    rule_id: str = Field(..., description="'<file_id>::<index>', the position of the rule in the extraction answer for its text. Every answer below is joined on it, except group_meta, resource_meta and resource_type, joined on the label they classify, and the group_ criteria, joined on the pair of group and rule polity.")
+    rule_id: str = Field(..., description="'<file_id>::<index>', the position of the rule in the extraction answer for its text. Every answer below is joined on it, except group.meta, resource_meta and resource_type, joined on the label they classify, and the group criteria, joined on the pair of group label and rule polity.")
     perseus_id: str = Field(..., description="The work the rule comes from, Work.perseus_id, 'tlg0086.tlg035'.")
     file_id: str = Field(..., description="The text the rule was read from, Perseus.file_id — the one translation of the work that was sent to the model.")
 
     rule: AIAnswer = Field(..., description="A 3-6 word label a lay reader understands, 'Slave dismissal at season end'. From the extraction, core_prompt_V1.md, as are criteria, group, resource, directionality, verbatim, contemporary, factuality and confidence: one answer per rule, whose reasoning — why the rule was extracted at all — is repeated on each of the nine. The text is cut into chunks of at most 15 pages of 1 000 characters, one call per chunk.")
+    rule_polity: AIAnswer | None = Field(None, description="The polity whose rule it is, which is not always the author's: a Roman writer on 5th-century Athens gives 'Classical Athens'. 'Mythological / legendary setting' for a heroic-age narrative. prompt_polity_time.md.")
+    rule_date: AIAnswer | None = Field(None, description="The year the rule was in force. Negative for BCE. Same prompt, its own reasoning.")
+    rule_contemporarity: AIAnswer | None = Field(None, description="0 or 1, as the prompt defines it: 0 when the rule is in force in the author's own lived society, 1 when it belongs to the past. Inverted relative to `contemporary`, where 1 means the author's own time; notebook 14 flips it (1 - value) into rules_dataset_april_2026.tsv so that 1 means contemporary there. This column keeps the model's answer unflipped. dimension_prompt_V1.md, as are the seven scores of the rule.")
+    
     criteria: AIAnswer = Field(..., description="The boundaries the rule draws, a list from the prompt's fixed set: Gender, Citizenship, Occupation, Age, Lineage, Nobility, Wealth / Properties, Ethnicity, Education, Freedom, Religion, Health.")
-    group: AIAnswer = Field(..., description="The group the rule applies to, in the text's own general terms, 'Slaves', 'Magi'.")
-    group_meta: AIAnswer | None = Field(None, description="The canonical groups the group label falls under, a list, one per axis — 'High-born men' gives ['Nobles', 'Men']. Answered once per distinct group label, without reasoning. prompt_group_meta_V3.md.")
-    group_immutability: AIAnswer | None = Field(None, description="How hard it is to leave the group, 1 easy to 5 impossible. dimension_prompt_V1.md, as are the seven scores of the rule.")
+    directionality: AIAnswer = Field(..., description="'MORE' or 'LESS': whether the group gets more or less of the resource, in the direction the text states.")
+    verbatim: AIAnswer = Field(..., description="The quotations that prove the rule, a list copied from the text. The prompt requires at least one, yet 5 answers come back without any.")
+    contemporary: AIAnswer = Field(..., description="1 if the quotation is about the author's own time, 0 if about a distant past, empty if it cannot be told.")
+    factuality: AIAnswer = Field(..., description="1 if the quotation states a fact, 0 an opinion, empty if it cannot be told.")
+    confidence: AIAnswer = Field(..., description="1 to 10: how certain the model is of the whole extracted rule — criteria, group, resource, directionality and verbatim taken together, not any one of them. Missing on 8 answers.")
+
+    group: Group = Field(..., description="Everything known about the group the rule applies to: its label from the extraction, its canonical categories, how hard it is to leave, and its criteria within the rule polity.")
 
     resource: AIAnswer = Field(..., description="What the group gains or loses, 'Protection from arbitrary dismissal'.")
     resource_meta: AIAnswer | None = Field(None, description="The canonical resource the resource label falls under — one of 39, named 'Right to X', 'Protection from X', or a new one when none fits. Answered once per distinct resource label, without reasoning. prompt_resource_meta_V3.md.")
@@ -132,33 +164,12 @@ class Rule(BaseModel):
     resource_generality: AIAnswer | None = Field(None, description="How much of life the resource spans, 1 narrow to 5 general. dimension_prompt_V1.md, as are the seven scores of the rule.")
     resource_persistence: AIAnswer | None = Field(None, description="How lasting the resource is, 1 momentary to 5 permanent. dimension_prompt_V1.md, as are the seven scores of the rule.")
 
-    directionality: AIAnswer = Field(..., description="'MORE' or 'LESS': whether the group gets more or less of the resource, in the direction the text states.")
-    verbatim: AIAnswer = Field(..., description="The quotations that prove the rule, a list copied from the text. The prompt requires at least one, yet 5 answers come back without any.")
-    contemporary: AIAnswer = Field(..., description="1 if the quotation is about the author's own time, 0 if about a distant past, empty if it cannot be told.")
-    factuality: AIAnswer = Field(..., description="1 if the quotation states a fact, 0 an opinion, empty if it cannot be told.")
-    confidence: AIAnswer = Field(..., description="1 to 10: how certain the model is of the whole extracted rule — criteria, group, resource, directionality and verbatim taken together, not any one of them. Missing on 8 answers.")
-
     right: AIAnswer | None = Field(None, description="The right the rule is about, at a finer grain than resource_meta. prompt_resource_granular.md, as are the two below, which share its reasoning.")
     right_parent_meta: AIAnswer | None = Field(None, description="The canonical resource that right sits under.")
     right_is_new: AIAnswer | None = Field(None, description="True when the model coined the right rather than picking an existing one. Missing from 424 of 1 011 answers.")
 
-    rule_polity: AIAnswer | None = Field(None, description="The polity whose rule it is, which is not always the author's: a Roman writer on 5th-century Athens gives 'Classical Athens'. 'Mythological / legendary setting' for a heroic-age narrative. prompt_polity_time.md.")
-    rule_date: AIAnswer | None = Field(None, description="The year the rule was in force. Negative for BCE. Same prompt, its own reasoning.")
-
-    rule_contemporarity: AIAnswer | None = Field(None, description="0 or 1, as the prompt defines it: 0 when the rule is in force in the author's own lived society, 1 when it belongs to the past. Inverted relative to `contemporary`, where 1 means the author's own time; notebook 14 flips it (1 - value) into rules_dataset_april_2026.tsv so that 1 means contemporary there. This column keeps the model's answer unflipped. dimension_prompt_V1.md, as are the seven scores of the rule.")
     opinion_vs_fact: AIAnswer | None = Field(None, description="How factual the verbatim is, 1 opinion to 5 fact. dimension_prompt_V1.md, as are the seven scores of the rule.")
     tautology: AIAnswer | None = Field(None, description="0 or 1: 1 if the rule holds by definition of the group — 'citizens have citizenship'. dimension_prompt_V1.md, as are the seven scores of the rule.")
-
-    group_criterion_sex: AIAnswer | None = Field(None, description="male, female, any, unspecified — for the group label within its rule polity, from background knowledge, the resource and verbatim withheld. prompt_group_criteria.md, as are the nine group_ fields below; the reasoning is shared by all ten. These are the criteria notebooks 27 and 28 analyse, through rules_with_criteria.tsv. On 2 rules the model's answer differs from that file, whose group_criterion_vectors.tsv was edited after the run: c_ancestry 'foreign' became 'native' for Athenians in Archaic Aegina and in Syracuse.")
-    group_criterion_age: AIAnswer | None = Field(None, description="adult, minor, elder, any, unspecified.")
-    group_criterion_ownership_status: AIAnswer | None = Field(None, description="free, enslaved, freed, any, unspecified.")
-    group_criterion_ancestry: AIAnswer | None = Field(None, description="native, foreign, mixed, any, unspecified.")
-    group_criterion_residence: AIAnswer | None = Field(None, description="resident, non_resident, any, unspecified.")
-    group_criterion_wealth: AIAnswer | None = Field(None, description="high, middle, low, any, unspecified.")
-    group_criterion_kinship_role: AIAnswer | None = Field(None, description="The group's place in a household, or any, unspecified.")
-    group_criterion_occupation: AIAnswer | None = Field(None, description="A free string, or any, unspecified.")
-    group_requires_rights_definition: AIAnswer | None = Field(None, description="True when the group cannot be defined without naming a right — 'citizens' — which makes a rule about it circular.")
-    group_emic_label: AIAnswer | None = Field(None, description="The group's own-language name, 'Graeci', 'politai'.")
 
 
 class Work(BaseModel):
@@ -166,10 +177,6 @@ class Work(BaseModel):
     creator: CulturaIndividual | None = Field(None, description="The author of the work, as Cultura records them. Matched from Perseus.author_code to a qid by match_authors_wikidata.py and checked by hand in perseus_authors_cleaned.tsv. Empty for an author with no person in Cultura — 'Anonymous', or the Didache, whose qid is a work.")
     wikidata_work: WikidataWork | None = Field(None, description="The work's Wikidata item. perseus_works_wikidata.tsv matches each file to an item; when the files of one work were matched to different items, the match with the highest confidence is kept, then the one most files share. Empty for a work no file was matched for.")
     rules_id: tuple[str, ...] = Field((), description="Rule.rule_id of every rule extracted from the work, in extraction order. The 1 011 final rules come from 122 works; every other work has none.")
-    file_id: str | None = Field(None, description="Perseus.file_id of the translation the polity and time answers were keyed on, 'tlg0003.tlg001.1st1K-eng1' — perseus_id plus the version. One per work. Empty for a work without those answers.")
     factuality: AIAnswer | None = Field(None, description="How directly the work documents the social rules of its author's era: 5 legal text, 4 legal oration, 3 contemporary treatise, 2 indirect inference, 1 mythic or speculative. 391 non-historian works. The model sees author, title and genre, not the text, as for every answer below.")
     is_mythological: AIAnswer | None = Field(None, description="0 or 1: 1 when the work is set in myth rather than history. 390 works. The script that produced it is not in the repository, so its model and prompt are unknown.")
-    mentioned_polities: AIAnswer | None = Field(None, description="Every polity the work documents, semicolon-joined, 'Classical Athens; Classical Sparta and Peloponnesian League'. 181 works, historians and pseudo-authors only, so only 4 works carry both this and factuality.")
-    mentioned_time_reference: AIAnswer | None = Field(None, description="'contemporary', 'past' or 'mixed': whether the work narrates its author's own time. Same prompt, as are the two below; the three share one reasoning, repeated on each.")
-    mentioned_time_start: AIAnswer | None = Field(None, description="Earliest year narrated, '-431'.")
-    mentioned_time_end: AIAnswer | None = Field(None, description="Latest year narrated, '-411'.")
+    mentioned: MentionedPolityTime | None = Field(None, description="The polities and the time the work documents, as a model judged them from author, title and genre, the text unseen. 181 works, historians and pseudo-authors only, so only 4 works carry both this and factuality.")

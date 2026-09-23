@@ -22,7 +22,6 @@ EXTRACTION_RUNS = ["core_v1", "core_v1_random100", "core_v1_random20"]
 EXTRACTION_FIELDS = {
     "rule": "rule",
     "criteria": "criteria",
-    "group": "group",
     "resource": "resource",
     "directionality": "directionality",
     "verbatim": "verbatim",
@@ -34,22 +33,21 @@ DIMENSIONS = {
     "resource_materiality": "materiality_reasoning",
     "resource_generality": "generality_reasoning",
     "resource_persistence": "persistence_reasoning",
-    "group_immutability": "immutability_reasoning",
     "rule_contemporarity": "contemporarity_reasoning",
     "opinion_vs_fact": "opinion_vs_fact_reasoning",
     "tautology": "tautology_reasoning",
 }
 GROUP_CRITERIA = {
-    "c_sex": "group_criterion_sex",
-    "c_age": "group_criterion_age",
-    "c_ownership_status": "group_criterion_ownership_status",
-    "c_ancestry": "group_criterion_ancestry",
-    "c_residence": "group_criterion_residence",
-    "c_wealth": "group_criterion_wealth",
-    "c_kinship_role": "group_criterion_kinship_role",
-    "c_occupation": "group_criterion_occupation",
-    "requires_rights_definition": "group_requires_rights_definition",
-    "emic_label": "group_emic_label",
+    "c_sex": "criterion_sex",
+    "c_age": "criterion_age",
+    "c_ownership_status": "criterion_ownership_status",
+    "c_ancestry": "criterion_ancestry",
+    "c_residence": "criterion_residence",
+    "c_wealth": "criterion_wealth",
+    "c_kinship_role": "criterion_kinship_role",
+    "c_occupation": "criterion_occupation",
+    "requires_rights_definition": "requires_rights_definition",
+    "emic_label": "emic_label",
 }
 
 
@@ -112,7 +110,10 @@ def build_rule(rule_id: str, sources: dict) -> Rule:
         "perseus_id": file_id.rsplit(".", 1)[0],
         "file_id": file_id,
         **{field: answer(extracted.get(key), extracted.get("reasoning"), extraction_run) for field, key in EXTRACTION_FIELDS.items()},
-        "group_meta": sources["group_meta"].get(extracted["group"]),
+    }
+    group = {
+        "label": answer(extracted["group"], extracted.get("reasoning"), extraction_run),
+        "meta": sources["group_meta"].get(extracted["group"]),
     }
     resource_meta = sources["resource_meta"].get(extracted["resource"])
     if resource_meta:
@@ -136,13 +137,14 @@ def build_rule(rule_id: str, sources: dict) -> Rule:
         dimensions, run = sources["dimensions"][rule_id]
         for score, reasoning in DIMENSIONS.items():
             fields[score] = answer(dimensions.get(score), dimensions.get(reasoning), run)
+        group["immutability"] = answer(dimensions.get("group_immutability"), dimensions.get("immutability_reasoning"), run)
 
     if (extracted["group"], polity) in sources["group_criteria"]:
         criteria, run = sources["group_criteria"][(extracted["group"], polity)]
         for key, field in GROUP_CRITERIA.items():
-            fields[field] = answer(criteria.get(key), criteria.get("criterion_reasoning"), run)
+            group[field] = answer(criteria.get(key), criteria.get("criterion_reasoning"), run)
 
-    return Rule(**fields)
+    return Rule(**fields, group=group)
 
 
 def as_text(value) -> str:
@@ -163,17 +165,18 @@ def compare_with_final(rules: list[Rule]) -> Counter:
     value = lambda ai: ai.value if ai is not None else None
     checks = {
         "rule": lambda r: value(r.rule),
-        "group": lambda r: value(r.group),
+        "group": lambda r: value(r.group.label),
         "resource": lambda r: value(r.resource),
         "directionality": lambda r: value(r.directionality),
-        "group_meta": lambda r: value(r.group_meta),
+        "group_meta": lambda r: value(r.group.meta),
+        "group_immutability": lambda r: value(r.group.immutability),
         "resource_meta": lambda r: value(r.resource_meta),
         "resource_type": lambda r: value(r.resource_type),
         "rule_polity": lambda r: value(r.rule_polity),
         "rule_date": lambda r: value(r.rule_date),
         **{score: (lambda r, s=score: value(getattr(r, s))) for score in DIMENSIONS if score != "rule_contemporarity"},
         "rule_contemporarity": lambda r: None if value(r.rule_contemporarity) is None else 1 - value(r.rule_contemporarity),
-        **{key: (lambda r, f=field: value(getattr(r, f))) for key, field in GROUP_CRITERIA.items()},
+        **{key: (lambda r, f=field: value(getattr(r.group, f))) for key, field in GROUP_CRITERIA.items()},
     }
     mismatches = Counter()
     for rule in rules:
