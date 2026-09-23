@@ -227,11 +227,18 @@ class Work(BaseModel):
 
 
 class Criterion(BaseModel):
-    label: str = Field(..., description="The trait, 'Free', 'Native-born', 'Resident', 'Male', 'Adult', 'Wealthy'. What ArchetypeGroup.criteria lists.")
-    group_field: str = Field(..., description="The Group field the trait is read from, 'criterion_ownership_status' — notebook 29's axis 'c_ownership_status' with its prefix spelled out.")
-    positive_value: str = Field(..., description="The value of that field that satisfies the trait, 'free'.")
-    negative_values: tuple[str, ...] = Field((), description="The values that disqualify a holder, ['enslaved', 'freed']. Any other value — 'any', 'unspecified' — neither satisfies nor disqualifies.")
-    position: int = Field(..., description="Order of the criteria in notebook 29's figure, 1 to 6.")
+    name: str = Field(..., description="A criterion that draws a boundary between groups: 'Sex', 'Age', 'Ownership status', 'Ancestry', 'Residence', 'Wealth', 'Kinship role', 'Occupation'. The criterion, not a value it takes.")
+    group_field: str = Field(..., description="The Group field that holds the criterion's value for a group, 'criterion_sex'.")
+    values: tuple[str, ...] = Field((), description="The values the criterion can take, as prompt_group_criteria.md fixes them — Sex: ['male', 'female', 'any', 'unspecified']. Empty for Occupation, which is free text.")
+    positive_value: str | None = Field(None, description="The value a group must have to hold a right gated by the criterion, 'male' for Sex. Set for the six criteria notebook 29 draws; empty for Kinship role and Occupation.")
+    positive_label: str | None = Field(None, description="How notebook 29 labels a group holding the positive value, 'Male', 'Native-born', 'Wealthy'.")
+    negative_values: tuple[str, ...] = Field((), description="The values that disqualify a holder, ['female'] for Sex. Any other value — 'any', 'unspecified' — neither satisfies nor disqualifies.")
+    position: int = Field(..., description="Order of the criteria, notebook 29's six first, as in its figure.")
+
+
+class CriterionValue(BaseModel):
+    criterion: str = Field(..., description="Criterion.name, 'Sex'.")
+    value: str = Field(..., description="The value it takes, one of Criterion.values, 'male'.")
 
 
 class RightCategory(BaseModel):
@@ -243,5 +250,5 @@ class RightCategory(BaseModel):
 class ArchetypeGroup(BaseModel):
     name: str = Field(..., description="A social group of the polity as notebook 29 draws it, 'Poor citizen man', 'Metic', 'Slave'.")
     polity: str = Field(..., description="The polity the archetype belongs to, 'Classical Athens'.")
-    criteria: tuple[str, ...] = Field((), description="The criteria the group meets, as Criterion.label: 'Poor citizen man' is ['Free', 'Native-born', 'Resident', 'Male', 'Adult'], a slave only ['Resident']. The group is this list — an intersectional cell of the six criteria.")
+    criteria: tuple[CriterionValue, ...] = Field((), description="The criterion values that define the group: 'Poor citizen man' is Ownership status free, Ancestry native, Residence resident, Sex male, Age adult; a slave only Residence resident. The group is this list, an intersectional cell of the criteria. A criterion not listed is one whose positive value the group does not hold.")
     population: int | None = Field(None, description="An illustrative demographic weight used to size the figure, 'Slave' 160, 'Wealthy citizen man' 30. A prior, not corpus data.")
