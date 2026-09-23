@@ -47,7 +47,9 @@ def step_of(origins: set[str], ai: bool, inputs: set[str], steps_so_far: dict[st
             steps.append(2)
         elif origin.startswith("classifications/"):
             steps.append(4)
-    steps += [steps_so_far[i] for i in inputs if i in steps_so_far]
+    for field in inputs:
+        nested = [step for name, step in steps_so_far.items() if name == field or name.startswith(field + ".") or name.startswith(field + "[]")]
+        steps += nested or ([4] if field.startswith("Rule.") else [])
     return max(steps) if steps else 3
 
 
