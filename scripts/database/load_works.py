@@ -65,7 +65,7 @@ def work_answers() -> dict[str, dict]:
         answers.setdefault(perseus_id, {})["is_mythological"] = answer(a["is_mythological"], a["reason"], MYTHOLOGICAL_RUN)
     for file_id, a in json.loads((ANSWERS / "works_polity_time_mapping_v2.json").read_text()).items():
         time_reasoning = a["mentioned_time_reasoning"]
-        answers.setdefault(file_id.rsplit(".", 1)[0], {})["mentioned"] = {
+        answers.setdefault(file_id.rsplit(".", 1)[0], {})["polity_mentioned"] = {
             "file_id": file_id,
             "polities": answer(a["mentioned_polities_in_work"], a["mentioned_polity_reasoning"], POLITY_TIME_RUN),
             "time_reference": answer(a["mentioned_time_reference"], time_reasoning, POLITY_TIME_RUN),
@@ -103,7 +103,7 @@ def main() -> None:
     creator_in_p50 = sum(1 for w in works if w.creator and w.wikidata_work and w.creator.wikidata_id in w.wikidata_work.authors)
     both = sum(1 for w in works if w.creator and w.wikidata_work and w.wikidata_work.authors)
     print(f"work: {len(works)} works | creator {sum(w.creator is not None for w in works)} | wikidata_work {sum(w.wikidata_work is not None for w in works)} | with rules {sum(bool(w.rules_id) for w in works)}, {sum(len(w.rules_id) for w in works)} rules")
-    print(f"answers: factuality {sum(w.factuality is not None for w in works)}, is_mythological {sum(w.is_mythological is not None for w in works)}, polity/time {sum(w.mentioned is not None for w in works)} | answers for a work not in perseus: {orphan_answers}")
+    print(f"answers: factuality {sum(w.factuality is not None for w in works)}, is_mythological {sum(w.is_mythological is not None for w in works)}, polity/time {sum(w.polity_mentioned is not None for w in works)} | answers for a work not in perseus: {orphan_answers}")
     print(f"creator is among the Wikidata item's P50 authors: {creator_in_p50} of {both}")
 
 

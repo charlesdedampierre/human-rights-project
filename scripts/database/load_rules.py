@@ -22,17 +22,18 @@ EXTRACTION_RUNS = ["core_v1", "core_v1_random100", "core_v1_random20"]
 EXTRACTION_FIELDS = {
     "rule": "rule",
     "criteria": "criteria",
-    "resource": "resource",
     "directionality": "directionality",
     "verbatim": "verbatim",
     "contemporary": "contemporary",
     "factuality": "factuality",
-    "confidence": "confidence",
+    "rule_confidence": "confidence",
+}
+RESOURCE_DIMENSIONS = {
+    "resource_materiality": ("materiality", "materiality_reasoning"),
+    "resource_generality": ("generality", "generality_reasoning"),
+    "resource_persistence": ("persistence", "persistence_reasoning"),
 }
 DIMENSIONS = {
-    "resource_materiality": "materiality_reasoning",
-    "resource_generality": "generality_reasoning",
-    "resource_persistence": "persistence_reasoning",
     "rule_contemporarity": "contemporarity_reasoning",
     "opinion_vs_fact": "opinion_vs_fact_reasoning",
     "tautology": "tautology_reasoning",
@@ -115,16 +116,19 @@ def build_rule(rule_id: str, sources: dict) -> Rule:
         "label": answer(extracted["group"], extracted.get("reasoning"), extraction_run),
         "meta": sources["group_meta"].get(extracted["group"]),
     }
+    resource = {"label": answer(extracted["resource"], extracted.get("reasoning"), extraction_run)}
     resource_meta = sources["resource_meta"].get(extracted["resource"])
     if resource_meta:
-        fields["resource_meta"] = resource_meta
-        fields["resource_type"] = sources["resource_type"].get(resource_meta["value"])
+        resource["meta"] = resource_meta
+        resource["type"] = sources["resource_type"].get(resource_meta["value"])
 
     if rule_id in sources["granular"]:
         granular, run = sources["granular"][rule_id]
-        fields["right"] = answer(granular.get("right"), granular.get("reasoning"), run)
-        fields["right_parent_meta"] = answer(granular.get("parent_meta"), granular.get("reasoning"), run)
-        fields["right_is_new"] = answer(granular.get("is_new"), granular.get("reasoning"), run)
+        fields["right"] = {
+            "name": answer(granular.get("right"), granular.get("reasoning"), run),
+            "parent_meta": answer(granular.get("parent_meta"), granular.get("reasoning"), run),
+            "is_new": answer(granular.get("is_new"), granular.get("reasoning"), run),
+        }
 
     polity = None
     if rule_id in sources["polity_time"]:
@@ -138,13 +142,15 @@ def build_rule(rule_id: str, sources: dict) -> Rule:
         for score, reasoning in DIMENSIONS.items():
             fields[score] = answer(dimensions.get(score), dimensions.get(reasoning), run)
         group["immutability"] = answer(dimensions.get("group_immutability"), dimensions.get("immutability_reasoning"), run)
+        for score, (field, reasoning) in RESOURCE_DIMENSIONS.items():
+            resource[field] = answer(dimensions.get(score), dimensions.get(reasoning), run)
 
     if (extracted["group"], polity) in sources["group_criteria"]:
         criteria, run = sources["group_criteria"][(extracted["group"], polity)]
         for key, field in GROUP_CRITERIA.items():
             group[field] = answer(criteria.get(key), criteria.get("criterion_reasoning"), run)
 
-    return Rule(**fields, group=group)
+    return Rule(**fields, group=group, resource=resource)
 
 
 def as_text(value) -> str:
@@ -166,12 +172,13 @@ def compare_with_final(rules: list[Rule]) -> Counter:
     checks = {
         "rule": lambda r: value(r.rule),
         "group": lambda r: value(r.group.label),
-        "resource": lambda r: value(r.resource),
+        "resource": lambda r: value(r.resource.label),
         "directionality": lambda r: value(r.directionality),
         "group_meta": lambda r: value(r.group.meta),
         "group_immutability": lambda r: value(r.group.immutability),
-        "resource_meta": lambda r: value(r.resource_meta),
-        "resource_type": lambda r: value(r.resource_type),
+        "resource_meta": lambda r: value(r.resource.meta),
+        "resource_type": lambda r: value(r.resource.type),
+        **{score: (lambda r, f=field: value(getattr(r.resource, f))) for score, (field, _) in RESOURCE_DIMENSIONS.items()},
         "rule_polity": lambda r: value(r.rule_polity),
         "rule_date": lambda r: value(r.rule_date),
         **{score: (lambda r, s=score: value(getattr(r, s))) for score in DIMENSIONS if score != "rule_contemporarity"},
@@ -183,7 +190,7 @@ def compare_with_final(rules: list[Rule]) -> Counter:
         for column, read in checks.items():
             if as_text(read(rule)) != as_text(final.at[rule.rule_id, column]):
                 mismatches[column] += 1
-        if as_text(value(rule.right)) != as_text(granular.at[rule.rule_id, "resource_granular"]):
+        if as_text(value(rule.right.name if rule.right else None)) != as_text(granular.at[rule.rule_id, "resource_granular"]):
             mismatches["resource_granular"] += 1
     return mismatches
 
