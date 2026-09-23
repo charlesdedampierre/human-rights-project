@@ -4,178 +4,59 @@ from pydantic import BaseModel, Field
 
 
 class Perseus(BaseModel):
-    file_id: str = Field(
-        ...,
-        description="The text file, 'tlg0003.tlg001.perseus-eng6': the work id and the version id. The key every downstream table is joined on, one row per file.",
-    )
-    perseus_id: str = Field(
-        ...,
-        description="The work, 'tlg0003.tlg001': author_code and work_code joined by a dot. The file_id less its version, and the key Work is joined on.",
-    )
-    author_code: str = Field(
-        ...,
-        description="TLG code of the text group, 'tlg0003' — the author. The first folder of the path.",
-    )
-    work_code: str = Field(
-        ...,
-        description="TLG code of the work within its text group, 'tlg001'. The second folder of the path.",
-    )
-    work_urn: str | None = Field(
-        None,
-        description="CTS URN of the work, 'urn:cts:greekLit:tlg0003.tlg001'. From the work's __cts__.xml.",
-    )
-    groupname: str | None = Field(
-        None,
-        description="<ti:groupname> of the text group's __cts__.xml, 'Thucydides'. The one author name Perseus spells the same way on every file of an author.",
-    )
-    work_title: str | None = Field(
-        None,
-        description="<ti:title> of the work in English, 'History of the Peloponnesian War'.",
-    )
-    work_lang: str | None = Field(
-        None,
-        description="xml:lang of the work, the language it was written in — 'grc' for nearly all.",
-    )
-    version_urn: str | None = Field(
-        None,
-        description="CTS URN of the edition or translation, 'urn:cts:greekLit:tlg0003.tlg001.perseus-eng6'.",
-    )
-    kind: Literal["edition", "translation"] | None = Field(
-        None,
-        description="<ti:edition> is the text in the language it was written in, <ti:translation> is a translation of it.",
-    )
-    version_lang: str | None = Field(
-        None,
-        description="xml:lang of the version, the language of the text itself: 'grc', 'eng', 'lat', 'ger', 'fre'.",
-    )
-    version_label: str | None = Field(
-        None, description="<ti:label>, the title of this version."
-    )
-    version_description: str | None = Field(
-        None,
-        description="<ti:description>, the bibliographic reference of the printed source: 'Thucydides. History of the Peloponnesian War. Crawley, Richard, translator. London: J. M. Dent, 1914.'",
-    )
-    title: str | None = Field(
-        None,
-        description="TEI <title>, in the language of the text — 'Περί φυσικῶν δυνάμεων' for a Greek edition.",
-    )
-    author: str | None = Field(
-        None,
-        description="TEI <author>, as typed by whoever encoded the file. Not normalised: 'Lucian of Samosata' and 'Lucian of Samosota' are the same man.",
-    )
-    editors: tuple[str, ...] = Field(
-        (),
-        description="Every TEI <editor>, in document order. Translators are encoded here too.",
-    )
-    publisher: str | None = Field(
-        None,
-        description="TEI <publisher> of the digital edition, 'Cultural Heritage Langauge Technologies' — Perseus' own spelling.",
-    )
+    file_id: str = Field(..., description="The text file, 'tlg0003.tlg001.perseus-eng6': the work id and the version id. The key every downstream table is joined on, one row per file.")
+    perseus_id: str = Field(..., description="The work, 'tlg0003.tlg001': author_code and work_code joined by a dot. The file_id less its version, and the key Work is joined on.")
+    author_code: str = Field(..., description="TLG code of the text group, 'tlg0003' — the author. The first folder of the path.")
+    work_code: str = Field(..., description="TLG code of the work within its text group, 'tlg001'. The second folder of the path.")
+    work_urn: str | None = Field(None, description="CTS URN of the work, 'urn:cts:greekLit:tlg0003.tlg001'. From the work's __cts__.xml.")
+    groupname: str | None = Field(None, description="<ti:groupname> of the text group's __cts__.xml, 'Thucydides'. The one author name Perseus spells the same way on every file of an author.")
+    work_title: str | None = Field(None, description="<ti:title> of the work in English, 'History of the Peloponnesian War'.")
+    work_lang: str | None = Field(None, description="xml:lang of the work, the language it was written in — 'grc' for nearly all.")
+    version_urn: str | None = Field(None, description="CTS URN of the edition or translation, 'urn:cts:greekLit:tlg0003.tlg001.perseus-eng6'.")
+    kind: Literal["edition", "translation"] | None = Field(None, description="<ti:edition> is the text in the language it was written in, <ti:translation> is a translation of it.")
+    version_lang: str | None = Field(None, description="xml:lang of the version, the language of the text itself: 'grc', 'eng', 'lat', 'ger', 'fre'.")
+    version_label: str | None = Field(None, description="<ti:label>, the title of this version.")
+    version_description: str | None = Field(None, description="<ti:description>, the bibliographic reference of the printed source: 'Thucydides. History of the Peloponnesian War. Crawley, Richard, translator. London: J. M. Dent, 1914.'")
+    title: str | None = Field(None, description="TEI <title>, in the language of the text — 'Περί φυσικῶν δυνάμεων' for a Greek edition.")
+    author: str | None = Field(None, description="TEI <author>, as typed by whoever encoded the file. Not normalised: 'Lucian of Samosata' and 'Lucian of Samosota' are the same man.")
+    editors: tuple[str, ...] = Field((), description="Every TEI <editor>, in document order. Translators are encoded here too.")
+    publisher: str | None = Field(None, description="TEI <publisher> of the digital edition, 'Cultural Heritage Langauge Technologies' — Perseus' own spelling.")
     pub_place: str | None = Field(None, description="TEI <pubPlace>.")
-    pub_date: str | None = Field(
-        None,
-        description="The first TEI <date>, free text: '1914', '1919-1923', 'November 1, 2005'. The printed source's date on most files and the encoding date on some, and nothing says which.",
-    )
-    source_bibl: str | None = Field(
-        None,
-        description="TEI <bibl>, the printed book the digital text was keyed from.",
-    )
-    languages: tuple[str, ...] = Field(
-        (),
-        description="The ident of every TEI <language>, ('eng', 'grc'). A translation usually lists Greek too, so this is not the language of the text — version_lang is.",
-    )
+    pub_date: str | None = Field(None, description="The first TEI <date>, free text: '1914', '1919-1923', 'November 1, 2005'. The printed source's date on most files and the encoding date on some, and nothing says which.")
+    source_bibl: str | None = Field(None, description="TEI <bibl>, the printed book the digital text was keyed from.")
+    languages: tuple[str, ...] = Field((), description="The ident of every TEI <language>, ('eng', 'grc'). A translation usually lists Greek too, so this is not the language of the text — version_lang is.")
     extent: str | None = Field(None, description="TEI <extent>, 'about 680Kb'.")
     funder: str | None = Field(None, description="TEI <funder>.")
     principal: str | None = Field(None, description="TEI <principal>, 'Gregory Crane'.")
-    text_source: Literal["Perseus", "Wikisource", "Project Gutenberg"] = Field(
-        "Perseus",
-        description="Where the text comes from. 16 English texts Perseus does not ship were fetched from Wikisource or Project Gutenberg and saved under Perseus' own file ids; for those the TEI fields are empty and the three fields below are filled.",
-    )
-    public_domain_label: str | None = Field(
-        None,
-        description="'Author, Title (Translator Year)', 'Aristotle, Athenian Constitution (Kenyon 1921)'. The only place the translator and the year of a fetched text are recorded.",
-    )
-    public_domain_urls: tuple[str, ...] = Field(
-        (),
-        description="The pages fetched, in order — several when Wikisource splits a work book by book.",
-    )
-    public_domain_reason: (
-        Literal["copyrighted_in_perseus", "no_english_in_perseus"] | None
-    ) = Field(
-        None,
-        description="Why the text was fetched: the Perseus English file is flagged copyrighted and not migrated (fetch_copyright_english.py, 13 texts), or Perseus has no English at all (fetch_english_not_in_perseus.py, 3 texts). Every one is US public domain.",
-    )
-    file_path: str | None = Field(
-        None,
-        description="Path of the source file: the XML under canonical-greekLit/data, or the plain text under data/full-text-data/ for a fetched text.",
-    )
-    text_length: int | None = Field(
-        None, description="Characters in the text, counted at extraction."
-    )
-    word_count: int | None = Field(
-        None,
-        description="Whitespace-separated tokens in the text, counted at extraction.",
-    )
+    text_source: Literal["Perseus", "Wikisource", "Project Gutenberg"] = Field("Perseus", description="Where the text comes from. 16 English texts Perseus does not ship were fetched from Wikisource or Project Gutenberg and saved under Perseus' own file ids; for those the TEI fields are empty and the three fields below are filled.")
+    public_domain_label: str | None = Field(None, description="'Author, Title (Translator Year)', 'Aristotle, Athenian Constitution (Kenyon 1921)'. The only place the translator and the year of a fetched text are recorded.")
+    public_domain_urls: tuple[str, ...] = Field((), description="The pages fetched, in order — several when Wikisource splits a work book by book.")
+    public_domain_reason: (Literal["copyrighted_in_perseus", "no_english_in_perseus"] | None) = Field(None, description="Why the text was fetched: the Perseus English file is flagged copyrighted and not migrated (fetch_copyright_english.py, 13 texts), or Perseus has no English at all (fetch_english_not_in_perseus.py, 3 texts). Every one is US public domain.")
+    file_path: str | None = Field(None, description="Path of the source file: the XML under canonical-greekLit/data, or the plain text under data/full-text-data/ for a fetched text.")
+    text_length: int | None = Field(None, description="Characters in the text, counted at extraction.")
+    word_count: int | None = Field(None, description="Whitespace-separated tokens in the text, counted at extraction.")
 
 
 class CulturaIndividual(BaseModel):
-    wikidata_id: str = Field(
-        ...,
-        description="The individual's qid. The key of every table read from humans_clean.sqlite3.",
-    )
-    name_en: str | None = Field(
-        None,
-        description="English label. Table individuals. What a Perseus author name is matched against, exactly, then with LIKE.",
-    )
-    description_en: str | None = Field(
-        None, description="English one-line Wikidata description. Table individuals."
-    )
-    occupations_en: str | None = Field(
-        None, description="English labels of P106, joined. Table individuals."
-    )
-    birthdate: str | None = Field(
-        None, description="P569, as an ISO string, '-0460-01-01'. Table individuals."
-    )
-    deathdate: str | None = Field(
-        None, description="P570, on the same terms. Table individuals."
-    )
-    impact_date: str | None = Field(
-        None,
-        description="The year Cultura takes the individual to have been active, as an ISO string. Table individuals_impact_date.",
-    )
-    impact_date_precision: str | None = Field(
-        None,
-        description="How precisely that year is known: 'day', 'year', 'decade', 'century'. individuals_impact_date.precision_name.",
-    )
-    polity_names: tuple[str, ...] = Field(
-        (),
-        description="The Cliopatria polities the individual is matched to, as Cliopatria spells them, 'Ptolemaic Kingdom'. Table individuals_cliopatria, one row per polity.",
-    )
-    polity_ids: tuple[int, ...] = Field(
-        (),
-        description="Cultura's integer id of each of those polities, in the same order. individuals_cliopatria.polity_id.",
-    )
-    enwiki_url: str | None = Field(
-        None,
-        description="The English Wikipedia article. Table sitelinks, site 'enwiki'.",
-    )
+    wikidata_id: str = Field(..., description="The individual's qid. The key of every table read from humans_clean.sqlite3.")
+    name_en: str | None = Field(None, description="English label. Table individuals. What a Perseus author name is matched against, exactly, then with LIKE.")
+    description_en: str | None = Field(None, description="English one-line Wikidata description. Table individuals.")
+    occupations_en: str | None = Field(None, description="English labels of P106, joined. Table individuals.")
+    birthdate: str | None = Field(None, description="P569, as an ISO string, '-0460-01-01'. Table individuals.")
+    deathdate: str | None = Field(None, description="P570, on the same terms. Table individuals.")
+    impact_date: str | None = Field(None, description="The year Cultura takes the individual to have been active, as an ISO string. Table individuals_impact_date.")
+    impact_date_precision: str | None = Field(None, description="How precisely that year is known: 'day', 'year', 'decade', 'century'. individuals_impact_date.precision_name.")
+    polity_names: tuple[str, ...] = Field((), description="The Cliopatria polities the individual is matched to, as Cliopatria spells them, 'Ptolemaic Kingdom'. Table individuals_cliopatria, one row per polity.")
+    polity_ids: tuple[int, ...] = Field((), description="Cultura's integer id of each of those polities, in the same order. individuals_cliopatria.polity_id.")
+    enwiki_url: str | None = Field(None, description="The English Wikipedia article. Table sitelinks, site 'enwiki'.")
 
 
 class WikidataWork(BaseModel):
     qid: str = Field(..., description="The work's Wikidata item, 'Q639493'.")
-    label: str | None = Field(
-        None, description="Its English label, 'History of the Peloponnesian War'."
-    )
-    instance_of: tuple[str, ...] = Field(
-        (),
-        description="P31, English labels, 'historical non-fiction work', 'version, edition or translation'.",
-    )
-    genre: tuple[str, ...] = Field(
-        (), description="P136, English labels, 'historiography', 'comedy'."
-    )
-    form_of_creative_work: tuple[str, ...] = Field(
-        (), description="P7937, English labels, 'play'."
-    )
+    label: str | None = Field(None, description="Its English label, 'History of the Peloponnesian War'.")
+    instance_of: tuple[str, ...] = Field((), description="P31, English labels, 'historical non-fiction work', 'version, edition or translation'.")
+    genre: tuple[str, ...] = Field((), description="P136, English labels, 'historiography', 'comedy'.")
+    form_of_creative_work: tuple[str, ...] = Field((), description="P7937, English labels, 'play'.")
 
 
 T = TypeVar("T")
@@ -183,214 +64,67 @@ T = TypeVar("T")
 
 class AIAnswer(BaseModel, Generic[T]):
     value: T | None = Field(None, description="What the model answered.")
-    reasoning: str | None = Field(
-        None,
-        description="Why, in the model's own words. A field with a reasoning is an AI answer and nothing else is: a value that comes with one is a judgement a rerun can change.",
-    )
+    reasoning: str | None = Field(None, description="Why, in the model's own words. A field with a reasoning is an AI answer and nothing else is: a value that comes with one is a judgement a rerun can change.")
 
 
 class CriterionReading(BaseModel):
-    value: str = Field(
-        ...,
-        description="The value the criterion takes for the group, from the axis' vocabulary, or 'unspecified'.",
-    )
-    evidence: Literal["stated", "implied", "unspecified"] = Field(
-        ...,
-        description="'stated' when the words of the verbatim say it, 'implied' when their meaning forces it, 'unspecified' otherwise. Historical knowledge of the polity is not evidence.",
-    )
+    value: str = Field(..., description="The value the criterion takes for the group, from the axis' vocabulary, or 'unspecified'.")
+    evidence: Literal["stated", "implied", "unspecified"] = Field(..., description="'stated' when the words of the verbatim say it, 'implied' when their meaning forces it, 'unspecified' otherwise. Historical knowledge of the polity is not evidence.")
 
 
 class Right(BaseModel):
-    name: str | None = Field(
-        None,
-        description="The right the rule is about, at a finer grain than resource_meta. Raw key 'right'.",
-    )
-    parent_meta: str | None = Field(
-        None, description="The canonical resource it sits under."
-    )
-    is_new: bool | None = Field(
-        None,
-        description="True when the model coined the right rather than picking an existing one. Missing from 424 of 1 011 answers.",
-    )
+    name: str | None = Field(None, description="The right the rule is about, at a finer grain than resource_meta. Raw key 'right'.")
+    parent_meta: str | None = Field(None, description="The canonical resource it sits under.")
+    is_new: bool | None = Field(None, description="True when the model coined the right rather than picking an existing one. Missing from 424 of 1 011 answers.")
 
 
 class Rule(BaseModel):
-    rule_id: str = Field(
-        ...,
-        description="'<file_id>::<index>', the position of the rule in the extraction answer for its text. Every answer below is joined on it, except group_meta, resource_meta and resource_type, which are answered once per distinct label and joined on that label.",
-    )
-    file_id: str = Field(
-        ...,
-        description="The text the rule was read from, Perseus.file_id. Raw key '_file_id'.",
-    )
-    extraction_model: str | None = Field(
-        None, description="Raw key '_model', 'google/gemini-3-flash-preview'."
-    )
-    extraction_prompt: str | None = Field(
-        None,
-        description="Raw key '_prompt', 'core_prompt_V1.md'. The text is cut into chunks of at most 15 pages of 1 000 characters, one call per chunk.",
-    )
-    rule: AIAnswer[str] = Field(
-        ...,
-        description="A 3-6 word label a lay reader understands, 'Slave dismissal at season end', with the reasoning for extracting the rule at all — which covers criteria, group, resource, directionality and verbatim too, since the extraction gives one reasoning for the whole rule.",
-    )
-    criteria: tuple[str, ...] = Field(
-        (),
-        description="The boundaries the rule draws, from the prompt's fixed list: Gender, Citizenship, Occupation, Age, Lineage, Nobility, Wealth / Properties, Ethnicity, Education, Freedom, Religion, Health.",
-    )
-    group: str = Field(
-        ...,
-        description="The group the rule applies to, in the text's own general terms, 'Slaves', 'Magi'.",
-    )
-    resource: str = Field(
-        ...,
-        description="What the group gains or loses, 'Protection from arbitrary dismissal'.",
-    )
-    directionality: Literal["MORE", "LESS"] = Field(
-        ...,
-        description="Whether the group gets more or less of the resource, in the direction the text states.",
-    )
-    verbatim: tuple[str, ...] = Field(
-        (),
-        description="The quotations that prove the rule, copied from the text. The prompt requires at least one, yet some answers come back without the key.",
-    )
-    contemporary: Literal[0, 1] | None = Field(
-        None,
-        description="1 if the quotation is about the author's own time, 0 if about a distant past, None if it cannot be told.",
-    )
-    factuality: Literal[0, 1] | None = Field(
-        None,
-        description="1 if the quotation states a fact, 0 an opinion, None if it cannot be told.",
-    )
-    confidence: int | None = Field(
-        None,
-        ge=1,
-        le=10,
-        description="The model's certainty in the extraction, 1 to 10.",
-    )
+    rule_id: str = Field(..., description="'<file_id>::<index>', the position of the rule in the extraction answer for its text. Every answer below is joined on it, except group_meta, resource_meta and resource_type, which are answered once per distinct label and joined on that label.")
+    file_id: str = Field(..., description="The text the rule was read from, Perseus.file_id. Raw key '_file_id'.")
+    extraction_model: str | None = Field(None, description="Raw key '_model', 'google/gemini-3-flash-preview'.")
+    extraction_prompt: str | None = Field(None, description="Raw key '_prompt', 'core_prompt_V1.md'. The text is cut into chunks of at most 15 pages of 1 000 characters, one call per chunk.")
+    rule: AIAnswer[str] = Field(..., description="A 3-6 word label a lay reader understands, 'Slave dismissal at season end', with the reasoning for extracting the rule at all — which covers criteria, group, resource, directionality and verbatim too, since the extraction gives one reasoning for the whole rule.")
+    criteria: tuple[str, ...] = Field((), description="The boundaries the rule draws, from the prompt's fixed list: Gender, Citizenship, Occupation, Age, Lineage, Nobility, Wealth / Properties, Ethnicity, Education, Freedom, Religion, Health.")
+    group: str = Field(..., description="The group the rule applies to, in the text's own general terms, 'Slaves', 'Magi'.")
+    resource: str = Field(..., description="What the group gains or loses, 'Protection from arbitrary dismissal'.")
+    directionality: Literal["MORE", "LESS"] = Field(..., description="Whether the group gets more or less of the resource, in the direction the text states.")
+    verbatim: tuple[str, ...] = Field((), description="The quotations that prove the rule, copied from the text. The prompt requires at least one, yet some answers come back without the key.")
+    contemporary: Literal[0, 1] | None = Field(None, description="1 if the quotation is about the author's own time, 0 if about a distant past, None if it cannot be told.")
+    factuality: Literal[0, 1] | None = Field(None, description="1 if the quotation states a fact, 0 an opinion, None if it cannot be told.")
+    confidence: int | None = Field(None, ge=1, le=10, description="The model's certainty in the extraction, 1 to 10.")
 
-    group_meta: tuple[str, ...] = Field(
-        (),
-        description="The canonical groups the group label falls under, one per axis — 'High-born men' gives ('Nobles', 'Men'). prompt_group_meta_V3.md.",
-    )
-    resource_meta: str | None = Field(
-        None,
-        description="The canonical resource the resource label falls under — one of 39, named 'Right to X', 'Protection from X', or a new one when none fits. prompt_resource_meta_V3.md.",
-    )
-    resource_type: tuple[
-        Literal[
-            "Bodily Autonomy",
-            "Legal Standing",
-            "Household Authority",
-            "Material Wealth",
-            "Education",
-            "Political Power",
-            "Honor",
-            "Religious Standing",
-            "UNCLASSIFIABLE",
-        ],
-        ...,
-    ] = Field(
-        (),
-        description="The broad kinds of resource resource_meta is, from a fixed list of eight, or ('UNCLASSIFIABLE',). prompt_resource_type_V1.md.",
-    )
-    right: AIAnswer[Right] | None = Field(
-        None, description="prompt_resource_granular.md."
-    )
+    group_meta: tuple[str, ...] = Field((), description="The canonical groups the group label falls under, one per axis — 'High-born men' gives ('Nobles', 'Men'). prompt_group_meta_V3.md.")
+    resource_meta: str | None = Field(None, description="The canonical resource the resource label falls under — one of 39, named 'Right to X', 'Protection from X', or a new one when none fits. prompt_resource_meta_V3.md.")
+    resource_type: tuple[Literal["Bodily Autonomy", "Legal Standing", "Household Authority", "Material Wealth", "Education", "Political Power", "Honor", "Religious Standing", "UNCLASSIFIABLE"], ...] = Field((), description="The broad kinds of resource resource_meta is, from a fixed list of eight, or ('UNCLASSIFIABLE',). prompt_resource_type_V1.md.")
+    right: AIAnswer[Right] | None = Field(None, description="prompt_resource_granular.md.")
 
-    rule_polity: AIAnswer[str] | None = Field(
-        None,
-        description="The polity whose rule it is, which is not always the author's: a Roman writer on 5th-century Athens gives 'Classical Athens'. 'Mythological / legendary setting' for a heroic-age narrative. prompt_polity_time.md.",
-    )
-    rule_date: AIAnswer[int] | None = Field(
-        None,
-        description="The year the rule was in force. Negative for BCE. Reasoning: raw key 'rule_time_reasoning'.",
-    )
+    rule_polity: AIAnswer[str] | None = Field(None, description="The polity whose rule it is, which is not always the author's: a Roman writer on 5th-century Athens gives 'Classical Athens'. 'Mythological / legendary setting' for a heroic-age narrative. prompt_polity_time.md.")
+    rule_date: AIAnswer[int] | None = Field(None, description="The year the rule was in force. Negative for BCE. Reasoning: raw key 'rule_time_reasoning'.")
 
-    resource_materiality: AIAnswer[int] | None = Field(
-        None,
-        description="How material the resource is, 1 symbolic to 5 material; every score below is 1 to 5 unless it says 0 or 1. dimension_prompt_V1.md, as are the six below.",
-    )
-    resource_generality: AIAnswer[int] | None = Field(
-        None, description="How much of life the resource spans, 1 narrow to 5 general."
-    )
-    resource_persistence: AIAnswer[int] | None = Field(
-        None, description="How lasting the resource is, 1 momentary to 5 permanent."
-    )
-    group_immutability: AIAnswer[int] | None = Field(
-        None, description="How hard it is to leave the group, 1 easy to 5 impossible."
-    )
-    rule_contemporarity: AIAnswer[Literal[0, 1]] | None = Field(
-        None,
-        description="1 if the rule is contemporary to the author. A second reading of what `contemporary` answers, made on the rule rather than the text; the two can disagree.",
-    )
-    opinion_vs_fact: AIAnswer[int] | None = Field(
-        None, description="1 opinion to 5 fact."
-    )
-    tautology: AIAnswer[Literal[0, 1]] | None = Field(
-        None,
-        description="1 if the rule holds by definition of the group — 'citizens have citizenship'.",
-    )
+    resource_materiality: AIAnswer[int] | None = Field(None, description="How material the resource is, 1 symbolic to 5 material; every score below is 1 to 5 unless it says 0 or 1. dimension_prompt_V1.md, as are the six below.")
+    resource_generality: AIAnswer[int] | None = Field(None, description="How much of life the resource spans, 1 narrow to 5 general.")
+    resource_persistence: AIAnswer[int] | None = Field(None, description="How lasting the resource is, 1 momentary to 5 permanent.")
+    group_immutability: AIAnswer[int] | None = Field(None, description="How hard it is to leave the group, 1 easy to 5 impossible.")
+    rule_contemporarity: AIAnswer[Literal[0, 1]] | None = Field(None, description="1 if the rule is contemporary to the author. A second reading of what `contemporary` answers, made on the rule rather than the text; the two can disagree.")
+    opinion_vs_fact: AIAnswer[int] | None = Field(None, description="1 opinion to 5 fact.")
+    tautology: AIAnswer[Literal[0, 1]] | None = Field(None, description="1 if the rule holds by definition of the group — 'citizens have citizenship'.")
 
-    c_sex: AIAnswer[CriterionReading] | None = Field(
-        None,
-        description="male, female, any, unspecified — read from the verbatim alone. prompt_rule_criteria_from_text.md, as are the seven below. The reasoning is the one the criteria answer gives for all eight fields, repeated on each.",
-    )
-    c_age: AIAnswer[CriterionReading] | None = Field(
-        None, description="adult, minor, elder, any, unspecified."
-    )
-    c_ownership_status: AIAnswer[CriterionReading] | None = Field(
-        None, description="free, enslaved, freed, any, unspecified."
-    )
-    c_ancestry: AIAnswer[CriterionReading] | None = Field(
-        None, description="native, foreign, mixed, any, unspecified."
-    )
-    c_residence: AIAnswer[CriterionReading] | None = Field(
-        None, description="resident, non_resident, any, unspecified."
-    )
-    c_wealth: AIAnswer[CriterionReading] | None = Field(
-        None, description="high, middle, low, any, unspecified."
-    )
-    c_occupation: AIAnswer[CriterionReading | str] | None = Field(
-        None,
-        description="A free string, or unspecified. On 9 of 1 010 answers the model returned a bare string, 'Galles', instead of a value and an evidence.",
-    )
-    emic_label_in_text: AIAnswer[str] | None = Field(
-        None,
-        description="The noun the verbatim itself uses for the group, 'citizens', 'metoikoi'.",
-    )
+    c_sex: AIAnswer[CriterionReading] | None = Field(None, description="male, female, any, unspecified — read from the verbatim alone. prompt_rule_criteria_from_text.md, as are the seven below. The reasoning is the one the criteria answer gives for all eight fields, repeated on each.")
+    c_age: AIAnswer[CriterionReading] | None = Field(None, description="adult, minor, elder, any, unspecified.")
+    c_ownership_status: AIAnswer[CriterionReading] | None = Field(None, description="free, enslaved, freed, any, unspecified.")
+    c_ancestry: AIAnswer[CriterionReading] | None = Field(None, description="native, foreign, mixed, any, unspecified.")
+    c_residence: AIAnswer[CriterionReading] | None = Field(None, description="resident, non_resident, any, unspecified.")
+    c_wealth: AIAnswer[CriterionReading] | None = Field(None, description="high, middle, low, any, unspecified.")
+    c_occupation: AIAnswer[CriterionReading | str] | None = Field(None, description="A free string, or unspecified. On 9 of 1 010 answers the model returned a bare string, 'Galles', instead of a value and an evidence.")
+    emic_label_in_text: AIAnswer[str] | None = Field(None, description="The noun the verbatim itself uses for the group, 'citizens', 'metoikoi'.")
 
 
 class Work(BaseModel):
-    perseus_id: str = Field(
-        ...,
-        description="The work, 'tlg0003.tlg001': Perseus.author_code and .work_code. The key the answers are joined on. None of them read the text: the model sees author, title and genre metadata only.",
-    )
-    file_id: str | None = Field(
-        None,
-        description="Perseus.file_id of the translation the polity and time answers were keyed on, 'tlg0003.tlg001.1st1K-eng1' — perseus_id plus the version. One per work. Empty for a work without those answers.",
-    )
-    factuality: AIAnswer[int] | None = Field(
-        None,
-        description="How directly the work documents the social rules of its author's era: 5 legal text, 4 legal oration, 3 contemporary treatise, 2 indirect inference, 1 mythic or speculative. google/gemini-2.5-flash, classify_factuality_works.py; 391 non-historian works.",
-    )
-    is_mythological: AIAnswer[Literal[0, 1]] | None = Field(
-        None,
-        description="1 when the work is set in myth rather than history. 390 works. The script that produced it is not in the repository.",
-    )
-    mentioned_polities: AIAnswer[str] | None = Field(
-        None,
-        description="Every polity the work documents, semicolon-joined, 'Classical Athens; Classical Sparta and Peloponnesian League'. google/gemini-3-flash-preview, prompt_work_polity_time.md; 181 works, historians and pseudo-authors only, so only 4 works carry both this and factuality.",
-    )
-    mentioned_time_reference: AIAnswer[Literal["contemporary", "past", "mixed"]] | None = Field(
-        None,
-        description="Whether the work narrates its author's own time. Same prompt, as are the two below; the three share one reasoning, raw key 'mentioned_time_reasoning', repeated on each.",
-    )
-    mentioned_time_start: AIAnswer[str] | None = Field(
-        None,
-        description="Earliest year narrated, as a string, '-431'. Raw key 'mentioned_time_start_in_work'.",
-    )
-    mentioned_time_end: AIAnswer[str] | None = Field(
-        None,
-        description="Latest year narrated, '-411'. Raw key 'mentioned_time_end_in_work'.",
-    )
+    perseus_id: str = Field(..., description="The work, 'tlg0003.tlg001': Perseus.author_code and .work_code. The key the answers are joined on. None of them read the text: the model sees author, title and genre metadata only.")
+    file_id: str | None = Field(None, description="Perseus.file_id of the translation the polity and time answers were keyed on, 'tlg0003.tlg001.1st1K-eng1' — perseus_id plus the version. One per work. Empty for a work without those answers.")
+    factuality: AIAnswer[int] | None = Field(None, description="How directly the work documents the social rules of its author's era: 5 legal text, 4 legal oration, 3 contemporary treatise, 2 indirect inference, 1 mythic or speculative. google/gemini-2.5-flash, classify_factuality_works.py; 391 non-historian works.")
+    is_mythological: AIAnswer[Literal[0, 1]] | None = Field(None, description="1 when the work is set in myth rather than history. 390 works. The script that produced it is not in the repository.")
+    mentioned_polities: AIAnswer[str] | None = Field(None, description="Every polity the work documents, semicolon-joined, 'Classical Athens; Classical Sparta and Peloponnesian League'. google/gemini-3-flash-preview, prompt_work_polity_time.md; 181 works, historians and pseudo-authors only, so only 4 works carry both this and factuality.")
+    mentioned_time_reference: (AIAnswer[Literal["contemporary", "past", "mixed"]] | None) = Field(None, description="Whether the work narrates its author's own time. Same prompt, as are the two below; the three share one reasoning, raw key 'mentioned_time_reasoning', repeated on each.")
+    mentioned_time_start: AIAnswer[str] | None = Field(None, description="Earliest year narrated, as a string, '-431'. Raw key 'mentioned_time_start_in_work'.")
+    mentioned_time_end: AIAnswer[str] | None = Field(None, description="Latest year narrated, '-411'. Raw key 'mentioned_time_end_in_work'.")
