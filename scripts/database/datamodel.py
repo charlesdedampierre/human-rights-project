@@ -42,11 +42,21 @@ class Polity(BaseModel):
     field_provenance: dict[str, Provenance] = Field({}, description="Where each value came from: the name's source, and how the polity was found in Cliopatria.")
 
 
+class PopulationInPolity(BaseModel):
+    """How many a group numbers within one polity, e.g. slaves in Classical Athens, 0.16 million."""
+
+    polity: Polity = Field(..., description="The polity the number is for, 'Classical Athens'.")
+    population_millions: float | None = Field(None, description="The group's population there, in millions, 0.16. For the archetypes, an illustrative demographic prior written by hand in notebook 29, not corpus data; notebook 29 gives no unit, and its numbers are read as thousands — about 600 000 people in Attica in all.")
+    field_provenance: dict[str, Provenance] = Field({}, description="Where the number came from.")
+
+
 class Criterion(BaseModel):
     """A criterion that divides groups and the value it takes, e.g. Sex: male, Ownership status: enslaved, Ancestry: foreign."""
 
     name: str = Field(..., description="The criterion that draws a boundary between groups: 'Sex', 'Age', 'Ownership status', 'Ancestry', 'Residence', 'Wealth', 'Kinship role', 'Occupation'.")
     value: str | None = Field(None, description="The value the criterion takes, as prompt_group_criteria.md fixes them — for Sex: 'male', 'female', 'any', 'unspecified'. Free text for Occupation.")
+    label: str | None = Field(None, description="How a group holding this value is named when it is the positive one, 'Male', 'Native-born', 'Wealthy'. Empty for every other value.")
+    polarity: Literal["positive", "negative", "neutral"] | None = Field(None, description="What the value does to a right gated by the criterion: 'positive' is the value a holder must have, 'male' for Sex; 'negative' disqualifies, 'female'; 'neutral' does neither, 'any' or 'unspecified'. Set in the criterion table; empty on a group's criteria, and for Kinship role and Occupation, which gate no right.")
     field_provenance: dict[str, Provenance] = Field({}, description="Where this criterion value came from, keyed by field name — the raw answer or file it was read from, the rule that computed it, and for a value a language model produced, which model, which prompt and the reasoning it gave.")
 
 
@@ -59,6 +69,7 @@ class Group(BaseModel):
     criteria: tuple[Criterion, ...] = Field((), description="The criterion values that define the group — the group is this list, an intersectional cell of the criteria. For an archetype, written by hand: 'Poor citizen man' is Ownership status free, Ancestry native, Residence resident, Sex male, Age adult; a slave only Residence resident; a criterion not listed is one whose positive value the group does not hold. For a rule's group, the eight criteria a model judged for the group label within its polity from background knowledge, the resource and verbatim withheld; notebooks 27 and 28 analyse these through rules_with_criteria.tsv. On 2 rules the model's answer differs from that file, whose group_criterion_vectors.tsv was edited after the run: Ancestry 'foreign' became 'native' for Athenians in Archaic Aegina and in Syracuse.")
     immutability: int | None = Field(None, description="How hard it is to leave the group, 1 easy to 5 impossible.")
     polity: Polity | None = Field(None, description="The polity the group is defined within: 'Classical Athens' for the archetypes, the rule polity for a rule's group — the criteria of 'Athenians' differ in Athens and in Syracuse.")
+    population_in_polity: tuple[PopulationInPolity, ...] = Field((), description="How many the group numbers, polity by polity, 'Slave': Classical Athens, 0.16 million. Empty for a rule's groups.")
     requires_rights_definition: bool | None = Field(None, description="True when the group cannot be defined without naming a right — 'citizens' — which makes a rule about it circular.")
     field_provenance: dict[str, Provenance] = Field({}, description="Where each value on this row came from, keyed by field name — the raw answer or file it was read from, the rule that computed it, and for a value a language model produced, which model, which prompt and the reasoning it gave.")
 
@@ -112,6 +123,7 @@ class Rule(BaseModel):
     file_id: str = Field(..., description="The text the rule was read from, Perseus.file_id — the one translation of the work that was sent to the model. It is cut into chunks of at most 15 pages of 1 000 characters, one call per chunk.")
 
     rule_name: str = Field(..., description="A 3-6 word label a lay reader understands, 'Slave dismissal at season end'.")
+    period: Polity | None = Field(None, description="The period the rule is dated to, as a Polity with its start and end — 'High Roman Empire (135–205 CE)', 135 to 205. The window the author's impact date falls in, among four arbitrary windows set by Charles de Dampierre; the rules whose author falls outside them, Diogenes Laërtius at 230 among them, have none. These are the periods of every rule analysis, notebooks 10 to 30.")
     rule_polity: Polity | None = Field(None, description="The polity whose rule it is, which is not always the author's: a Roman writer on 5th-century Athens gives 'Classical Athens'. 'Mythological / legendary setting' for a heroic-age narrative.")
     rule_date: Date | None = Field(None, description="The year the rule was in force, -500. The model gives a year.")
     rule_contemporarity: int | None = Field(None, description="0 or 1, as the prompt defines it: 0 when the rule is in force in the author's own lived society, 1 when it belongs to the past. Inverted relative to verbatim_contemporary, where 1 means the author's own time; notebook 14 flips it (1 - value) into rules_dataset_april_2026.tsv so that 1 means contemporary there. This column keeps the model's answer unflipped.")

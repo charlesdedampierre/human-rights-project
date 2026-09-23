@@ -12,7 +12,8 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from database.datamodel import Rule
 from database.dates import date_from_year
 from database.definitions import RIGHTS_CATEGORIES
-from database.polities import polity_named
+from database.load_cultura import read_authors
+from database.polities import period_of_year, polity_named
 from database.schema import create_table, insert_rows
 
 CLEAN = ROOT / "data" / "clean"
@@ -130,10 +131,13 @@ def build_rule(rule_id: str, sources: dict) -> Rule:
     extracted, file_id, run, where = sources["extractions"][rule_id]
     reasoning = extracted.get("reasoning")
     rule = {"rule_id": rule_id, "perseus_id": file_id.rsplit(".", 1)[0], "file_id": file_id}
+    author = sources["authors"].get(file_id.split(".")[0])
+    rule["period"] = period_of_year(author.impact_date if author else None)
     rule["field_provenance"] = {
         "rule_id": {"raw": (where,), "rule": "'<file_id>::<index>', the rule's position in the extraction answer."},
         "file_id": {"raw": (f"{where.split(':')[0]}: _file_id",)},
         "perseus_id": {"inputs": ("Rule.file_id",), "rule": "file_id less its version."},
+        "period": {"inputs": ("CulturaIndividual.impact_date",), "raw": ("database/definitions.py: PERIODS",), "rule": "The window the author's impact date falls in. The windows are arbitrary, set by Charles de Dampierre."},
     }
     for key, field in EXTRACTION_FIELDS.items():
         put(rule, field, extracted.get(key), provenance(f"{where}.{key}", run, reasoning))
@@ -210,6 +214,7 @@ def compare_with_final(rules: list[Rule]) -> Counter:
     granular = pd.read_csv(FINAL_GRANULAR_TSV, sep="\t").set_index("rule_id")
     checks = {
         "rule": lambda r: r.rule_name,
+        "period": lambda r: r.period.name if r.period else None,
         "group": lambda r: r.targeted_group.group.name,
         "directionality": lambda r: r.targeted_group.directionality,
         "group_meta": lambda r: r.targeted_group.group.canonical_groups,
@@ -246,6 +251,7 @@ def read_rules() -> list[Rule]:
         "resource_meta": answers_by_label("resource_meta_v3", "resource_meta"),
         "resource_type": answers_by_label("resource_type_v1", "resource_type"),
         "group_criteria": group_criteria_by_pair(),
+        "authors": read_authors(),
     }
     final_ids = pd.read_csv(FINAL_RULES_TSV, sep="\t").rule_id.tolist()
     return [build_rule(rule_id, sources) for rule_id in final_ids]

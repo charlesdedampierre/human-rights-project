@@ -10,7 +10,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 from database.datamodel import FieldSource
 from database.datamodel_raw import CulturaIndividual, Perseus, WikidataWork
-from database.load_definitions import read_archetype_groups, read_criteria, read_rights
+from database.load_definitions import read_archetype_groups, read_criteria, read_periods, read_rights
 from database.load_rules import read_rules
 from database.load_works import read_works
 from database.schema import create_table, insert_rows
@@ -135,7 +135,7 @@ def main() -> None:
 
     works = read_works(rules)
     sources += rule_sources + from_provenance("work", works, steps)
-    sources += from_provenance("criterion", read_criteria(), steps) + from_provenance("group", read_archetype_groups(), steps) + from_provenance("right", read_rights(), steps)
+    sources += from_provenance("criterion", read_criteria(), steps) + from_provenance("group", read_archetype_groups(), steps) + from_provenance("right", read_rights(), steps) + from_provenance("polity", read_periods(), steps)
 
     con = duckdb.connect(str(DB_PATH))
     create_table(con, "field_source", FieldSource)

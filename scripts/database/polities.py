@@ -45,3 +45,21 @@ def polity_named(name: str | None, name_source: dict) -> dict | None:
         polity.update({k: v for k, v in matched.items() if k != "field_provenance"})
         polity["field_provenance"].update(matched["field_provenance"])
     return polity
+
+
+PERIODS_ORIGIN = {"raw": ("database/definitions.py: PERIODS",), "rule": "Arbitrary, set by Charles de Dampierre."}
+
+
+def period_polity(name: str, start: int, end: int) -> dict:
+    return {
+        "name": name,
+        "inception_date": date_from_year(start),
+        "dissolution_date": date_from_year(end),
+        "field_provenance": {"name": PERIODS_ORIGIN, "inception_date": PERIODS_ORIGIN, "dissolution_date": PERIODS_ORIGIN},
+    }
+
+
+def period_of_year(year: int | None) -> dict | None:
+    from database.definitions import PERIODS
+
+    return next((period_polity(*period) for period in PERIODS if year is not None and period[1] <= year <= period[2]), None)

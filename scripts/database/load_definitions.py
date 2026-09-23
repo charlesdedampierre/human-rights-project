@@ -7,8 +7,8 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from database import definitions
-from database.datamodel import Criterion, Group, Right
-from database.polities import polity_named
+from database.datamodel import Criterion, Group, Polity, Right
+from database.polities import period_polity, polity_named
 from database.schema import create_table, insert_rows
 
 DB_PATH = ROOT / "data" / "database" / "human_rights.duckdb"
@@ -21,10 +21,36 @@ def defined_in(constant: str) -> dict:
 
 def read_criteria() -> list[Criterion]:
     return [
-        Criterion(name=criterion["name"], value=value, field_provenance={"value": defined_in("CRITERIA")})
+        Criterion(
+            name=criterion["name"],
+            value=value,
+            label=criterion["positive_label"] if value == criterion["positive_value"] else None,
+            polarity=polarity(criterion, value),
+            field_provenance={"value": defined_in("CRITERIA"), "label": defined_in("CRITERIA"), "polarity": defined_in("CRITERIA")},
+        )
         for criterion in definitions.CRITERIA
         for value in (criterion["values"] or [None])
     ]
+
+
+def polarity(criterion: dict, value: str | None) -> str | None:
+    if criterion["positive_value"] is None:
+        return None
+    if value == criterion["positive_value"]:
+        return "positive"
+    return "negative" if value in criterion["negative_values"] else "neutral"
+
+
+def population_in_athens(name: str) -> dict:
+    return {
+        "polity": polity_named(definitions.POLITY, defined_in("POLITY")),
+        "population_millions": definitions.POPULATION[name] / 1000,
+        "field_provenance": {"population_millions": {"raw": ("database/definitions.py: POPULATION",), "rule": "An illustrative demographic prior written by hand in notebook 29, not corpus data, read as thousands and divided by 1 000."}},
+    }
+
+
+def read_periods() -> list[Polity]:
+    return [Polity(**period_polity(*period)) for period in definitions.PERIODS]
 
 
 def read_archetype_groups() -> list[Group]:
@@ -33,6 +59,7 @@ def read_archetype_groups() -> list[Group]:
             name=name,
             criteria=[Criterion(name=criterion, value=value, field_provenance={"value": defined_in("ARCHETYPE_GROUPS")}) for criterion, value in criteria.items()],
             polity=polity_named(definitions.POLITY, defined_in("POLITY")),
+            population_in_polity=[population_in_athens(name)] if name in definitions.POPULATION else [],
             field_provenance={"name": defined_in("ARCHETYPE_GROUPS"), "criteria": defined_in("ARCHETYPE_GROUPS"), "polity": defined_in("POLITY")},
         )
         for name, criteria in definitions.ARCHETYPE_GROUPS.items()
@@ -52,6 +79,7 @@ def main() -> None:
         "criterion": (Criterion, read_criteria()),
         "group": (Group, read_archetype_groups()),
         "right": (Right, read_rights()),
+        "polity": (Polity, read_periods()),
     }
     con = duckdb.connect(str(DB_PATH))
     con.execute("DROP TABLE IF EXISTS right_category")
