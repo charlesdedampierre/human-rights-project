@@ -45,13 +45,3 @@ def polity_named(name: str | None, name_source: dict) -> dict | None:
         polity.update({k: v for k, v in matched.items() if k != "field_provenance"})
         polity["field_provenance"].update(matched["field_provenance"])
     return polity
-
-
-def polity_with_id(cliopatria_id: int, name: str, name_source: dict) -> dict:
-    polity = {"name": name, "field_provenance": {"name": name_source}}
-    row = CLIOPATRIA["by_id"].get(cliopatria_id)
-    if row:
-        matched = cliopatria_fields(row, "Cultura's own match to Cliopatria.")
-        polity.update({k: v for k, v in matched.items() if k != "field_provenance"})
-        polity["field_provenance"].update(matched["field_provenance"])
-    return polity

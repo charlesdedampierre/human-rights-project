@@ -8,12 +8,12 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from database.schema import create_table, insert_rows
-from database.datamodel import CulturaIndividual
-from database.dates import date_from_iso
-from database.polities import polity_with_id
+from database.datamodel_raw import CulturaIndividual
 
 CULTURA_DB = ROOT.parent / "cultura" / "cultura_database" / "data" / "humans_clean.duckdb"
 AUTHORS_TSV = ROOT / "data" / "clean" / "perseus" / "perseus_authors_cleaned.tsv"
+WORKS_TSV = ROOT / "data" / "clean" / "perseus" / "perseus_works_wikidata.tsv"
+CANONICAL_AUTHOR = {"tlg0062": "Lucian of Samosata", "tlg0061": "Pseudo-Lucian"}
 DB_PATH = ROOT / "data" / "database" / "human_rights.duckdb"
 
 INDIVIDUALS_QUERY = """
@@ -50,22 +50,46 @@ def author_qids() -> list[str]:
     return sorted(q for q in authors.wikidata_id.dropna().unique() if q.startswith("Q"))
 
 
-def read_cultura_individuals() -> list[CulturaIndividual]:
+def read_cultura_rows() -> dict[str, dict]:
     con = duckdb.connect(str(CULTURA_DB), read_only=True)
     con.register("author_qids", pd.DataFrame({"qid": author_qids()}))
     cursor = con.execute(INDIVIDUALS_QUERY)
     names = [column[0] for column in cursor.description]
-    rows = cursor.fetchall()
+    rows = {row[0]: dict(zip(names, row)) for row in cursor.fetchall()}
     con.close()
-    return [individual(dict(zip(names, row))) for row in rows]
+    return rows
 
 
-def individual(row: dict) -> CulturaIndividual:
-    row["birth_date"] = date_from_iso(row.pop("birthdate"), row.pop("birthdate_precision"))
-    row["death_date"] = date_from_iso(row.pop("deathdate"), row.pop("deathdate_precision"))
-    source = {"raw": ("cultura humans_clean.duckdb: individuals_cliopatria.polity_name",)}
-    row["polities"] = [polity_with_id(i, name, source) for name, i in zip(row.pop("polity_names") or (), row.get("polity_ids") or ())]
-    return CulturaIndividual(**{name: value for name, value in row.items() if value is not None})
+def project_author_fields() -> dict[str, dict]:
+    authors = pd.read_csv(AUTHORS_TSV, sep="\t")
+    works = pd.read_csv(WORKS_TSV, sep="\t").drop_duplicates("author_code").set_index("author_code")
+    fields = {}
+    for author in authors.itertuples(index=False):
+        impact_date = pd.to_numeric(author.impact_date, errors="coerce")
+        work = works.loc[author.author_code] if author.author_code in works.index else None
+        fields[author.author_code] = {
+            "perseus_author_code": author.author_code,
+            "wikidata_id": author.wikidata_id if str(author.wikidata_id).startswith("Q") else None,
+            "perseus_name": CANONICAL_AUTHOR.get(author.author_code, work.perseus_author if work is not None else author.perseus_author),
+            "impact_date": None if pd.isna(impact_date) else int(impact_date),
+            "impact_date_precision": None if pd.isna(author.impact_date_precision) else author.impact_date_precision,
+            "cliopatria_polity": None if pd.isna(author.cliopatria_polity) else author.cliopatria_polity,
+            "is_historian": None if work is None else bool(work.historian),
+        }
+    return fields
+
+
+def read_authors() -> dict[str, CulturaIndividual]:
+    cultura = read_cultura_rows()
+    authors = {}
+    for code, fields in project_author_fields().items():
+        row = {**cultura.get(fields["wikidata_id"], {}), **fields}
+        authors[code] = CulturaIndividual(**{name: value for name, value in row.items() if value is not None})
+    return authors
+
+
+def read_cultura_individuals() -> list[CulturaIndividual]:
+    return [author for author in read_authors().values() if author.wikidata_id and author.name_en]
 
 
 def main() -> None:
@@ -76,7 +100,7 @@ def main() -> None:
     insert_rows(con, "cultura_individual", individuals)
     con.close()
     missing = sorted(set(qids) - {i.wikidata_id for i in individuals})
-    print(f"cultura_individual: {len(individuals)} of {len(qids)} author qids found in Cultura. Not found: {missing}")
+    print(f"cultura_individual: {len(individuals)} authors found in Cultura, of {len(qids)} author qids. Not found: {missing}")
 
 
 if __name__ == "__main__":

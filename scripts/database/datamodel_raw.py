@@ -1,0 +1,119 @@
+from datetime import date
+from typing import Literal
+
+from pydantic import BaseModel, Field
+
+
+class PrintedSource(BaseModel):
+    """The printed book a Perseus text was keyed from, e.g. Plutarch's Moralia, Loeb Classical Library, vol. 1, 1927."""
+
+    title: str | None = Field(None, description="<monogr>/<title> of the printed book, 'Plutarch\'s Moralia'.")
+    authors: tuple[str, ...] = Field((), description="Every <monogr>/<author>.")
+    editors: tuple[str, ...] = Field((), description="Every <monogr>/<editor>, translators included.")
+    editor_roles: tuple[str | None, ...] = Field((), description="The role attribute of each editor, in the same order — 'translator', 'editor', or None where the file does not say.")
+    edition: str | None = Field(None, description="<monogr>/<edition>.")
+    publisher: str | None = Field(None, description="<imprint>/<publisher>, 'Harvard University Press; William Heinemann Ltd.'.")
+    pub_place: str | None = Field(None, description="<imprint>/<pubPlace>, 'Cambridge, MA; London'.")
+    date: str | None = Field(None, description="<imprint>/<date>, the year the book was printed, '1936'. This, and not Perseus.release_date, is the date of the translation.")
+    scope: tuple[str, ...] = Field((), description="Every <biblScope>, as 'unit value' — 'volume 3', 'pages 1-120'.")
+    series: str | None = Field(None, description="<series>/<title>, 'Loeb Classical Library'.")
+    url: str | None = Field(None, description="<ref> target: a scan of the book, 'https://archive.org/details/plutarchsmoralst01plutuoft'.")
+    url_label: str | None = Field(None, description="<ref> text, 'The Internet Archive'.")
+
+class Revision(BaseModel):
+    """One change in the encoding history of a Perseus file, e.g. 'EpiDoc and CTS Conversion' by Lisa Cerrato, 2024-10-16."""
+
+    when: str | None = Field(None, description="<change> when, '2024-10-16'.")
+    who: str | None = Field(None, description="<change> who, 'Lisa Cerrato'.")
+    change: str | None = Field(None, description="What was done, 'EpiDoc and CTS Conversion'.")
+
+class Perseus(BaseModel):
+    """One text file of the corpus, a Greek edition or a translation, e.g. tlg0003.tlg001.perseus-eng6 (Thucydides, History of the Peloponnesian War, Crawley 1914)."""
+
+    file_id: str = Field(..., description="The text file, 'tlg0003.tlg001.perseus-eng6': the work id and the version id. The key every downstream table is joined on, one row per file.")
+    perseus_id: str = Field(..., description="The work, 'tlg0003.tlg001': author_code and work_code joined by a dot. The file_id less its version, and the key Work is joined on.")
+    author_code: str = Field(..., description="TLG code of the text group, 'tlg0003' — the author. The first folder of the path.")
+    work_code: str = Field(..., description="TLG code of the work within its text group, 'tlg001'. The second folder of the path.")
+    work_urn: str | None = Field(None, description="CTS URN of the work, 'urn:cts:greekLit:tlg0003.tlg001'. From the work's __cts__.xml.")
+    groupname: str | None = Field(None, description="<ti:groupname> of the text group's __cts__.xml, 'Thucydides'. The one author name Perseus spells the same way on every file of an author.")
+    work_title: str | None = Field(None, description="<ti:title> of the work in English, 'History of the Peloponnesian War'.")
+    work_lang: str | None = Field(None, description="xml:lang of the work, the language it was written in — 'grc' for nearly all.")
+    version_urn: str | None = Field(None, description="CTS URN of the edition or translation, 'urn:cts:greekLit:tlg0003.tlg001.perseus-eng6'.")
+    kind: Literal["edition", "translation"] | None = Field(None, description="<ti:edition> is the text in the language it was written in, <ti:translation> is a translation of it.")
+    version_lang: str | None = Field(None, description="xml:lang of the version, the language of the text itself: 'grc', 'eng', 'lat', 'ger', 'fre'.")
+    version_label: str | None = Field(None, description="<ti:label>, the title of this version.")
+    version_description: str | None = Field(None, description="<ti:description>, the bibliographic reference of the printed source: 'Thucydides. History of the Peloponnesian War. Crawley, Richard, translator. London: J. M. Dent, 1914.'")
+    title: str | None = Field(None, description="TEI <titleStmt>/<title>, in the language of the text — 'Περί φυσικῶν δυνάμεων' for a Greek edition.")
+    author: str | None = Field(None, description="TEI <titleStmt>/<author>, as typed by whoever encoded the file. Not normalised: 'Lucian of Samosata' and 'Lucian of Samosota' are the same man.")
+    editors: tuple[str, ...] = Field((), description="Every TEI <titleStmt>/<editor>, in document order. Translators are encoded here too.")
+    editor_roles: tuple[str | None, ...] = Field((), description="The role attribute of each editor, in the same order — 'translator', 'editor', or None where the file does not say, which is half the time.")
+    sponsor: str | None = Field(None, description="TEI <sponsor>, 'Perseus Project, Tufts University'.")
+    funder: str | None = Field(None, description="TEI <funder>, 'National Endowment for the Humanities'.")
+    principal: str | None = Field(None, description="TEI <principal>, 'Gregory Crane'.")
+    responsibilities: tuple[str, ...] = Field((), description="Every TEI <respStmt>, as 'resp: name; name' — 'Prepared under the supervision of: Lisa Cerrato; William Merrill'. Who digitised and encoded the text.")
+    publisher: str | None = Field(None, description="TEI <publicationStmt>/<publisher> of the digital edition, 'Trustees of Tufts University'.")
+    pub_place: str | None = Field(None, description="TEI <publicationStmt>/<pubPlace>, 'Medford, MA'.")
+    authority: str | None = Field(None, description="TEI <publicationStmt>/<authority>, 'Perseus Project'.")
+    idno: str | None = Field(None, description="TEI <publicationStmt>/<idno>, the file name as the encoder typed it, 'tlg0557.tlg001.perseus-eng3.xml'. On 983 files, and not always the file's own name: the same value recurs on up to 4 files, a header copied without being updated.")
+    release_date: str | None = Field(None, description="TEI <publicationStmt>/<date> as written, 'Perseus 4.0', '1996', 'February 1, 2005': when the digital edition was released, not when the translation was printed — PrintedSource.date is that.")
+    release_date_when: str | None = Field(None, description="The when attribute of that date, ISO, '2011-01-24'.")
+    licence: str | None = Field(None, description="TEI <availability>/<licence> text, 'Available under a Creative Commons Attribution-ShareAlike 4.0 International License'.")
+    licence_url: str | None = Field(None, description="The licence's target, 'http://creativecommons.org/licenses/by-sa/4.0/'.")
+    printed_sources: tuple[PrintedSource, ...] = Field((), description="The printed books the digital text was keyed from, TEI <sourceDesc>/<biblStruct> or <listBibl>/<biblStruct>, in order. Usually one; a work gathered from several volumes lists several.")
+    source_bibl: str | None = Field(None, description="TEI <sourceDesc>/<bibl>, the printed source as a single free-text reference. Used instead of a biblStruct by a few files.")
+    notes: tuple[str, ...] = Field((), description="Every TEI <notesStmt>/<note>, 'Text was scanned at St. Olaf Spring, 1992.'.")
+    extent: str | None = Field(None, description="TEI <extent>, 'about 680Kb'. Mostly empty.")
+    languages: tuple[str, ...] = Field((), description="The ident of every TEI <language>, ('eng', 'grc'). A translation usually lists Greek too, so this is not the language of the text — version_lang is.")
+    citation_scheme: tuple[str, ...] = Field((), description="The n of every TEI <cRefPattern>, deepest level first — ('section', 'chapter', 'book'). How a passage of this text is cited. For the 2 files whose patterns carry no n, the unit of every <refState> instead, outermost first.")
+    encoding_description: str | None = Field(None, description="TEI <encodingDesc>/<p>, the encoding standard in prose, 'Text encoded in accordance with the latest EpiDoc standards'.")
+    editorial_declaration: str | None = Field(None, description="TEI <editorialDecl>, as text: how the text was corrected and normalised, 'optical character recognition'.")
+    creation_date: str | None = Field(None, description="TEI <profileDesc>/<creation>, when the work was composed, '5 c. B.C.'. On 3 files only.")
+    edition_statement: str | None = Field(None, description="TEI <editionStmt>, 'Perseus edition contains books 1-10 only.'. On 2 files.")
+    speakers: tuple[str, ...] = Field((), description="Every TEI <particDesc>/<person>, the speakers of a dialogue or a play, 'Echecrates'.")
+    keywords: tuple[str, ...] = Field((), description="Every TEI <keywords>/<term>, 'Epideictic'. On 42 files only.")
+    revisions: tuple[Revision, ...] = Field((), description="Every TEI <revisionDesc>/<change>, in document order: the encoding history of the file.")
+    other_header_elements: tuple[str, ...] = Field((), description="Every other element of the TEI header, as 'path: text', so that nothing the header holds is lost — found on one or two files each: a project description, a TLG class code, a Perseus genre reference. Empty on nearly every file.")
+    text_source: Literal["Perseus", "Wikisource", "Project Gutenberg"] = Field("Perseus", description="Where the text comes from. 15 English texts Perseus does not ship were fetched from Wikisource or Project Gutenberg and saved under Perseus' own file ids; for those the catalogue and TEI fields are empty and the three fields below are filled, from data/clean/perseus/public_domain_translations.tsv.")
+    public_domain_label: str | None = Field(None, description="'Author, Title (Translator Year)', 'Aristotle, Athenian Constitution (Kenyon 1921)'. The only place the translator and the year of a fetched text are recorded.")
+    public_domain_urls: tuple[str, ...] = Field((), description="The pages fetched, in order — several when Wikisource splits a work book by book.")
+    public_domain_reason: Literal["copyrighted_in_perseus", "no_english_in_perseus"] | None = Field(None, description="Why the text was fetched: the Perseus English file is flagged copyrighted and not migrated (fetch_copyright_english.py, 12 texts), or Perseus has no English at all (fetch_english_not_in_perseus.py, 3 texts). Every one is US public domain.")
+    file_path: str | None = Field(None, description="Path of the source file: the XML under canonical-greekLit/data, or the plain text under data/full-text-data/ for a fetched text.")
+    text: str | None = Field(None, description="The text itself: every text node of the TEI <body>, line breaks kept, exactly as extract_perseus.py writes data/full-text-data/full_text — or the fetched file without its '#' header. What the rule extraction reads, and cuts into chunks on blank lines.")
+    text_length: int | None = Field(None, description="Characters in `text`.")
+    word_count: int | None = Field(None, description="Whitespace-separated tokens in `text`.")
+
+class CulturaIndividual(BaseModel):
+    """An author of the corpus: a person as Cultura records them, with what the project fixed by hand about them, e.g. Thucydides (Q41683, tlg0003), Plutarch (Q41523, tlg0007)."""
+
+    wikidata_id: str | None = Field(None, description="The individual's qid, the key of every table read from cultura/cultura_database/data/humans_clean.duckdb. Empty for an author Cultura has no person for — the New Testament, the Homeric Hymns, the Church of Smyrna — who then carries only the project's fields below.")
+    name_en: str | None = Field(None, description="English label. Table individuals.")
+    description_en: str | None = Field(None, description="English one-line Wikidata description. Table individuals.")
+    occupations_en: str | None = Field(None, description="English labels of P106, semicolon-joined, 'historian; writer'. Table individuals.")
+    birthdate: str | None = Field(None, description="P569, as an ISO string, '-0460-01-01'. Table individuals.")
+    birthdate_precision: int | None = Field(None, description="Wikidata precision of the birth date: 11 day, 10 month, 9 year, 8 decade, 7 century, 6 millennium.")
+    deathdate: str | None = Field(None, description="P570, on the same terms. A blank node such as '_:bn1144746' is Wikidata's unknown value.")
+    deathdate_precision: int | None = Field(None, description="Wikidata precision of the death date.")
+    floruit_period_start: int | None = Field(None, description="First year Cultura takes the individual to have been active. Table individuals_floruit_period.")
+    floruit_period_end: int | None = Field(None, description="Last year of that window.")
+    floruit_method: str | None = Field(None, description="How the window was obtained, individuals_floruit_period.method: 'works_span' from the dates of their works, 'birth_death' from a life, and others.")
+    polity_names: tuple[str, ...] = Field((), description="The Cliopatria polities Cultura matches the individual to, 'Peloponnesian League'. Table individuals_cliopatria, longest overlap first.")
+    polity_ids: tuple[int, ...] = Field((), description="Cultura's Cliopatria id of each of those polities, in the same order.")
+    polity_overlap_years: tuple[int, ...] = Field((), description="Years of the floruit window spent in each of those polities, in the same order.")
+    enwiki_url: str | None = Field(None, description="The English Wikipedia article. Table wikimedia_links, site 'en.wikipedia.org'.")
+    perseus_author_code: str | None = Field(None, description="The TLG code of the text group Perseus files the author under, 'tlg0003'. perseus_authors_cleaned.tsv, which matched each code to a qid and was checked by hand.")
+    perseus_name: str | None = Field(None, description="The author's name as the project uses it, 'Thucydides': perseus_works_wikidata.tsv perseus_author, the TEI author, with notebook 05's corrections — tlg0062 is 'Lucian of Samosata', tlg0061 'Pseudo-Lucian'.")
+    impact_date: int | None = Field(None, description="The year the author's works are dated to, checked by hand, -425 for Thucydides. perseus_authors_cleaned.tsv impact_date. Not Cultura's floruit. Empty for the three authors marked 'DEPENDS ON THE TEXT': the Old Testament, the Homeric Hymns, the Greek Anthology.")
+    impact_date_precision: str | None = Field(None, description="How precisely that year is known: 'day', 'year', 'decade', 'century'. perseus_authors_cleaned.tsv.")
+    cliopatria_polity: str | None = Field(None, description="The author's Cliopatria polity as the project fixed it, 'Roman Empire;(Roman Empire)' — the old Cultura export, corrected by hand where it was missing. perseus_authors_cleaned.tsv.")
+    is_historian: bool | None = Field(None, description="True when the author writes as a historian or biographer — 12 authors. perseus_works_wikidata.tsv historian; the script that set it is not in the repository.")
+
+class WikidataWork(BaseModel):
+    """A work's item in Wikidata, e.g. Q639493 History of the Peloponnesian War, Q69539 Politics."""
+
+    qid: str = Field(..., description="The work's Wikidata item, 'Q639493'.")
+    label: str | None = Field(None, description="Its English label, 'History of the Peloponnesian War'. Falls back to the qid when the item has no English label.")
+    instance_of: tuple[str, ...] = Field((), description="P31, English labels, 'historical non-fiction work', 'version, edition or translation'.")
+    genre: tuple[str, ...] = Field((), description="P136, English labels, 'historiography', 'comedy'.")
+    form_of_creative_work: tuple[str, ...] = Field((), description="P7937, English labels, 'play'.")
+    authors: tuple[str, ...] = Field((), description="P50, the qids of the item's authors, 'Q41683'. Joins CulturaIndividual.wikidata_id, which is how Work.creator can be checked against Wikidata.")
+    retrieved_on: date | None = Field(None, description="The day the item was read from the Wikidata SPARQL endpoint. Wikidata changes continuously.")

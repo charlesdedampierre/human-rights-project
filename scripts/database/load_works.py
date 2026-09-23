@@ -8,7 +8,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from database.load_cultura import AUTHORS_TSV, read_cultura_individuals
+from database.load_cultura import read_authors
 from database.load_wikidata_works import read_wikidata_works
 from database.schema import create_table, insert_rows
 from database.datamodel import Work
@@ -26,11 +26,7 @@ WORKS_TSV = "perseus/perseus_works_wikidata.tsv"
 AUTHORS = "perseus/perseus_authors_cleaned.tsv"
 CURATED_PROVENANCE = {
     "title": {"raw": (f"{WORKS_TSV}: perseus_title",), "rule": "The row of the selected English translation, else the work's first file."},
-    "author_name": {"raw": (f"{WORKS_TSV}: perseus_author",), "rule": "Notebook 05's corrections applied: tlg0062 is 'Lucian of Samosata', tlg0061 'Pseudo-Lucian'."},
-    "author_impact_date": {"raw": (f"{AUTHORS}: impact_date", f"{AUTHORS}: impact_date_precision"), "rule": "The year read as an integer, with its precision; 'DEPENDS ON THE TEXT' left empty."},
-    "author_cliopatria_polity": {"raw": (f"{AUTHORS}: cliopatria_polity",)},
-    "period": {"inputs": ("Work.author_impact_date.year",), "rule": "The window of notebook 05 the year falls in."},
-    "is_historian": {"raw": (f"{WORKS_TSV}: historian",)},
+    "period": {"inputs": ("CulturaIndividual.impact_date",), "rule": "The window of notebook 05 the year falls in."},
     "is_scientific": {"raw": (f"{WORKS_TSV}: is_scientific",)},
     "polity_group": {"raw": (f"{WORKS_TSV}: polity_group",)},
     "keep_greek_focus": {"raw": (f"{WORKS_TSV}: keep_greek_focus",)},
@@ -38,13 +34,12 @@ CURATED_PROVENANCE = {
     "in_final_dataset": {"raw": ("final/final_dataset_for_criteria.tsv: perseus_id",), "rule": "True when the work is listed there."},
     "source_type": {"inputs": ("Work.author_name", "Work.title"), "raw": (f"{WORKS_TSV}: genre, form_of_creative_work, instance_of",), "rule": "classify_source_type.classify, hand-written rules on author, title and genre."},
     "source_type_description": {"inputs": ("Work.source_type",), "rule": "classify_source_type.CATEGORIES."},
-    "creator": {"raw": (f"{AUTHORS}: wikidata_id",), "inputs": ("CulturaIndividual.wikidata_id",), "rule": "The author's qid, looked up in cultura_individual."},
+    "creator": {"raw": (f"{AUTHORS}: author_code, wikidata_id",), "inputs": ("CulturaIndividual.perseus_author_code",), "rule": "The author of the work's text group: Cultura's record for the qid the project matched, with the project's author fields; only the latter for an author Cultura has no person for."},
     "wikidata_work": {"raw": (f"{WORKS_TSV}: wikidata_work_id, confidence",), "inputs": ("WikidataWork.qid",), "rule": "The item matched with the highest confidence among the work's files, then the one most files share."},
     "rules_id": {"inputs": ("Rule.perseus_id", "Rule.rule_id"), "rule": "Every rule of the work, in extraction order."},
 }
 FINAL_DATASET_TSV = ROOT / "data" / "clean" / "final" / "final_dataset_for_criteria.tsv"
 FINAL_RULES_TSV = ROOT / "data" / "rules_dataset_april_2026.tsv"
-CANONICAL_AUTHOR = {"tlg0062": "Lucian of Samosata", "tlg0061": "Pseudo-Lucian"}
 PERIODS = [
     ("Classical (500–360 BCE)", -500, -360),
     ("Late Classical (354–165 BCE)", -354, -165),
@@ -60,11 +55,6 @@ def perseus_works() -> list[tuple[str, str]]:
     return rows
 
 
-def author_qid_by_code() -> dict[str, str]:
-    authors = pd.read_csv(AUTHORS_TSV, sep="\t")
-    return dict(zip(authors.author_code, authors.wikidata_id))
-
-
 def wikidata_qid_by_work() -> dict[str, str]:
     matches = pd.read_csv(WORKS_WIKIDATA_TSV, sep="\t").dropna(subset=["wikidata_work_id"])
     ranked = (matches.groupby(["perseus_id", "wikidata_work_id"])
@@ -78,24 +68,17 @@ def period_of(year: int | None) -> str | None:
     return next((name for name, start, end in PERIODS if year is not None and start <= year <= end), None)
 
 
-def curated_fields() -> dict[str, dict]:
-    authors = pd.read_csv(AUTHORS_TSV, sep="\t").set_index("author_code")
+def curated_fields(authors: dict) -> dict[str, dict]:
     files = pd.read_csv(WORKS_WIKIDATA_TSV, sep="\t").sort_values(["perseus_id", "selected_english_translation", "file_id"], ascending=[True, False, True])
     final = pd.read_csv(FINAL_DATASET_TSV, sep="\t")
     fields = {}
     for perseus_id, work_files in files.groupby("perseus_id", sort=False):
         first = work_files.iloc[0]
-        author = authors.loc[first.author_code] if first.author_code in authors.index else None
-        impact_date = pd.to_numeric(author.impact_date, errors="coerce") if author is not None else None
-        year = None if impact_date is None or pd.isna(impact_date) else int(impact_date)
+        author = authors.get(first.author_code)
         source_type = classify_source_type(first.replace({float("nan"): None}).fillna(""))
         fields[perseus_id] = {
             "title": first.perseus_title,
-            "author_name": CANONICAL_AUTHOR.get(first.author_code, first.perseus_author),
-            "author_impact_date": date_from_year(year, None if author is None or pd.isna(author.impact_date_precision) else author.impact_date_precision),
-            "author_cliopatria_polity": None if author is None or pd.isna(author.cliopatria_polity) else author.cliopatria_polity,
-            "period": period_of(year),
-            "is_historian": bool(first.historian),
+            "period": period_of(author.impact_date if author else None),
             "is_scientific": bool(first.is_scientific),
             "polity_group": None if pd.isna(first.polity_group) else first.polity_group,
             "keep_greek_focus": None if pd.isna(first.keep_greek_focus) else bool(first.keep_greek_focus),
@@ -118,9 +101,9 @@ def compare_with_notebook_inputs(works: list[Work]) -> dict[str, int]:
             row = final.loc[w.perseus_id]
             checks = {
                 "period": w.period,
-                "perseus_author": w.author_name,
+                "perseus_author": w.creator.perseus_name if w.creator else None,
                 "perseus_title": w.title,
-                "year": w.author_impact_date.year if w.author_impact_date else None,
+                "year": w.creator.impact_date if w.creator else None,
                 "file_id": w.selected_file_id,
             }
             for column, value in checks.items():
@@ -177,13 +160,12 @@ def work_answers() -> dict[str, dict]:
 
 
 def main() -> None:
-    individuals = {i.wikidata_id: i for i in read_cultura_individuals()}
+    authors = read_authors()
     wikidata_works = {w.qid: w for w in read_wikidata_works()}
-    author_qids = author_qid_by_code()
     work_qids = wikidata_qid_by_work()
     answers = work_answers()
     rules = rules_by_work()
-    curated = curated_fields()
+    curated = curated_fields(authors)
 
     works = []
     for perseus_id, author_code in perseus_works():
@@ -192,7 +174,7 @@ def main() -> None:
         works.append(Work(
             perseus_id=perseus_id,
             **curated.get(perseus_id, {}),
-            creator=individuals.get(author_qids.get(author_code)),
+            creator=authors.get(author_code),
             wikidata_work=wikidata_works.get(work_qids.get(perseus_id)),
             rules_id=rules.get(perseus_id, ()),
             **work_answer,
@@ -205,8 +187,8 @@ def main() -> None:
     con.close()
 
     orphan_answers = sorted(set(answers) - {w.perseus_id for w in works})
-    creator_in_p50 = sum(1 for w in works if w.creator and w.wikidata_work and w.creator.wikidata_id in w.wikidata_work.authors)
-    both = sum(1 for w in works if w.creator and w.wikidata_work and w.wikidata_work.authors)
+    creator_in_p50 = sum(1 for w in works if w.creator and w.creator.wikidata_id and w.wikidata_work and w.creator.wikidata_id in w.wikidata_work.authors)
+    both = sum(1 for w in works if w.creator and w.creator.wikidata_id and w.wikidata_work and w.wikidata_work.authors)
     print(f"work: {len(works)} works | creator {sum(w.creator is not None for w in works)} | wikidata_work {sum(w.wikidata_work is not None for w in works)} | with rules {sum(bool(w.rules_id) for w in works)}, {sum(len(w.rules_id) for w in works)} rules")
     print(f"answers: factuality {sum(w.factuality is not None for w in works)}, is_mythological {sum(w.is_mythological is not None for w in works)}, polity/time {sum(w.polity_mentioned is not None for w in works)} | answers for a work not in perseus: {orphan_answers}")
     print(f"creator is among the Wikidata item's P50 authors: {creator_in_p50} of {both}")

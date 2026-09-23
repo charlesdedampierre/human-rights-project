@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from database.schema import create_table, insert_rows
-from database.datamodel import WikidataWork
+from database.datamodel_raw import WikidataWork
 
 WIKIDATA_JSON = ROOT / "data" / "clean" / "wikidata" / "wikidata_works.json"
 DB_PATH = ROOT / "data" / "database" / "human_rights.duckdb"

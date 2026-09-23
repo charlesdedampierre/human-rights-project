@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from database.schema import create_table, insert_rows
-from database.datamodel import Perseus, PrintedSource, Revision
+from database.datamodel_raw import Perseus, PrintedSource, Revision
 
 PERSEUS_DIR = ROOT / "canonical-greekLit" / "data"
 PUBLIC_DOMAIN_TSV = ROOT / "data" / "clean" / "perseus" / "public_domain_translations.tsv"
