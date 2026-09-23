@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from database.schema import create_table, insert_rows
-from datamodel import CulturaIndividual
+from database.datamodel import CulturaIndividual
 
 CULTURA_DB = ROOT.parent / "cultura" / "cultura_database" / "data" / "humans_clean.duckdb"
 AUTHORS_TSV = ROOT / "data" / "clean" / "perseus" / "perseus_authors_cleaned.tsv"

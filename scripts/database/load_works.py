@@ -11,7 +11,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from database.load_cultura import AUTHORS_TSV, read_cultura_individuals
 from database.load_wikidata_works import read_wikidata_works
 from database.schema import create_table, insert_rows
-from datamodel import Work
+from database.datamodel import Work
 
 ANSWERS = ROOT / "data" / "clean" / "classifications"
 WORKS_WIKIDATA_TSV = ROOT / "data" / "clean" / "perseus" / "perseus_works_wikidata.tsv"

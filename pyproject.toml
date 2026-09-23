@@ -1,2 +1,2 @@
 [tool.black]
-force-exclude = "scripts/datamodel\\.py"
+force-exclude = "scripts/database/datamodel\\.py"

@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from database.schema import create_table, insert_rows
-from datamodel import Rule
+from database.datamodel import Rule
 
 ANSWERS = ROOT / "data" / "clean" / "classifications"
 FINAL_RULES_TSV = ROOT / "data" / "rules_dataset_april_2026.tsv"
@@ -20,23 +20,22 @@ DB_PATH = ROOT / "data" / "database" / "human_rights.duckdb"
 
 EXTRACTION_RUNS = ["core_v1", "core_v1_random100", "core_v1_random20"]
 EXTRACTION_FIELDS = {
-    "rule": "rule",
+    "rule": "rule_name",
     "criteria": "criteria",
-    "directionality": "directionality",
     "verbatim": "verbatim",
-    "contemporary": "contemporary",
-    "factuality": "factuality",
-    "rule_confidence": "confidence",
+    "contemporary": "verbatim_contemporary",
+    "factuality": "verbatim_factuality",
+    "confidence": "rule_confidence",
 }
 RESOURCE_DIMENSIONS = {
     "resource_materiality": ("materiality", "materiality_reasoning"),
     "resource_generality": ("generality", "generality_reasoning"),
     "resource_persistence": ("persistence", "persistence_reasoning"),
 }
-DIMENSIONS = {
-    "rule_contemporarity": "contemporarity_reasoning",
-    "opinion_vs_fact": "opinion_vs_fact_reasoning",
-    "tautology": "tautology_reasoning",
+RULE_DIMENSIONS = {
+    "rule_contemporarity": ("rule_contemporarity", "contemporarity_reasoning"),
+    "opinion_vs_fact": ("verbatim_opinion_vs_fact", "opinion_vs_fact_reasoning"),
+    "tautology": ("rule_tautology", "tautology_reasoning"),
 }
 GROUP_CRITERIA = {
     "c_sex": "criterion_sex",
@@ -110,24 +109,25 @@ def build_rule(rule_id: str, sources: dict) -> Rule:
         "rule_id": rule_id,
         "perseus_id": file_id.rsplit(".", 1)[0],
         "file_id": file_id,
-        **{field: answer(extracted.get(key), extracted.get("reasoning"), extraction_run) for field, key in EXTRACTION_FIELDS.items()},
+        **{field: answer(extracted.get(key), extracted.get("reasoning"), extraction_run) for key, field in EXTRACTION_FIELDS.items()},
     }
-    group = {
-        "label": answer(extracted["group"], extracted.get("reasoning"), extraction_run),
-        "meta": sources["group_meta"].get(extracted["group"]),
+    targeted_group = {
+        "name": answer(extracted["group"], extracted.get("reasoning"), extraction_run),
+        "directionality": answer(extracted["directionality"], extracted.get("reasoning"), extraction_run),
+        "canonical_groups": sources["group_meta"].get(extracted["group"]),
     }
-    resource = {"label": answer(extracted["resource"], extracted.get("reasoning"), extraction_run)}
-    resource_meta = sources["resource_meta"].get(extracted["resource"])
-    if resource_meta:
-        resource["meta"] = resource_meta
-        resource["type"] = sources["resource_type"].get(resource_meta["value"])
+    resource = {"name": answer(extracted["resource"], extracted.get("reasoning"), extraction_run)}
+    canonical_resource = sources["resource_meta"].get(extracted["resource"])
+    if canonical_resource:
+        resource["canonical_resource"] = canonical_resource
+        resource["resource_types"] = sources["resource_type"].get(canonical_resource["value"])
 
     if rule_id in sources["granular"]:
         granular, run = sources["granular"][rule_id]
         fields["right"] = {
             "name": answer(granular.get("right"), granular.get("reasoning"), run),
-            "parent_meta": answer(granular.get("parent_meta"), granular.get("reasoning"), run),
-            "is_new": answer(granular.get("is_new"), granular.get("reasoning"), run),
+            "canonical_resource": answer(granular.get("parent_meta"), granular.get("reasoning"), run),
+            "is_new_right": answer(granular.get("is_new"), granular.get("reasoning"), run),
         }
 
     polity = None
@@ -139,18 +139,18 @@ def build_rule(rule_id: str, sources: dict) -> Rule:
 
     if rule_id in sources["dimensions"]:
         dimensions, run = sources["dimensions"][rule_id]
-        for score, reasoning in DIMENSIONS.items():
-            fields[score] = answer(dimensions.get(score), dimensions.get(reasoning), run)
-        group["immutability"] = answer(dimensions.get("group_immutability"), dimensions.get("immutability_reasoning"), run)
+        for score, (field, reasoning) in RULE_DIMENSIONS.items():
+            fields[field] = answer(dimensions.get(score), dimensions.get(reasoning), run)
+        targeted_group["immutability"] = answer(dimensions.get("group_immutability"), dimensions.get("immutability_reasoning"), run)
         for score, (field, reasoning) in RESOURCE_DIMENSIONS.items():
             resource[field] = answer(dimensions.get(score), dimensions.get(reasoning), run)
 
     if (extracted["group"], polity) in sources["group_criteria"]:
         criteria, run = sources["group_criteria"][(extracted["group"], polity)]
         for key, field in GROUP_CRITERIA.items():
-            group[field] = answer(criteria.get(key), criteria.get("criterion_reasoning"), run)
+            targeted_group[field] = answer(criteria.get(key), criteria.get("criterion_reasoning"), run)
 
-    return Rule(**fields, group=group, resource=resource)
+    return Rule(**fields, targeted_group=targeted_group, resource=resource)
 
 
 def as_text(value) -> str:
@@ -170,20 +170,20 @@ def compare_with_final(rules: list[Rule]) -> Counter:
     granular = pd.read_csv(FINAL_GRANULAR_TSV, sep="\t").set_index("rule_id")
     value = lambda ai: ai.value if ai is not None else None
     checks = {
-        "rule": lambda r: value(r.rule),
-        "group": lambda r: value(r.group.label),
-        "resource": lambda r: value(r.resource.label),
-        "directionality": lambda r: value(r.directionality),
-        "group_meta": lambda r: value(r.group.meta),
-        "group_immutability": lambda r: value(r.group.immutability),
-        "resource_meta": lambda r: value(r.resource.meta),
-        "resource_type": lambda r: value(r.resource.type),
+        "rule": lambda r: value(r.rule_name),
+        "group": lambda r: value(r.targeted_group.name),
+        "directionality": lambda r: value(r.targeted_group.directionality),
+        "group_meta": lambda r: value(r.targeted_group.canonical_groups),
+        "group_immutability": lambda r: value(r.targeted_group.immutability),
+        "resource": lambda r: value(r.resource.name),
+        "resource_meta": lambda r: value(r.resource.canonical_resource),
+        "resource_type": lambda r: value(r.resource.resource_types),
         **{score: (lambda r, f=field: value(getattr(r.resource, f))) for score, (field, _) in RESOURCE_DIMENSIONS.items()},
         "rule_polity": lambda r: value(r.rule_polity),
         "rule_date": lambda r: value(r.rule_date),
-        **{score: (lambda r, s=score: value(getattr(r, s))) for score in DIMENSIONS if score != "rule_contemporarity"},
+        **{score: (lambda r, f=field: value(getattr(r, f))) for score, (field, _) in RULE_DIMENSIONS.items() if score != "rule_contemporarity"},
         "rule_contemporarity": lambda r: None if value(r.rule_contemporarity) is None else 1 - value(r.rule_contemporarity),
-        **{key: (lambda r, f=field: value(getattr(r.group, f))) for key, field in GROUP_CRITERIA.items()},
+        **{key: (lambda r, f=field: value(getattr(r.targeted_group, f))) for key, field in GROUP_CRITERIA.items()},
     }
     mismatches = Counter()
     for rule in rules:
