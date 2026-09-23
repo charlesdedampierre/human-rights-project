@@ -12,6 +12,8 @@ from database.load_cultura import AUTHORS_TSV, read_cultura_individuals
 from database.load_wikidata_works import read_wikidata_works
 from database.schema import create_table, insert_rows
 from database.datamodel import Work
+from database.dates import date_from_year
+from database.polities import polity_named
 from classify_source_type import CATEGORIES as SOURCE_TYPES, classify as classify_source_type
 
 ANSWERS = ROOT / "data" / "clean" / "classifications"
@@ -25,10 +27,9 @@ AUTHORS = "perseus/perseus_authors_cleaned.tsv"
 CURATED_PROVENANCE = {
     "title": {"raw": (f"{WORKS_TSV}: perseus_title",), "rule": "The row of the selected English translation, else the work's first file."},
     "author_name": {"raw": (f"{WORKS_TSV}: perseus_author",), "rule": "Notebook 05's corrections applied: tlg0062 is 'Lucian of Samosata', tlg0061 'Pseudo-Lucian'."},
-    "author_impact_date": {"raw": (f"{AUTHORS}: impact_date",), "rule": "Read as an integer; 'DEPENDS ON THE TEXT' left empty."},
-    "author_impact_date_precision": {"raw": (f"{AUTHORS}: impact_date_precision",)},
+    "author_impact_date": {"raw": (f"{AUTHORS}: impact_date", f"{AUTHORS}: impact_date_precision"), "rule": "The year read as an integer, with its precision; 'DEPENDS ON THE TEXT' left empty."},
     "author_cliopatria_polity": {"raw": (f"{AUTHORS}: cliopatria_polity",)},
-    "period": {"inputs": ("Work.author_impact_date",), "rule": "The window of notebook 05 the year falls in."},
+    "period": {"inputs": ("Work.author_impact_date.year",), "rule": "The window of notebook 05 the year falls in."},
     "is_historian": {"raw": (f"{WORKS_TSV}: historian",)},
     "is_scientific": {"raw": (f"{WORKS_TSV}: is_scientific",)},
     "polity_group": {"raw": (f"{WORKS_TSV}: polity_group",)},
@@ -91,8 +92,7 @@ def curated_fields() -> dict[str, dict]:
         fields[perseus_id] = {
             "title": first.perseus_title,
             "author_name": CANONICAL_AUTHOR.get(first.author_code, first.perseus_author),
-            "author_impact_date": year,
-            "author_impact_date_precision": None if author is None or pd.isna(author.impact_date_precision) else author.impact_date_precision,
+            "author_impact_date": date_from_year(year, None if author is None or pd.isna(author.impact_date_precision) else author.impact_date_precision),
             "author_cliopatria_polity": None if author is None or pd.isna(author.cliopatria_polity) else author.cliopatria_polity,
             "period": period_of(year),
             "is_historian": bool(first.historian),
@@ -116,9 +116,16 @@ def compare_with_notebook_inputs(works: list[Work]) -> dict[str, int]:
     for w in works:
         if w.perseus_id in final.index:
             row = final.loc[w.perseus_id]
-            for field, column in [("period", "period"), ("author_name", "perseus_author"), ("title", "perseus_title"), ("author_impact_date", "year"), ("selected_file_id", "file_id")]:
-                if str(getattr(w, field)) != str(row[column]):
-                    mismatches[field] = mismatches.get(field, 0) + 1
+            checks = {
+                "period": w.period,
+                "perseus_author": w.author_name,
+                "perseus_title": w.title,
+                "year": w.author_impact_date.year if w.author_impact_date else None,
+                "file_id": w.selected_file_id,
+            }
+            for column, value in checks.items():
+                if str(value) != str(row[column]):
+                    mismatches[column] = mismatches.get(column, 0) + 1
         if w.perseus_id in by_work.index and w.source_type != by_work.at[w.perseus_id, "source_type"]:
             mismatches["source_type"] = mismatches.get("source_type", 0) + 1
     return mismatches
@@ -155,10 +162,10 @@ def work_answers() -> dict[str, dict]:
         work = answers.setdefault(file_id.rsplit(".", 1)[0], {"field_provenance": {}})
         work["polity_mentioned"] = {
             "file_id": file_id,
-            "polities": [p.strip() for p in (a["mentioned_polities_in_work"] or "").split(";") if p.strip()],
+            "polities": [polity_named(p.strip(), {"raw": (f"{where}.mentioned_polities_in_work",), "rule": "Split on ';'."}) for p in (a["mentioned_polities_in_work"] or "").split(";") if p.strip()],
             "time_reference": a["mentioned_time_reference"],
-            "time_start": int(a["mentioned_time_start_in_work"]),
-            "time_end": int(a["mentioned_time_end_in_work"]),
+            "time_start": date_from_year(int(a["mentioned_time_start_in_work"])),
+            "time_end": date_from_year(int(a["mentioned_time_end_in_work"])),
             "field_provenance": {
                 "polities": provenance(f"{where}.mentioned_polities_in_work", POLITY_TIME_RUN, a["mentioned_polity_reasoning"], "Split on ';'."),
                 "time_reference": provenance(f"{where}.mentioned_time_reference", POLITY_TIME_RUN, time_reasoning),

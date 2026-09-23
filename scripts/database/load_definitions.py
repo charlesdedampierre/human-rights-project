@@ -8,6 +8,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 from database import definitions
 from database.datamodel import Criterion, Group, Right
+from database.polities import polity_named
 from database.schema import create_table, insert_rows
 
 DB_PATH = ROOT / "data" / "database" / "human_rights.duckdb"
@@ -31,7 +32,7 @@ def read_archetype_groups() -> list[Group]:
         Group(
             name=name,
             criteria=[Criterion(name=criterion, value=value, field_provenance={"value": defined_in("ARCHETYPE_GROUPS")}) for criterion, value in criteria.items()],
-            polity=definitions.POLITY,
+            polity=polity_named(definitions.POLITY, defined_in("POLITY")),
             field_provenance={"name": defined_in("ARCHETYPE_GROUPS"), "criteria": defined_in("ARCHETYPE_GROUPS"), "polity": defined_in("POLITY")},
         )
         for name, criteria in definitions.ARCHETYPE_GROUPS.items()

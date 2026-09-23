@@ -85,38 +85,6 @@ class Perseus(BaseModel):
     word_count: int | None = Field(None, description="Whitespace-separated tokens in `text`.")
 
 
-class CulturaIndividual(BaseModel):
-    """A person as the Cultura database records them, e.g. Thucydides (Q41683), Plutarch (Q41523)."""
-
-    wikidata_id: str = Field(..., description="The individual's qid. The key of every table read from cultura/cultura_database/data/humans_clean.duckdb.")
-    name_en: str | None = Field(None, description="English label. Table individuals.")
-    description_en: str | None = Field(None, description="English one-line Wikidata description. Table individuals.")
-    occupations_en: str | None = Field(None, description="English labels of P106, semicolon-joined, 'historian; writer'. Table individuals.")
-    birthdate: str | None = Field(None, description="P569, as an ISO string, '-0460-01-01'. Table individuals.")
-    birthdate_precision: int | None = Field(None, description="Wikidata precision of the birth date: 11 day, 9 year, 8 decade, 7 century.")
-    deathdate: str | None = Field(None, description="P570, on the same terms. Table individuals.")
-    deathdate_precision: int | None = Field(None, description="Wikidata precision of the death date.")
-    floruit_period_start: int | None = Field(None, description="First year Cultura takes the individual to have been active. Table individuals_floruit_period.")
-    floruit_period_end: int | None = Field(None, description="Last year of that window.")
-    floruit_method: str | None = Field(None, description="How the window was obtained, individuals_floruit_period.method: 'works_span' from the dates of their works, 'birth_death' from a life, and others.")
-    polity_names: tuple[str, ...] = Field((), description="The Cliopatria polities the individual is matched to, as Cliopatria spells them, 'Peloponnesian League'. Table individuals_cliopatria, one row per polity, longest overlap first.")
-    polity_ids: tuple[int, ...] = Field((), description="Cultura's integer id of each of those polities, in the same order.")
-    polity_overlap_years: tuple[int, ...] = Field((), description="Years of the floruit window spent in each of those polities, in the same order.")
-    enwiki_url: str | None = Field(None, description="The English Wikipedia article. Table wikimedia_links, site 'en.wikipedia.org'.")
-
-
-class WikidataWork(BaseModel):
-    """A work's item in Wikidata, e.g. Q639493 History of the Peloponnesian War, Q69539 Politics."""
-
-    qid: str = Field(..., description="The work's Wikidata item, 'Q639493'.")
-    label: str | None = Field(None, description="Its English label, 'History of the Peloponnesian War'. Falls back to the qid when the item has no English label.")
-    instance_of: tuple[str, ...] = Field((), description="P31, English labels, 'historical non-fiction work', 'version, edition or translation'.")
-    genre: tuple[str, ...] = Field((), description="P136, English labels, 'historiography', 'comedy'.")
-    form_of_creative_work: tuple[str, ...] = Field((), description="P7937, English labels, 'play'.")
-    authors: tuple[str, ...] = Field((), description="P50, the qids of the item's authors, 'Q41683'. Joins CulturaIndividual.wikidata_id, which is how Work.creator can be checked against Wikidata.")
-    retrieved_on: date | None = Field(None, description="The day the item was read from the Wikidata SPARQL endpoint. Wikidata changes continuously.")
-
-
 class AIAnswer(BaseModel):
     """Which model gave a value, with which prompt and why, e.g. google/gemini-3-flash-preview on prompt_polity_time.md."""
 
@@ -135,6 +103,54 @@ class Provenance(BaseModel):
     retrieved_on: date | None = Field(None, description="The day the source was read, for sources that change.")
 
 
+class Date(BaseModel):
+    """A date as precisely as its source knows it, e.g. -0460-01-01 known to the decade, the year 100, the 5th century BCE."""
+
+    iso: str | None = Field(None, description="The date as an ISO string, '-0460-01-01'. A leading minus is a date before the common era. Empty when the source gives a bare year, and then `year` alone carries it.")
+    year: int | None = Field(None, description="The year alone, read off `iso` where there is one and stated outright where there is not. Negative before the common era. What nearly every analysis uses.")
+    precision: Literal["day", "month", "year", "decade", "century", "millennium"] | None = Field(None, description="How precisely the source states the date. A date known only to the century still reads as a full ISO string, so this is the only way to know it is not one.")
+
+
+class Polity(BaseModel):
+    """A state or political community, e.g. Classical Athens, Roman Empire, Achaemenid Empire, Mythological / legendary setting."""
+
+    name: str = Field(..., description="The polity's name as the source spells it, 'Classical Athens', 'Peloponnesian League'. Cliopatria's spelling where it comes from Cultura; the model's own where a model named it, which need not match Cliopatria.")
+    cliopatria_id: int | None = Field(None, description="The polity's id in Cliopatria, as Cultura numbers it, 204 for the Roman Empire. Read directly for a polity Cultura matched; for a polity a model named, found by exact name among Cliopatria's 1 604, and empty when the model's name is not one of them — 'Classical Athens' is not.")
+    inception_date: Date | None = Field(None, description="The first year the polity held any territory, the earliest start of its periods in Cliopatria, -31 for the Roman Empire. Cliopatria states years, so the precision is 'year'.")
+    dissolution_date: Date | None = Field(None, description="The last year it held any, the latest end of its periods, 394 for the Roman Empire. A polity that lasts to Cliopatria's last year has not been dissolved at all.")
+    field_provenance: dict[str, Provenance] = Field({}, description="Where each value came from: the name's source, and how the polity was found in Cliopatria.")
+
+
+class CulturaIndividual(BaseModel):
+    """A person as the Cultura database records them, e.g. Thucydides (Q41683), Plutarch (Q41523)."""
+
+    wikidata_id: str = Field(..., description="The individual's qid. The key of every table read from cultura/cultura_database/data/humans_clean.duckdb.")
+    name_en: str | None = Field(None, description="English label. Table individuals.")
+    description_en: str | None = Field(None, description="English one-line Wikidata description. Table individuals.")
+    occupations_en: str | None = Field(None, description="English labels of P106, semicolon-joined, 'historian; writer'. Table individuals.")
+    birth_date: Date | None = Field(None, description="P569 with its precision, the Wikidata code turned into a word — 11 day, 10 month, 9 year, 8 decade, 7 century, 6 millennium. Table individuals, birthdate and birthdate_precision.")
+    death_date: Date | None = Field(None, description="P570, on the same terms. Empty where Wikidata states the death as an unknown value, a blank node such as '_:bn1144746'.")
+    floruit_period_start: int | None = Field(None, description="First year Cultura takes the individual to have been active. Table individuals_floruit_period.")
+    floruit_period_end: int | None = Field(None, description="Last year of that window.")
+    floruit_method: str | None = Field(None, description="How the window was obtained, individuals_floruit_period.method: 'works_span' from the dates of their works, 'birth_death' from a life, and others.")
+    polities: tuple[Polity, ...] = Field((), description="The Cliopatria polities the individual is matched to, 'Peloponnesian League'. Table individuals_cliopatria, one row per polity, longest overlap first.")
+    polity_ids: tuple[int, ...] = Field((), description="Cultura's integer id of each of those polities, in the same order.")
+    polity_overlap_years: tuple[int, ...] = Field((), description="Years of the floruit window spent in each of those polities, in the same order.")
+    enwiki_url: str | None = Field(None, description="The English Wikipedia article. Table wikimedia_links, site 'en.wikipedia.org'.")
+
+
+class WikidataWork(BaseModel):
+    """A work's item in Wikidata, e.g. Q639493 History of the Peloponnesian War, Q69539 Politics."""
+
+    qid: str = Field(..., description="The work's Wikidata item, 'Q639493'.")
+    label: str | None = Field(None, description="Its English label, 'History of the Peloponnesian War'. Falls back to the qid when the item has no English label.")
+    instance_of: tuple[str, ...] = Field((), description="P31, English labels, 'historical non-fiction work', 'version, edition or translation'.")
+    genre: tuple[str, ...] = Field((), description="P136, English labels, 'historiography', 'comedy'.")
+    form_of_creative_work: tuple[str, ...] = Field((), description="P7937, English labels, 'play'.")
+    authors: tuple[str, ...] = Field((), description="P50, the qids of the item's authors, 'Q41683'. Joins CulturaIndividual.wikidata_id, which is how Work.creator can be checked against Wikidata.")
+    retrieved_on: date | None = Field(None, description="The day the item was read from the Wikidata SPARQL endpoint. Wikidata changes continuously.")
+
+
 class Criterion(BaseModel):
     """A criterion that divides groups and the value it takes, e.g. Sex: male, Ownership status: enslaved, Ancestry: foreign."""
 
@@ -151,7 +167,7 @@ class Group(BaseModel):
     canonical_groups: tuple[str, ...] = Field((), description="The canonical groups the group label falls under, one per axis — 'High-born men' gives ['Nobles', 'Men']. Answered once per distinct group label.")
     criteria: tuple[Criterion, ...] = Field((), description="The criterion values that define the group — the group is this list, an intersectional cell of the criteria. For an archetype, written by hand: 'Poor citizen man' is Ownership status free, Ancestry native, Residence resident, Sex male, Age adult; a slave only Residence resident; a criterion not listed is one whose positive value the group does not hold. For a rule's group, the eight criteria a model judged for the group label within its polity from background knowledge, the resource and verbatim withheld; notebooks 27 and 28 analyse these through rules_with_criteria.tsv. On 2 rules the model's answer differs from that file, whose group_criterion_vectors.tsv was edited after the run: Ancestry 'foreign' became 'native' for Athenians in Archaic Aegina and in Syracuse.")
     immutability: int | None = Field(None, description="How hard it is to leave the group, 1 easy to 5 impossible.")
-    polity: str | None = Field(None, description="The polity the group is defined within: 'Classical Athens' for the archetypes, the rule polity for a rule's group — the criteria of 'Athenians' differ in Athens and in Syracuse.")
+    polity: Polity | None = Field(None, description="The polity the group is defined within: 'Classical Athens' for the archetypes, the rule polity for a rule's group — the criteria of 'Athenians' differ in Athens and in Syracuse.")
     requires_rights_definition: bool | None = Field(None, description="True when the group cannot be defined without naming a right — 'citizens' — which makes a rule about it circular.")
     field_provenance: dict[str, Provenance] = Field({}, description="Where each value on this row came from, keyed by field name — the raw answer or file it was read from, the rule that computed it, and for a value a language model produced, which model, which prompt and the reasoning it gave.")
 
@@ -161,8 +177,6 @@ class TargetedGroup(BaseModel):
 
     group: Group = Field(..., description="The group the rule applies to: its name, canonical groups, how hard it is to leave, and its criteria within the rule polity.")
     directionality: Literal["MORE", "LESS"] = Field(..., description="Whether the group gets more or less of the resource, in the direction the text states.")
-    criteria_from_text: tuple[Criterion, ...] = Field((), description="The group's criteria as this rule's verbatim alone states them, background knowledge of the polity excluded — per rule, where Group.criteria are per group label and polity. Seven criteria, Kinship role aside; notebooks 25 and 26 analyse these through rule_criterion_vectors.tsv. The model also says whether the verbatim states or implies each value; that evidence is not kept here yet.")
-    emic_label_in_text: str | None = Field(None, description="The noun the verbatim itself uses for the group, 'citizens', 'metoikoi'.")
     field_provenance: dict[str, Provenance] = Field({}, description="Where each value on this row came from, keyed by field name — the raw answer or file it was read from, the rule that computed it, and for a value a language model produced, which model, which prompt and the reasoning it gave.")
 
 
@@ -170,10 +184,10 @@ class MentionedPolityTime(BaseModel):
     """The polities and years a work documents, e.g. Classical Athens and Classical Sparta, -431 to -411."""
 
     file_id: str | None = Field(None, description="Perseus.file_id of the translation the polity and time answers were keyed on, 'tlg0003.tlg001.1st1K-eng1' — perseus_id plus the version. One per work.")
-    polities: tuple[str, ...] = Field((), description="Every polity the work documents, what it is about rather than where it was written, ['Classical Athens', 'Classical Sparta and Peloponnesian League'] — the model's semicolon-joined answer, split.")
+    polities: tuple[Polity, ...] = Field((), description="Every polity the work documents, what it is about rather than where it was written, ['Classical Athens', 'Classical Sparta and Peloponnesian League'] — the model's semicolon-joined answer, split.")
     time_reference: Literal["contemporary", "past", "mixed"] | None = Field(None, description="Whether the work narrates its author's own time.")
-    time_start: int | None = Field(None, description="Earliest year narrated, -431. Negative for BCE. The model wrote it as text.")
-    time_end: int | None = Field(None, description="Latest year narrated, -411.")
+    time_start: Date | None = Field(None, description="Earliest year narrated, -431. The model gives a year, written as text.")
+    time_end: Date | None = Field(None, description="Latest year narrated, -411.")
     field_provenance: dict[str, Provenance] = Field({}, description="Where each value on this row came from, keyed by field name — the raw answer or file it was read from, the rule that computed it, and for a value a language model produced, which model, which prompt and the reasoning it gave.")
 
 
@@ -207,8 +221,8 @@ class Rule(BaseModel):
     file_id: str = Field(..., description="The text the rule was read from, Perseus.file_id — the one translation of the work that was sent to the model. It is cut into chunks of at most 15 pages of 1 000 characters, one call per chunk.")
 
     rule_name: str = Field(..., description="A 3-6 word label a lay reader understands, 'Slave dismissal at season end'.")
-    rule_polity: str | None = Field(None, description="The polity whose rule it is, which is not always the author's: a Roman writer on 5th-century Athens gives 'Classical Athens'. 'Mythological / legendary setting' for a heroic-age narrative.")
-    rule_date: int | None = Field(None, description="The year the rule was in force. Negative for BCE.")
+    rule_polity: Polity | None = Field(None, description="The polity whose rule it is, which is not always the author's: a Roman writer on 5th-century Athens gives 'Classical Athens'. 'Mythological / legendary setting' for a heroic-age narrative.")
+    rule_date: Date | None = Field(None, description="The year the rule was in force, -500. The model gives a year.")
     rule_contemporarity: int | None = Field(None, description="0 or 1, as the prompt defines it: 0 when the rule is in force in the author's own lived society, 1 when it belongs to the past. Inverted relative to verbatim_contemporary, where 1 means the author's own time; notebook 14 flips it (1 - value) into rules_dataset_april_2026.tsv so that 1 means contemporary there. This column keeps the model's answer unflipped.")
 
     criteria: tuple[str, ...] = Field((), description="The boundaries the rule draws, from the prompt's fixed set: Gender, Citizenship, Occupation, Age, Lineage, Nobility, Wealth / Properties, Ethnicity, Education, Freedom, Religion, Health.")
@@ -234,10 +248,9 @@ class Work(BaseModel):
     perseus_id: str = Field(..., description="The work, 'tlg0003.tlg001': Perseus.perseus_id. One row per work in the perseus table.")
     title: str | None = Field(None, description="The work's English title as the project uses it, 'History of the Peloponnesian War': perseus_works_wikidata.tsv perseus_title of the selected English translation — the TEI title of that file, filled by hand for the public-domain texts Perseus does not ship.")
     author_name: str | None = Field(None, description="The author's name as the project uses it, 'Thucydides': perseus_works_wikidata.tsv perseus_author, the TEI author, with notebook 05's corrections — tlg0062 is 'Lucian of Samosata', tlg0061 'Pseudo-Lucian'.")
-    author_impact_date: int | None = Field(None, description="The year the work is dated to: the author's impact date, checked by hand in perseus_authors_cleaned.tsv. Negative for BCE. Not Cultura's floruit, which creator carries.")
-    author_impact_date_precision: str | None = Field(None, description="How precisely that year is known: 'day', 'year', 'decade', 'century'. perseus_authors_cleaned.tsv.")
+    author_impact_date: Date | None = Field(None, description="The date the work is dated to: the author's impact date, checked by hand in perseus_authors_cleaned.tsv, with its precision — 'year', 'century', 'day'. Not Cultura's floruit, which creator carries. Empty for the three authors marked 'DEPENDS ON THE TEXT': the Old Testament, the Homeric Hymns, the Greek Anthology.")
     author_cliopatria_polity: str | None = Field(None, description="The author's Cliopatria polity as the project fixed it, 'Roman Empire;(Roman Empire)'. perseus_authors_cleaned.tsv, the old Cultura export, corrected by hand where it was missing.")
-    period: str | None = Field(None, description="The period author_impact_date falls in: 'Classical (500–360 BCE)', 'Late Classical (354–165 BCE)', 'Hellenistic & Early Roman (165 BCE – 105 CE)' or 'High Roman Empire (135–230 CE)', the windows of notebook 05. Empty for a year outside them.")
+    period: str | None = Field(None, description="The period author_impact_date.year falls in: 'Classical (500–360 BCE)', 'Late Classical (354–165 BCE)', 'Hellenistic & Early Roman (165 BCE – 105 CE)' or 'High Roman Empire (135–230 CE)', the windows of notebook 05. Empty for a year outside them.")
     is_historian: bool | None = Field(None, description="True when the author writes as a historian or biographer — 12 authors. perseus_works_wikidata.tsv historian; the script that set it is not in the repository.")
     is_scientific: bool | None = Field(None, description="True for a scientific or technical work. perseus_works_wikidata.tsv is_scientific; the script that set it is not in the repository.")
     polity_group: str | None = Field(None, description="Cultural group of the polities the work documents — 'Greek', 'Greco-Roman', 'Roman', 'Persian', 'Ancient Near East' — polity_mentioned mapped through POLITY_TO_GROUP. Historians only. perseus_works_wikidata.tsv.")

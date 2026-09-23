@@ -10,7 +10,9 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from database.datamodel import Rule
+from database.dates import date_from_year
 from database.definitions import RIGHTS_CATEGORIES
+from database.polities import polity_named
 from database.schema import create_table, insert_rows
 
 CLEAN = ROOT / "data" / "clean"
@@ -18,7 +20,6 @@ ANSWERS = CLEAN / "classifications"
 FINAL_RULES_TSV = ROOT / "data" / "rules_dataset_april_2026.tsv"
 FINAL_WITH_CRITERIA_TSV = CLEAN / "final" / "rules_with_criteria.tsv"
 FINAL_GRANULAR_TSV = CLEAN / "final" / "rule_resource_granular.tsv"
-FINAL_TEXT_CRITERIA_TSV = CLEAN / "final" / "rule_criterion_vectors.tsv"
 DB_PATH = ROOT / "data" / "database" / "human_rights.duckdb"
 
 CATEGORY_OF_RIGHT = {right: category for category, rights in RIGHTS_CATEGORIES.items() for right in rights}
@@ -116,14 +117,10 @@ def extractions() -> dict[str, tuple[dict, str, dict, str]]:
     return found
 
 
-def text_value(reading) -> str | None:
-    return reading.get("value") if isinstance(reading, dict) else reading
-
-
-def criteria_list(answer: dict, run: dict, where: str, read) -> list[dict]:
+def criteria_list(answer: dict, run: dict, where: str) -> list[dict]:
     reasoning = answer.get("criterion_reasoning")
     return [
-        {"name": name, "value": read(answer[key]), "field_provenance": {"value": provenance(f"{where}.{key}", run, reasoning)}}
+        {"name": name, "value": answer[key], "field_provenance": {"value": provenance(f"{where}.{key}", run, reasoning)}}
         for key, name in CRITERIA.items()
         if key in answer
     ]
@@ -163,8 +160,9 @@ def build_rule(rule_id: str, sources: dict) -> Rule:
     if rule_id in sources["polity_time"]:
         answer, answer_run, answer_where = sources["polity_time"][rule_id]
         polity = answer.get("rule_polity")
-        put(rule, "rule_polity", polity, provenance(f"{answer_where}.rule_polity", answer_run, answer.get("rule_polity_reasoning")))
-        put(rule, "rule_date", answer.get("rule_date"), provenance(f"{answer_where}.rule_date", answer_run, answer.get("rule_time_reasoning")))
+        polity_source = provenance(f"{answer_where}.rule_polity", answer_run, answer.get("rule_polity_reasoning"))
+        put(rule, "rule_polity", polity_named(polity, polity_source), polity_source)
+        put(rule, "rule_date", date_from_year(answer.get("rule_date")), provenance(f"{answer_where}.rule_date", answer_run, answer.get("rule_time_reasoning")))
 
     if rule_id in sources["dimensions"]:
         answer, answer_run, answer_where = sources["dimensions"][rule_id]
@@ -174,20 +172,15 @@ def build_rule(rule_id: str, sources: dict) -> Rule:
             put(resource, field, answer.get(score), provenance(f"{answer_where}.{score}", answer_run, answer.get(reason_key)))
         put(group, "immutability", answer.get("group_immutability"), provenance(f"{answer_where}.group_immutability", answer_run, answer.get("immutability_reasoning")))
 
-    group["polity"] = polity
+    group["polity"] = polity_named(polity, {"inputs": ("Rule.rule_polity",), "rule": "The rule polity."})
     group.setdefault("field_provenance", {})["polity"] = {"inputs": ("Rule.rule_polity",), "rule": "The rule polity: the group's criteria were judged for the group label within it."}
     if (extracted["group"], polity) in sources["group_criteria"]:
         answer, answer_run, answer_where = sources["group_criteria"][(extracted["group"], polity)]
-        group["criteria"] = criteria_list(answer, answer_run, answer_where, lambda v: v)
+        group["criteria"] = criteria_list(answer, answer_run, answer_where)
         for key, field in [("requires_rights_definition", "requires_rights_definition"), ("emic_label", "emic_label")]:
             put(group, field, answer.get(key), provenance(f"{answer_where}.{key}", answer_run, answer.get("criterion_reasoning")))
 
     targeted_group["group"] = group
-    if rule_id in sources["text_criteria"]:
-        answer, answer_run, answer_where = sources["text_criteria"][rule_id]
-        targeted_group["criteria_from_text"] = criteria_list(answer, answer_run, answer_where, text_value)
-        put(targeted_group, "emic_label_in_text", answer.get("emic_label_in_text"), provenance(f"{answer_where}.emic_label_in_text", answer_run, answer.get("criterion_reasoning")))
-
     return Rule(**rule, targeted_group=targeted_group, resource=resource)
 
 
@@ -210,7 +203,6 @@ def criterion_value(criteria, name: str):
 def compare_with_final(rules: list[Rule]) -> Counter:
     final = pd.read_csv(FINAL_WITH_CRITERIA_TSV, sep="\t").set_index("rule_id")
     granular = pd.read_csv(FINAL_GRANULAR_TSV, sep="\t").set_index("rule_id")
-    text_criteria = pd.read_csv(FINAL_TEXT_CRITERIA_TSV, sep="\t").set_index("rule_id")
     checks = {
         "rule": lambda r: r.rule_name,
         "group": lambda r: r.targeted_group.group.name,
@@ -221,8 +213,8 @@ def compare_with_final(rules: list[Rule]) -> Counter:
         "resource_meta": lambda r: r.resource.canonical_resource,
         "resource_type": lambda r: r.resource.resource_types,
         **{score: (lambda r, f=field: getattr(r.resource, f)) for score, (field, _) in RESOURCE_DIMENSIONS.items()},
-        "rule_polity": lambda r: r.rule_polity,
-        "rule_date": lambda r: r.rule_date,
+        "rule_polity": lambda r: r.rule_polity.name if r.rule_polity else None,
+        "rule_date": lambda r: r.rule_date.year if r.rule_date else None,
         **{score: (lambda r, f=field: getattr(r, f)) for score, (field, _) in RULE_DIMENSIONS.items() if score != "rule_contemporarity"},
         "rule_contemporarity": lambda r: None if r.rule_contemporarity is None else 1 - r.rule_contemporarity,
         **{key: (lambda r, n=name: criterion_value(r.targeted_group.group.criteria, n)) for key, name in CRITERIA.items()},
@@ -236,9 +228,6 @@ def compare_with_final(rules: list[Rule]) -> Counter:
                 mismatches[column] += 1
         if as_text(rule.right.name if rule.right else None) != as_text(granular.at[rule.rule_id, "resource_granular"]):
             mismatches["resource_granular"] += 1
-        for key, name in CRITERIA.items():
-            if key in text_criteria.columns and as_text(criterion_value(rule.targeted_group.criteria_from_text, name)) != as_text(text_criteria.at[rule.rule_id, key]):
-                mismatches[f"text_{key}"] += 1
     return mismatches
 
 
@@ -248,7 +237,6 @@ def read_rules() -> list[Rule]:
         "dimensions": answers_by_rule("core_v1*_dimensions", "rule_uids"),
         "polity_time": answers_by_rule("rule_polity_time*", "rule_uids"),
         "granular": answers_by_rule("resource_granular", "rule_ids"),
-        "text_criteria": answers_by_rule("rule_criteria_text", "rule_ids"),
         "group_meta": answers_by_label("group_meta_v3", "group_meta"),
         "resource_meta": answers_by_label("resource_meta_v3", "resource_meta"),
         "resource_type": answers_by_label("resource_type_v1", "resource_type"),

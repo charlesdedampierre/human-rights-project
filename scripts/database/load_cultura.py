@@ -9,6 +9,8 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 from database.schema import create_table, insert_rows
 from database.datamodel import CulturaIndividual
+from database.dates import date_from_iso
+from database.polities import polity_with_id
 
 CULTURA_DB = ROOT.parent / "cultura" / "cultura_database" / "data" / "humans_clean.duckdb"
 AUTHORS_TSV = ROOT / "data" / "clean" / "perseus" / "perseus_authors_cleaned.tsv"
@@ -55,7 +57,15 @@ def read_cultura_individuals() -> list[CulturaIndividual]:
     names = [column[0] for column in cursor.description]
     rows = cursor.fetchall()
     con.close()
-    return [CulturaIndividual(**{name: value for name, value in zip(names, row) if value is not None}) for row in rows]
+    return [individual(dict(zip(names, row))) for row in rows]
+
+
+def individual(row: dict) -> CulturaIndividual:
+    row["birth_date"] = date_from_iso(row.pop("birthdate"), row.pop("birthdate_precision"))
+    row["death_date"] = date_from_iso(row.pop("deathdate"), row.pop("deathdate_precision"))
+    source = {"raw": ("cultura humans_clean.duckdb: individuals_cliopatria.polity_name",)}
+    row["polities"] = [polity_with_id(i, name, source) for name, i in zip(row.pop("polity_names") or (), row.get("polity_ids") or ())]
+    return CulturaIndividual(**{name: value for name, value in row.items() if value is not None})
 
 
 def main() -> None:
