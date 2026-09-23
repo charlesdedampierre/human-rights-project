@@ -114,9 +114,8 @@ class AIAnswer(BaseModel):
     prompt: str | None = Field(None, description="The prompt sent, by its file in scripts/classifiers/prompt/, 'core_prompt_V1.md'. The file is the prompt in full.")
 
 
-class TargetedGroup(BaseModel):
+class Group(BaseModel):
     name: AIAnswer = Field(..., description="The group the rule applies to, in the text's own general terms, 'Slaves', 'Magi'.")
-    directionality: AIAnswer = Field(..., description="'MORE' or 'LESS': whether the group gets more or less of the resource, in the direction the text states.")
     canonical_groups: AIAnswer | None = Field(None, description="The canonical groups the group label falls under, a list, one per axis — 'High-born men' gives ['Nobles', 'Men']. Answered once per distinct group label, without reasoning. prompt_group_meta_V3.md.")
     immutability: AIAnswer | None = Field(None, description="How hard it is to leave the group, 1 easy to 5 impossible. dimension_prompt_V1.md, as are the seven scores of the rule.")
     criterion_sex: AIAnswer | None = Field(None, description="male, female, any, unspecified — for the group label within its rule polity, from background knowledge, the resource and verbatim withheld. prompt_group_criteria.md, as are the nine fields below; the reasoning is shared by all ten. These are the criteria notebooks 27 and 28 analyse, through rules_with_criteria.tsv. On 2 rules the model's answer differs from that file, whose group_criterion_vectors.tsv was edited after the run: c_ancestry 'foreign' became 'native' for Athenians in Archaic Aegina and in Syracuse.")
@@ -130,6 +129,10 @@ class TargetedGroup(BaseModel):
     requires_rights_definition: AIAnswer | None = Field(None, description="True when the group cannot be defined without naming a right — 'citizens' — which makes a rule about it circular.")
     emic_label: AIAnswer | None = Field(None, description="The group's own-language name, 'Graeci', 'politai'.")
 
+
+class TargetedGroup(BaseModel):
+    group: Group = Field(..., description="The group the rule applies to: its name, canonical groups, how hard it is to leave, and its criteria within the rule polity.")
+    directionality: AIAnswer = Field(..., description="'MORE' or 'LESS': whether the group gets more or less of the resource, in the direction the text states.")
 
 class MentionedPolityTime(BaseModel):
     file_id: str | None = Field(None, description="Perseus.file_id of the translation the polity and time answers were keyed on, 'tlg0003.tlg001.1st1K-eng1' — perseus_id plus the version. One per work.")
@@ -155,11 +158,11 @@ class Right(BaseModel):
 
 
 class Rule(BaseModel):
-    rule_id: str = Field(..., description="'<file_id>::<index>', the position of the rule in the extraction answer for its text. Every answer below is joined on it, except targeted_group.canonical_groups, resource.canonical_resource and resource.resource_types, joined on the label they classify, and the group criteria, joined on the pair of group label and rule polity.")
+    rule_id: str = Field(..., description="'<file_id>::<index>', the position of the rule in the extraction answer for its text. Every answer below is joined on it, except targeted_group.group.canonical_groups, resource.canonical_resource and resource.resource_types, joined on the label they classify, and the group criteria, joined on the pair of group label and rule polity.")
     perseus_id: str = Field(..., description="The work the rule comes from, Work.perseus_id, 'tlg0086.tlg035'.")
     file_id: str = Field(..., description="The text the rule was read from, Perseus.file_id — the one translation of the work that was sent to the model.")
 
-    rule_name: AIAnswer = Field(..., description="A 3-6 word label a lay reader understands, 'Slave dismissal at season end'. From the extraction, core_prompt_V1.md, as are criteria, targeted_group.name, targeted_group.directionality, resource.name, verbatim, verbatim_contemporary, verbatim_factuality and rule_confidence: one answer per rule, whose reasoning — why the rule was extracted at all — is repeated on each of the nine. The text is cut into chunks of at most 15 pages of 1 000 characters, one call per chunk.")
+    rule_name: AIAnswer = Field(..., description="A 3-6 word label a lay reader understands, 'Slave dismissal at season end'. From the extraction, core_prompt_V1.md, as are criteria, targeted_group.group.name, targeted_group.directionality, resource.name, verbatim, verbatim_contemporary, verbatim_factuality and rule_confidence: one answer per rule, whose reasoning — why the rule was extracted at all — is repeated on each of the nine. The text is cut into chunks of at most 15 pages of 1 000 characters, one call per chunk.")
     rule_polity: AIAnswer | None = Field(None, description="The polity whose rule it is, which is not always the author's: a Roman writer on 5th-century Athens gives 'Classical Athens'. 'Mythological / legendary setting' for a heroic-age narrative. prompt_polity_time.md.")
     rule_date: AIAnswer | None = Field(None, description="The year the rule was in force. Negative for BCE. Same prompt, its own reasoning.")
     rule_contemporarity: AIAnswer | None = Field(None, description="0 or 1, as the prompt defines it: 0 when the rule is in force in the author's own lived society, 1 when it belongs to the past. Inverted relative to verbatim_contemporary, where 1 means the author's own time; notebook 14 flips it (1 - value) into rules_dataset_april_2026.tsv so that 1 means contemporary there. This column keeps the model's answer unflipped. dimension_prompt_V1.md, as are the seven scores of the rule.")
@@ -170,7 +173,7 @@ class Rule(BaseModel):
     verbatim_factuality: AIAnswer = Field(..., description="1 if the quotation states a fact, 0 an opinion, empty if it cannot be told.")
     rule_confidence: AIAnswer = Field(..., description="1 to 10: how certain the model is of the whole extracted rule — criteria, group, resource, directionality and verbatim taken together, not any one of them. Missing on 8 answers.")
 
-    targeted_group: TargetedGroup = Field(..., description="The group the rule applies to, with the direction the rule moves it in — a group alone says nothing without whether it gains or loses — then its canonical groups, how hard it is to leave, and its criteria within the rule polity.")
+    targeted_group: TargetedGroup = Field(..., description="The group the rule applies to, paired with the direction the rule moves it in: a group alone says nothing without whether it gains or loses the resource.")
 
     resource: Resource = Field(..., description="Everything known about what the group gains or loses: its label from the extraction, its canonical resource and broad types, and how material, general and lasting it is.")
 

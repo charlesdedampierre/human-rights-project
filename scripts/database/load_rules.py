@@ -111,11 +111,11 @@ def build_rule(rule_id: str, sources: dict) -> Rule:
         "file_id": file_id,
         **{field: answer(extracted.get(key), extracted.get("reasoning"), extraction_run) for key, field in EXTRACTION_FIELDS.items()},
     }
-    targeted_group = {
+    group = {
         "name": answer(extracted["group"], extracted.get("reasoning"), extraction_run),
-        "directionality": answer(extracted["directionality"], extracted.get("reasoning"), extraction_run),
         "canonical_groups": sources["group_meta"].get(extracted["group"]),
     }
+    directionality = answer(extracted["directionality"], extracted.get("reasoning"), extraction_run)
     resource = {"name": answer(extracted["resource"], extracted.get("reasoning"), extraction_run)}
     canonical_resource = sources["resource_meta"].get(extracted["resource"])
     if canonical_resource:
@@ -141,15 +141,16 @@ def build_rule(rule_id: str, sources: dict) -> Rule:
         dimensions, run = sources["dimensions"][rule_id]
         for score, (field, reasoning) in RULE_DIMENSIONS.items():
             fields[field] = answer(dimensions.get(score), dimensions.get(reasoning), run)
-        targeted_group["immutability"] = answer(dimensions.get("group_immutability"), dimensions.get("immutability_reasoning"), run)
+        group["immutability"] = answer(dimensions.get("group_immutability"), dimensions.get("immutability_reasoning"), run)
         for score, (field, reasoning) in RESOURCE_DIMENSIONS.items():
             resource[field] = answer(dimensions.get(score), dimensions.get(reasoning), run)
 
     if (extracted["group"], polity) in sources["group_criteria"]:
         criteria, run = sources["group_criteria"][(extracted["group"], polity)]
         for key, field in GROUP_CRITERIA.items():
-            targeted_group[field] = answer(criteria.get(key), criteria.get("criterion_reasoning"), run)
+            group[field] = answer(criteria.get(key), criteria.get("criterion_reasoning"), run)
 
+    targeted_group = {"group": group, "directionality": directionality}
     return Rule(**fields, targeted_group=targeted_group, resource=resource)
 
 
@@ -171,10 +172,10 @@ def compare_with_final(rules: list[Rule]) -> Counter:
     value = lambda ai: ai.value if ai is not None else None
     checks = {
         "rule": lambda r: value(r.rule_name),
-        "group": lambda r: value(r.targeted_group.name),
+        "group": lambda r: value(r.targeted_group.group.name),
         "directionality": lambda r: value(r.targeted_group.directionality),
-        "group_meta": lambda r: value(r.targeted_group.canonical_groups),
-        "group_immutability": lambda r: value(r.targeted_group.immutability),
+        "group_meta": lambda r: value(r.targeted_group.group.canonical_groups),
+        "group_immutability": lambda r: value(r.targeted_group.group.immutability),
         "resource": lambda r: value(r.resource.name),
         "resource_meta": lambda r: value(r.resource.canonical_resource),
         "resource_type": lambda r: value(r.resource.resource_types),
@@ -183,7 +184,7 @@ def compare_with_final(rules: list[Rule]) -> Counter:
         "rule_date": lambda r: value(r.rule_date),
         **{score: (lambda r, f=field: value(getattr(r, f))) for score, (field, _) in RULE_DIMENSIONS.items() if score != "rule_contemporarity"},
         "rule_contemporarity": lambda r: None if value(r.rule_contemporarity) is None else 1 - value(r.rule_contemporarity),
-        **{key: (lambda r, f=field: value(getattr(r.targeted_group, f))) for key, field in GROUP_CRITERIA.items()},
+        **{key: (lambda r, f=field: value(getattr(r.targeted_group.group, f))) for key, field in GROUP_CRITERIA.items()},
     }
     mismatches = Counter()
     for rule in rules:
