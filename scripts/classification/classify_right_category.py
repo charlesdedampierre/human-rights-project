@@ -88,7 +88,7 @@ def main() -> None:
         results = list(tqdm(pool.map(lambda args: classify_batch(client, prompt, *args), enumerate(batches)), total=len(batches), desc="Right categories"))
 
     answers = [a for r in results for a in r["parsed"]]
-    invalid = [a for a in answers if a.get("category") not in CATEGORIES]
+    invalid = [a for a in answers if a.get("category") not in CATEGORIES and a.get("category") != "null"]
     missing = sorted({item["i"] for item in items} - {a["i"] for a in answers})
     input_tokens = sum(r["input_tokens"] for r in results)
     output_tokens = sum(r["output_tokens"] for r in results)

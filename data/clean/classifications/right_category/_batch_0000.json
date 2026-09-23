@@ -1,0 +1,459 @@
+{
+ "batch_idx": 0,
+ "items": [
+  {
+   "i": 0,
+   "right": "Access to assembly proceedings",
+   "canonical_resource": "Right to address the assembly"
+  },
+  {
+   "i": 1,
+   "right": "Access to common meals",
+   "canonical_resource": "Access to public honors"
+  },
+  {
+   "i": 2,
+   "right": "Access to formal education",
+   "canonical_resource": "Access to the gymnasium"
+  },
+  {
+   "i": 3,
+   "right": "Access to physical training",
+   "canonical_resource": "Access to the gymnasium"
+  },
+  {
+   "i": 4,
+   "right": "Access to public amenities",
+   "canonical_resource": "Exemption from taxes"
+  },
+  {
+   "i": 5,
+   "right": "Access to public subsidies",
+   "canonical_resource": "Access to public honors"
+  },
+  {
+   "i": 6,
+   "right": "Access to sacred spaces",
+   "canonical_resource": "Access to religious rites"
+  },
+  {
+   "i": 7,
+   "right": "Access to specialized courts",
+   "canonical_resource": "Right to a legal trial"
+  },
+  {
+   "i": 8,
+   "right": "Access to the Agora",
+   "canonical_resource": "Right to reside in the city"
+  },
+  {
+   "i": 9,
+   "right": "Deliberative authority",
+   "canonical_resource": "Political power"
+  },
+  {
+   "i": 10,
+   "right": "Dietary practices",
+   "canonical_resource": "Access to religious rites"
+  },
+  {
+   "i": 11,
+   "right": "Disposing of property",
+   "canonical_resource": "Right to dispose of property"
+  },
+  {
+   "i": 12,
+   "right": "Disposing of property by will",
+   "canonical_resource": "Right to dispose of property"
+  },
+  {
+   "i": 13,
+   "right": "Domestic management authority",
+   "canonical_resource": "Political power"
+  },
+  {
+   "i": 14,
+   "right": "Election of magistrates",
+   "canonical_resource": "Right to vote in the Ekklesia"
+  },
+  {
+   "i": 15,
+   "right": "Eligibility for any public office",
+   "canonical_resource": "Eligibility for public office"
+  },
+  {
+   "i": 16,
+   "right": "Eligibility for diplomatic office",
+   "canonical_resource": "Eligibility for public office"
+  },
+  {
+   "i": 17,
+   "right": "Eligibility for jury service",
+   "canonical_resource": "Eligibility for public office"
+  },
+  {
+   "i": 18,
+   "right": "Eligibility for military command",
+   "canonical_resource": "Eligibility for public office"
+  },
+  {
+   "i": 19,
+   "right": "Eligibility for military service",
+   "canonical_resource": "Exemption from military service"
+  },
+  {
+   "i": 20,
+   "right": "Eligibility for priesthood",
+   "canonical_resource": "Eligibility for public office"
+  },
+  {
+   "i": 21,
+   "right": "Eligibility for public honors",
+   "canonical_resource": "Access to public honors"
+  },
+  {
+   "i": 22,
+   "right": "Eligibility for public office",
+   "canonical_resource": "Eligibility for public office"
+  },
+  {
+   "i": 23,
+   "right": "Eligibility for the archonship",
+   "canonical_resource": "Eligibility for public office"
+  },
+  {
+   "i": 24,
+   "right": "Eligibility for the consulship",
+   "canonical_resource": "Eligibility for public office"
+  },
+  {
+   "i": 25,
+   "right": "Eligibility for the council",
+   "canonical_resource": "Eligibility for public office"
+  },
+  {
+   "i": 26,
+   "right": "Eligibility for the kingship",
+   "canonical_resource": "Eligibility for public office"
+  },
+  {
+   "i": 27,
+   "right": "Enrollment in civic sub-units",
+   "canonical_resource": "Right to citizenship"
+  },
+  {
+   "i": 28,
+   "right": "Exemption from legal audit",
+   "canonical_resource": "Exemption from legal audit"
+  },
+  {
+   "i": 29,
+   "right": "Exemption from liturgies",
+   "canonical_resource": "Exemption from compulsory public financing"
+  },
+  {
+   "i": 30,
+   "right": "Exemption from manual or agricultural labor",
+   "canonical_resource": "Exemption from manual labor"
+  },
+  {
+   "i": 31,
+   "right": "Exemption from military service",
+   "canonical_resource": "Exemption from military service"
+  },
+  {
+   "i": 32,
+   "right": "Exemption from public office",
+   "canonical_resource": "Eligibility for public office"
+  },
+  {
+   "i": 33,
+   "right": "Exemption from social obligations",
+   "canonical_resource": "Exemption from compulsory public financing"
+  },
+  {
+   "i": 34,
+   "right": "Exemption from taxes",
+   "canonical_resource": "Exemption from taxes"
+  },
+  {
+   "i": 35,
+   "right": "Freedom from state supervision",
+   "canonical_resource": "Right to bodily autonomy"
+  },
+  {
+   "i": 36,
+   "right": "Freedom of choice in marriage",
+   "canonical_resource": "Right to bodily autonomy"
+  },
+  {
+   "i": 37,
+   "right": "Freedom of movement",
+   "canonical_resource": "Right to freedom of movement"
+  },
+  {
+   "i": 38,
+   "right": "Freedom of speech",
+   "canonical_resource": "Right to address the assembly"
+  },
+  {
+   "i": 39,
+   "right": "Immunity from prosecution",
+   "canonical_resource": "Protection from legal prosecution"
+  },
+  {
+   "i": 40,
+   "right": "Inheriting property",
+   "canonical_resource": "Right to inherit property"
+  },
+  {
+   "i": 41,
+   "right": "Local self-governance",
+   "canonical_resource": "Political power"
+  },
+  {
+   "i": 42,
+   "right": "Owning and retaining property",
+   "canonical_resource": "Right to retain property"
+  },
+  {
+   "i": 43,
+   "right": "Owning land",
+   "canonical_resource": "Right to own land"
+  },
+  {
+   "i": 44,
+   "right": "Participation in sacred rites",
+   "canonical_resource": "Access to religious rites"
+  }
+ ],
+ "parsed": [
+  {
+   "i": 0,
+   "category": "Political",
+   "reasoning": "Access to assembly proceedings is a form of taking part in the political deliberation of the polity."
+  },
+  {
+   "i": 1,
+   "category": null,
+   "reasoning": "Common meals are a matter of public honor and social prestige, which does not fit the five categories."
+  },
+  {
+   "i": 2,
+   "category": null,
+   "reasoning": "Formal education is an intellectual or cultural resource and does not fit the five categories."
+  },
+  {
+   "i": 3,
+   "category": null,
+   "reasoning": "Physical training and access to the gymnasium are matters of education and culture, not fitting the five categories."
+  },
+  {
+   "i": 4,
+   "category": "Economic",
+   "reasoning": "Access to public amenities, when associated with tax exemptions, constitutes a material benefit provided by the state."
+  },
+  {
+   "i": 5,
+   "category": "Economic",
+   "reasoning": "Public subsidies are direct material benefits and payments provided to individuals."
+  },
+  {
+   "i": 6,
+   "category": "Religious & family",
+   "reasoning": "Access to sacred spaces is a matter of access to rites and sacred places."
+  },
+  {
+   "i": 7,
+   "category": "Legal",
+   "reasoning": "Access to specialized courts concerns the standing of a person before the law and the right to a trial."
+  },
+  {
+   "i": 8,
+   "category": "Legal",
+   "reasoning": "Access to the Agora, in the context of residing in the city, concerns personal liberty and freedom of movement."
+  },
+  {
+   "i": 9,
+   "category": "Political",
+   "reasoning": "Deliberative authority is a central aspect of governing the polity and exercising political power."
+  },
+  {
+   "i": 10,
+   "category": "Religious & family",
+   "reasoning": "Dietary practices linked to religious rites are part of participating in sacred traditions and cults."
+  },
+  {
+   "i": 11,
+   "category": "Economic",
+   "reasoning": "Disposing of property is a fundamental aspect of managing and owning property."
+  },
+  {
+   "i": 12,
+   "category": "Economic",
+   "reasoning": "Disposing of property by will is a form of managing property, even if it occurs at death."
+  },
+  {
+   "i": 13,
+   "category": "Religious & family",
+   "reasoning": "Domestic management authority concerns the authority over the household and kin."
+  },
+  {
+   "i": 14,
+   "category": "Political",
+   "reasoning": "The election of magistrates is a form of voting and participating in the governing of the polity."
+  },
+  {
+   "i": 15,
+   "category": "Political",
+   "reasoning": "Eligibility for public office is a core right of participation in the governance of the state."
+  },
+  {
+   "i": 16,
+   "category": "Political",
+   "reasoning": "Diplomatic office is a civic office involved in the governance and representation of the polity."
+  },
+  {
+   "i": 17,
+   "category": "Political",
+   "reasoning": "Sitting on juries is a method of taking part in the governing and judicial processes of the polity."
+  },
+  {
+   "i": 18,
+   "category": "Military",
+   "reasoning": "Holding military command is explicitly categorized as a military right."
+  },
+  {
+   "i": 19,
+   "category": "Military",
+   "reasoning": "Eligibility for military service concerns the capacity to bear arms for the state."
+  },
+  {
+   "i": 20,
+   "category": "Religious & family",
+   "reasoning": "A priesthood is a sacred office and is thus categorized under Religious & family rights."
+  },
+  {
+   "i": 21,
+   "category": null,
+   "reasoning": "Public honors are a matter of symbolic distinction and prestige, not fitting the five categories."
+  },
+  {
+   "i": 22,
+   "category": "Political",
+   "reasoning": "Holding civic office is a primary way of taking part in governing the polity."
+  },
+  {
+   "i": 23,
+   "category": "Political",
+   "reasoning": "The archonship was a major civic office involved in governing the Athenian state."
+  },
+  {
+   "i": 24,
+   "category": "Political",
+   "reasoning": "The consulship was the highest civic office in the Roman political system."
+  },
+  {
+   "i": 25,
+   "category": "Political",
+   "reasoning": "Serving in a council is a form of deliberating in the governing bodies of the polity."
+  },
+  {
+   "i": 26,
+   "category": "Political",
+   "reasoning": "Kingship is the highest office of governance in a monarchical polity."
+  },
+  {
+   "i": 27,
+   "category": "Political",
+   "reasoning": "Enrollment in civic sub-units is a prerequisite for and an act of citizenship as political membership."
+  },
+  {
+   "i": 28,
+   "category": "Legal",
+   "reasoning": "Exemption from legal audit provides protection from judicial investigation and legal scrutiny."
+  },
+  {
+   "i": 29,
+   "category": "Economic",
+   "reasoning": "Exemption from liturgies is an exemption from tax-like obligations and the compulsory private financing of public works."
+  },
+  {
+   "i": 30,
+   "category": "Economic",
+   "reasoning": "Exemption from manual labor concerns the regulation of work and labor obligations."
+  },
+  {
+   "i": 31,
+   "category": "Military",
+   "reasoning": "Exemption from military service is a right specifically related to service in the armed forces."
+  },
+  {
+   "i": 32,
+   "category": "Political",
+   "reasoning": "Exemption from public office concerns the requirement to participate in the governing of the polity."
+  },
+  {
+   "i": 33,
+   "category": "Economic",
+   "reasoning": "Exemption from social obligations, when tied to public financing, is a form of material benefit or tax exemption."
+  },
+  {
+   "i": 34,
+   "category": "Economic",
+   "reasoning": "Exemption from taxes is a direct material benefit related to financial obligations to the state."
+  },
+  {
+   "i": 35,
+   "category": "Legal",
+   "reasoning": "Freedom from state supervision is a form of personal liberty and protection of the person from state interference."
+  },
+  {
+   "i": 36,
+   "category": "Religious & family",
+   "reasoning": "Freedom of choice in marriage is a right concerning the formation of a family and household."
+  },
+  {
+   "i": 37,
+   "category": "Legal",
+   "reasoning": "Freedom of movement is a component of personal liberty and the standing of a person before the law."
+  },
+  {
+   "i": 38,
+   "category": "Political",
+   "reasoning": "Freedom of speech, specifically to address the assembly, is a form of political participation and deliberation."
+  },
+  {
+   "i": 39,
+   "category": "Legal",
+   "reasoning": "Immunity from prosecution is a legal protection from the judicial process and punishment."
+  },
+  {
+   "i": 40,
+   "category": "Economic",
+   "reasoning": "Inheriting property is the acquisition of property, which is an economic right even if passed through family."
+  },
+  {
+   "i": 41,
+   "category": "Political",
+   "reasoning": "Local self-governance is the exercise of political power and governing at a local level."
+  },
+  {
+   "i": 42,
+   "category": "Economic",
+   "reasoning": "Owning and retaining property is a core aspect of managing and possessing material assets."
+  },
+  {
+   "i": 43,
+   "category": "Economic",
+   "reasoning": "Owning land is a specific form of property ownership and wealth management."
+  },
+  {
+   "i": 44,
+   "category": "Religious & family",
+   "reasoning": "Participation in sacred rites is a defining activity of religious membership and access to cults."
+  }
+ ],
+ "input_tokens": 1953,
+ "output_tokens": 1674
+}

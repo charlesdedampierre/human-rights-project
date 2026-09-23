@@ -1,0 +1,48 @@
+{
+ "model": "google/gemini-3-flash-preview",
+ "prompt": "prompt_right_category.md",
+ "n_rights": 90,
+ "n_batches": 2,
+ "input_tokens": 3912,
+ "output_tokens": 3272,
+ "cost_usd": 0.0118,
+ "elapsed_sec": 12.3,
+ "invalid_categories": [
+  {
+   "i": 65,
+   "category": "null",
+   "reasoning": "A name is a matter of identity and symbolic distinction, not fitting the five categories."
+  },
+  {
+   "i": 66,
+   "category": "null",
+   "reasoning": "A public funeral is a symbolic honor and prestige, not fitting the five categories."
+  },
+  {
+   "i": 70,
+   "category": "null",
+   "reasoning": "Attending public meals is a matter of social honor and prestige, not fitting the five categories."
+  },
+  {
+   "i": 74,
+   "category": "null",
+   "reasoning": "Dietary consumption is a personal or cultural habit that does not fit the five categories."
+  },
+  {
+   "i": 75,
+   "category": "null",
+   "reasoning": "Dietary choice is a matter of personal lifestyle, not fitting the five categories."
+  },
+  {
+   "i": 81,
+   "category": "null",
+   "reasoning": "A personal name is a matter of identity and does not fit the five categories."
+  },
+  {
+   "i": 86,
+   "category": "null",
+   "reasoning": "Support of ancestors is a matter of lineage and prestige, not fitting the five categories."
+  }
+ ],
+ "missing_items": []
+}

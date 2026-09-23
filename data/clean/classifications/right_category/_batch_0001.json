@@ -1,0 +1,459 @@
+{
+ "batch_idx": 1,
+ "items": [
+  {
+   "i": 45,
+   "right": "Pay for assembly or jury service",
+   "canonical_resource": "Right to remuneration for office"
+  },
+  {
+   "i": 46,
+   "right": "Personal liberty",
+   "canonical_resource": "Protection from enslavement"
+  },
+  {
+   "i": 47,
+   "right": "Possession of arms",
+   "canonical_resource": "Right to bear arms"
+  },
+  {
+   "i": 48,
+   "right": "Priesthood",
+   "canonical_resource": "Eligibility for public office"
+  },
+  {
+   "i": 49,
+   "right": "Proposing legislation",
+   "canonical_resource": "Right to address the assembly"
+  },
+  {
+   "i": 50,
+   "right": "Protection from arbitrary arrest",
+   "canonical_resource": "Right to a legal trial"
+  },
+  {
+   "i": 51,
+   "right": "Protection from arbitrary banishment",
+   "canonical_resource": "Protection from arbitrary banishment"
+  },
+  {
+   "i": 52,
+   "right": "Protection from capital punishment",
+   "canonical_resource": "Protection from capital punishment"
+  },
+  {
+   "i": 53,
+   "right": "Protection from enslavement for debt",
+   "canonical_resource": "Protection from enslavement"
+  },
+  {
+   "i": 54,
+   "right": "Protection from execution without trial",
+   "canonical_resource": "Protection from capital punishment"
+  },
+  {
+   "i": 55,
+   "right": "Protection from judicial torture",
+   "canonical_resource": "Protection from corporal punishment"
+  },
+  {
+   "i": 56,
+   "right": "Protection from penal corporal punishment",
+   "canonical_resource": "Protection from corporal punishment"
+  },
+  {
+   "i": 57,
+   "right": "Protection from private assault",
+   "canonical_resource": "Protection from corporal punishment"
+  },
+  {
+   "i": 58,
+   "right": "Protection from property seizure",
+   "canonical_resource": "Right to retain property"
+  },
+  {
+   "i": 59,
+   "right": "Protection from slander",
+   "canonical_resource": "Protection from public libel"
+  },
+  {
+   "i": 60,
+   "right": "Resident allowance for the poor",
+   "canonical_resource": "Right to remuneration for office"
+  },
+  {
+   "i": 61,
+   "right": "Retaining one's own earnings",
+   "canonical_resource": "Right to retain own earnings"
+  },
+  {
+   "i": 62,
+   "right": "Right of residence",
+   "canonical_resource": "Right to reside in the city"
+  },
+  {
+   "i": 63,
+   "right": "Right to a dowry",
+   "canonical_resource": "Right to a dowry"
+  },
+  {
+   "i": 64,
+   "right": "Right to a legal trial",
+   "canonical_resource": "Right to a legal trial"
+  },
+  {
+   "i": 65,
+   "right": "Right to a name",
+   "canonical_resource": "Right to citizenship"
+  },
+  {
+   "i": 66,
+   "right": "Right to a public funeral",
+   "canonical_resource": "Right to burial"
+  },
+  {
+   "i": 67,
+   "right": "Right to a share of an estate",
+   "canonical_resource": "Right to inherit property"
+  },
+  {
+   "i": 68,
+   "right": "Right to a trial",
+   "canonical_resource": "Right to a legal trial"
+  },
+  {
+   "i": 69,
+   "right": "Right to adoption",
+   "canonical_resource": "Right to adopt"
+  },
+  {
+   "i": 70,
+   "right": "Right to attend public meals",
+   "canonical_resource": "Access to public honors"
+  },
+  {
+   "i": 71,
+   "right": "Right to bodily autonomy",
+   "canonical_resource": "Right to bodily autonomy"
+  },
+  {
+   "i": 72,
+   "right": "Right to citizenship",
+   "canonical_resource": "Right to citizenship"
+  },
+  {
+   "i": 73,
+   "right": "Right to communicate through gesture",
+   "canonical_resource": "Right to free speech"
+  },
+  {
+   "i": 74,
+   "right": "Right to consume wine",
+   "canonical_resource": "Right to bodily autonomy"
+  },
+  {
+   "i": 75,
+   "right": "Right to dietary choices",
+   "canonical_resource": "Right to bodily autonomy"
+  },
+  {
+   "i": 76,
+   "right": "Right to engage in business",
+   "canonical_resource": "Right to retain own earnings"
+  },
+  {
+   "i": 77,
+   "right": "Right to exercise authority over others",
+   "canonical_resource": "Political power"
+  },
+  {
+   "i": 78,
+   "right": "Right to legal personhood",
+   "canonical_resource": "Right to citizenship"
+  },
+  {
+   "i": 79,
+   "right": "Right to marry",
+   "canonical_resource": "Right to bodily autonomy"
+  },
+  {
+   "i": 80,
+   "right": "Right to marry a citizen",
+   "canonical_resource": "Right to marry"
+  },
+  {
+   "i": 81,
+   "right": "Right to personal name",
+   "canonical_resource": "Right to citizenship"
+  },
+  {
+   "i": 82,
+   "right": "Right to punish adultery",
+   "canonical_resource": "Right to bodily autonomy"
+  },
+  {
+   "i": 83,
+   "right": "Right to receive patronage provisions",
+   "canonical_resource": "Right to retain own earnings"
+  },
+  {
+   "i": 84,
+   "right": "Selection of the monarch",
+   "canonical_resource": "Political power"
+  },
+  {
+   "i": 85,
+   "right": "Speaking in the assembly",
+   "canonical_resource": "Right to address the assembly"
+  },
+  {
+   "i": 86,
+   "right": "Support of ancestors",
+   "canonical_resource": "Exemption from manual labor"
+  },
+  {
+   "i": 87,
+   "right": "Testifying in court",
+   "canonical_resource": "Right to valid professional opinion"
+  },
+  {
+   "i": 88,
+   "right": "Voting in the assembly",
+   "canonical_resource": "Right to vote in the Ekklesia"
+  },
+  {
+   "i": 89,
+   "right": "right to audit magistrates",
+   "canonical_resource": "Political power"
+  }
+ ],
+ "parsed": [
+  {
+   "i": 45,
+   "category": "Economic",
+   "reasoning": "Pay for service is a material benefit and payment for labor/participation."
+  },
+  {
+   "i": 46,
+   "category": "Legal",
+   "reasoning": "Personal liberty and protection from enslavement concern the legal standing and freedom of the person."
+  },
+  {
+   "i": 47,
+   "category": "Military",
+   "reasoning": "The right to bear arms is categorized under military capacities and service."
+  },
+  {
+   "i": 48,
+   "category": "Religious & family",
+   "reasoning": "A priesthood is a sacred office related to access to cults and rites."
+  },
+  {
+   "i": 49,
+   "category": "Political",
+   "reasoning": "Proposing legislation is a direct form of deliberating and taking part in governing the polity."
+  },
+  {
+   "i": 50,
+   "category": "Legal",
+   "reasoning": "Protection from arbitrary arrest is a protection of the person by the law and personal liberty."
+  },
+  {
+   "i": 51,
+   "category": "Legal",
+   "reasoning": "Protection from banishment concerns legal standing and freedom of movement within the law."
+  },
+  {
+   "i": 52,
+   "category": "Legal",
+   "reasoning": "Protection from capital punishment is a legal protection of the person from state execution."
+  },
+  {
+   "i": 53,
+   "category": "Legal",
+   "reasoning": "Protection from enslavement, even for debt, is a matter of personal liberty and legal standing."
+  },
+  {
+   "i": 54,
+   "category": "Legal",
+   "reasoning": "Protection from execution without trial is a fundamental legal protection of the person."
+  },
+  {
+   "i": 55,
+   "category": "Legal",
+   "reasoning": "Protection from judicial torture is a protection of the body from legal/state violence."
+  },
+  {
+   "i": 56,
+   "category": "Legal",
+   "reasoning": "Protection from corporal punishment is a legal protection of the person's body."
+  },
+  {
+   "i": 57,
+   "category": "Legal",
+   "reasoning": "Protection from private assault is a legal protection of the body from violence."
+  },
+  {
+   "i": 58,
+   "category": "Economic",
+   "reasoning": "Protection from property seizure concerns the right to own and retain property."
+  },
+  {
+   "i": 59,
+   "category": "Legal",
+   "reasoning": "Protection from slander involves standing before the law regarding public libel and reputation."
+  },
+  {
+   "i": 60,
+   "category": "Economic",
+   "reasoning": "A resident allowance for the poor is a material benefit and payment."
+  },
+  {
+   "i": 61,
+   "category": "Economic",
+   "reasoning": "Retaining one's own earnings is a matter of managing property and financial assets."
+  },
+  {
+   "i": 62,
+   "category": "Legal",
+   "reasoning": "Right of residence is a matter of freedom of movement and legal standing in a territory."
+  },
+  {
+   "i": 63,
+   "category": "Religious & family",
+   "reasoning": "A dowry is an institution of marriage and household organization."
+  },
+  {
+   "i": 64,
+   "category": "Legal",
+   "reasoning": "The right to a legal trial is the definition of standing before the law."
+  },
+  {
+   "i": 65,
+   "category": "null",
+   "reasoning": "A name is a matter of identity and symbolic distinction, not fitting the five categories."
+  },
+  {
+   "i": 66,
+   "category": "null",
+   "reasoning": "A public funeral is a symbolic honor and prestige, not fitting the five categories."
+  },
+  {
+   "i": 67,
+   "category": "Economic",
+   "reasoning": "A share of an estate concerns inheriting and acquiring property."
+  },
+  {
+   "i": 68,
+   "category": "Legal",
+   "reasoning": "The right to a trial is a fundamental legal protection and capacity to face the law."
+  },
+  {
+   "i": 69,
+   "category": "Religious & family",
+   "reasoning": "Adoption is a matter of kin, family law, and household authority."
+  },
+  {
+   "i": 70,
+   "category": "null",
+   "reasoning": "Attending public meals is a matter of social honor and prestige, not fitting the five categories."
+  },
+  {
+   "i": 71,
+   "category": "Legal",
+   "reasoning": "Bodily autonomy is a protection of the person from violence or external control."
+  },
+  {
+   "i": 72,
+   "category": "Political",
+   "reasoning": "Citizenship is defined as political membership in the polity."
+  },
+  {
+   "i": 73,
+   "category": "Political",
+   "reasoning": "Communication/speech in the context of the assembly or public square is a political capacity."
+  },
+  {
+   "i": 74,
+   "category": "null",
+   "reasoning": "Dietary consumption is a personal or cultural habit that does not fit the five categories."
+  },
+  {
+   "i": 75,
+   "category": "null",
+   "reasoning": "Dietary choice is a matter of personal lifestyle, not fitting the five categories."
+  },
+  {
+   "i": 76,
+   "category": "Economic",
+   "reasoning": "Engaging in business is a matter of trading, working, and managing property."
+  },
+  {
+   "i": 77,
+   "category": "Political",
+   "reasoning": "Exercising authority over others in a civic context is a matter of holding office or governing."
+  },
+  {
+   "i": 78,
+   "category": "Legal",
+   "reasoning": "Legal personhood is the basic capacity to stand before the law."
+  },
+  {
+   "i": 79,
+   "category": "Religious & family",
+   "reasoning": "The right to marry is a primary institution of family and rites."
+  },
+  {
+   "i": 80,
+   "category": "Religious & family",
+   "reasoning": "Marriage to a citizen is a matter of family law and kinship."
+  },
+  {
+   "i": 81,
+   "category": "null",
+   "reasoning": "A personal name is a matter of identity and does not fit the five categories."
+  },
+  {
+   "i": 82,
+   "category": "Religious & family",
+   "reasoning": "Punishing adultery concerns authority over the household and marital rights."
+  },
+  {
+   "i": 83,
+   "category": "Economic",
+   "reasoning": "Receiving patronage provisions is a material benefit and payment."
+  },
+  {
+   "i": 84,
+   "category": "Political",
+   "reasoning": "Selecting a monarch is a way of taking part in governing the polity."
+  },
+  {
+   "i": 85,
+   "category": "Political",
+   "reasoning": "Speaking in the assembly is a direct participation in the political deliberation of the polity."
+  },
+  {
+   "i": 86,
+   "category": "null",
+   "reasoning": "Support of ancestors is a matter of lineage and prestige, not fitting the five categories."
+  },
+  {
+   "i": 87,
+   "category": "Legal",
+   "reasoning": "Testifying in court is a legal capacity and part of standing before the law."
+  },
+  {
+   "i": 88,
+   "category": "Political",
+   "reasoning": "Voting in the assembly is a central act of taking part in governing the polity."
+  },
+  {
+   "i": 89,
+   "category": "Political",
+   "reasoning": "Auditing magistrates is a form of political oversight and deliberation."
+  }
+ ],
+ "input_tokens": 1959,
+ "output_tokens": 1598
+}

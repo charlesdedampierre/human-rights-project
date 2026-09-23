@@ -116,7 +116,8 @@ def right_categories() -> dict[str, tuple[str, dict, str, str]]:
         batch = json.loads(path.read_text())
         rights = {item["i"]: item["right"] for item in batch["items"]}
         for index, answer in enumerate(batch["parsed"]):
-            found[rights[answer["i"]]] = (answer.get("category"), run, located(path, f"parsed[{index}].category"), answer.get("reasoning"))
+            category = None if answer.get("category") in (None, "null", "None") else answer["category"]
+            found[rights[answer["i"]]] = (category, run, located(path, f"parsed[{index}].category"), answer.get("reasoning"))
     return found
 
 
