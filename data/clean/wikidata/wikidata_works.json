@@ -1,0 +1,5769 @@
+{
+ "retrieved_on": "2026-09-23",
+ "endpoint": "https://query.wikidata.org/sparql",
+ "items": {
+  "Q100449983": {
+   "label": "Comparison of Crassus with Nicias",
+   "instance_of": [
+    "version, edition or translation"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q110253751": {
+   "label": "Lysias",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q2657275"
+   ]
+  },
+  "Q110253754": {
+   "label": "Isocrates",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q2657275"
+   ]
+  },
+  "Q110253755": {
+   "label": "Isaeus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q2657275"
+   ]
+  },
+  "Q110253760": {
+   "label": "Hypereides",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q2657275"
+   ]
+  },
+  "Q110253766": {
+   "label": "Decrees",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q2657275"
+   ]
+  },
+  "Q110502322": {
+   "label": "Parallel lives of Epaminondas and Scipio",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q110502324": {
+   "label": "Parallel lives of Lycurgus and Numa",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q110502325": {
+   "label": "Parallel lives of Solon and Publicola",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q110502326": {
+   "label": "Parallel lives of Themistocles and Camillus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q110502327": {
+   "label": "Parallel lives of Pericles and Fabius Maximus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q110502329": {
+   "label": "Parallel lives of Timoleon and Aemilius",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q110502330": {
+   "label": "Parallel lives of Pelopidas and Marcellus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q110502331": {
+   "label": "Parallel lives of Aristides and Cato the Elder",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q110502332": {
+   "label": "Parallel lives of Philopoemen and Titus Flamininus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q110502333": {
+   "label": "Parallel lives of Pyrrhus and Marius",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q110502334": {
+   "label": "Parallel lives of Lysander and Sulla",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q110502335": {
+   "label": "Parallel lives of Cimon and Lucullus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q110502337": {
+   "label": "Parallel lives of Eumenes and Sertorius",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q110502338": {
+   "label": "Parallel lives of Agesilaus and Pompey",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q110502340": {
+   "label": "Parallel lives of Phocion and Cato the Younger",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q110502341": {
+   "label": "Parallel lives of Agis and Cleomenes and Tiberius and Gaius Gracchus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q110502344": {
+   "label": "Parallel lives of Dion and Brutus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q110543293": {
+   "label": "Parallel lives of Agis and Cleomenes",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q110665750": {
+   "label": "Against Onetor",
+   "instance_of": [
+    "group of literary works"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q110713975": {
+   "label": "Against Boeotus",
+   "instance_of": [
+    "group of literary works"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q110721470": {
+   "label": "Against Theomnestus",
+   "instance_of": [
+    "group of literary works"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q310164"
+   ]
+  },
+  "Q110721693": {
+   "label": "Against Alcibiades",
+   "instance_of": [
+    "group of literary works"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q310164"
+   ]
+  },
+  "Q110732739": {
+   "label": "First Tetralogy",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q335560"
+   ]
+  },
+  "Q110732747": {
+   "label": "Second Tetralogy",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q335560"
+   ]
+  },
+  "Q110732757": {
+   "label": "Third Tetralogy",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q335560"
+   ]
+  },
+  "Q110733890": {
+   "label": "To Nicocles",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q221182"
+   ]
+  },
+  "Q110733998": {
+   "label": "To Demonicus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q221182"
+   ]
+  },
+  "Q110734158": {
+   "label": "To Dionysius",
+   "instance_of": [
+    "letter",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q221182"
+   ]
+  },
+  "Q110734162": {
+   "label": "To Antipater",
+   "instance_of": [
+    "letter",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q221182"
+   ]
+  },
+  "Q110734164": {
+   "label": "To Alexander",
+   "instance_of": [
+    "letter",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q221182"
+   ]
+  },
+  "Q110734166": {
+   "label": "To the sons of Jason",
+   "instance_of": [
+    "letter",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q221182"
+   ]
+  },
+  "Q110734167": {
+   "label": "To Timotheus",
+   "instance_of": [
+    "letter",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q221182"
+   ]
+  },
+  "Q110734170": {
+   "label": "To the kings of the Mytilenians",
+   "instance_of": [
+    "letter",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q221182"
+   ]
+  },
+  "Q110734258": {
+   "label": "Against Lochites",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q221182"
+   ]
+  },
+  "Q110734275": {
+   "label": "Against Euthynus",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q221182"
+   ]
+  },
+  "Q110769293": {
+   "label": "On the causes and signs of acute and chronic diseases",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q505931"
+   ]
+  },
+  "Q110845454": {
+   "label": "Epitome",
+   "instance_of": [
+    "epitome",
+    "written work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q12506564"
+   ]
+  },
+  "Q110887238": {
+   "label": "Exordia",
+   "instance_of": [
+    "group of literary works",
+    "written work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q110888607": {
+   "label": "Letters",
+   "instance_of": [
+    "correspondence",
+    "written work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q110904750": {
+   "label": "The Mistaken Critic",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q110904751": {
+   "label": "Hercules",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q110904752": {
+   "label": "The Dipsads",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q110905529": {
+   "label": "Instruments of reduction",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q5264"
+   ]
+  },
+  "Q110905546": {
+   "label": "Prognostic",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q5264"
+   ]
+  },
+  "Q110905547": {
+   "label": "Precepts",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q5264",
+    "Q1189157"
+   ]
+  },
+  "Q110929337": {
+   "label": "Law",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q5264"
+   ]
+  },
+  "Q110929338": {
+   "label": "Haemorrhoids",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q5264"
+   ]
+  },
+  "Q110929339": {
+   "label": "On fractures",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q5264"
+   ]
+  },
+  "Q110929340": {
+   "label": "On fistulae",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q5264"
+   ]
+  },
+  "Q110929341": {
+   "label": "Epidemics",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q5264"
+   ]
+  },
+  "Q110929344": {
+   "label": "Regimen in acute diseases",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q5264"
+   ]
+  },
+  "Q111244790": {
+   "label": "Apology",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q1115611": {
+   "label": "Hecuba",
+   "instance_of": [
+    "dramatic work"
+   ],
+   "genre": [
+    "Greek tragedy"
+   ],
+   "form_of_creative_work": [
+    "play"
+   ],
+   "authors": [
+    "Q48305"
+   ]
+  },
+  "Q1130762": {
+   "label": "Parmenides",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [
+    "Platonic dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q859"
+   ]
+  },
+  "Q1145374": {
+   "label": "Cyropaedia",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "historical fiction",
+    "biographical novel"
+   ],
+   "form_of_creative_work": [
+    "prose",
+    "novel"
+   ],
+   "authors": [
+    "Q129772"
+   ]
+  },
+  "Q1153509": {
+   "label": "First Alcibiades",
+   "instance_of": [
+    "Platonic dialogue",
+    "written work"
+   ],
+   "genre": [
+    "Socratic dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q859"
+   ]
+  },
+  "Q1164079": {
+   "label": "The Birds",
+   "instance_of": [
+    "dramatic work"
+   ],
+   "genre": [
+    "Old Comedy"
+   ],
+   "form_of_creative_work": [
+    "play"
+   ],
+   "authors": [
+    "Q43353"
+   ]
+  },
+  "Q11688406": {
+   "label": "The Libation Bearers",
+   "instance_of": [
+    "dramatic work"
+   ],
+   "genre": [
+    "Greek tragedy"
+   ],
+   "form_of_creative_work": [
+    "play"
+   ],
+   "authors": [
+    "Q40939"
+   ]
+  },
+  "Q1170453": {
+   "label": "Polity of the Lacedaemonians",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "treatise"
+   ],
+   "form_of_creative_work": [
+    "prose"
+   ],
+   "authors": [
+    "Q129772"
+   ]
+  },
+  "Q11850689": {
+   "label": "Life of Alexander the Great",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "biography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q11855948": {
+   "label": "De Pythiae oraculis",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q11859585": {
+   "label": "Philosophies for Sale",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q11871406": {
+   "label": "De amore prolis",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q11872375": {
+   "label": "The Consonants at Law",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q11883033": {
+   "label": "How to write history",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q11884206": {
+   "label": "Nero",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q11884242": {
+   "label": "Coniugalia praecepta",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "essay"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q11888372": {
+   "label": "Platonicae quaestiones",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q11889950": {
+   "label": "Amatorius",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q11893746": {
+   "label": "De fraterno amore",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q11897755": {
+   "label": "Timon or The Misanthrope",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q11899522": {
+   "label": "The Dream",
+   "instance_of": [
+    "treatise",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q11899523": {
+   "label": "The Dream or The Cock",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q11903181": {
+   "label": "Zeus Confuted",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q11903183": {
+   "label": "Tragic Zeus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q1206121": {
+   "label": "Cyclops",
+   "instance_of": [
+    "dramatic work"
+   ],
+   "genre": [
+    "satyr play"
+   ],
+   "form_of_creative_work": [
+    "play"
+   ],
+   "authors": [
+    "Q48305"
+   ]
+  },
+  "Q1216943": {
+   "label": "The Trojan Women",
+   "instance_of": [
+    "dramatic work"
+   ],
+   "genre": [
+    "Greek tragedy"
+   ],
+   "form_of_creative_work": [
+    "play"
+   ],
+   "authors": [
+    "Q48305"
+   ]
+  },
+  "Q1232616": {
+   "label": "Antiquities of the Jews",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "historiography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q134461"
+   ]
+  },
+  "Q1233164": {
+   "label": "Eumenides",
+   "instance_of": [
+    "dramatic work"
+   ],
+   "genre": [
+    "Greek tragedy"
+   ],
+   "form_of_creative_work": [
+    "play"
+   ],
+   "authors": [
+    "Q40939"
+   ]
+  },
+  "Q1233770": {
+   "label": "Iphigenia in Aulis",
+   "instance_of": [
+    "dramatic work"
+   ],
+   "genre": [
+    "Greek tragedy"
+   ],
+   "form_of_creative_work": [
+    "play"
+   ],
+   "authors": [
+    "Q48305"
+   ]
+  },
+  "Q1233835": {
+   "label": "Herakles",
+   "instance_of": [
+    "dramatic work"
+   ],
+   "genre": [
+    "Greek tragedy"
+   ],
+   "form_of_creative_work": [
+    "play"
+   ],
+   "authors": [
+    "Q48305"
+   ]
+  },
+  "Q123397": {
+   "label": "The Republic",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "dialogue"
+   ],
+   "form_of_creative_work": [
+    "prose"
+   ],
+   "authors": [
+    "Q859"
+   ]
+  },
+  "Q1243625": {
+   "label": "Laches",
+   "instance_of": [
+    "Platonic dialogue",
+    "written work"
+   ],
+   "genre": [
+    "dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q859"
+   ]
+  },
+  "Q124421861": {
+   "label": "The Art",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q5264"
+   ]
+  },
+  "Q124421885": {
+   "label": "The Heart",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q5264"
+   ]
+  },
+  "Q124435593": {
+   "label": "About Astrology (Pseudo-Lucian)",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q19558843"
+   ]
+  },
+  "Q1244416": {
+   "label": "Deipnosophistae",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [
+    "anthology"
+   ],
+   "authors": [
+    "Q294923"
+   ]
+  },
+  "Q1246408": {
+   "label": "Alcestis",
+   "instance_of": [
+    "literary work",
+    "dramatic work"
+   ],
+   "genre": [
+    "Greek tragedy",
+    "tragicomedy"
+   ],
+   "form_of_creative_work": [
+    "play"
+   ],
+   "authors": [
+    "Q48305"
+   ]
+  },
+  "Q12469931": {
+   "label": "Isis and Osiris",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "essay"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q1248812": {
+   "label": "Helen",
+   "instance_of": [
+    "dramatic work"
+   ],
+   "genre": [
+    "Greek tragedy"
+   ],
+   "form_of_creative_work": [
+    "play"
+   ],
+   "authors": [
+    "Q48305"
+   ]
+  },
+  "Q125179019": {
+   "label": "Ιλιάδα",
+   "instance_of": [
+    "version, edition or translation"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q6691"
+   ]
+  },
+  "Q12873523": {
+   "label": "Anacharsis or Athletics",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q12878837": {
+   "label": "Against the Corn-Dealers",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q310164"
+   ]
+  },
+  "Q12883349": {
+   "label": "The Parasite: Parasitic an Art",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q12884956": {
+   "label": "The Carousal Symposium or The Lapiths",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q12885566": {
+   "label": "Toxaris or Friendship",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q12902599": {
+   "label": "Life of Demosthenes",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "biography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q12902600": {
+   "label": "Life of Demetrius",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "biography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q12902602": {
+   "label": "Life of Galba",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "biography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q12902604": {
+   "label": "Life of Julius Caesar",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "biography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q12902608": {
+   "label": "Life of Mark Antony",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "biography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q12902610": {
+   "label": "Life of Lucullus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "biography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q12902611": {
+   "label": "Life of Sulla",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "biography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q1335321": {
+   "label": "Critias",
+   "instance_of": [
+    "Platonic dialogue",
+    "written work"
+   ],
+   "genre": [
+    "dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q859"
+   ]
+  },
+  "Q1347394": {
+   "label": "Cratylus",
+   "instance_of": [
+    "Platonic dialogue",
+    "written work"
+   ],
+   "genre": [
+    "dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q859"
+   ]
+  },
+  "Q134990": {
+   "label": "Hippocratic Oath",
+   "instance_of": [
+    "vow",
+    "written work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q5264"
+   ]
+  },
+  "Q135010504": {
+   "label": "Lucian des vrayes narrations",
+   "instance_of": [
+    "literary work",
+    "translated work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [
+    "poem"
+   ],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q135447093": {
+   "label": "Numa",
+   "instance_of": [
+    "literary work",
+    "translated work"
+   ],
+   "genre": [
+    "historical fiction",
+    "biographical novel"
+   ],
+   "form_of_creative_work": [
+    "prose",
+    "novel"
+   ],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q135447113": {
+   "label": "Lycurgus",
+   "instance_of": [
+    "literary work",
+    "translated work"
+   ],
+   "genre": [
+    "historical fiction",
+    "biographical novel"
+   ],
+   "form_of_creative_work": [
+    "prose",
+    "novel"
+   ],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q135656420": {
+   "label": "Nicocles",
+   "instance_of": [
+    "literary work",
+    "translated work"
+   ],
+   "genre": [
+    "treatise"
+   ],
+   "form_of_creative_work": [
+    "prose"
+   ],
+   "authors": [
+    "Q221182"
+   ]
+  },
+  "Q136035374": {
+   "label": "The Golden Sayings of Epictetus",
+   "instance_of": [
+    "version, edition or translation"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q183144"
+   ]
+  },
+  "Q136085326": {
+   "label": "Plutarch's Lives",
+   "instance_of": [
+    "version, edition or translation"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q136708463": {
+   "label": "Apollodori Atheniensis Bibliothecae Libri Tres",
+   "instance_of": [
+    "version, edition or translation"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q205704"
+   ]
+  },
+  "Q136808142": {
+   "label": "Sancti Patris Nostri Basilii Caesareae Cappadociae Archiepiscopi Opera Omnia quae exstant",
+   "instance_of": [
+    "critical edition",
+    "book edition"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q44258"
+   ]
+  },
+  "Q1373343": {
+   "label": "Memorabilia",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "Socratic dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q129772"
+   ]
+  },
+  "Q137606866": {
+   "label": "Plutarchi Chaeronensis, quae supersunt, omnia, Graece et Latine.",
+   "instance_of": [
+    "book edition"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q137810121": {
+   "label": "The Suppliant Maidens",
+   "instance_of": [
+    "version, edition or translation"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q40939"
+   ]
+  },
+  "Q1415903": {
+   "label": "Philoctetes",
+   "instance_of": [
+    "dramatic work"
+   ],
+   "genre": [
+    "Greek tragedy"
+   ],
+   "form_of_creative_work": [
+    "play"
+   ],
+   "authors": [
+    "Q7235"
+   ]
+  },
+  "Q1426781": {
+   "label": "Ion",
+   "instance_of": [
+    "Platonic dialogue",
+    "written work"
+   ],
+   "genre": [
+    "dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q859"
+   ]
+  },
+  "Q1435976": {
+   "label": "Hiero",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "historiography"
+   ],
+   "form_of_creative_work": [
+    "prose"
+   ],
+   "authors": [
+    "Q129772"
+   ]
+  },
+  "Q1474843": {
+   "label": "Menexenus",
+   "instance_of": [
+    "Platonic dialogue",
+    "written work"
+   ],
+   "genre": [
+    "dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q859"
+   ]
+  },
+  "Q14849816": {
+   "label": "Epistle of Ignatius to the Trallians",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [
+    "epistle"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q44170"
+   ]
+  },
+  "Q148643": {
+   "label": "Oedipus Rex",
+   "instance_of": [
+    "dramatic work"
+   ],
+   "genre": [
+    "Greek tragedy"
+   ],
+   "form_of_creative_work": [
+    "play"
+   ],
+   "authors": [
+    "Q7235"
+   ]
+  },
+  "Q156498": {
+   "label": "Theogony",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "narrative poetry"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q44233"
+   ]
+  },
+  "Q15715298": {
+   "label": "On the Refusal of a Pension",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q310164"
+   ]
+  },
+  "Q15715299": {
+   "label": "For Callias",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q310164"
+   ]
+  },
+  "Q1572220": {
+   "label": "Prometheus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q1619950": {
+   "label": "Hipparchus",
+   "instance_of": [
+    "Platonic dialogue",
+    "written work"
+   ],
+   "genre": [
+    "dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q859"
+   ]
+  },
+  "Q16327090": {
+   "label": "Herodotus or Aetion",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q16329966": {
+   "label": "Aegineticus",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q221182"
+   ]
+  },
+  "Q16331827": {
+   "label": "On the Property of Aristophanes",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q310164"
+   ]
+  },
+  "Q16332867": {
+   "label": "Parliament of the Gods",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q1653767": {
+   "label": "Clitophon",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [
+    "Socratic dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q859"
+   ]
+  },
+  "Q172891": {
+   "label": "Elements",
+   "instance_of": [
+    "reference work",
+    "written work"
+   ],
+   "genre": [
+    "treatise"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q8747"
+   ]
+  },
+  "Q17996006": {
+   "label": "Thirteenth Letter",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q859"
+   ]
+  },
+  "Q18146776": {
+   "label": "Olympic Odes",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "ode",
+    "lyric poetry"
+   ],
+   "form_of_creative_work": [
+    "poetry collection"
+   ],
+   "authors": [
+    "Q134929"
+   ]
+  },
+  "Q18485043": {
+   "label": "On the False Embassy",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q317089"
+   ]
+  },
+  "Q1896045": {
+   "label": "Rhetoric",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [
+    "treatise"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q868"
+   ]
+  },
+  "Q19086972": {
+   "label": "On the Natural Faculties",
+   "instance_of": [
+    "version, edition or translation"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q8778"
+   ]
+  },
+  "Q19131033": {
+   "label": "Apophras",
+   "instance_of": [
+    "version, edition or translation"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q19149509": {
+   "label": "Against Andocides",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q310164"
+   ]
+  },
+  "Q19156436": {
+   "label": "Der Eunuch",
+   "instance_of": [
+    "version, edition or translation"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q19166733": {
+   "label": "Tyrannicide",
+   "instance_of": [
+    "treatise",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847",
+    "Q19558843"
+   ]
+  },
+  "Q19175126": {
+   "label": "Isthmian Odes",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "ode",
+    "lyric poetry"
+   ],
+   "form_of_creative_work": [
+    "poetry collection"
+   ],
+   "authors": [
+    "Q134929"
+   ]
+  },
+  "Q19211057": {
+   "label": "Hermotimus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q19224655": {
+   "label": "For the Soldier",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q310164"
+   ]
+  },
+  "Q19224734": {
+   "label": "Against Subversion of the Ancestral Constitution",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q310164"
+   ]
+  },
+  "Q19239227": {
+   "label": "Life of Themistocles",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "biography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q19729643": {
+   "label": "Nigrinus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q19730140": {
+   "label": "Zeuxis or Antiochus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q19730174": {
+   "label": "On dance",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q19730231": {
+   "label": "The Double Indictment or Trials by Jury",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [
+    "novel"
+   ],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q19730288": {
+   "label": "The Ignorant Book-Collector",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q19740345": {
+   "label": "Life of Cicero",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "biography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q19740349": {
+   "label": "Life of Phocion",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "biography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q1975147": {
+   "label": "Dialogues of the Dead",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q2005313": {
+   "label": "Theages",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [
+    "dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q859"
+   ]
+  },
+  "Q20379619": {
+   "label": "Charon or the Inspectors",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [
+    "short story"
+   ],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q20379650": {
+   "label": "Fisher",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q20552324": {
+   "label": "Life of Otho",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "biography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q2137133": {
+   "label": "Enchiridion of Epictetus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "philosophy"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q31845",
+    "Q183144"
+   ]
+  },
+  "Q21504194": {
+   "label": "De tuenda sanitate praecepta",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "essay"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q21661373": {
+   "label": "Phalaris",
+   "instance_of": [
+    "group of literary works"
+   ],
+   "genre": [
+    "dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q220972": {
+   "label": "Philebus",
+   "instance_of": [
+    "Platonic dialogue",
+    "written work"
+   ],
+   "genre": [
+    "Socratic dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q859"
+   ]
+  },
+  "Q241077": {
+   "label": "Antigone",
+   "instance_of": [
+    "dramatic work"
+   ],
+   "genre": [
+    "Greek tragedy"
+   ],
+   "form_of_creative_work": [
+    "play"
+   ],
+   "authors": [
+    "Q7235"
+   ]
+  },
+  "Q241668": {
+   "label": "Minos",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [
+    "dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q859"
+   ]
+  },
+  "Q244161": {
+   "label": "Phaedo",
+   "instance_of": [
+    "Platonic dialogue",
+    "written work"
+   ],
+   "genre": [
+    "dialogue",
+    "Socratic dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q859"
+   ]
+  },
+  "Q24965301": {
+   "label": "Against Spudias",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q24965445": {
+   "label": "Against Stephanos",
+   "instance_of": [
+    "group of literary works"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q24965447": {
+   "label": "For Phormion",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q250816": {
+   "label": "The Histories",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q131169"
+   ]
+  },
+  "Q25207824": {
+   "label": "Epigrams",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [
+    "poetry collection"
+   ],
+   "authors": [
+    "Q6691"
+   ]
+  },
+  "Q25327034": {
+   "label": "Against the Stepmother for Poisoning",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q335560"
+   ]
+  },
+  "Q25535500": {
+   "label": "De domo",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q19558843"
+   ]
+  },
+  "Q2555163": {
+   "label": "Oeconomicus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "treatise",
+    "Socratic dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q129772"
+   ]
+  },
+  "Q262557": {
+   "label": "Epistle of Barnabas",
+   "instance_of": [
+    "letter",
+    "New Testament apocrypha"
+   ],
+   "genre": [
+    "apocryphal epistle"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q185856"
+   ]
+  },
+  "Q264241": {
+   "label": "Gorgias",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [
+    "dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q859"
+   ]
+  },
+  "Q264714": {
+   "label": "Poetics",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [
+    "treatise"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q868"
+   ]
+  },
+  "Q267634": {
+   "label": "Crito",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "Socratic dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q859"
+   ]
+  },
+  "Q27214182": {
+   "label": "Nemean Odes",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "lyric poetry"
+   ],
+   "form_of_creative_work": [
+    "poetry collection"
+   ],
+   "authors": [
+    "Q134929"
+   ]
+  },
+  "Q273668": {
+   "label": "Apology",
+   "instance_of": [
+    "apologia",
+    "Platonic dialogue",
+    "written work"
+   ],
+   "genre": [
+    "apologia",
+    "Socratic dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q859"
+   ]
+  },
+  "Q27663867": {
+   "label": "Q27663867",
+   "instance_of": [],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": []
+  },
+  "Q278658": {
+   "label": "Symposium",
+   "instance_of": [
+    "literary work",
+    "creative work"
+   ],
+   "genre": [
+    "Socratic dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q129772"
+   ]
+  },
+  "Q286381": {
+   "label": "Medea",
+   "instance_of": [
+    "dramatic work"
+   ],
+   "genre": [
+    "Greek tragedy"
+   ],
+   "form_of_creative_work": [
+    "play"
+   ],
+   "authors": [
+    "Q48305"
+   ]
+  },
+  "Q28942548": {
+   "label": "Comparationis Aristophanis et Menandri compendium",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "literary criticism"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q28942551": {
+   "label": "Vitae decem oratorum",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "essay"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q2657275"
+   ]
+  },
+  "Q28942560": {
+   "label": "Quaestiones Romanae",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "essay"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q28956679": {
+   "label": "Menippus or The Descent Into Hades",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q2915316": {
+   "label": "The Life of Flavius Josephus",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [
+    "autobiography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q134461"
+   ]
+  },
+  "Q294001": {
+   "label": "Oedipus at Colonus",
+   "instance_of": [
+    "dramatic work"
+   ],
+   "genre": [
+    "Greek tragedy"
+   ],
+   "form_of_creative_work": [
+    "play"
+   ],
+   "authors": [
+    "Q7235"
+   ]
+  },
+  "Q29655139": {
+   "label": "Lover of Lies",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q29788467": {
+   "label": "Aphorisms",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q5264"
+   ]
+  },
+  "Q2995964": {
+   "label": "Against Timarchus",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q317089"
+   ]
+  },
+  "Q3020352": {
+   "label": "On Ancient Medicine",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [
+    "treatise",
+    "scientific non-fiction literature"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q5264"
+   ]
+  },
+  "Q30916219": {
+   "label": "On the Trierarchic Crown",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q30916226": {
+   "label": "Against Aphobus I",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q30916234": {
+   "label": "Against Onetor I",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q3132462": {
+   "label": "Economics",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q1783131"
+   ]
+  },
+  "Q331100": {
+   "label": "On Horsemanship",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q129772"
+   ]
+  },
+  "Q331135": {
+   "label": "Against Apion",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q134461"
+   ]
+  },
+  "Q3320792": {
+   "label": "Agamemnon",
+   "instance_of": [
+    "dramatic work"
+   ],
+   "genre": [
+    "Greek tragedy"
+   ],
+   "form_of_creative_work": [
+    "play"
+   ],
+   "authors": [
+    "Q40939"
+   ]
+  },
+  "Q3411444": {
+   "label": "Pythian Odes",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "ode",
+    "lyric poetry"
+   ],
+   "form_of_creative_work": [
+    "poetry collection"
+   ],
+   "authors": [
+    "Q134929"
+   ]
+  },
+  "Q3438430": {
+   "label": "On the Syrian Goddess",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q35160": {
+   "label": "Odyssey",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "epic poem",
+    "adventure fiction"
+   ],
+   "form_of_creative_work": [
+    "novel"
+   ],
+   "authors": [
+    "Q6691"
+   ]
+  },
+  "Q3560949": {
+   "label": "Passing of Peregrinus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q3606509": {
+   "label": "Agesilaus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "historiography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q129772"
+   ]
+  },
+  "Q3610422": {
+   "label": "Alexander the False Prophet",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "biography",
+    "polemical lampoon"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q3689204": {
+   "label": "Against Eratosthenes",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [
+    "rhetoric"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q310164"
+   ]
+  },
+  "Q3706676": {
+   "label": "Dialogues of the Gods",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "satire"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q3706679": {
+   "label": "Dialogues of the Courtesans",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q3706680": {
+   "label": "Dialogues of the Sea-Gods",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q371884": {
+   "label": "Timaeus",
+   "instance_of": [
+    "Platonic dialogue",
+    "written work"
+   ],
+   "genre": [
+    "Socratic dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q859"
+   ]
+  },
+  "Q375786": {
+   "label": "Hippolytus",
+   "instance_of": [
+    "dramatic work"
+   ],
+   "genre": [
+    "Greek tragedy"
+   ],
+   "form_of_creative_work": [
+    "play"
+   ],
+   "authors": [
+    "Q48305"
+   ]
+  },
+  "Q3791622": {
+   "label": "Icaromenippus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q3825645": {
+   "label": "Description of Greece",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "travel book"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q192931"
+   ]
+  },
+  "Q3838968": {
+   "label": "Lucius or The Ass",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "Ancient Greek novel"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q19558843"
+   ]
+  },
+  "Q3893205": {
+   "label": "Panegyricus",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [
+    "panegyric"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q221182"
+   ]
+  },
+  "Q3899542": {
+   "label": "On the Murder of Eratosthenes",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q310164"
+   ]
+  },
+  "Q3908524": {
+   "label": "Ways and Means",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [
+    "essay"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q129772"
+   ]
+  },
+  "Q3974429": {
+   "label": "Roman History",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q190368"
+   ]
+  },
+  "Q412341": {
+   "label": "Ajax",
+   "instance_of": [
+    "dramatic work"
+   ],
+   "genre": [
+    "Greek tragedy"
+   ],
+   "form_of_creative_work": [
+    "play"
+   ],
+   "authors": [
+    "Q7235"
+   ]
+  },
+  "Q41462142": {
+   "label": "Olympiacos",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q310164"
+   ]
+  },
+  "Q41660410": {
+   "label": "Against Aristogeiton",
+   "instance_of": [
+    "group of literary works"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q42185392": {
+   "label": "Air, Waters, and Places",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q5264"
+   ]
+  },
+  "Q4691027": {
+   "label": "Against Androtion",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q4691037": {
+   "label": "Against Leptines",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q4691045": {
+   "label": "Against Meidias",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q4691051": {
+   "label": "Against Simon",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q310164"
+   ]
+  },
+  "Q4691054": {
+   "label": "Against Timocrates",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q4691094": {
+   "label": "Against the Sophists",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q221182"
+   ]
+  },
+  "Q471715": {
+   "label": "Sophist",
+   "instance_of": [
+    "Platonic dialogue",
+    "written work"
+   ],
+   "genre": [
+    "Socratic dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q859"
+   ]
+  },
+  "Q47298815": {
+   "label": "Consolatio ad Apollonium",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "consolatio"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q2657275"
+   ]
+  },
+  "Q474537": {
+   "label": "Nicomachean Ethics",
+   "instance_of": [
+    "text",
+    "literary work"
+   ],
+   "genre": [
+    "treatise"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q868"
+   ]
+  },
+  "Q4774689": {
+   "label": "Antidosis",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q221182"
+   ]
+  },
+  "Q486727": {
+   "label": "Symposium",
+   "instance_of": [
+    "Platonic dialogue",
+    "written work"
+   ],
+   "genre": [
+    "Socratic dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q859"
+   ]
+  },
+  "Q506546": {
+   "label": "Seven against Thebes",
+   "instance_of": [
+    "dramatic work"
+   ],
+   "genre": [
+    "Greek tragedy"
+   ],
+   "form_of_creative_work": [
+    "play"
+   ],
+   "authors": [
+    "Q40939"
+   ]
+  },
+  "Q50809824": {
+   "label": "Istoriya",
+   "instance_of": [
+    "version, edition or translation"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41683"
+   ]
+  },
+  "Q512802": {
+   "label": "Andromache",
+   "instance_of": [
+    "dramatic work"
+   ],
+   "genre": [
+    "Greek tragedy"
+   ],
+   "form_of_creative_work": [
+    "play"
+   ],
+   "authors": [
+    "Q48305"
+   ]
+  },
+  "Q51853100": {
+   "label": "The Scythian or the Consul",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q51853482": {
+   "label": "The Eunuch",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "satire"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q51854239": {
+   "label": "Essays in Portraiture",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q51854772": {
+   "label": "The Loves (Pseudo-Lucian)",
+   "instance_of": [
+    "version, edition or translation"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q19558843"
+   ]
+  },
+  "Q51866741": {
+   "label": "Slander",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q51867462": {
+   "label": "Demonax",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q19558843"
+   ]
+  },
+  "Q51868388": {
+   "label": "Harmonides",
+   "instance_of": [
+    "version, edition or translation"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q51870982": {
+   "label": "A Conversation with Hesiod",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q51871125": {
+   "label": "The runaways",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q51879002": {
+   "label": "The Ship or The Wishes",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q51879102": {
+   "label": "Saturnalia",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q51879136": {
+   "label": "Amber or The Swans",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q51879190": {
+   "label": "Dionysus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q51879387": {
+   "label": "On Sacrifices",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q51879396": {
+   "label": "Hippias or the Bath",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q51879408": {
+   "label": "On Salaried Posts in Great Houses",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q51879421": {
+   "label": "A Slip of the Tongue in Greeting",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q51879442": {
+   "label": "Disowned",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q51879570": {
+   "label": "Dialogues of the Sea",
+   "instance_of": [
+    "version, edition or translation"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q51928026": {
+   "label": "On Mourning",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q520328": {
+   "label": "Protagoras",
+   "instance_of": [
+    "Platonic dialogue",
+    "written work"
+   ],
+   "genre": [
+    "Socratic dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q859"
+   ]
+  },
+  "Q523227": {
+   "label": "Iphigenia in Tauris",
+   "instance_of": [
+    "dramatic work"
+   ],
+   "genre": [
+    "Greek tragedy",
+    "tragicomedy"
+   ],
+   "form_of_creative_work": [
+    "play"
+   ],
+   "authors": [
+    "Q48305"
+   ]
+  },
+  "Q5256369": {
+   "label": "Demosthenes' Funeral Oration",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q5393672": {
+   "label": "On the E at Delphi",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q5395414": {
+   "label": "Erotic Essay",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q978138"
+   ]
+  },
+  "Q540161": {
+   "label": "Electra",
+   "instance_of": [
+    "dramatic work"
+   ],
+   "genre": [
+    "Greek tragedy"
+   ],
+   "form_of_creative_work": [
+    "play"
+   ],
+   "authors": [
+    "Q48305"
+   ]
+  },
+  "Q5407883": {
+   "label": "Against Colotes",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q5467107": {
+   "label": "For the Megalopolitans",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q5475847": {
+   "label": "On the Malice of Herodotus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "literary criticism"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q5509109": {
+   "label": "Funeral Oration",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q310164"
+   ]
+  },
+  "Q555862": {
+   "label": "Phaedrus",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [
+    "Socratic dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q859"
+   ]
+  },
+  "Q56069558": {
+   "label": "The Oath",
+   "instance_of": [
+    "version, edition or translation"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q5264"
+   ]
+  },
+  "Q56503174": {
+   "label": "Lives. Caesar",
+   "instance_of": [
+    "version, edition or translation"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q56563197": {
+   "label": "Del mangiare carne",
+   "instance_of": [
+    "version, edition or translation"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q56563399": {
+   "label": "Il volto della luna",
+   "instance_of": [
+    "version, edition or translation"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q56563484": {
+   "label": "Iside e Osiride",
+   "instance_of": [
+    "version, edition or translation"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q572073": {
+   "label": "Rival Lovers",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q859"
+   ]
+  },
+  "Q58852110": {
+   "label": "The Phœnician Maidens",
+   "instance_of": [
+    "version, edition or translation"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q48305"
+   ]
+  },
+  "Q599487": {
+   "label": "Shield of Heracles",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "epic poem"
+   ],
+   "form_of_creative_work": [
+    "poem"
+   ],
+   "authors": [
+    "Q2115679"
+   ]
+  },
+  "Q614607": {
+   "label": "Ion",
+   "instance_of": [
+    "dramatic work"
+   ],
+   "genre": [
+    "Greek tragedy",
+    "melodrama"
+   ],
+   "form_of_creative_work": [
+    "play"
+   ],
+   "authors": [
+    "Q48305"
+   ]
+  },
+  "Q614640": {
+   "label": "Hippias Minor",
+   "instance_of": [
+    "Platonic dialogue",
+    "literary work"
+   ],
+   "genre": [
+    "Socratic dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q859"
+   ]
+  },
+  "Q61632188": {
+   "label": "Lives of Eminent Philosophers 2.5. Socrates",
+   "instance_of": [
+    "version, edition or translation"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q59138"
+   ]
+  },
+  "Q619580": {
+   "label": "Apology of Socrates to the Jury",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "essay"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q129772"
+   ]
+  },
+  "Q63400067": {
+   "label": "Heracles Mad",
+   "instance_of": [
+    "version, edition or translation",
+    "edition of a translation"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q48305"
+   ]
+  },
+  "Q634846": {
+   "label": "Hippias Major",
+   "instance_of": [
+    "Platonic dialogue",
+    "written work"
+   ],
+   "genre": [
+    "dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q859"
+   ]
+  },
+  "Q63721447": {
+   "label": "Rhesus",
+   "instance_of": [
+    "version, edition or translation",
+    "edition of a translation"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q48305"
+   ]
+  },
+  "Q639493": {
+   "label": "History of the Peloponnesian War",
+   "instance_of": [
+    "historical non-fiction work"
+   ],
+   "genre": [
+    "historiography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41683"
+   ]
+  },
+  "Q64352709": {
+   "label": "Trachinki",
+   "instance_of": [
+    "version, edition or translation"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q7235"
+   ]
+  },
+  "Q648889": {
+   "label": "Euthyphro",
+   "instance_of": [
+    "Platonic dialogue",
+    "literary work"
+   ],
+   "genre": [
+    "Socratic dialogue"
+   ],
+   "form_of_creative_work": [
+    "prose"
+   ],
+   "authors": [
+    "Q859"
+   ]
+  },
+  "Q6499786": {
+   "label": "Euthydemus",
+   "instance_of": [
+    "Platonic dialogue",
+    "written work"
+   ],
+   "genre": [
+    "dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q859"
+   ]
+  },
+  "Q656036": {
+   "label": "Eudemian Ethics",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [
+    "treatise"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q868"
+   ]
+  },
+  "Q65731857": {
+   "label": "Judgment of the Goddesses",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q661655": {
+   "label": "Metaphysics",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [
+    "treatise"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q868"
+   ]
+  },
+  "Q663886": {
+   "label": "Orestes",
+   "instance_of": [
+    "dramatic work"
+   ],
+   "genre": [
+    "Greek tragedy"
+   ],
+   "form_of_creative_work": [
+    "play"
+   ],
+   "authors": [
+    "Q48305"
+   ]
+  },
+  "Q6646617": {
+   "label": "Third Philippic",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q667285": {
+   "label": "Works and Days",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "poetry",
+    "didactic poetry"
+   ],
+   "form_of_creative_work": [
+    "poem"
+   ],
+   "authors": [
+    "Q44233"
+   ]
+  },
+  "Q669911": {
+   "label": "Statesman",
+   "instance_of": [
+    "Platonic dialogue",
+    "written work"
+   ],
+   "genre": [
+    "dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q859"
+   ]
+  },
+  "Q672319": {
+   "label": "The Suppliants",
+   "instance_of": [
+    "dramatic work"
+   ],
+   "genre": [
+    "Greek tragedy"
+   ],
+   "form_of_creative_work": [
+    "play"
+   ],
+   "authors": [
+    "Q48305"
+   ]
+  },
+  "Q674638": {
+   "label": "Hellenica",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "historiography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q129772"
+   ]
+  },
+  "Q690653": {
+   "label": "Geography",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [
+    "treatise"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q45936"
+   ]
+  },
+  "Q69539": {
+   "label": "Politics",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "treatise"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q868"
+   ]
+  },
+  "Q7089276": {
+   "label": "Olynthiacs",
+   "instance_of": [
+    "group of literary works"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q7091256": {
+   "label": "On a Wound by Premeditation",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q310164"
+   ]
+  },
+  "Q7091317": {
+   "label": "On the Chersonese",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q7091351": {
+   "label": "On the False Embassy",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q7091405": {
+   "label": "On the Liberty of the Rhodians",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q7091433": {
+   "label": "On the Navy",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q7091460": {
+   "label": "On the Peace",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q7091533": {
+   "label": "On the Sacred Disease",
+   "instance_of": [
+    "treatise"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q5264"
+   ]
+  },
+  "Q73112": {
+   "label": "Anabasis",
+   "instance_of": [
+    "reference work",
+    "literary work"
+   ],
+   "genre": [
+    "travel book",
+    "historiography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q129772"
+   ]
+  },
+  "Q733158": {
+   "label": "Ichneutae",
+   "instance_of": [
+    "dramatic work"
+   ],
+   "genre": [
+    "satyr play"
+   ],
+   "form_of_creative_work": [
+    "play"
+   ],
+   "authors": [
+    "Q7235"
+   ]
+  },
+  "Q733444": {
+   "label": "Electra",
+   "instance_of": [
+    "dramatic work"
+   ],
+   "genre": [
+    "Greek tragedy",
+    "thriller"
+   ],
+   "form_of_creative_work": [
+    "play"
+   ],
+   "authors": [
+    "Q7235"
+   ]
+  },
+  "Q746253": {
+   "label": "Meno",
+   "instance_of": [
+    "Platonic dialogue",
+    "written work"
+   ],
+   "genre": [
+    "dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q859"
+   ]
+  },
+  "Q746583": {
+   "label": "Histories",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [
+    "historiography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q26825"
+   ]
+  },
+  "Q749054": {
+   "label": "Philippic",
+   "instance_of": [
+    "group of literary works"
+   ],
+   "genre": [
+    "apologia",
+    "philippic"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q752285": {
+   "label": "Laws",
+   "instance_of": [
+    "Platonic dialogue",
+    "written work"
+   ],
+   "genre": [
+    "dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q859"
+   ]
+  },
+  "Q780818": {
+   "label": "Halcyon",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q859",
+    "Q19558843"
+   ]
+  },
+  "Q781206": {
+   "label": "Charmides",
+   "instance_of": [
+    "Platonic dialogue",
+    "written work"
+   ],
+   "genre": [
+    "Socratic dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q859"
+   ]
+  },
+  "Q783244": {
+   "label": "A True Story",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "science fiction",
+    "satire",
+    "fantasy"
+   ],
+   "form_of_creative_work": [
+    "novel"
+   ],
+   "authors": [
+    "Q177847"
+   ]
+  },
+  "Q788458": {
+   "label": "The Persians",
+   "instance_of": [
+    "dramatic work"
+   ],
+   "genre": [
+    "Greek tragedy"
+   ],
+   "form_of_creative_work": [
+    "play"
+   ],
+   "authors": [
+    "Q40939"
+   ]
+  },
+  "Q8275": {
+   "label": "Iliad",
+   "instance_of": [
+    "oral poetry",
+    "literary work"
+   ],
+   "genre": [
+    "epic poem"
+   ],
+   "form_of_creative_work": [
+    "long poem"
+   ],
+   "authors": [
+    "Q6691"
+   ]
+  },
+  "Q83746321": {
+   "label": "All the works of Epictetus which are now extant",
+   "instance_of": [
+    "version, edition or translation",
+    "editorial collection"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q183144"
+   ]
+  },
+  "Q842337": {
+   "label": "Parallel Lives",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "collective biography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q846241": {
+   "label": "Theaetetus",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [
+    "dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q859"
+   ]
+  },
+  "Q846870": {
+   "label": "Prometheus Bound",
+   "instance_of": [
+    "dramatic work"
+   ],
+   "genre": [
+    "Greek tragedy"
+   ],
+   "form_of_creative_work": [
+    "play"
+   ],
+   "authors": [
+    "Q40939"
+   ]
+  },
+  "Q868447": {
+   "label": "The Clouds",
+   "instance_of": [
+    "dramatic work"
+   ],
+   "genre": [
+    "Old Comedy"
+   ],
+   "form_of_creative_work": [
+    "play"
+   ],
+   "authors": [
+    "Q43353"
+   ]
+  },
+  "Q87193796": {
+   "label": "De liberis educandis",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87193815": {
+   "label": "De curiositate",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87195448": {
+   "label": "De recta ratione audiendi",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87195455": {
+   "label": "De fortuna",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87195456": {
+   "label": "De virtute et vitio",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87195458": {
+   "label": "De superstitione",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87196154": {
+   "label": "Quaestiones Graecae",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87196159": {
+   "label": "Instituta Laconica",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87196160": {
+   "label": "Lacaenarum apophthegmata",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87196822": {
+   "label": "De virtute morali",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87196832": {
+   "label": "De tranquillitate animi",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "treatise"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87196905": {
+   "label": "Animine an corporis affectiones sint peiores",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87196909": {
+   "label": "De garrulitate",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87196935": {
+   "label": "De exilio",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87197490": {
+   "label": "De placitis philosophorum",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "Doxography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q2657275"
+   ]
+  },
+  "Q87197496": {
+   "label": "Quaestiones naturales",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87197510": {
+   "label": "De primo frigido",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87198188": {
+   "label": "Epitome libri de animae procreatione in Timaeo",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87198553": {
+   "label": "De musica",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q2657275"
+   ]
+  },
+  "Q87207955": {
+   "label": "Life of Theseus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "biography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87208306": {
+   "label": "Life of Solon",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "biography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87208362": {
+   "label": "Life of Alcibiades",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "biography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87208371": {
+   "label": "Life of Pericles",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "biography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87208469": {
+   "label": "Life of Timoleon",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "biography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87208828": {
+   "label": "Life of Cimon",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "biography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87208851": {
+   "label": "Life of Lysander",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "biography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87209759": {
+   "label": "Life of Dion",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "biography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87209763": {
+   "label": "Life of Agesilaus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "biography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87209824": {
+   "label": "Life of Aratus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "biography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87209968": {
+   "label": "Life of Artaxerxes II",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "biography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87210068": {
+   "label": "Life of Cleomenes",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "biography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87210075": {
+   "label": "Life of Agis",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "biography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87210366": {
+   "label": "Life of Marcellus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "biography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87210369": {
+   "label": "Life of Sertorius",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "biography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87210373": {
+   "label": "Life of Pompey",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "biography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87210374": {
+   "label": "Life of Brutus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "biography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87210378": {
+   "label": "Life of Coriolanus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "biography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87210388": {
+   "label": "Life of Camillus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "biography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87210391": {
+   "label": "Life of Romulus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "biography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87211095": {
+   "label": "Life of Aemilius Paullus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "biography"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87212460": {
+   "label": "Against Ctesiphon",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q317089"
+   ]
+  },
+  "Q87213118": {
+   "label": "Against Leocrates",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q373685"
+   ]
+  },
+  "Q87737021": {
+   "label": "On the Mysteries",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q391654"
+   ]
+  },
+  "Q87737023": {
+   "label": "On the Peace with Sparta",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q391654"
+   ]
+  },
+  "Q87737061": {
+   "label": "Speech on Twelve Years",
+   "instance_of": [
+    "oration",
+    "written work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q211430"
+   ]
+  },
+  "Q87737768": {
+   "label": "Against Demosthenes",
+   "instance_of": [
+    "oration",
+    "written work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q473421"
+   ]
+  },
+  "Q87737769": {
+   "label": "Against Aristogeiton",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q473421"
+   ]
+  },
+  "Q87737770": {
+   "label": "Against Philocles",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q473421"
+   ]
+  },
+  "Q87738364": {
+   "label": "On the Choreutes",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q335560"
+   ]
+  },
+  "Q87738365": {
+   "label": "On the Murder of Herodes",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q335560"
+   ]
+  },
+  "Q87738401": {
+   "label": "On Organization",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253",
+    "Q978138"
+   ]
+  },
+  "Q87738403": {
+   "label": "Against Aristocrates",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q87738406": {
+   "label": "Against Apatourius",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q87738407": {
+   "label": "Against Zenothemis",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q87738408": {
+   "label": "Against Phormio",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q87738409": {
+   "label": "Against Lacritus",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q87738410": {
+   "label": "Against Pantaenetus",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q87738411": {
+   "label": "Against Nausimachus and Xenopeithes",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q87738416": {
+   "label": "Against Macartatus",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q87738417": {
+   "label": "Against Leochares",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q87738419": {
+   "label": "Against Euergus and Mnesibulus",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q87738422": {
+   "label": "Against Timotheus",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q87738423": {
+   "label": "Against Olympiodorus",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q87738424": {
+   "label": "Against Polycles",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q87738425": {
+   "label": "Against Callippus",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q87738426": {
+   "label": "Against Nicostratus",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q87738427": {
+   "label": "Against Conon",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q87738429": {
+   "label": "Against Dionysodorus",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q87738430": {
+   "label": "Against Callicles",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q87738431": {
+   "label": "Against Theocrines",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q87738432": {
+   "label": "Against Eubulides",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q87740733": {
+   "label": "Defense in the Matter of the Olive Stump",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q310164"
+   ]
+  },
+  "Q87740736": {
+   "label": "Against Agoratus",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q310164"
+   ]
+  },
+  "Q87740737": {
+   "label": "In Defense of Mantitheus",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q310164"
+   ]
+  },
+  "Q87740741": {
+   "label": "On The Property Of Eraton",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q310164"
+   ]
+  },
+  "Q87740744": {
+   "label": "Against Pancleon",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q310164"
+   ]
+  },
+  "Q87740746": {
+   "label": "Defense Against a Charge of Subverting the Democracy",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q310164"
+   ]
+  },
+  "Q87740748": {
+   "label": "Against Nicomachus",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q310164"
+   ]
+  },
+  "Q87740749": {
+   "label": "Against Ergocles",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q310164"
+   ]
+  },
+  "Q87740751": {
+   "label": "Against Diogeiton",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q310164"
+   ]
+  },
+  "Q87740752": {
+   "label": "Against Philon",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q310164"
+   ]
+  },
+  "Q87746367": {
+   "label": "Against Callimachus",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q221182"
+   ]
+  },
+  "Q87746368": {
+   "label": "On the Team of Horses",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q221182"
+   ]
+  },
+  "Q87746370": {
+   "label": "Trapeziticus",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q221182"
+   ]
+  },
+  "Q87746371": {
+   "label": "Helen",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q221182"
+   ]
+  },
+  "Q87746372": {
+   "label": "Busiris",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q221182"
+   ]
+  },
+  "Q87746374": {
+   "label": "Plataicus",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q221182"
+   ]
+  },
+  "Q87746377": {
+   "label": "Evagoras",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q221182"
+   ]
+  },
+  "Q87746379": {
+   "label": "Archidamus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q221182"
+   ]
+  },
+  "Q87746381": {
+   "label": "Areopagiticus",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q221182"
+   ]
+  },
+  "Q87746382": {
+   "label": "On the peace",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q221182"
+   ]
+  },
+  "Q87746383": {
+   "label": "Philip",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q221182"
+   ]
+  },
+  "Q87746403": {
+   "label": "Panathenaicus",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q221182"
+   ]
+  },
+  "Q87763178": {
+   "label": "Epinician Odes",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "epinikion"
+   ],
+   "form_of_creative_work": [
+    "poetry collection"
+   ],
+   "authors": [
+    "Q310681"
+   ]
+  },
+  "Q87763179": {
+   "label": "Dithyrambs",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [
+    "dithyramb"
+   ],
+   "form_of_creative_work": [
+    "poetry collection"
+   ],
+   "authors": [
+    "Q310681"
+   ]
+  },
+  "Q87778189": {
+   "label": "Accusation of Calumny",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q310164"
+   ]
+  },
+  "Q87778206": {
+   "label": "Q87778206",
+   "instance_of": [],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": []
+  },
+  "Q87778209": {
+   "label": "Defence Against A Charge Of Taking Bribes",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q310164"
+   ]
+  },
+  "Q87778213": {
+   "label": "On the Scrutiny of Evandros",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q310164"
+   ]
+  },
+  "Q87778215": {
+   "label": "Against Epicrates and his Fellow-envoys",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q310164"
+   ]
+  },
+  "Q87778222": {
+   "label": "Against Philocrates",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q310164"
+   ]
+  },
+  "Q87778843": {
+   "label": "Comparison of Theseus and Romulus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87778848": {
+   "label": "Comparison of Solon and Publicola",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87778851": {
+   "label": "Comparison of Pericles and Fabius Maximus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87778854": {
+   "label": "Comparison of Alcibiades and Coriolanus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87778856": {
+   "label": "Comparison of Timoleon and Aemilius",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87778861": {
+   "label": "Comparison of Pelopidas and Marcellus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87778864": {
+   "label": "Comparison of Aristides and Cato",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87778867": {
+   "label": "Comparison of Philopoemen and Titus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87778870": {
+   "label": "Comparison of Lysander and Sulla",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87778873": {
+   "label": "Comparison of Cimon and Lucullus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87778876": {
+   "label": "Comparison of Nicias and Crassus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87778880": {
+   "label": "Comparison of Eumenes and Sertorius",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87778886": {
+   "label": "Comparison of Agesilaus and Pompey",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87778888": {
+   "label": "Comparison of Agis and Cleomenes and the Gracchi",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87778891": {
+   "label": "Comparison of Demosthenes and Cicero",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87778893": {
+   "label": "Comparison of Demetrius and Antony",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87778894": {
+   "label": "Comparison of Dion and Brutus",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  },
+  "Q87779646": {
+   "label": "On the Estate of Cleonymos",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q365097"
+   ]
+  },
+  "Q87779649": {
+   "label": "On the Estate of Menecles",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q365097"
+   ]
+  },
+  "Q87779663": {
+   "label": "On the Estate of Pyrrhos",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q365097"
+   ]
+  },
+  "Q87779681": {
+   "label": "On the Estate of Dicaeogenes",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q365097"
+   ]
+  },
+  "Q87779691": {
+   "label": "On the Estate of Philoctemon",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q365097"
+   ]
+  },
+  "Q87779701": {
+   "label": "On the Estate of Apollodoros",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q365097"
+   ]
+  },
+  "Q87779711": {
+   "label": "On the Estate of Ciron",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q365097"
+   ]
+  },
+  "Q87779722": {
+   "label": "On the Estate of Astyphilos",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q365097"
+   ]
+  },
+  "Q87779733": {
+   "label": "On the Estate of Aristarchos",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q365097"
+   ]
+  },
+  "Q87779740": {
+   "label": "On the Estate of Hagnias",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q365097"
+   ]
+  },
+  "Q87779750": {
+   "label": "For Euphiletos",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q365097"
+   ]
+  },
+  "Q898808": {
+   "label": "The Shepherd of Hermas",
+   "instance_of": [
+    "New Testament apocrypha",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q1799472"
+   ]
+  },
+  "Q914111": {
+   "label": "Epistle of Polycarp to the Philippians",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [
+    "letter"
+   ],
+   "authors": [
+    "Q192371"
+   ]
+  },
+  "Q924977": {
+   "label": "Lysis",
+   "instance_of": [
+    "written work"
+   ],
+   "genre": [
+    "dialogue"
+   ],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q859"
+   ]
+  },
+  "Q934597": {
+   "label": "The Bacchae",
+   "instance_of": [
+    "dramatic work"
+   ],
+   "genre": [
+    "Greek tragedy"
+   ],
+   "form_of_creative_work": [
+    "play"
+   ],
+   "authors": [
+    "Q48305"
+   ]
+  },
+  "Q945342": {
+   "label": "Trachiniae",
+   "instance_of": [
+    "dramatic work"
+   ],
+   "genre": [
+    "Greek tragedy"
+   ],
+   "form_of_creative_work": [
+    "play"
+   ],
+   "authors": [
+    "Q7235"
+   ]
+  },
+  "Q969706": {
+   "label": "On the Crown",
+   "instance_of": [
+    "oration",
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q117253"
+   ]
+  },
+  "Q98582179": {
+   "label": "De amore",
+   "instance_of": [
+    "literary work"
+   ],
+   "genre": [],
+   "form_of_creative_work": [],
+   "authors": [
+    "Q41523"
+   ]
+  }
+ }
+}

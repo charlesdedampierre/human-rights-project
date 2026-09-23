@@ -1,10 +1,11 @@
 import types
+from datetime import date
 from typing import Literal, Union, get_args, get_origin
 
 import duckdb
 from pydantic import BaseModel
 
-SCALARS = {str: "VARCHAR", int: "BIGINT", float: "DOUBLE", bool: "BOOLEAN"}
+SCALARS = {str: "VARCHAR", int: "BIGINT", float: "DOUBLE", bool: "BOOLEAN", date: "DATE"}
 
 
 def duckdb_type(annotation) -> str:
