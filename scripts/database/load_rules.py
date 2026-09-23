@@ -39,7 +39,18 @@ DIMENSIONS = {
     "opinion_vs_fact": "opinion_vs_fact_reasoning",
     "tautology": "tautology_reasoning",
 }
-GROUP_CRITERIA = ["c_sex", "c_age", "c_ownership_status", "c_ancestry", "c_residence", "c_wealth", "c_kinship_role", "c_occupation", "requires_rights_definition"]
+GROUP_CRITERIA = {
+    "c_sex": "group_criterion_sex",
+    "c_age": "group_criterion_age",
+    "c_ownership_status": "group_criterion_ownership_status",
+    "c_ancestry": "group_criterion_ancestry",
+    "c_residence": "group_criterion_residence",
+    "c_wealth": "group_criterion_wealth",
+    "c_kinship_role": "group_criterion_kinship_role",
+    "c_occupation": "group_criterion_occupation",
+    "requires_rights_definition": "group_requires_rights_definition",
+    "emic_label": "group_emic_label",
+}
 
 
 def run_log(folder: Path) -> dict:
@@ -128,9 +139,8 @@ def build_rule(rule_id: str, sources: dict) -> Rule:
 
     if (extracted["group"], polity) in sources["group_criteria"]:
         criteria, run = sources["group_criteria"][(extracted["group"], polity)]
-        for name in GROUP_CRITERIA:
-            fields[f"group_{name}"] = answer(criteria.get(name), criteria.get("criterion_reasoning"), run)
-        fields["group_emic_label"] = answer(criteria.get("emic_label"), criteria.get("criterion_reasoning"), run)
+        for key, field in GROUP_CRITERIA.items():
+            fields[field] = answer(criteria.get(key), criteria.get("criterion_reasoning"), run)
 
     return Rule(**fields)
 
@@ -163,8 +173,7 @@ def compare_with_final(rules: list[Rule]) -> Counter:
         "rule_date": lambda r: value(r.rule_date),
         **{score: (lambda r, s=score: value(getattr(r, s))) for score in DIMENSIONS if score != "rule_contemporarity"},
         "rule_contemporarity": lambda r: None if value(r.rule_contemporarity) is None else 1 - value(r.rule_contemporarity),
-        **{name: (lambda r, n=name: value(getattr(r, f"group_{n}"))) for name in GROUP_CRITERIA},
-        "emic_label": lambda r: value(r.group_emic_label),
+        **{key: (lambda r, f=field: value(getattr(r, f))) for key, field in GROUP_CRITERIA.items()},
     }
     mismatches = Counter()
     for rule in rules:
