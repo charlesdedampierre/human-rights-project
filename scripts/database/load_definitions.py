@@ -7,14 +7,37 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from database import definitions
-from database.datamodel import ArchetypeGroup, Criterion, CriterionValue, RightCategory
+from database.datamodel import ArchetypeGroup, Criterion, RightCategory
 from database.schema import create_table, insert_rows
 
 DB_PATH = ROOT / "data" / "database" / "human_rights.duckdb"
 
 
+def polarity(criterion: dict, value: str) -> str | None:
+    if criterion["positive_value"] is None:
+        return None
+    if value == criterion["positive_value"]:
+        return "positive"
+    return "negative" if value in criterion["negative_values"] else "neutral"
+
+
+def criterion_row(criterion: dict, value: str | None, position: int) -> Criterion:
+    return Criterion(
+        name=criterion["name"],
+        value=value,
+        polarity=polarity(criterion, value),
+        label=criterion["positive_label"] if value == criterion["positive_value"] else None,
+        group_field=criterion["group_field"],
+        position=position,
+    )
+
+
 def read_criteria() -> list[Criterion]:
-    return [Criterion(**criterion, position=position) for position, criterion in enumerate(definitions.CRITERIA, start=1)]
+    return [
+        criterion_row(criterion, value, position)
+        for position, criterion in enumerate(definitions.CRITERIA, start=1)
+        for value in (criterion["values"] or [None])
+    ]
 
 
 def read_right_categories() -> list[RightCategory]:
@@ -23,11 +46,13 @@ def read_right_categories() -> list[RightCategory]:
 
 
 def read_archetype_groups() -> list[ArchetypeGroup]:
+    by_name = {criterion["name"]: criterion for criterion in definitions.CRITERIA}
+    positions = {criterion["name"]: position for position, criterion in enumerate(definitions.CRITERIA, start=1)}
     return [
         ArchetypeGroup(
             name=name,
             polity=definitions.POLITY,
-            criteria=[CriterionValue(criterion=criterion, value=value) for criterion, value in criteria.items()],
+            criteria=[criterion_row(by_name[name], value, positions[name]) for name, value in criteria.items()],
             population=definitions.POPULATION.get(name),
         )
         for name, criteria in definitions.ARCHETYPE_GROUPS.items()
