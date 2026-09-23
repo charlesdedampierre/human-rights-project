@@ -9,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from database.load_cultura import read_authors
+from database.load_rules import read_rules
 from database.load_wikidata_works import read_wikidata_works
 from database.schema import create_table, insert_rows
 from database.datamodel import Work
@@ -36,7 +37,7 @@ CURATED_PROVENANCE = {
     "source_type_description": {"inputs": ("Work.source_type",), "rule": "classify_source_type.CATEGORIES."},
     "creator": {"raw": (f"{AUTHORS}: author_code, wikidata_id",), "inputs": ("CulturaIndividual.perseus_author_code",), "rule": "The author of the work's text group: Cultura's record for the qid the project matched, with the project's author fields; only the latter for an author Cultura has no person for."},
     "wikidata_work": {"raw": (f"{WORKS_TSV}: wikidata_work_id, confidence",), "inputs": ("WikidataWork.qid",), "rule": "The item matched with the highest confidence among the work's files, then the one most files share."},
-    "rules_id": {"inputs": ("Rule.perseus_id", "Rule.rule_id"), "rule": "Every rule of the work, in extraction order."},
+    "rules": {"inputs": ("Rule.perseus_id", "Rule.rule_id"), "rule": "Every rule of the work, in extraction order."},
 }
 FINAL_DATASET_TSV = ROOT / "data" / "clean" / "final" / "final_dataset_for_criteria.tsv"
 FINAL_RULES_TSV = ROOT / "data" / "rules_dataset_april_2026.tsv"
@@ -114,15 +115,11 @@ def compare_with_notebook_inputs(works: list[Work]) -> dict[str, int]:
     return mismatches
 
 
-def rules_by_work() -> dict[str, list[str]]:
-    con = duckdb.connect(str(DB_PATH), read_only=True)
-    rows = con.execute("""
-        SELECT perseus_id, list(rule_id ORDER BY file_id, CAST(split_part(rule_id, '::', 2) AS INTEGER))
-        FROM rule
-        GROUP BY perseus_id
-    """).fetchall()
-    con.close()
-    return dict(rows)
+def rules_by_work() -> dict[str, list]:
+    rules: dict[str, list] = {}
+    for rule in sorted(read_rules(), key=lambda r: (r.file_id, int(r.rule_id.split("::")[1]))):
+        rules.setdefault(rule.perseus_id, []).append(rule)
+    return rules
 
 
 def provenance(raw: str, run: dict, reasoning: str | None, rule: str | None = None) -> dict:
@@ -176,7 +173,7 @@ def main() -> None:
             **curated.get(perseus_id, {}),
             creator=authors.get(author_code),
             wikidata_work=wikidata_works.get(work_qids.get(perseus_id)),
-            rules_id=rules.get(perseus_id, ()),
+            rules=rules.get(perseus_id, ()),
             **work_answer,
             field_provenance=field_provenance,
         ))
@@ -189,7 +186,7 @@ def main() -> None:
     orphan_answers = sorted(set(answers) - {w.perseus_id for w in works})
     creator_in_p50 = sum(1 for w in works if w.creator and w.creator.wikidata_id and w.wikidata_work and w.creator.wikidata_id in w.wikidata_work.authors)
     both = sum(1 for w in works if w.creator and w.creator.wikidata_id and w.wikidata_work and w.wikidata_work.authors)
-    print(f"work: {len(works)} works | creator {sum(w.creator is not None for w in works)} | wikidata_work {sum(w.wikidata_work is not None for w in works)} | with rules {sum(bool(w.rules_id) for w in works)}, {sum(len(w.rules_id) for w in works)} rules")
+    print(f"work: {len(works)} works | creator {sum(w.creator is not None for w in works)} | wikidata_work {sum(w.wikidata_work is not None for w in works)} | with rules {sum(bool(w.rules) for w in works)}, {sum(len(w.rules) for w in works)} rules")
     print(f"answers: factuality {sum(w.factuality is not None for w in works)}, is_mythological {sum(w.is_mythological is not None for w in works)}, polity/time {sum(w.polity_mentioned is not None for w in works)} | answers for a work not in perseus: {orphan_answers}")
     print(f"creator is among the Wikidata item's P50 authors: {creator_in_p50} of {both}")
     print(f"curated: in_final_dataset {sum(w.in_final_dataset for w in works)}, selected_file_id {sum(w.selected_file_id is not None for w in works)}, period {sum(w.period is not None for w in works)}, source_type {sum(w.source_type is not None for w in works)}")
