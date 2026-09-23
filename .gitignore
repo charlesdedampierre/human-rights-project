@@ -48,3 +48,6 @@ canonical-greekLit/
 
 # Local sqlite used only for Wikidata lookup
 *.db
+
+# DuckDB
+data/database/
