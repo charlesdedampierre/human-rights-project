@@ -114,44 +114,26 @@ class AIAnswer(BaseModel):
     prompt: str | None = Field(None, description="The prompt sent, by its file in scripts/classifiers/prompt/, 'core_prompt_V1.md'. The file is the prompt in full.")
 
 
+class Criterion(AIAnswer):
+    name: str = Field(..., description="The criterion that draws a boundary between groups: 'Sex', 'Age', 'Ownership status', 'Ancestry', 'Residence', 'Wealth', 'Kinship role', 'Occupation'.")
+    value: str | None = Field(None, description="The value the criterion takes, as prompt_group_criteria.md fixes them — for Sex: 'male', 'female', 'any', 'unspecified'. Free text for Occupation. A Criterion is an AIAnswer with a name: defined by hand — the criterion table, the archetype groups — it carries no reasoning, model or prompt; judged by a model — a rule's groups — it carries all three.")
+
+
 class Group(BaseModel):
     name: AIAnswer = Field(..., description="The group the rule applies to, in the text's own general terms, 'Slaves', 'Magi'.")
-    canonical_groups: AIAnswer | None = Field(None, description="The canonical groups the group label falls under, a list, one per axis — 'High-born men' gives ['Nobles', 'Men']. Answered once per distinct group label, without reasoning. prompt_group_meta_V3.md.")
-    immutability: AIAnswer | None = Field(None, description="How hard it is to leave the group, 1 easy to 5 impossible. dimension_prompt_V1.md, as are the seven scores of the rule.")
-    criterion_sex: AIAnswer | None = Field(None, description="male, female, any, unspecified — for the group label within its rule polity, from background knowledge, the resource and verbatim withheld. prompt_group_criteria.md, as are the nine fields below; the reasoning is shared by all ten. These are the criteria notebooks 27 and 28 analyse, through rules_with_criteria.tsv. On 2 rules the model's answer differs from that file, whose group_criterion_vectors.tsv was edited after the run: c_ancestry 'foreign' became 'native' for Athenians in Archaic Aegina and in Syracuse.")
-    criterion_age: AIAnswer | None = Field(None, description="adult, minor, elder, any, unspecified.")
-    criterion_ownership_status: AIAnswer | None = Field(None, description="free, enslaved, freed, any, unspecified.")
-    criterion_ancestry: AIAnswer | None = Field(None, description="native, foreign, mixed, any, unspecified.")
-    criterion_residence: AIAnswer | None = Field(None, description="resident, non_resident, any, unspecified.")
-    criterion_wealth: AIAnswer | None = Field(None, description="high, middle, low, any, unspecified.")
-    criterion_kinship_role: AIAnswer | None = Field(None, description="The group's place in a household, or any, unspecified.")
-    criterion_occupation: AIAnswer | None = Field(None, description="A free string, or any, unspecified.")
-    requires_rights_definition: AIAnswer | None = Field(None, description="True when the group cannot be defined without naming a right — 'citizens' — which makes a rule about it circular.")
     emic_label: AIAnswer | None = Field(None, description="The group's own-language name, 'Graeci', 'politai'.")
-
-
-class CriteriaFromText(BaseModel):
-    criterion_sex: AIAnswer | None = Field(None, description="male, female, any, unspecified — read from the verbatim alone, background knowledge of the polity excluded. prompt_rule_criteria_from_text.md, as are all the fields below, which share one reasoning. Notebooks 25 and 26 analyse these, through rule_criterion_vectors.tsv.")
-    criterion_sex_evidence: AIAnswer | None = Field(None, description="'stated' when the words of the verbatim say it, 'implied' when their meaning forces it, 'unspecified' otherwise — for criterion_sex, and likewise for each _evidence field below.")
-    criterion_age: AIAnswer | None = Field(None, description="adult, minor, elder, any, unspecified.")
-    criterion_age_evidence: AIAnswer | None = None
-    criterion_ownership_status: AIAnswer | None = Field(None, description="free, enslaved, freed, any, unspecified.")
-    criterion_ownership_status_evidence: AIAnswer | None = None
-    criterion_ancestry: AIAnswer | None = Field(None, description="native, foreign, mixed, any, unspecified.")
-    criterion_ancestry_evidence: AIAnswer | None = None
-    criterion_residence: AIAnswer | None = Field(None, description="resident, non_resident, any, unspecified.")
-    criterion_residence_evidence: AIAnswer | None = None
-    criterion_wealth: AIAnswer | None = Field(None, description="high, middle, low, any, unspecified.")
-    criterion_wealth_evidence: AIAnswer | None = None
-    criterion_occupation: AIAnswer | None = Field(None, description="A free string, or unspecified. On 9 answers the model gave a bare string with no evidence, 'Galles'; rule_criterion_vectors.tsv leaves those empty.")
-    criterion_occupation_evidence: AIAnswer | None = None
-    emic_label_in_text: AIAnswer | None = Field(None, description="The noun the verbatim itself uses for the group, 'citizens', 'metoikoi'.")
+    canonical_groups: AIAnswer | None = Field(None, description="The canonical groups the group label falls under, a list, one per axis — 'High-born men' gives ['Nobles', 'Men']. Answered once per distinct group label, without reasoning. prompt_group_meta_V3.md.")
+    criteria: tuple[Criterion, ...] = Field((), description="The criterion values that define the group — the group is this list, an intersectional cell of the criteria. For an archetype, written by hand: 'Poor citizen man' is Ownership status free, Ancestry native, Residence resident, Sex male, Age adult; a slave only Residence resident; a criterion not listed is one whose positive value the group does not hold. For a rule's group, the eight criteria judged for the group label within its polity from background knowledge, the resource and verbatim withheld, prompt_group_criteria.md, one reasoning for all; notebooks 27 and 28 analyse these through rules_with_criteria.tsv. On 2 rules the model's answer differs from that file, whose group_criterion_vectors.tsv was edited after the run: Ancestry 'foreign' became 'native' for Athenians in Archaic Aegina and in Syracuse.")
+    immutability: AIAnswer | None = Field(None, description="How hard it is to leave the group, 1 easy to 5 impossible. dimension_prompt_V1.md, as are the seven scores of the rule.")
+    polity: str | None = Field(None, description="The polity the group is defined within: 'Classical Athens' for the archetypes, the rule polity for a rule's group — the criteria of 'Athenians' differ in Athens and in Syracuse.")
+    requires_rights_definition: AIAnswer | None = Field(None, description="True when the group cannot be defined without naming a right — 'citizens' — which makes a rule about it circular.")
 
 
 class TargetedGroup(BaseModel):
     group: Group = Field(..., description="The group the rule applies to: its name, canonical groups, how hard it is to leave, and its criteria within the rule polity.")
     directionality: AIAnswer = Field(..., description="'MORE' or 'LESS': whether the group gets more or less of the resource, in the direction the text states.")
-    criteria_from_text: CriteriaFromText | None = Field(None, description="The group's criteria as this rule's verbatim alone states them — per rule, where Group's criteria are per group label and polity, from background knowledge.")
+    criteria_from_text: tuple[Criterion, ...] = Field((), description="The group's criteria as this rule's verbatim alone states them, background knowledge of the polity excluded — per rule, where Group.criteria are per group label and polity. Seven criteria, Kinship role aside, prompt_rule_criteria_from_text.md, one reasoning for all; notebooks 25 and 26 analyse these through rule_criterion_vectors.tsv. The model also says whether the verbatim states or implies each value; that evidence is not kept here yet.")
+    emic_label_in_text: AIAnswer | None = Field(None, description="The noun the verbatim itself uses for the group, 'citizens', 'metoikoi'. Same answer as criteria_from_text.")
 
 class MentionedPolityTime(BaseModel):
     file_id: str | None = Field(None, description="Perseus.file_id of the translation the polity and time answers were keyed on, 'tlg0003.tlg001.1st1K-eng1' — perseus_id plus the version. One per work.")
@@ -174,6 +156,7 @@ class Right(BaseModel):
     name: AIAnswer | None = Field(None, description="The right the rule is about, at a finer grain than Resource.canonical_resource. prompt_resource_granular.md, as are the two below, which share its reasoning.")
     canonical_resource: AIAnswer | None = Field(None, description="The canonical resource that right sits under.")
     is_new_right: AIAnswer | None = Field(None, description="True when the model coined the right rather than picking an existing one. Missing from 424 of 1 011 answers.")
+    category: str | None = Field(None, description="Its category — 'Political', 'Legal', 'Economic', 'Religious & family' or 'Military' — for the 19 rights notebook 29 draws, from its RIGHTS_CATEGORIES; empty for any other right.")
 
 
 class Rule(BaseModel):
@@ -226,23 +209,3 @@ class Work(BaseModel):
     polity_mentioned: MentionedPolityTime | None = Field(None, description="The polities and the time the work documents, as a model judged them from author, title and genre, the text unseen. 181 works, historians and pseudo-authors only, so only 4 works carry both this and factuality.")
 
 
-class Criterion(BaseModel):
-    name: str = Field(..., description="The criterion that draws a boundary between groups: 'Sex', 'Age', 'Ownership status', 'Ancestry', 'Residence', 'Wealth', 'Kinship role', 'Occupation'.")
-    value: str | None = Field(None, description="One value the criterion can take, as prompt_group_criteria.md fixes them — for Sex: 'male', 'female', 'any', 'unspecified'. One row per value. Empty for Occupation, which is free text.")
-    polarity: Literal["positive", "negative", "neutral"] | None = Field(None, description="What the value does to a right gated by the criterion, as notebook 29 sets it: 'positive' is the value a holder must have, 'male' for Sex; 'negative' disqualifies, 'female'; 'neutral' does neither, 'any' or 'unspecified'. Empty for Kinship role and Occupation, which notebook 29 does not draw.")
-    label: str | None = Field(None, description="How notebook 29 names a group holding the positive value, 'Male', 'Native-born', 'Wealthy'. Empty for other values.")
-    group_field: str = Field(..., description="The Group field that holds this criterion for a group, 'criterion_sex'.")
-    position: int = Field(..., description="Order of the criterion, notebook 29's six first, as in its figure. Shared by all the values of one criterion.")
-
-
-class RightCategory(BaseModel):
-    right: str = Field(..., description="A right, named as Right.name names it, 'Voting in the assembly'. The 19 rights notebook 29 draws.")
-    category: str = Field(..., description="Its category: 'Political', 'Legal', 'Economic', 'Religious & family' or 'Military'.")
-    position: int = Field(..., description="Order of the right in notebook 29's figure, categories in turn.")
-
-
-class ArchetypeGroup(BaseModel):
-    name: str = Field(..., description="A social group of the polity as notebook 29 draws it, 'Poor citizen man', 'Metic', 'Slave'.")
-    polity: str = Field(..., description="The polity the archetype belongs to, 'Classical Athens'.")
-    criteria: tuple[Criterion, ...] = Field((), description="The criterion values that define the group: 'Poor citizen man' is Ownership status free, Ancestry native, Residence resident, Sex male, Age adult; a slave only Residence resident. The group is this list, an intersectional cell of the criteria. A criterion not listed is one whose positive value the group does not hold.")
-    population: int | None = Field(None, description="An illustrative demographic weight used to size the figure, 'Slave' 160, 'Wealthy citizen man' 30. A prior, not corpus data.")

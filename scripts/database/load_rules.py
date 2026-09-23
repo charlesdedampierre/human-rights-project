@@ -11,6 +11,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 from database.schema import create_table, insert_rows
 from database.datamodel import Rule
+from database.definitions import RIGHTS_CATEGORIES
 
 ANSWERS = ROOT / "data" / "clean" / "classifications"
 FINAL_RULES_TSV = ROOT / "data" / "rules_dataset_april_2026.tsv"
@@ -18,6 +19,7 @@ FINAL_WITH_CRITERIA_TSV = ROOT / "data" / "clean" / "final" / "rules_with_criter
 FINAL_GRANULAR_TSV = ROOT / "data" / "clean" / "final" / "rule_resource_granular.tsv"
 DB_PATH = ROOT / "data" / "database" / "human_rights.duckdb"
 
+CATEGORY_OF_RIGHT = {right: category for category, rights in RIGHTS_CATEGORIES.items() for right in rights}
 EXTRACTION_RUNS = ["core_v1", "core_v1_random100", "core_v1_random20"]
 EXTRACTION_FIELDS = {
     "rule": "rule_name",
@@ -37,28 +39,17 @@ RULE_DIMENSIONS = {
     "opinion_vs_fact": ("verbatim_opinion_vs_fact", "opinion_vs_fact_reasoning"),
     "tautology": ("rule_tautology", "tautology_reasoning"),
 }
-TEXT_CRITERIA = {
-    "c_sex": "criterion_sex",
-    "c_age": "criterion_age",
-    "c_ownership_status": "criterion_ownership_status",
-    "c_ancestry": "criterion_ancestry",
-    "c_residence": "criterion_residence",
-    "c_wealth": "criterion_wealth",
-    "c_occupation": "criterion_occupation",
+CRITERIA = {
+    "c_sex": "Sex",
+    "c_age": "Age",
+    "c_ownership_status": "Ownership status",
+    "c_ancestry": "Ancestry",
+    "c_residence": "Residence",
+    "c_wealth": "Wealth",
+    "c_kinship_role": "Kinship role",
+    "c_occupation": "Occupation",
 }
 FINAL_TEXT_CRITERIA_TSV = ROOT / "data" / "clean" / "final" / "rule_criterion_vectors.tsv"
-GROUP_CRITERIA = {
-    "c_sex": "criterion_sex",
-    "c_age": "criterion_age",
-    "c_ownership_status": "criterion_ownership_status",
-    "c_ancestry": "criterion_ancestry",
-    "c_residence": "criterion_residence",
-    "c_wealth": "criterion_wealth",
-    "c_kinship_role": "criterion_kinship_role",
-    "c_occupation": "criterion_occupation",
-    "requires_rights_definition": "requires_rights_definition",
-    "emic_label": "emic_label",
-}
 
 
 def run_log(folder: Path) -> dict:
@@ -138,6 +129,7 @@ def build_rule(rule_id: str, sources: dict) -> Rule:
             "name": answer(granular.get("right"), granular.get("reasoning"), run),
             "canonical_resource": answer(granular.get("parent_meta"), granular.get("reasoning"), run),
             "is_new_right": answer(granular.get("is_new"), granular.get("reasoning"), run),
+            "category": CATEGORY_OF_RIGHT.get(granular.get("right")),
         }
 
     polity = None
@@ -155,27 +147,25 @@ def build_rule(rule_id: str, sources: dict) -> Rule:
         for score, (field, reasoning) in RESOURCE_DIMENSIONS.items():
             resource[field] = answer(dimensions.get(score), dimensions.get(reasoning), run)
 
+    group["polity"] = polity
     if (extracted["group"], polity) in sources["group_criteria"]:
         criteria, run = sources["group_criteria"][(extracted["group"], polity)]
-        for key, field in GROUP_CRITERIA.items():
-            group[field] = answer(criteria.get(key), criteria.get("criterion_reasoning"), run)
+        reasoning = criteria.get("criterion_reasoning")
+        group["criteria"] = [{"name": name, **answer(criteria.get(key), reasoning, run)} for key, name in CRITERIA.items() if key in criteria]
+        group["requires_rights_definition"] = answer(criteria.get("requires_rights_definition"), reasoning, run)
+        group["emic_label"] = answer(criteria.get("emic_label"), reasoning, run)
 
     targeted_group = {"group": group, "directionality": directionality}
     if rule_id in sources["text_criteria"]:
         criteria, run = sources["text_criteria"][rule_id]
-        targeted_group["criteria_from_text"] = criteria_from_text(criteria, run)
+        reasoning = criteria.get("criterion_reasoning")
+        targeted_group["criteria_from_text"] = [{"name": name, **answer(text_value(criteria.get(key)), reasoning, run)} for key, name in CRITERIA.items() if key in criteria]
+        targeted_group["emic_label_in_text"] = answer(criteria.get("emic_label_in_text"), reasoning, run)
     return Rule(**fields, targeted_group=targeted_group, resource=resource)
 
 
-def criteria_from_text(criteria: dict, run: dict) -> dict:
-    reasoning = criteria.get("criterion_reasoning")
-    fields = {"emic_label_in_text": answer(criteria.get("emic_label_in_text"), reasoning, run)}
-    for key, field in TEXT_CRITERIA.items():
-        reading = criteria.get(key)
-        value, evidence = (reading.get("value"), reading.get("evidence")) if isinstance(reading, dict) else (reading, None)
-        fields[field] = answer(value, reasoning, run)
-        fields[f"{field}_evidence"] = answer(evidence, reasoning, run)
-    return fields
+def text_value(reading) -> str | None:
+    return reading.get("value") if isinstance(reading, dict) else reading
 
 
 def as_text(value) -> str:
@@ -188,6 +178,10 @@ def as_text(value) -> str:
     if isinstance(value, float) and value.is_integer():
         return str(int(value))
     return str(value)
+
+
+def criterion_value(criteria, name: str):
+    return next((c.value for c in criteria if c.name == name), None)
 
 
 def compare_with_final(rules: list[Rule]) -> Counter:
@@ -209,7 +203,9 @@ def compare_with_final(rules: list[Rule]) -> Counter:
         "rule_date": lambda r: value(r.rule_date),
         **{score: (lambda r, f=field: value(getattr(r, f))) for score, (field, _) in RULE_DIMENSIONS.items() if score != "rule_contemporarity"},
         "rule_contemporarity": lambda r: None if value(r.rule_contemporarity) is None else 1 - value(r.rule_contemporarity),
-        **{key: (lambda r, f=field: value(getattr(r.targeted_group.group, f))) for key, field in GROUP_CRITERIA.items()},
+        **{key: (lambda r, n=name: criterion_value(r.targeted_group.group.criteria, n)) for key, name in CRITERIA.items()},
+        "requires_rights_definition": lambda r: value(r.targeted_group.group.requires_rights_definition),
+        "emic_label": lambda r: value(r.targeted_group.group.emic_label),
     }
     mismatches = Counter()
     for rule in rules:
@@ -218,12 +214,9 @@ def compare_with_final(rules: list[Rule]) -> Counter:
                 mismatches[column] += 1
         if as_text(value(rule.right.name if rule.right else None)) != as_text(granular.at[rule.rule_id, "resource_granular"]):
             mismatches["resource_granular"] += 1
-        from_text = rule.targeted_group.criteria_from_text
-        for key, field in TEXT_CRITERIA.items():
-            for suffix in ("", "_evidence"):
-                read = value(getattr(from_text, field + suffix)) if from_text else None
-                if as_text(read) != as_text(text_criteria.at[rule.rule_id, key + suffix]):
-                    mismatches[f"text_{key}{suffix}"] += 1
+        for key, name in CRITERIA.items():
+            if key in text_criteria.columns and as_text(criterion_value(rule.targeted_group.criteria_from_text, name)) != as_text(text_criteria.at[rule.rule_id, key]):
+                mismatches[f"text_{key}"] += 1
     return mismatches
 
 
