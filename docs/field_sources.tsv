@@ -66,6 +66,9 @@ step	source	table_name	field	method	origin	inputs	rule	model_names	prompt_ids
 2	Cultura (Wikidata, Cliopatria)	cultura_individual	polity_names	read	cultura/cultura_database/data/humans_clean.duckdb	""		""	""
 2	Cultura (Wikidata, Cliopatria)	cultura_individual	polity_overlap_years	read	cultura/cultura_database/data/humans_clean.duckdb	""		""	""
 2	Cultura (Wikidata, Cliopatria)	cultura_individual	wikidata_id	read	cultura/cultura_database/data/humans_clean.duckdb	""		""	""
+2	Wikidata	group	polity.cliopatria_id	computed	cultura humans_clean.duckdb: polities_cliopatria.id, polities_periods_cliopatria.from_year, .to_year	""	Found in Cliopatria by exact name.	""	""
+2	Wikidata	group	polity.dissolution_date	computed	cultura humans_clean.duckdb: polities_cliopatria.id, polities_periods_cliopatria.from_year, .to_year	""	Found in Cliopatria by exact name. Latest end of its periods.	""	""
+2	Wikidata	group	polity.inception_date	computed	cultura humans_clean.duckdb: polities_cliopatria.id, polities_periods_cliopatria.from_year, .to_year	""	Found in Cliopatria by exact name. Earliest start of its periods.	""	""
 2	Wikidata	rule	rule_polity.cliopatria_id	computed	cultura humans_clean.duckdb: polities_cliopatria.id, polities_periods_cliopatria.from_year, .to_year	""	Found in Cliopatria by exact name.	""	""
 2	Wikidata	rule	rule_polity.dissolution_date	computed	cultura humans_clean.duckdb: polities_cliopatria.id, polities_periods_cliopatria.from_year, .to_year	""	Found in Cliopatria by exact name. Latest end of its periods.	""	""
 2	Wikidata	rule	rule_polity.inception_date	computed	cultura humans_clean.duckdb: polities_cliopatria.id, polities_periods_cliopatria.from_year, .to_year	""	Found in Cliopatria by exact name. Earliest start of its periods.	""	""
@@ -89,9 +92,6 @@ step	source	table_name	field	method	origin	inputs	rule	model_names	prompt_ids
 3	Project curation	cultura_individual	is_historian	read	perseus/perseus_authors_cleaned.tsv | perseus/perseus_works_wikidata.tsv	""		""	""
 3	Project curation	cultura_individual	perseus_author_code	read	perseus/perseus_authors_cleaned.tsv | perseus/perseus_works_wikidata.tsv	""		""	""
 3	Project curation	cultura_individual	perseus_name	read	perseus/perseus_authors_cleaned.tsv | perseus/perseus_works_wikidata.tsv	""		""	""
-3	Project curation	rule	perseus_id	computed	""	Rule.file_id	file_id less its version.	""	""
-3	Project curation	rule	targeted_group.group.polity	computed	""	Rule.rule_polity	The rule polity: the group's criteria were judged for the group label within it.	""	""
-3	Project curation	rule	targeted_group.group.polity.name	computed	""	Rule.rule_polity	The rule polity.	""	""
 3	The cultura_individual table	work	creator	read	perseus/perseus_authors_cleaned.tsv: author_code, wikidata_id	CulturaIndividual.perseus_author_code	The author of the work's text group: Cultura's record for the qid the project matched, with the project's author fields; only the latter for an author Cultura has no person for.	""	""
 3	Project curation	work	in_final_dataset	computed	final/final_dataset_for_criteria.tsv: perseus_id	""	True when the work is listed there.	""	""
 3	Project curation	work	is_scientific	read	perseus/perseus_works_wikidata.tsv: is_scientific	""		""	""
@@ -102,8 +102,24 @@ step	source	table_name	field	method	origin	inputs	rule	model_names	prompt_ids
 3	Project curation	work	source_type	computed	perseus/perseus_works_wikidata.tsv: genre, form_of_creative_work, instance_of	CulturaIndividual.perseus_name | Work.title	classify_source_type.classify, hand-written rules on author, title and genre.	""	""
 3	Project curation	work	source_type_description	computed	""	Work.source_type	classify_source_type.CATEGORIES.	""	""
 3	Project curation	work	title	computed	perseus/perseus_works_wikidata.tsv: perseus_title	""	The row of the selected English translation, else the work's first file.	""	""
+4	AI	criterion	name	computed	""	Rule.targeted_group.group.criteria	Every distinct criterion value found among the rules' groups.	""	""
+4	AI	criterion	value	computed	""	Rule.targeted_group.group.criteria	Every distinct criterion value found among the rules' groups.	""	""
+4	AI	group	canonical_groups	computed	""	Rule.targeted_group.group	One row per distinct pair of group label and rule polity; the canonical groups and criteria are answered once per label and pair, so every rule of the pair carries the same.	""	""
+4	AI	group	criteria	computed	""	Rule.targeted_group.group	One row per distinct pair of group label and rule polity; the canonical groups and criteria are answered once per label and pair, so every rule of the pair carries the same.	""	""
+4	Gemini classifier	group	criteria[].value	AI	classifications/group_criteria/_batch_*.json: scores[].c_age | classifications/group_criteria/_batch_*.json: scores[].c_ancestry | classifications/group_criteria/_batch_*.json: scores[].c_kinship_role | classifications/group_criteria/_batch_*.json: scores[].c_occupation | classifications/group_criteria/_batch_*.json: scores[].c_ownership_status | classifications/group_criteria/_batch_*.json: scores[].c_residence | classifications/group_criteria/_batch_*.json: scores[].c_sex | classifications/group_criteria/_batch_*.json: scores[].c_wealth	""		google/gemini-3-flash-preview	prompt_group_criteria.md
+4	AI	group	emic_label	computed	""	Rule.targeted_group.group	One row per distinct pair of group label and rule polity; the canonical groups and criteria are answered once per label and pair, so every rule of the pair carries the same.	""	""
+4	AI	group	immutability	computed	""	Rule.targeted_group.group.immutability	The most frequent score among the rules of the pair, the model scoring each rule on its own.	""	""
+4	AI	group	name	computed	""	Rule.targeted_group.group	One row per distinct pair of group label and rule polity; the canonical groups and criteria are answered once per label and pair, so every rule of the pair carries the same.	""	""
+4	AI	group	polity	computed	""	Rule.targeted_group.group	One row per distinct pair of group label and rule polity; the canonical groups and criteria are answered once per label and pair, so every rule of the pair carries the same.	""	""
+4	AI	group	polity.name	computed	""	Rule.rule_polity	The rule polity.	""	""
+4	AI	group	requires_rights_definition	computed	""	Rule.targeted_group.group	One row per distinct pair of group label and rule polity; the canonical groups and criteria are answered once per label and pair, so every rule of the pair carries the same.	""	""
+4	AI	right	canonical_resource	computed	""	Rule.right.canonical_resource | Rule.right.is_new_right	The most frequent answer among the rules of the right.	""	""
+4	Gemini classifier	right	category	AI	classifications/right_category/_batch_*.json: parsed[].category	""		google/gemini-3-flash-preview	prompt_right_category.md
+4	AI	right	is_new_right	computed	""	Rule.right.canonical_resource | Rule.right.is_new_right	The most frequent answer among the rules of the right.	""	""
+4	AI	right	name	computed	""	Rule.right.name	Every distinct right a model assigned to a rule.	""	""
 4	Gemini classifier	rule	criteria	AI	classifications/core_v1*/<file_id>.json: extracted_rules[].criteria	""		google/gemini-3-flash-preview	core_prompt_V1.md
 4	AI	rule	file_id	read	classifications/core_v1*/<file_id>.json: _file_id	""		""	""
+4	AI	rule	perseus_id	computed	""	Rule.file_id	file_id less its version.	""	""
 4	Gemini classifier	rule	resource.canonical_resource	AI	classifications/resource_meta_v3/_batch_*.json: parsed[].resource_meta	""		google/gemini-3-flash-preview	prompt_resource_meta_V3.md
 4	Gemini classifier	rule	resource.generality	AI	classifications/core_v1*/_batch_*.json: scores[].resource_generality	""		google/gemini-3-flash-preview	dimension_prompt_V1.md
 4	Gemini classifier	rule	resource.materiality	AI	classifications/core_v1*/_batch_*.json: scores[].resource_materiality	""		google/gemini-3-flash-preview	dimension_prompt_V1.md
@@ -111,6 +127,7 @@ step	source	table_name	field	method	origin	inputs	rule	model_names	prompt_ids
 4	Gemini classifier	rule	resource.persistence	AI	classifications/core_v1*/_batch_*.json: scores[].resource_persistence	""		google/gemini-3-flash-preview	dimension_prompt_V1.md
 4	Gemini classifier	rule	resource.resource_types	AI	classifications/resource_type_v1/_batch_*.json: parsed[].resource_type	""		google/gemini-3-flash-preview	prompt_resource_type_V1.md
 4	Gemini classifier	rule	right.canonical_resource	AI	classifications/resource_granular/_batch_*.json: scores[].parent_meta	""		google/gemini-3-flash-preview	prompt_resource_granular.md
+4	Gemini classifier	rule	right.category	AI	classifications/right_category/_batch_*.json: parsed[].category	""		google/gemini-3-flash-preview	prompt_right_category.md
 4	Gemini classifier	rule	right.is_new_right	AI	classifications/resource_granular/_batch_*.json: scores[].is_new	""		google/gemini-3-flash-preview	prompt_resource_granular.md
 4	Gemini classifier	rule	right.name	AI	classifications/resource_granular/_batch_*.json: scores[].right	""		google/gemini-3-flash-preview	prompt_resource_granular.md
 4	Gemini classifier	rule	rule_confidence	AI	classifications/core_v1*/<file_id>.json: extracted_rules[].confidence	""		google/gemini-3-flash-preview	core_prompt_V1.md
@@ -127,6 +144,8 @@ step	source	table_name	field	method	origin	inputs	rule	model_names	prompt_ids
 4	Gemini classifier	rule	targeted_group.group.emic_label	AI	classifications/group_criteria/_batch_*.json: scores[].emic_label	""		google/gemini-3-flash-preview	prompt_group_criteria.md
 4	Gemini classifier	rule	targeted_group.group.immutability	AI	classifications/core_v1*/_batch_*.json: scores[].group_immutability	""		google/gemini-3-flash-preview	dimension_prompt_V1.md
 4	Gemini classifier	rule	targeted_group.group.name	AI	classifications/core_v1*/<file_id>.json: extracted_rules[].group	""		google/gemini-3-flash-preview	core_prompt_V1.md
+4	AI	rule	targeted_group.group.polity	computed	""	Rule.rule_polity	The rule polity: the group's criteria were judged for the group label within it.	""	""
+4	AI	rule	targeted_group.group.polity.name	computed	""	Rule.rule_polity	The rule polity.	""	""
 4	Gemini classifier	rule	targeted_group.group.requires_rights_definition	AI	classifications/group_criteria/_batch_*.json: scores[].requires_rights_definition	""		google/gemini-3-flash-preview	prompt_group_criteria.md
 4	Gemini classifier	rule	verbatim	AI	classifications/core_v1*/<file_id>.json: extracted_rules[].verbatim	""		google/gemini-3-flash-preview	core_prompt_V1.md
 4	Gemini classifier	rule	verbatim_contemporary	AI	classifications/core_v1*/<file_id>.json: extracted_rules[].contemporary	""		google/gemini-3-flash-preview	core_prompt_V1.md
@@ -140,23 +159,10 @@ step	source	table_name	field	method	origin	inputs	rule	model_names	prompt_ids
 4	Gemini classifier	work	polity_mentioned.time_reference	AI	classifications/works_polity_time_mapping_v2.json: <id>.mentioned_time_reference	""		google/gemini-3-flash-preview	prompt_work_polity_time.md
 4	Gemini classifier	work	polity_mentioned.time_start	AI	classifications/works_polity_time_mapping_v2.json: <id>.mentioned_time_start_in_work	""	Read as an integer.	google/gemini-3-flash-preview	prompt_work_polity_time.md
 4	The rule table	work	rules	read	""	Rule.perseus_id | Rule.rule_id	Every rule of the work, in extraction order.	""	""
-5	Hand-written definitions	criterion	label	computed	database/definitions.py: CRITERIA	""	Written by hand, copied from notebook 29.	""	""
-5	Hand-written definitions	criterion	polarity	computed	database/definitions.py: CRITERIA	""	Written by hand, copied from notebook 29.	""	""
-5	Hand-written definitions	criterion	value	computed	database/definitions.py: CRITERIA	""	Written by hand, copied from notebook 29.	""	""
-5	Hand-written definitions	group	criteria	computed	database/definitions.py: ARCHETYPE_GROUPS	""	Written by hand, copied from notebook 29.	""	""
-5	Hand-written definitions	group	criteria[].value	computed	database/definitions.py: ARCHETYPE_GROUPS	""	Written by hand, copied from notebook 29.	""	""
-5	Hand-written definitions	group	name	computed	database/definitions.py: ARCHETYPE_GROUPS	""	Written by hand, copied from notebook 29.	""	""
-5	Hand-written definitions	group	polity	computed	database/definitions.py: POLITY	""	Written by hand, copied from notebook 29.	""	""
-5	Hand-written definitions	group	polity.name	computed	database/definitions.py: POLITY	""	Written by hand, copied from notebook 29.	""	""
-5	Hand-written definitions	group	population_in_polity[].polity.name	computed	database/definitions.py: POLITY	""	Written by hand, copied from notebook 29.	""	""
-5	Hand-written definitions	group	population_in_polity[].population_millions	computed	database/definitions.py: POPULATION	""	An illustrative demographic prior written by hand in notebook 29, not corpus data, read as thousands and divided by 1 000.	""	""
 5	Hand-written definitions	polity	dissolution_date	computed	database/definitions.py: PERIODS	""	Arbitrary, set by Charles de Dampierre.	""	""
 5	Hand-written definitions	polity	inception_date	computed	database/definitions.py: PERIODS	""	Arbitrary, set by Charles de Dampierre.	""	""
 5	Hand-written definitions	polity	name	computed	database/definitions.py: PERIODS	""	Arbitrary, set by Charles de Dampierre.	""	""
-5	Hand-written definitions	right	category	computed	database/definitions.py: RIGHTS_CATEGORIES	""	Written by hand, copied from notebook 29.	""	""
-5	Hand-written definitions	right	name	computed	database/definitions.py: RIGHTS_CATEGORIES	""	Written by hand, copied from notebook 29.	""	""
 5	Hand-written definitions	rule	period	computed	database/definitions.py: PERIODS	CulturaIndividual.impact_date	The window the author's impact date falls in. The windows are arbitrary, set by Charles de Dampierre.	""	""
 5	Hand-written definitions	rule	period.dissolution_date	computed	database/definitions.py: PERIODS	""	Arbitrary, set by Charles de Dampierre.	""	""
 5	Hand-written definitions	rule	period.inception_date	computed	database/definitions.py: PERIODS	""	Arbitrary, set by Charles de Dampierre.	""	""
 5	Hand-written definitions	rule	period.name	computed	database/definitions.py: PERIODS	""	Arbitrary, set by Charles de Dampierre.	""	""
-5	Hand-written definitions	rule	right.category	computed	database/definitions.py: RIGHTS_CATEGORIES	""	Looked up by the right's name among the 19 rights notebook 29 draws.	""	""
