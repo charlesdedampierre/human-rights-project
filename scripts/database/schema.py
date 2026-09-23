@@ -22,6 +22,8 @@ def duckdb_type(annotation) -> str:
         return SCALARS[type(args[0])]
     if origin is tuple:
         return f"{duckdb_type(args[0])}[]"
+    if origin is dict:
+        return f"MAP({duckdb_type(args[0])}, {duckdb_type(args[1])})"
     if isinstance(annotation, type) and issubclass(annotation, BaseModel):
         fields = ", ".join(f'"{name}" {duckdb_type(f.annotation)}' for name, f in annotation.model_fields.items())
         return f"STRUCT({fields})"
@@ -37,6 +39,8 @@ def to_duckdb_value(value, annotation):
         return to_duckdb_value(value, non_null(annotation)[0])
     if get_origin(annotation) is tuple:
         return [to_duckdb_value(v, get_args(annotation)[0]) for v in value]
+    if get_origin(annotation) is dict:
+        return {k: to_duckdb_value(v, get_args(annotation)[1]) for k, v in value.items()}
     if isinstance(value, BaseModel):
         return {name: to_duckdb_value(getattr(value, name), f.annotation) for name, f in type(value).model_fields.items()}
     return value

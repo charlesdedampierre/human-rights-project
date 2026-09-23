@@ -17,9 +17,30 @@ from classify_source_type import CATEGORIES as SOURCE_TYPES, classify as classif
 ANSWERS = ROOT / "data" / "clean" / "classifications"
 WORKS_WIKIDATA_TSV = ROOT / "data" / "clean" / "perseus" / "perseus_works_wikidata.tsv"
 DB_PATH = ROOT / "data" / "database" / "human_rights.duckdb"
-FACTUALITY_RUN = {"model": "google/gemini-2.5-flash", "prompt": "classify_factuality_works.py, SYSTEM_PROMPT"}
-MYTHOLOGICAL_RUN = {"model": None, "prompt": None}
-POLITY_TIME_RUN = {"model": "google/gemini-3-flash-preview", "prompt": "prompt_work_polity_time.md"}
+FACTUALITY_RUN = {"model_name": "google/gemini-2.5-flash", "prompt_id": "classify_factuality_works.py, SYSTEM_PROMPT"}
+MYTHOLOGICAL_RUN = {"model_name": None, "prompt_id": None}
+POLITY_TIME_RUN = {"model_name": "google/gemini-3-flash-preview", "prompt_id": "prompt_work_polity_time.md"}
+WORKS_TSV = "perseus/perseus_works_wikidata.tsv"
+AUTHORS = "perseus/perseus_authors_cleaned.tsv"
+CURATED_PROVENANCE = {
+    "title": {"raw": (f"{WORKS_TSV}: perseus_title",), "rule": "The row of the selected English translation, else the work's first file."},
+    "author_name": {"raw": (f"{WORKS_TSV}: perseus_author",), "rule": "Notebook 05's corrections applied: tlg0062 is 'Lucian of Samosata', tlg0061 'Pseudo-Lucian'."},
+    "author_impact_date": {"raw": (f"{AUTHORS}: impact_date",), "rule": "Read as an integer; 'DEPENDS ON THE TEXT' left empty."},
+    "author_impact_date_precision": {"raw": (f"{AUTHORS}: impact_date_precision",)},
+    "author_cliopatria_polity": {"raw": (f"{AUTHORS}: cliopatria_polity",)},
+    "period": {"inputs": ("Work.author_impact_date",), "rule": "The window of notebook 05 the year falls in."},
+    "is_historian": {"raw": (f"{WORKS_TSV}: historian",)},
+    "is_scientific": {"raw": (f"{WORKS_TSV}: is_scientific",)},
+    "polity_group": {"raw": (f"{WORKS_TSV}: polity_group",)},
+    "keep_greek_focus": {"raw": (f"{WORKS_TSV}: keep_greek_focus",)},
+    "selected_file_id": {"raw": (f"{WORKS_TSV}: selected_english_translation",), "rule": "The file flagged as the selected English translation."},
+    "in_final_dataset": {"raw": ("final/final_dataset_for_criteria.tsv: perseus_id",), "rule": "True when the work is listed there."},
+    "source_type": {"inputs": ("Work.author_name", "Work.title"), "raw": (f"{WORKS_TSV}: genre, form_of_creative_work, instance_of",), "rule": "classify_source_type.classify, hand-written rules on author, title and genre."},
+    "source_type_description": {"inputs": ("Work.source_type",), "rule": "classify_source_type.CATEGORIES."},
+    "creator": {"raw": (f"{AUTHORS}: wikidata_id",), "inputs": ("CulturaIndividual.wikidata_id",), "rule": "The author's qid, looked up in cultura_individual."},
+    "wikidata_work": {"raw": (f"{WORKS_TSV}: wikidata_work_id, confidence",), "inputs": ("WikidataWork.qid",), "rule": "The item matched with the highest confidence among the work's files, then the one most files share."},
+    "rules_id": {"inputs": ("Rule.perseus_id", "Rule.rule_id"), "rule": "Every rule of the work, in extraction order."},
+}
 FINAL_DATASET_TSV = ROOT / "data" / "clean" / "final" / "final_dataset_for_criteria.tsv"
 FINAL_RULES_TSV = ROOT / "data" / "rules_dataset_april_2026.tsv"
 CANONICAL_AUTHOR = {"tlg0062": "Lucian of Samosata", "tlg0061": "Pseudo-Lucian"}
@@ -114,24 +135,36 @@ def rules_by_work() -> dict[str, list[str]]:
     return dict(rows)
 
 
-def answer(value, reasoning: str | None, run: dict) -> dict:
-    return {"value": value, "reasoning": reasoning, **run}
+def provenance(raw: str, run: dict, reasoning: str | None, rule: str | None = None) -> dict:
+    return {"raw": (raw,), "rule": rule, "ai_answer": {**run, "reasoning": reasoning}}
 
 
 def work_answers() -> dict[str, dict]:
     answers: dict[str, dict] = {}
     for perseus_id, a in json.loads((ANSWERS / "factuality_works_mapping.json").read_text()).items():
-        answers.setdefault(perseus_id, {})["factuality"] = answer(a["factuality"], a["reason"], FACTUALITY_RUN)
+        work = answers.setdefault(perseus_id, {"field_provenance": {}})
+        work["factuality"] = a["factuality"]
+        work["field_provenance"]["factuality"] = provenance(f"classifications/factuality_works_mapping.json: {perseus_id}.factuality", FACTUALITY_RUN, a["reason"])
     for perseus_id, a in json.loads((ANSWERS / "mythological_mapping.json").read_text()).items():
-        answers.setdefault(perseus_id, {})["is_mythological"] = answer(a["is_mythological"], a["reason"], MYTHOLOGICAL_RUN)
+        work = answers.setdefault(perseus_id, {"field_provenance": {}})
+        work["is_mythological"] = a["is_mythological"]
+        work["field_provenance"]["is_mythological"] = provenance(f"classifications/mythological_mapping.json: {perseus_id}.is_mythological", MYTHOLOGICAL_RUN, a["reason"])
     for file_id, a in json.loads((ANSWERS / "works_polity_time_mapping_v2.json").read_text()).items():
+        where = f"classifications/works_polity_time_mapping_v2.json: {file_id}"
         time_reasoning = a["mentioned_time_reasoning"]
-        answers.setdefault(file_id.rsplit(".", 1)[0], {})["polity_mentioned"] = {
+        work = answers.setdefault(file_id.rsplit(".", 1)[0], {"field_provenance": {}})
+        work["polity_mentioned"] = {
             "file_id": file_id,
-            "polities": answer(a["mentioned_polities_in_work"], a["mentioned_polity_reasoning"], POLITY_TIME_RUN),
-            "time_reference": answer(a["mentioned_time_reference"], time_reasoning, POLITY_TIME_RUN),
-            "time_start": answer(a["mentioned_time_start_in_work"], time_reasoning, POLITY_TIME_RUN),
-            "time_end": answer(a["mentioned_time_end_in_work"], time_reasoning, POLITY_TIME_RUN),
+            "polities": [p.strip() for p in (a["mentioned_polities_in_work"] or "").split(";") if p.strip()],
+            "time_reference": a["mentioned_time_reference"],
+            "time_start": int(a["mentioned_time_start_in_work"]),
+            "time_end": int(a["mentioned_time_end_in_work"]),
+            "field_provenance": {
+                "polities": provenance(f"{where}.mentioned_polities_in_work", POLITY_TIME_RUN, a["mentioned_polity_reasoning"], "Split on ';'."),
+                "time_reference": provenance(f"{where}.mentioned_time_reference", POLITY_TIME_RUN, time_reasoning),
+                "time_start": provenance(f"{where}.mentioned_time_start_in_work", POLITY_TIME_RUN, time_reasoning, "Read as an integer."),
+                "time_end": provenance(f"{where}.mentioned_time_end_in_work", POLITY_TIME_RUN, time_reasoning, "Read as an integer."),
+            },
         }
     return answers
 
@@ -145,17 +178,19 @@ def main() -> None:
     rules = rules_by_work()
     curated = curated_fields()
 
-    works = [
-        Work(
+    works = []
+    for perseus_id, author_code in perseus_works():
+        work_answer = dict(answers.get(perseus_id, {}))
+        field_provenance = {**CURATED_PROVENANCE, **work_answer.pop("field_provenance", {})}
+        works.append(Work(
             perseus_id=perseus_id,
             **curated.get(perseus_id, {}),
             creator=individuals.get(author_qids.get(author_code)),
             wikidata_work=wikidata_works.get(work_qids.get(perseus_id)),
             rules_id=rules.get(perseus_id, ()),
-            **answers.get(perseus_id, {}),
-        )
-        for perseus_id, author_code in perseus_works()
-    ]
+            **work_answer,
+            field_provenance=field_provenance,
+        ))
 
     con = duckdb.connect(str(DB_PATH))
     create_table(con, "work", Work)
