@@ -45,11 +45,12 @@ def read_groups(rules: tuple[Rule, ...]) -> list[Group]:
             name=first.name,
             emic_label=first.emic_label,
             canonical_groups=first.canonical_groups,
+            group_meta=first.group_meta,
             criteria=first.criteria,
             immutability=most_frequent([g.immutability for g in instances]),
             polity=first.polity,
             requires_rights_definition=first.requires_rights_definition,
-            field_provenance={field: source for field in ["name", "emic_label", "canonical_groups", "criteria", "polity", "requires_rights_definition"]} | {"immutability": immutability},
+            field_provenance={field: source for field in ["name", "emic_label", "canonical_groups", "criteria", "polity", "requires_rights_definition"]} | {"immutability": immutability} | ({"group_meta": first.field_provenance["group_meta"]} if "group_meta" in first.field_provenance else {}),
         ))
     return groups
 

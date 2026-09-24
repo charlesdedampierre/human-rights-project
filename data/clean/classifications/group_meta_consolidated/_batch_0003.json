@@ -1,0 +1,459 @@
+{
+ "batch_idx": 3,
+ "items": [
+  {
+   "i": 150,
+   "group": "Noble men"
+  },
+  {
+   "i": 151,
+   "group": "Noble women"
+  },
+  {
+   "i": 152,
+   "group": "Nobles"
+  },
+  {
+   "i": 153,
+   "group": "Non-citizens"
+  },
+  {
+   "i": 154,
+   "group": "Non-initiates"
+  },
+  {
+   "i": 155,
+   "group": "Non-pure born Athenians"
+  },
+  {
+   "i": 156,
+   "group": "Non-residents"
+  },
+  {
+   "i": 157,
+   "group": "Notables"
+  },
+  {
+   "i": 158,
+   "group": "Occupation"
+  },
+  {
+   "i": 159,
+   "group": "Old men"
+  },
+  {
+   "i": 160,
+   "group": "Older men"
+  },
+  {
+   "i": 161,
+   "group": "Orators"
+  },
+  {
+   "i": 162,
+   "group": "Orators and lawyers"
+  },
+  {
+   "i": 163,
+   "group": "Orphans"
+  },
+  {
+   "i": 164,
+   "group": "Orphans of fallen soldiers"
+  },
+  {
+   "i": 165,
+   "group": "Ostracized citizens"
+  },
+  {
+   "i": 166,
+   "group": "Outsiders"
+  },
+  {
+   "i": 167,
+   "group": "Owners of estates"
+  },
+  {
+   "i": 168,
+   "group": "Owners of military equipment"
+  },
+  {
+   "i": 169,
+   "group": "Pantomime dancers"
+  },
+  {
+   "i": 170,
+   "group": "Parasites"
+  },
+  {
+   "i": 171,
+   "group": "Patricians"
+  },
+  {
+   "i": 172,
+   "group": "Pentacosiomedimni"
+  },
+  {
+   "i": 173,
+   "group": "People of Delphi"
+  },
+  {
+   "i": 174,
+   "group": "Persians"
+  },
+  {
+   "i": 175,
+   "group": "Persons admitting religious impiety"
+  },
+  {
+   "i": 176,
+   "group": "Persons of mixed parentage"
+  },
+  {
+   "i": 177,
+   "group": "Philosophers"
+  },
+  {
+   "i": 178,
+   "group": "Poets"
+  },
+  {
+   "i": 179,
+   "group": "Poets and Legislators"
+  },
+  {
+   "i": 180,
+   "group": "Pontifex Maximus"
+  },
+  {
+   "i": 181,
+   "group": "Presbyters"
+  },
+  {
+   "i": 182,
+   "group": "Priests"
+  },
+  {
+   "i": 183,
+   "group": "Priests and priestesses"
+  },
+  {
+   "i": 184,
+   "group": "Prisoners of war"
+  },
+  {
+   "i": 185,
+   "group": "Private citizens"
+  },
+  {
+   "i": 186,
+   "group": "Private individuals"
+  },
+  {
+   "i": 187,
+   "group": "Prominent citizens"
+  },
+  {
+   "i": 188,
+   "group": "Property owners"
+  },
+  {
+   "i": 189,
+   "group": "Public Arbitrators"
+  },
+  {
+   "i": 190,
+   "group": "Public officers"
+  },
+  {
+   "i": 191,
+   "group": "Public officials"
+  },
+  {
+   "i": 192,
+   "group": "Relations"
+  },
+  {
+   "i": 193,
+   "group": "Religious initiates"
+  },
+  {
+   "i": 194,
+   "group": "Religious practitioners"
+  },
+  {
+   "i": 195,
+   "group": "Resident aliens"
+  },
+  {
+   "i": 196,
+   "group": "Restored exiles"
+  },
+  {
+   "i": 197,
+   "group": "Rhapsodes"
+  },
+  {
+   "i": 198,
+   "group": "Rich citizens"
+  },
+  {
+   "i": 199,
+   "group": "Rich women"
+  }
+ ],
+ "parsed": [
+  {
+   "i": 150,
+   "group_meta": null,
+   "reasoning": "Nobles are not one of the seven specified groups."
+  },
+  {
+   "i": 151,
+   "group_meta": "Women",
+   "reasoning": "The head noun is women, even if they are described as noble."
+  },
+  {
+   "i": 152,
+   "group_meta": null,
+   "reasoning": "Nobles are not one of the seven specified groups."
+  },
+  {
+   "i": 153,
+   "group_meta": "Foreigners",
+   "reasoning": "Non-citizens in a polity are categorized as foreigners."
+  },
+  {
+   "i": 154,
+   "group_meta": null,
+   "reasoning": "Religious status is not one of the seven groups."
+  },
+  {
+   "i": 155,
+   "group_meta": "Foreigners",
+   "reasoning": "Those not of pure citizen birth are classified as foreigners/aliens."
+  },
+  {
+   "i": 156,
+   "group_meta": "Foreigners",
+   "reasoning": "Non-residents are outsiders or foreigners."
+  },
+  {
+   "i": 157,
+   "group_meta": "Wealthy citizens",
+   "reasoning": "Notables typically refers to the prominent, wealthy class of citizens."
+  },
+  {
+   "i": 158,
+   "group_meta": null,
+   "reasoning": "Occupation is a role or category, not one of the seven groups."
+  },
+  {
+   "i": 159,
+   "group_meta": null,
+   "reasoning": "Old men are defined by age, but the elderly are not in the seven groups."
+  },
+  {
+   "i": 160,
+   "group_meta": null,
+   "reasoning": "Elderly status is not one of the seven groups."
+  },
+  {
+   "i": 161,
+   "group_meta": null,
+   "reasoning": "Orators are a profession or role."
+  },
+  {
+   "i": 162,
+   "group_meta": null,
+   "reasoning": "This label lists several professional roles."
+  },
+  {
+   "i": 163,
+   "group_meta": "Minors",
+   "reasoning": "Orphans are specifically included in the Minors category."
+  },
+  {
+   "i": 164,
+   "group_meta": "Minors",
+   "reasoning": "Orphans are set apart by youth and parental loss."
+  },
+  {
+   "i": 165,
+   "group_meta": "Citizens",
+   "reasoning": "The label specifically names citizens, despite their legal status of ostracism."
+  },
+  {
+   "i": 166,
+   "group_meta": "Foreigners",
+   "reasoning": "Outsiders are those who are not native members of the polity."
+  },
+  {
+   "i": 167,
+   "group_meta": "Wealthy citizens",
+   "reasoning": "Owners of estates are set apart by their property/wealth."
+  },
+  {
+   "i": 168,
+   "group_meta": "Wealthy citizens",
+   "reasoning": "Owning military equipment in antiquity was tied to high census classes and property ownership."
+  },
+  {
+   "i": 169,
+   "group_meta": null,
+   "reasoning": "Pantomime dancers are a profession."
+  },
+  {
+   "i": 170,
+   "group_meta": null,
+   "reasoning": "Parasites are a social role not covered by the seven groups."
+  },
+  {
+   "i": 171,
+   "group_meta": null,
+   "reasoning": "Patricians are a noble class, which is not one of the seven groups."
+  },
+  {
+   "i": 172,
+   "group_meta": "Wealthy citizens",
+   "reasoning": "The Pentacosiomedimni were the top census class in Athens, defined by wealth."
+  },
+  {
+   "i": 173,
+   "group_meta": null,
+   "reasoning": "A specific polity or geographic group is not one of the seven groups."
+  },
+  {
+   "i": 174,
+   "group_meta": "Foreigners",
+   "reasoning": "Persians are members of a foreign polity."
+  },
+  {
+   "i": 175,
+   "group_meta": null,
+   "reasoning": "Religious status or criminal behavior is not one of the seven groups."
+  },
+  {
+   "i": 176,
+   "group_meta": "Foreigners",
+   "reasoning": "Persons of mixed parentage were often excluded from full citizenship and treated as aliens."
+  },
+  {
+   "i": 177,
+   "group_meta": null,
+   "reasoning": "Philosophers are a profession or role."
+  },
+  {
+   "i": 178,
+   "group_meta": null,
+   "reasoning": "Poets are a profession or role."
+  },
+  {
+   "i": 179,
+   "group_meta": null,
+   "reasoning": "This label lists multiple professions/roles."
+  },
+  {
+   "i": 180,
+   "group_meta": null,
+   "reasoning": "Pontifex Maximus is a specific office."
+  },
+  {
+   "i": 181,
+   "group_meta": null,
+   "reasoning": "Presbyters are an office or elderly group, not in the seven groups."
+  },
+  {
+   "i": 182,
+   "group_meta": null,
+   "reasoning": "Priests are a religious office."
+  },
+  {
+   "i": 183,
+   "group_meta": null,
+   "reasoning": "This label lists multiple religious offices."
+  },
+  {
+   "i": 184,
+   "group_meta": "Slaves",
+   "reasoning": "Prisoners of war in antiquity were generally reduced to unfree status/slavery."
+  },
+  {
+   "i": 185,
+   "group_meta": "Citizens",
+   "reasoning": "Private citizens are specifically named as citizens."
+  },
+  {
+   "i": 186,
+   "group_meta": null,
+   "reasoning": "Private individuals is too generic and does not map to the specific citizen groups."
+  },
+  {
+   "i": 187,
+   "group_meta": "Wealthy citizens",
+   "reasoning": "Prominent citizens are defined by their high social and economic standing."
+  },
+  {
+   "i": 188,
+   "group_meta": "Wealthy citizens",
+   "reasoning": "Property owners are set apart by their wealth."
+  },
+  {
+   "i": 189,
+   "group_meta": null,
+   "reasoning": "Public Arbitrators are an office or role."
+  },
+  {
+   "i": 190,
+   "group_meta": null,
+   "reasoning": "Public officers are an office."
+  },
+  {
+   "i": 191,
+   "group_meta": null,
+   "reasoning": "Public officials are an office."
+  },
+  {
+   "i": 192,
+   "group_meta": null,
+   "reasoning": "Family relations are not one of the seven groups."
+  },
+  {
+   "i": 193,
+   "group_meta": null,
+   "reasoning": "Religious initiates are not one of the seven groups."
+  },
+  {
+   "i": 194,
+   "group_meta": null,
+   "reasoning": "Religious practitioners are not one of the seven groups."
+  },
+  {
+   "i": 195,
+   "group_meta": "Foreigners",
+   "reasoning": "Resident aliens are foreigners living in a polity."
+  },
+  {
+   "i": 196,
+   "group_meta": null,
+   "reasoning": "Exiles are not one of the seven groups."
+  },
+  {
+   "i": 197,
+   "group_meta": null,
+   "reasoning": "Rhapsodes are a profession."
+  },
+  {
+   "i": 198,
+   "group_meta": "Wealthy citizens",
+   "reasoning": "Rich citizens are set apart by wealth."
+  },
+  {
+   "i": 199,
+   "group_meta": "Women",
+   "reasoning": "The head noun is women, even if defined by wealth."
+  }
+ ],
+ "input_tokens": 1528,
+ "output_tokens": 1713
+}

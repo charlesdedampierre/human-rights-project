@@ -1,0 +1,12 @@
+{
+ "model": "google/gemini-3-flash-preview",
+ "prompt": "prompt_group_meta_consolidated.md",
+ "n_groups": 291,
+ "n_batches": 6,
+ "input_tokens": 8943,
+ "output_tokens": 10002,
+ "cost_usd": 0.0345,
+ "elapsed_sec": 21.8,
+ "invalid_groups": [],
+ "missing_items": []
+}

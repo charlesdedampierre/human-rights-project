@@ -1,0 +1,459 @@
+{
+ "batch_idx": 0,
+ "items": [
+  {
+   "i": 0,
+   "group": "60-year-old men"
+  },
+  {
+   "i": 1,
+   "group": "Accidental killers"
+  },
+  {
+   "i": 2,
+   "group": "Achaean citizens"
+  },
+  {
+   "i": 3,
+   "group": "Actors and musicians"
+  },
+  {
+   "i": 4,
+   "group": "Administrators"
+  },
+  {
+   "i": 5,
+   "group": "Adopted children"
+  },
+  {
+   "i": 6,
+   "group": "Adopted sons"
+  },
+  {
+   "i": 7,
+   "group": "Adult sons of widowed mothers"
+  },
+  {
+   "i": 8,
+   "group": "Agiads and Eurypontids"
+  },
+  {
+   "i": 9,
+   "group": "Aliens"
+  },
+  {
+   "i": 10,
+   "group": "Allied states"
+  },
+  {
+   "i": 11,
+   "group": "Ambassadors"
+  },
+  {
+   "i": 12,
+   "group": "Ancient family members"
+  },
+  {
+   "i": 13,
+   "group": "Argive subjects under tyranny"
+  },
+  {
+   "i": 14,
+   "group": "Aristocrats"
+  },
+  {
+   "i": 15,
+   "group": "Artisans"
+  },
+  {
+   "i": 16,
+   "group": "Artisans and soldiers"
+  },
+  {
+   "i": 17,
+   "group": "Artists"
+  },
+  {
+   "i": 18,
+   "group": "Atheists"
+  },
+  {
+   "i": 19,
+   "group": "Athenian citizens"
+  },
+  {
+   "i": 20,
+   "group": "Athenians"
+  },
+  {
+   "i": 21,
+   "group": "Athenians and resident aliens"
+  },
+  {
+   "i": 22,
+   "group": "Athenians of 'polluted' lineage"
+  },
+  {
+   "i": 23,
+   "group": "Athletic contestants"
+  },
+  {
+   "i": 24,
+   "group": "Bachelors and Maidens"
+  },
+  {
+   "i": 25,
+   "group": "Bankers"
+  },
+  {
+   "i": 26,
+   "group": "Barbarians"
+  },
+  {
+   "i": 27,
+   "group": "Benefactors"
+  },
+  {
+   "i": 28,
+   "group": "Boys"
+  },
+  {
+   "i": 29,
+   "group": "Childless men"
+  },
+  {
+   "i": 30,
+   "group": "Children"
+  },
+  {
+   "i": 31,
+   "group": "Children of non-citizen mothers"
+  },
+  {
+   "i": 32,
+   "group": "Children of one citizen parent"
+  },
+  {
+   "i": 33,
+   "group": "Children of one non-citizen parent"
+  },
+  {
+   "i": 34,
+   "group": "Children of slaves"
+  },
+  {
+   "i": 35,
+   "group": "Children of those who died in war"
+  },
+  {
+   "i": 36,
+   "group": "Children who maltreat parents"
+  },
+  {
+   "i": 37,
+   "group": "Choragi and Trierarchs"
+  },
+  {
+   "i": 38,
+   "group": "Christians"
+  },
+  {
+   "i": 39,
+   "group": "Cilicians"
+  },
+  {
+   "i": 40,
+   "group": "Citizens"
+  },
+  {
+   "i": 41,
+   "group": "Citizens fit for military service"
+  },
+  {
+   "i": 42,
+   "group": "Citizens in public service"
+  },
+  {
+   "i": 43,
+   "group": "Citizens of Greek city-states"
+  },
+  {
+   "i": 44,
+   "group": "Citizens of non-citizen parentage"
+  },
+  {
+   "i": 45,
+   "group": "Colonial citizens"
+  },
+  {
+   "i": 46,
+   "group": "Colonists"
+  },
+  {
+   "i": 47,
+   "group": "Comic poets"
+  },
+  {
+   "i": 48,
+   "group": "Common people"
+  },
+  {
+   "i": 49,
+   "group": "Common sailors"
+  }
+ ],
+ "parsed": [
+  {
+   "i": 0,
+   "group_meta": null,
+   "reasoning": "The elderly are not one of the seven specific groups."
+  },
+  {
+   "i": 1,
+   "group_meta": null,
+   "reasoning": "Accidental killers refers to a legal status or action, not a specified social group."
+  },
+  {
+   "i": 2,
+   "group_meta": "Citizens",
+   "reasoning": "Achaean citizens are defined as the citizen body of that polity."
+  },
+  {
+   "i": 3,
+   "group_meta": null,
+   "reasoning": "Actors and musicians are professions."
+  },
+  {
+   "i": 4,
+   "group_meta": null,
+   "reasoning": "Administrators are an office or role."
+  },
+  {
+   "i": 5,
+   "group_meta": "Minors",
+   "reasoning": "Children are set apart by youth."
+  },
+  {
+   "i": 6,
+   "group_meta": "Minors",
+   "reasoning": "Sons are male children set apart by youth."
+  },
+  {
+   "i": 7,
+   "group_meta": null,
+   "reasoning": "Adult sons do not fit the category of minors and 'adult men' is not one of the groups."
+  },
+  {
+   "i": 8,
+   "group_meta": null,
+   "reasoning": "Kings or specific noble families are not one of the seven groups."
+  },
+  {
+   "i": 9,
+   "group_meta": "Foreigners",
+   "reasoning": "Aliens are those who are not native members of the polity."
+  },
+  {
+   "i": 10,
+   "group_meta": null,
+   "reasoning": "States are polities, not a group of people."
+  },
+  {
+   "i": 11,
+   "group_meta": null,
+   "reasoning": "Ambassadors are a role or office."
+  },
+  {
+   "i": 12,
+   "group_meta": null,
+   "reasoning": "Nobles or family members are not among the seven groups."
+  },
+  {
+   "i": 13,
+   "group_meta": null,
+   "reasoning": "Subjects of a specific regime do not fit the seven groups."
+  },
+  {
+   "i": 14,
+   "group_meta": null,
+   "reasoning": "Aristocrats are not explicitly listed; they are a social rank not synonymous with wealth alone in this schema."
+  },
+  {
+   "i": 15,
+   "group_meta": null,
+   "reasoning": "Artisans are a profession."
+  },
+  {
+   "i": 16,
+   "group_meta": null,
+   "reasoning": "This label lists two distinct groups (Artisans and soldiers)."
+  },
+  {
+   "i": 17,
+   "group_meta": null,
+   "reasoning": "Artists are a profession."
+  },
+  {
+   "i": 18,
+   "group_meta": null,
+   "reasoning": "Atheists are a religious or philosophical group."
+  },
+  {
+   "i": 19,
+   "group_meta": "Citizens",
+   "reasoning": "Athenian citizens are the citizen body of Athens."
+  },
+  {
+   "i": 20,
+   "group_meta": "Citizens",
+   "reasoning": "Athenians refers to the citizen body of Athens."
+  },
+  {
+   "i": 21,
+   "group_meta": null,
+   "reasoning": "This label lists several groups (Athenians and resident aliens)."
+  },
+  {
+   "i": 22,
+   "group_meta": "Citizens",
+   "reasoning": "Athenians of 'polluted' lineage are still categorized by their status as Athenian citizens."
+  },
+  {
+   "i": 23,
+   "group_meta": null,
+   "reasoning": "Athletic contestants are a role or profession."
+  },
+  {
+   "i": 24,
+   "group_meta": null,
+   "reasoning": "This label lists several groups (Bachelors and Maidens)."
+  },
+  {
+   "i": 25,
+   "group_meta": null,
+   "reasoning": "Bankers are a profession."
+  },
+  {
+   "i": 26,
+   "group_meta": "Foreigners",
+   "reasoning": "Barbarians are those who are not native members of the polity."
+  },
+  {
+   "i": 27,
+   "group_meta": null,
+   "reasoning": "Benefactors is a role or title."
+  },
+  {
+   "i": 28,
+   "group_meta": "Minors",
+   "reasoning": "Boys are children set apart by youth."
+  },
+  {
+   "i": 29,
+   "group_meta": null,
+   "reasoning": "Childless men is not one of the seven groups."
+  },
+  {
+   "i": 30,
+   "group_meta": "Minors",
+   "reasoning": "Children are set apart by youth."
+  },
+  {
+   "i": 31,
+   "group_meta": "Minors",
+   "reasoning": "The head noun is 'Children', who are set apart by youth."
+  },
+  {
+   "i": 32,
+   "group_meta": "Minors",
+   "reasoning": "The head noun is 'Children', who are set apart by youth."
+  },
+  {
+   "i": 33,
+   "group_meta": "Minors",
+   "reasoning": "The head noun is 'Children', who are set apart by youth."
+  },
+  {
+   "i": 34,
+   "group_meta": "Minors",
+   "reasoning": "The head noun is 'Children', who are set apart by youth."
+  },
+  {
+   "i": 35,
+   "group_meta": "Minors",
+   "reasoning": "The head noun is 'Children', who are set apart by youth."
+  },
+  {
+   "i": 36,
+   "group_meta": "Minors",
+   "reasoning": "The head noun is 'Children', who are set apart by youth."
+  },
+  {
+   "i": 37,
+   "group_meta": null,
+   "reasoning": "Choragi and Trierarchs are roles or offices."
+  },
+  {
+   "i": 38,
+   "group_meta": null,
+   "reasoning": "Christians are a religious group."
+  },
+  {
+   "i": 39,
+   "group_meta": "Foreigners",
+   "reasoning": "Cilicians are members of a foreign ethnicity."
+  },
+  {
+   "i": 40,
+   "group_meta": "Citizens",
+   "reasoning": "Citizens is the name of the citizen body group."
+  },
+  {
+   "i": 41,
+   "group_meta": "Citizens",
+   "reasoning": "Citizens fit for military service are a subset of the citizen body."
+  },
+  {
+   "i": 42,
+   "group_meta": "Citizens",
+   "reasoning": "Citizens in public service are a subset of the citizen body."
+  },
+  {
+   "i": 43,
+   "group_meta": "Citizens",
+   "reasoning": "Citizens of Greek city-states are defined as the citizen body."
+  },
+  {
+   "i": 44,
+   "group_meta": "Citizens",
+   "reasoning": "Citizens of non-citizen parentage are defined as citizens."
+  },
+  {
+   "i": 45,
+   "group_meta": "Citizens",
+   "reasoning": "Colonial citizens are the citizen body of a colony."
+  },
+  {
+   "i": 46,
+   "group_meta": null,
+   "reasoning": "Colonists are defined by their action of colonizing, not necessarily by the seven groups."
+  },
+  {
+   "i": 47,
+   "group_meta": null,
+   "reasoning": "Comic poets are a profession."
+  },
+  {
+   "i": 48,
+   "group_meta": "The poor",
+   "reasoning": "The common people are set apart by low census class or poverty."
+  },
+  {
+   "i": 49,
+   "group_meta": null,
+   "reasoning": "Sailors are a profession."
+  }
+ ],
+ "input_tokens": 1508,
+ "output_tokens": 1664
+}

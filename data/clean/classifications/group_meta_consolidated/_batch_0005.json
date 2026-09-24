@@ -1,0 +1,378 @@
+{
+ "batch_idx": 5,
+ "items": [
+  {
+   "i": 250,
+   "group": "The low-born"
+  },
+  {
+   "i": 251,
+   "group": "The middle class"
+  },
+  {
+   "i": 252,
+   "group": "The multitude"
+  },
+  {
+   "i": 253,
+   "group": "The multitude (freemen)"
+  },
+  {
+   "i": 254,
+   "group": "The mute"
+  },
+  {
+   "i": 255,
+   "group": "The nobility"
+  },
+  {
+   "i": 256,
+   "group": "The notables"
+  },
+  {
+   "i": 257,
+   "group": "The people"
+  },
+  {
+   "i": 258,
+   "group": "The poor"
+  },
+  {
+   "i": 259,
+   "group": "The powerful"
+  },
+  {
+   "i": 260,
+   "group": "The rich"
+  },
+  {
+   "i": 261,
+   "group": "The sick"
+  },
+  {
+   "i": 262,
+   "group": "The wealthiest citizens"
+  },
+  {
+   "i": 263,
+   "group": "The wealthy"
+  },
+  {
+   "i": 264,
+   "group": "The wealthy and noble"
+  },
+  {
+   "i": 265,
+   "group": "The well-to-do"
+  },
+  {
+   "i": 266,
+   "group": "The young"
+  },
+  {
+   "i": 267,
+   "group": "The young men"
+  },
+  {
+   "i": 268,
+   "group": "Thetes"
+  },
+  {
+   "i": 269,
+   "group": "Those not of pure descent"
+  },
+  {
+   "i": 270,
+   "group": "Traders"
+  },
+  {
+   "i": 271,
+   "group": "Tribunes of the people"
+  },
+  {
+   "i": 272,
+   "group": "Trierarchs"
+  },
+  {
+   "i": 273,
+   "group": "Tyrants"
+  },
+  {
+   "i": 274,
+   "group": "Uneducated individuals"
+  },
+  {
+   "i": 275,
+   "group": "Vestal Virgins"
+  },
+  {
+   "i": 276,
+   "group": "Vestal virgins"
+  },
+  {
+   "i": 277,
+   "group": "Wealth / Properties"
+  },
+  {
+   "i": 278,
+   "group": "Wealthy"
+  },
+  {
+   "i": 279,
+   "group": "Wealthy citizens"
+  },
+  {
+   "i": 280,
+   "group": "Wealthy individuals"
+  },
+  {
+   "i": 281,
+   "group": "Wealthy or noble citizens"
+  },
+  {
+   "i": 282,
+   "group": "Wealthy property owners"
+  },
+  {
+   "i": 283,
+   "group": "Widows"
+  },
+  {
+   "i": 284,
+   "group": "Wives"
+  },
+  {
+   "i": 285,
+   "group": "Women"
+  },
+  {
+   "i": 286,
+   "group": "Young men"
+  },
+  {
+   "i": 287,
+   "group": "Young men of good family"
+  },
+  {
+   "i": 288,
+   "group": "Younger brothers"
+  },
+  {
+   "i": 289,
+   "group": "Youths"
+  },
+  {
+   "i": 290,
+   "group": "Zeugitae"
+  }
+ ],
+ "parsed": [
+  {
+   "i": 250,
+   "group_meta": null,
+   "reasoning": "Low-born status refers to nobility or birthright, which is not one of the seven groups."
+  },
+  {
+   "i": 251,
+   "group_meta": null,
+   "reasoning": "The middle class is not explicitly defined in the seven groups provided."
+  },
+  {
+   "i": 252,
+   "group_meta": "The poor",
+   "reasoning": "The multitude refers to the common people or the mass of citizens, categorized under 'The poor'."
+  },
+  {
+   "i": 253,
+   "group_meta": "The poor",
+   "reasoning": "The multitude of freemen refers to the common people, categorized under 'The poor'."
+  },
+  {
+   "i": 254,
+   "group_meta": null,
+   "reasoning": "The mute refers to a physical disability, which is not one of the seven groups."
+  },
+  {
+   "i": 255,
+   "group_meta": null,
+   "reasoning": "Nobility is not one of the seven groups."
+  },
+  {
+   "i": 256,
+   "group_meta": "Wealthy citizens",
+   "reasoning": "The notables generally refers to the upper class or wealthy elite in a Greek context."
+  },
+  {
+   "i": 257,
+   "group_meta": "The poor",
+   "reasoning": "The people refers to the common people or the mass of the citizenry, categorized under 'The poor'."
+  },
+  {
+   "i": 258,
+   "group_meta": "The poor",
+   "reasoning": "The poor are explicitly listed as one of the seven groups."
+  },
+  {
+   "i": 259,
+   "group_meta": "Wealthy citizens",
+   "reasoning": "The powerful in this context refers to the influential wealthy elite."
+  },
+  {
+   "i": 260,
+   "group_meta": "Wealthy citizens",
+   "reasoning": "The rich are set apart by their wealth."
+  },
+  {
+   "i": 261,
+   "group_meta": null,
+   "reasoning": "The sick refers to a physical state, which is not one of the seven groups."
+  },
+  {
+   "i": 262,
+   "group_meta": "Wealthy citizens",
+   "reasoning": "The wealthiest citizens are defined by their census class and property."
+  },
+  {
+   "i": 263,
+   "group_meta": "Wealthy citizens",
+   "reasoning": "The wealthy are explicitly listed as a group set apart by property."
+  },
+  {
+   "i": 264,
+   "group_meta": null,
+   "reasoning": "This label combines two groups (wealthy and noble), and thus is null according to the rules."
+  },
+  {
+   "i": 265,
+   "group_meta": "Wealthy citizens",
+   "reasoning": "The well-to-do are defined by their wealth."
+  },
+  {
+   "i": 266,
+   "group_meta": "Minors",
+   "reasoning": "The young are set apart by their youth."
+  },
+  {
+   "i": 267,
+   "group_meta": "Minors",
+   "reasoning": "Young men are set apart by their youth."
+  },
+  {
+   "i": 268,
+   "group_meta": "The poor",
+   "reasoning": "Thetes were the lowest census class in Athens, categorized under 'The poor'."
+  },
+  {
+   "i": 269,
+   "group_meta": "Foreigners",
+   "reasoning": "Those not of pure descent refers to people with external ancestry, often treated as resident aliens or foreigners."
+  },
+  {
+   "i": 270,
+   "group_meta": null,
+   "reasoning": "Traders refers to a profession, which is null unless it names one of the seven groups."
+  },
+  {
+   "i": 271,
+   "group_meta": null,
+   "reasoning": "Tribunes of the people is a specific political office."
+  },
+  {
+   "i": 272,
+   "group_meta": null,
+   "reasoning": "Trierarchs is a specific naval office or financial liturgy role."
+  },
+  {
+   "i": 273,
+   "group_meta": null,
+   "reasoning": "Tyrants refers to a type of ruler or political role."
+  },
+  {
+   "i": 274,
+   "group_meta": null,
+   "reasoning": "Uneducated individuals are not among the seven groups."
+  },
+  {
+   "i": 275,
+   "group_meta": null,
+   "reasoning": "Vestal Virgins refers to a specific priesthood or religious role."
+  },
+  {
+   "i": 276,
+   "group_meta": null,
+   "reasoning": "Vestal virgins refers to a specific religious role."
+  },
+  {
+   "i": 277,
+   "group_meta": null,
+   "reasoning": "Wealth and properties are abstract concepts, not a group of people."
+  },
+  {
+   "i": 278,
+   "group_meta": "Wealthy citizens",
+   "reasoning": "The wealthy are set apart by their property."
+  },
+  {
+   "i": 279,
+   "group_meta": "Wealthy citizens",
+   "reasoning": "Wealthy citizens are explicitly mentioned in the definition of this group."
+  },
+  {
+   "i": 280,
+   "group_meta": "Wealthy citizens",
+   "reasoning": "Wealthy individuals are defined by their wealth."
+  },
+  {
+   "i": 281,
+   "group_meta": null,
+   "reasoning": "This label lists two distinct categories (wealthy or noble)."
+  },
+  {
+   "i": 282,
+   "group_meta": "Wealthy citizens",
+   "reasoning": "Wealthy property owners are defined by their wealth and assets."
+  },
+  {
+   "i": 283,
+   "group_meta": "Women",
+   "reasoning": "Widows are women and are included in the 'Women' group."
+  },
+  {
+   "i": 284,
+   "group_meta": "Women",
+   "reasoning": "Wives are specifically included in the 'Women' group."
+  },
+  {
+   "i": 285,
+   "group_meta": "Women",
+   "reasoning": "Women are explicitly listed as one of the seven groups."
+  },
+  {
+   "i": 286,
+   "group_meta": "Minors",
+   "reasoning": "Young men are set apart by their youth."
+  },
+  {
+   "i": 287,
+   "group_meta": "Minors",
+   "reasoning": "Young men is the head noun, placing them in the Minors group."
+  },
+  {
+   "i": 288,
+   "group_meta": "Minors",
+   "reasoning": "Younger brothers are set apart by youth/relative age."
+  },
+  {
+   "i": 289,
+   "group_meta": "Minors",
+   "reasoning": "Youths are defined by being young."
+  },
+  {
+   "i": 290,
+   "group_meta": "Wealthy citizens",
+   "reasoning": "The Zeugitae were the third census class in Athens, defined by a specific property qualification."
+  }
+ ],
+ "input_tokens": 1387,
+ "output_tokens": 1528
+}

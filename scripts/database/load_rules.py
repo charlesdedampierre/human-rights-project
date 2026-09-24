@@ -121,6 +121,21 @@ def right_categories() -> dict[str, tuple[str, dict, str, str]]:
     return found
 
 
+def consolidated_groups() -> dict[str, tuple[str, dict, str, str]]:
+    folder = ANSWERS / "group_meta_consolidated"
+    if not (folder / "_run_log.json").exists():
+        return {}
+    run = run_log(folder)
+    found = {}
+    for path in sorted(folder.glob("_batch_*.json")):
+        batch = json.loads(path.read_text())
+        labels = {item["i"]: item["group"] for item in batch["items"]}
+        for index, answer in enumerate(batch["parsed"]):
+            group_meta = None if answer.get("group_meta") in (None, "null", "None") else answer["group_meta"]
+            found[labels[answer["i"]]] = (group_meta, run, located(path, f"parsed[{index}].group_meta"), answer.get("reasoning"))
+    return found
+
+
 def extractions() -> dict[str, tuple[dict, str, dict, str]]:
     found = {}
     for name in EXTRACTION_RUNS:
@@ -164,6 +179,9 @@ def build_rule(rule_id: str, sources: dict) -> Rule:
     if extracted["group"] in sources["group_meta"]:
         value, label_run, label_where = sources["group_meta"][extracted["group"]]
         put(group, "canonical_groups", value, provenance(label_where, label_run))
+    if extracted["group"] in sources["group_meta_consolidated"]:
+        value, label_run, label_where, label_reasoning = sources["group_meta_consolidated"][extracted["group"]]
+        put(group, "group_meta", value, provenance(label_where, label_run, label_reasoning))
     if extracted["resource"] in sources["resource_meta"]:
         canonical, label_run, label_where = sources["resource_meta"][extracted["resource"]]
         put(resource, "canonical_resource", canonical, provenance(label_where, label_run))
@@ -270,6 +288,7 @@ def read_rules() -> tuple[Rule, ...]:
         "group_criteria": group_criteria_by_pair(),
         "authors": read_authors(),
         "right_category": right_categories(),
+        "group_meta_consolidated": consolidated_groups(),
     }
     final_ids = pd.read_csv(FINAL_RULES_TSV, sep="\t").rule_id.tolist()
     return tuple(build_rule(rule_id, sources) for rule_id in final_ids)

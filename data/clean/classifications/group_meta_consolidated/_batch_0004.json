@@ -1,0 +1,459 @@
+{
+ "batch_idx": 4,
+ "items": [
+  {
+   "i": 200,
+   "group": "Roman governors"
+  },
+  {
+   "i": 201,
+   "group": "Romans"
+  },
+  {
+   "i": 202,
+   "group": "Royal claimants"
+  },
+  {
+   "i": 203,
+   "group": "Royal courtiers"
+  },
+  {
+   "i": 204,
+   "group": "Rulers"
+  },
+  {
+   "i": 205,
+   "group": "Rural citizens"
+  },
+  {
+   "i": 206,
+   "group": "Sailors"
+  },
+  {
+   "i": 207,
+   "group": "Scythian archers"
+  },
+  {
+   "i": 208,
+   "group": "Scythians"
+  },
+  {
+   "i": 209,
+   "group": "Senators"
+  },
+  {
+   "i": 210,
+   "group": "Serf class"
+  },
+  {
+   "i": 211,
+   "group": "Servants of Cronus"
+  },
+  {
+   "i": 212,
+   "group": "Shipowners"
+  },
+  {
+   "i": 213,
+   "group": "Sicilian Greeks"
+  },
+  {
+   "i": 214,
+   "group": "Slave owners"
+  },
+  {
+   "i": 215,
+   "group": "Slaves"
+  },
+  {
+   "i": 216,
+   "group": "Slaves and Aliens"
+  },
+  {
+   "i": 217,
+   "group": "Slaves and foreigners"
+  },
+  {
+   "i": 218,
+   "group": "Slaves, metics, and women"
+  },
+  {
+   "i": 219,
+   "group": "Soldiers"
+  },
+  {
+   "i": 220,
+   "group": "Soldiers deserting on the field"
+  },
+  {
+   "i": 221,
+   "group": "Soldiers under the Four Hundred"
+  },
+  {
+   "i": 222,
+   "group": "Sons of citizens"
+  },
+  {
+   "i": 223,
+   "group": "Sophists"
+  },
+  {
+   "i": 224,
+   "group": "Spartan citizens"
+  },
+  {
+   "i": 225,
+   "group": "Spartans"
+  },
+  {
+   "i": 226,
+   "group": "State debtors"
+  },
+  {
+   "i": 227,
+   "group": "Statesmen"
+  },
+  {
+   "i": 228,
+   "group": "Subjects"
+  },
+  {
+   "i": 229,
+   "group": "Suppliants"
+  },
+  {
+   "i": 230,
+   "group": "Syracusans"
+  },
+  {
+   "i": 231,
+   "group": "Syrians"
+  },
+  {
+   "i": 232,
+   "group": "Tarentines"
+  },
+  {
+   "i": 233,
+   "group": "Tarsians"
+  },
+  {
+   "i": 234,
+   "group": "Tax farmers and sureties"
+  },
+  {
+   "i": 235,
+   "group": "Teachers"
+  },
+  {
+   "i": 236,
+   "group": "The Council"
+  },
+  {
+   "i": 237,
+   "group": "The Five Thousand"
+  },
+  {
+   "i": 238,
+   "group": "The King Archon"
+  },
+  {
+   "i": 239,
+   "group": "The Spartans"
+  },
+  {
+   "i": 240,
+   "group": "The Zeugites"
+  },
+  {
+   "i": 241,
+   "group": "The common people"
+  },
+  {
+   "i": 242,
+   "group": "The distinguished"
+  },
+  {
+   "i": 243,
+   "group": "The educated"
+  },
+  {
+   "i": 244,
+   "group": "The elderly"
+  },
+  {
+   "i": 245,
+   "group": "The elite"
+  },
+  {
+   "i": 246,
+   "group": "The free"
+  },
+  {
+   "i": 247,
+   "group": "The free-born"
+  },
+  {
+   "i": 248,
+   "group": "The healthy"
+  },
+  {
+   "i": 249,
+   "group": "The infirm poor"
+  }
+ ],
+ "parsed": [
+  {
+   "i": 200,
+   "group_meta": null,
+   "reasoning": "Roman governors are an office or role, not one of the seven groups."
+  },
+  {
+   "i": 201,
+   "group_meta": "Citizens",
+   "reasoning": "Romans refers to the body of citizens of the Roman polity."
+  },
+  {
+   "i": 202,
+   "group_meta": null,
+   "reasoning": "Royal claimants is a political role not covered by the seven groups."
+  },
+  {
+   "i": 203,
+   "group_meta": null,
+   "reasoning": "Royal courtiers is a social or political role not matching the categories."
+  },
+  {
+   "i": 204,
+   "group_meta": null,
+   "reasoning": "Rulers is a political role or office."
+  },
+  {
+   "i": 205,
+   "group_meta": "Citizens",
+   "reasoning": "Rural citizens are members of the citizen body distinguished only by location."
+  },
+  {
+   "i": 206,
+   "group_meta": null,
+   "reasoning": "Sailors is a profession."
+  },
+  {
+   "i": 207,
+   "group_meta": null,
+   "reasoning": "Scythian archers refers to a specific military unit or role."
+  },
+  {
+   "i": 208,
+   "group_meta": "Foreigners",
+   "reasoning": "Scythians are non-native barbarians or foreigners in a Greco-Roman context."
+  },
+  {
+   "i": 209,
+   "group_meta": null,
+   "reasoning": "Senators is a political office or rank not defined solely by wealth."
+  },
+  {
+   "i": 210,
+   "group_meta": "Slaves",
+   "reasoning": "The serf class refers to the unfree or enslaved."
+  },
+  {
+   "i": 211,
+   "group_meta": null,
+   "reasoning": "Servants of Cronus refers to a religious or mythological role."
+  },
+  {
+   "i": 212,
+   "group_meta": null,
+   "reasoning": "Shipowners is a profession or economic role not explicitly wealth-classed here."
+  },
+  {
+   "i": 213,
+   "group_meta": "Citizens",
+   "reasoning": "Sicilian Greeks refers to the citizen body of Greek poleis in Sicily."
+  },
+  {
+   "i": 214,
+   "group_meta": null,
+   "reasoning": "Slave owners is a role defined by property ownership, not one of the specific seven groups."
+  },
+  {
+   "i": 215,
+   "group_meta": "Slaves",
+   "reasoning": "Slaves are the enslaved and unfree."
+  },
+  {
+   "i": 216,
+   "group_meta": null,
+   "reasoning": "A label that lists several groups (Slaves and Aliens) is null."
+  },
+  {
+   "i": 217,
+   "group_meta": null,
+   "reasoning": "A label that lists several groups (Slaves and foreigners) is null."
+  },
+  {
+   "i": 218,
+   "group_meta": null,
+   "reasoning": "A label that lists several groups is null."
+  },
+  {
+   "i": 219,
+   "group_meta": null,
+   "reasoning": "Soldiers is a profession or military role."
+  },
+  {
+   "i": 220,
+   "group_meta": null,
+   "reasoning": "This describes a specific behavior or role in a military context."
+  },
+  {
+   "i": 221,
+   "group_meta": null,
+   "reasoning": "This refers to a military or political subgroup."
+  },
+  {
+   "i": 222,
+   "group_meta": "Minors",
+   "reasoning": "Sons of citizens are set apart by youth/offspring status."
+  },
+  {
+   "i": 223,
+   "group_meta": null,
+   "reasoning": "Sophists is a profession or role."
+  },
+  {
+   "i": 224,
+   "group_meta": "Citizens",
+   "reasoning": "Spartan citizens are the citizen body of Sparta."
+  },
+  {
+   "i": 225,
+   "group_meta": "Citizens",
+   "reasoning": "Spartans refers to the citizen body of the Spartan state."
+  },
+  {
+   "i": 226,
+   "group_meta": null,
+   "reasoning": "State debtors is a legal/financial status, not one of the seven groups."
+  },
+  {
+   "i": 227,
+   "group_meta": null,
+   "reasoning": "Statesmen is a political role or office."
+  },
+  {
+   "i": 228,
+   "group_meta": null,
+   "reasoning": "Subjects is a general political status not matching the specific groups."
+  },
+  {
+   "i": 229,
+   "group_meta": null,
+   "reasoning": "Suppliants is a religious/legal status, not a social group in the list."
+  },
+  {
+   "i": 230,
+   "group_meta": "Citizens",
+   "reasoning": "Syracusans refers to the citizen body of Syracuse."
+  },
+  {
+   "i": 231,
+   "group_meta": "Foreigners",
+   "reasoning": "Syrians are non-native members of the polity."
+  },
+  {
+   "i": 232,
+   "group_meta": "Citizens",
+   "reasoning": "Tarentines refers to the citizen body of Tarentum."
+  },
+  {
+   "i": 233,
+   "group_meta": "Citizens",
+   "reasoning": "Tarsians refers to the citizen body of Tarsus."
+  },
+  {
+   "i": 234,
+   "group_meta": null,
+   "reasoning": "A label that lists several groups is null."
+  },
+  {
+   "i": 235,
+   "group_meta": null,
+   "reasoning": "Teachers is a profession."
+  },
+  {
+   "i": 236,
+   "group_meta": null,
+   "reasoning": "The Council is a political body or office."
+  },
+  {
+   "i": 237,
+   "group_meta": "Wealthy citizens",
+   "reasoning": "The Five Thousand refers to a specific census-based group of citizens in Athens."
+  },
+  {
+   "i": 238,
+   "group_meta": null,
+   "reasoning": "The King Archon is an office."
+  },
+  {
+   "i": 239,
+   "group_meta": "Citizens",
+   "reasoning": "The Spartans refers to the citizen body."
+  },
+  {
+   "i": 240,
+   "group_meta": "The poor",
+   "reasoning": "The Zeugites were a lower census class in the Athenian system."
+  },
+  {
+   "i": 241,
+   "group_meta": "The poor",
+   "reasoning": "The common people are set apart as the lower social or economic class."
+  },
+  {
+   "i": 242,
+   "group_meta": null,
+   "reasoning": "The distinguished is a status based on reputation, not one of the seven groups."
+  },
+  {
+   "i": 243,
+   "group_meta": null,
+   "reasoning": "The educated is a group based on training, not one of the seven groups."
+  },
+  {
+   "i": 244,
+   "group_meta": null,
+   "reasoning": "The elderly are not one of the seven groups (Minors covers the young)."
+  },
+  {
+   "i": 245,
+   "group_meta": "Wealthy citizens",
+   "reasoning": "The elite typically refers to the top socio-economic census class."
+  },
+  {
+   "i": 246,
+   "group_meta": null,
+   "reasoning": "The free is a general status that doesn't map to a specific group like Citizens or Slaves."
+  },
+  {
+   "i": 247,
+   "group_meta": null,
+   "reasoning": "The free-born is a legal status not synonymous with any one of the seven groups."
+  },
+  {
+   "i": 248,
+   "group_meta": null,
+   "reasoning": "The healthy is a physical status not in the seven groups."
+  },
+  {
+   "i": 249,
+   "group_meta": "The poor",
+   "reasoning": "The infirm poor are set apart by their poverty."
+  }
+ ],
+ "input_tokens": 1527,
+ "output_tokens": 1774
+}

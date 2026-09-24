@@ -1,0 +1,459 @@
+{
+ "batch_idx": 2,
+ "items": [
+  {
+   "i": 100,
+   "group": "High Priests"
+  },
+  {
+   "i": 101,
+   "group": "High-born men"
+  },
+  {
+   "i": 102,
+   "group": "Hired laborers"
+  },
+  {
+   "i": 103,
+   "group": "Homicide suspects"
+  },
+  {
+   "i": 104,
+   "group": "Honored male citizens"
+  },
+  {
+   "i": 105,
+   "group": "Husbands"
+  },
+  {
+   "i": 106,
+   "group": "Influential citizens"
+  },
+  {
+   "i": 107,
+   "group": "Judges"
+  },
+  {
+   "i": 108,
+   "group": "Jurors"
+  },
+  {
+   "i": 109,
+   "group": "Jurymen"
+  },
+  {
+   "i": 110,
+   "group": "Kings"
+  },
+  {
+   "i": 111,
+   "group": "Laborers"
+  },
+  {
+   "i": 112,
+   "group": "Landowners"
+  },
+  {
+   "i": 113,
+   "group": "Legitimate children"
+  },
+  {
+   "i": 114,
+   "group": "Legitimate daughters"
+  },
+  {
+   "i": 115,
+   "group": "Legitimate sons"
+  },
+  {
+   "i": 116,
+   "group": "Levites"
+  },
+  {
+   "i": 117,
+   "group": "Liberated Greek allies"
+  },
+  {
+   "i": 118,
+   "group": "Lineage"
+  },
+  {
+   "i": 119,
+   "group": "Lineal descendants"
+  },
+  {
+   "i": 120,
+   "group": "Litigants"
+  },
+  {
+   "i": 121,
+   "group": "Macedonian kings"
+  },
+  {
+   "i": 122,
+   "group": "Magi"
+  },
+  {
+   "i": 123,
+   "group": "Magistrates"
+  },
+  {
+   "i": 124,
+   "group": "Maidens"
+  },
+  {
+   "i": 125,
+   "group": "Maidens and youths"
+  },
+  {
+   "i": 126,
+   "group": "Male citizens"
+  },
+  {
+   "i": 127,
+   "group": "Male descendants"
+  },
+  {
+   "i": 128,
+   "group": "Mantineians"
+  },
+  {
+   "i": 129,
+   "group": "Manual laborers"
+  },
+  {
+   "i": 130,
+   "group": "Married sons"
+  },
+  {
+   "i": 131,
+   "group": "Massagetae"
+  },
+  {
+   "i": 132,
+   "group": "Mechanics and laborers"
+  },
+  {
+   "i": 133,
+   "group": "Men"
+  },
+  {
+   "i": 134,
+   "group": "Men aged fifty-nine"
+  },
+  {
+   "i": 135,
+   "group": "Men of Delphi"
+  },
+  {
+   "i": 136,
+   "group": "Men of military age"
+  },
+  {
+   "i": 137,
+   "group": "Men over thirty"
+  },
+  {
+   "i": 138,
+   "group": "Men who have prostituted themselves"
+  },
+  {
+   "i": 139,
+   "group": "Mercenaries"
+  },
+  {
+   "i": 140,
+   "group": "Merchants"
+  },
+  {
+   "i": 141,
+   "group": "Metics"
+  },
+  {
+   "i": 142,
+   "group": "Middle class"
+  },
+  {
+   "i": 143,
+   "group": "Mining concessionaires"
+  },
+  {
+   "i": 144,
+   "group": "Minors"
+  },
+  {
+   "i": 145,
+   "group": "Musicians"
+  },
+  {
+   "i": 146,
+   "group": "Naturalized citizens"
+  },
+  {
+   "i": 147,
+   "group": "Naturalized foreigners"
+  },
+  {
+   "i": 148,
+   "group": "Nobility"
+  },
+  {
+   "i": 149,
+   "group": "Noble families"
+  }
+ ],
+ "parsed": [
+  {
+   "i": 100,
+   "group_meta": null,
+   "reasoning": "High Priests are an office or religious role."
+  },
+  {
+   "i": 101,
+   "group_meta": null,
+   "reasoning": "High-born men refers to nobility or status, which is not one of the seven groups."
+  },
+  {
+   "i": 102,
+   "group_meta": null,
+   "reasoning": "Hired laborers is a profession or economic role not synonymous with the poor."
+  },
+  {
+   "i": 103,
+   "group_meta": null,
+   "reasoning": "Homicide suspects is a legal status, not one of the seven groups."
+  },
+  {
+   "i": 104,
+   "group_meta": "Citizens",
+   "reasoning": "Honored male citizens are members of the citizen body."
+  },
+  {
+   "i": 105,
+   "group_meta": null,
+   "reasoning": "Husbands is a familial role not covered by the seven groups."
+  },
+  {
+   "i": 106,
+   "group_meta": null,
+   "reasoning": "Influential citizens refers to political or social status rather than wealth or general citizenship."
+  },
+  {
+   "i": 107,
+   "group_meta": null,
+   "reasoning": "Judges are an office or role."
+  },
+  {
+   "i": 108,
+   "group_meta": null,
+   "reasoning": "Jurors are an office or role."
+  },
+  {
+   "i": 109,
+   "group_meta": null,
+   "reasoning": "Jurymen are an office or role."
+  },
+  {
+   "i": 110,
+   "group_meta": null,
+   "reasoning": "Kings are an office or position of power."
+  },
+  {
+   "i": 111,
+   "group_meta": null,
+   "reasoning": "Laborers is a profession, which is null by rule 4."
+  },
+  {
+   "i": 112,
+   "group_meta": "Wealthy citizens",
+   "reasoning": "Landowners are defined by property ownership."
+  },
+  {
+   "i": 113,
+   "group_meta": "Minors",
+   "reasoning": "Children are set apart by youth."
+  },
+  {
+   "i": 114,
+   "group_meta": "Women",
+   "reasoning": "Daughters are specifically women/female descendants."
+  },
+  {
+   "i": 115,
+   "group_meta": "Minors",
+   "reasoning": "Sons, as descendants/offspring, are categorized under minors."
+  },
+  {
+   "i": 116,
+   "group_meta": null,
+   "reasoning": "Levites are a religious or tribal group not covered by the seven groups."
+  },
+  {
+   "i": 117,
+   "group_meta": "Foreigners",
+   "reasoning": "Allies from outside the polity are classified as foreigners."
+  },
+  {
+   "i": 118,
+   "group_meta": null,
+   "reasoning": "Lineage refers to a descent group, not a social group of people."
+  },
+  {
+   "i": 119,
+   "group_meta": "Minors",
+   "reasoning": "Descendants are set apart by their relationship as offspring/youth."
+  },
+  {
+   "i": 120,
+   "group_meta": null,
+   "reasoning": "Litigants is a legal role."
+  },
+  {
+   "i": 121,
+   "group_meta": null,
+   "reasoning": "Kings are an office or role."
+  },
+  {
+   "i": 122,
+   "group_meta": null,
+   "reasoning": "Magi are a religious or professional role."
+  },
+  {
+   "i": 123,
+   "group_meta": null,
+   "reasoning": "Magistrates are an office."
+  },
+  {
+   "i": 124,
+   "group_meta": "Women",
+   "reasoning": "Maidens are young women."
+  },
+  {
+   "i": 125,
+   "group_meta": null,
+   "reasoning": "This label lists two groups (maidens and youths) and is therefore null."
+  },
+  {
+   "i": 126,
+   "group_meta": "Citizens",
+   "reasoning": "Male citizens are members of the citizen body."
+  },
+  {
+   "i": 127,
+   "group_meta": "Minors",
+   "reasoning": "Descendants are classified under minors as offspring."
+  },
+  {
+   "i": 128,
+   "group_meta": null,
+   "reasoning": "Mantineians refers to a specific polity or ethnicity, which is null."
+  },
+  {
+   "i": 129,
+   "group_meta": null,
+   "reasoning": "Manual laborers is a profession or role."
+  },
+  {
+   "i": 130,
+   "group_meta": "Minors",
+   "reasoning": "Sons are classified under Minors as offspring."
+  },
+  {
+   "i": 131,
+   "group_meta": null,
+   "reasoning": "Massagetae is an ethnic group or polity."
+  },
+  {
+   "i": 132,
+   "group_meta": null,
+   "reasoning": "This label lists several categories of professions."
+  },
+  {
+   "i": 133,
+   "group_meta": null,
+   "reasoning": "Men is not one of the seven groups."
+  },
+  {
+   "i": 134,
+   "group_meta": null,
+   "reasoning": "Men of a specific age (59) are not children/minors and the group 'Men' is null."
+  },
+  {
+   "i": 135,
+   "group_meta": null,
+   "reasoning": "Men of Delphi refers to a specific polity."
+  },
+  {
+   "i": 136,
+   "group_meta": null,
+   "reasoning": "Military age refers to a functional role or specific adult age group."
+  },
+  {
+   "i": 137,
+   "group_meta": null,
+   "reasoning": "Adult men over thirty are not minors and do not fit other groups."
+  },
+  {
+   "i": 138,
+   "group_meta": null,
+   "reasoning": "This label describes a specific behavior or status not covered by the seven groups."
+  },
+  {
+   "i": 139,
+   "group_meta": "Foreigners",
+   "reasoning": "Mercenaries in ancient contexts were typically foreign hired soldiers."
+  },
+  {
+   "i": 140,
+   "group_meta": null,
+   "reasoning": "Merchants is a profession."
+  },
+  {
+   "i": 141,
+   "group_meta": "Foreigners",
+   "reasoning": "Metics are resident aliens."
+  },
+  {
+   "i": 142,
+   "group_meta": null,
+   "reasoning": "Middle class is not one of the seven specific groups defined."
+  },
+  {
+   "i": 143,
+   "group_meta": null,
+   "reasoning": "Concessionaires is a professional or economic role."
+  },
+  {
+   "i": 144,
+   "group_meta": "Minors",
+   "reasoning": "Minors are set apart by youth."
+  },
+  {
+   "i": 145,
+   "group_meta": null,
+   "reasoning": "Musicians is a profession."
+  },
+  {
+   "i": 146,
+   "group_meta": "Citizens",
+   "reasoning": "Naturalized citizens are members of the citizen body."
+  },
+  {
+   "i": 147,
+   "group_meta": "Foreigners",
+   "reasoning": "The head noun 'foreigners' determines the classification."
+  },
+  {
+   "i": 148,
+   "group_meta": null,
+   "reasoning": "Nobility is not one of the seven specific groups."
+  },
+  {
+   "i": 149,
+   "group_meta": null,
+   "reasoning": "Noble families refers to status or lineage rather than one of the seven groups."
+  }
+ ],
+ "input_tokens": 1518,
+ "output_tokens": 1688
+}

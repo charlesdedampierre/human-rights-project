@@ -1,0 +1,459 @@
+{
+ "batch_idx": 1,
+ "items": [
+  {
+   "i": 50,
+   "group": "Conquered foreigners"
+  },
+  {
+   "i": 51,
+   "group": "Consuls"
+  },
+  {
+   "i": 52,
+   "group": "Corn-controllers"
+  },
+  {
+   "i": 53,
+   "group": "Court physicians"
+  },
+  {
+   "i": 54,
+   "group": "Dancers"
+  },
+  {
+   "i": 55,
+   "group": "Daughters"
+  },
+  {
+   "i": 56,
+   "group": "Daughters of citizens"
+  },
+  {
+   "i": 57,
+   "group": "Daughters of public benefactors"
+  },
+  {
+   "i": 58,
+   "group": "Daughters without brothers"
+  },
+  {
+   "i": 59,
+   "group": "Debtors to the state"
+  },
+  {
+   "i": 60,
+   "group": "Defendants"
+  },
+  {
+   "i": 61,
+   "group": "Defendants in murder trials"
+  },
+  {
+   "i": 62,
+   "group": "Descendants of state benefactors"
+  },
+  {
+   "i": 63,
+   "group": "Dictators"
+  },
+  {
+   "i": 64,
+   "group": "Disabled paupers"
+  },
+  {
+   "i": 65,
+   "group": "Doctors"
+  },
+  {
+   "i": 66,
+   "group": "Educated elite"
+  },
+  {
+   "i": 67,
+   "group": "Education"
+  },
+  {
+   "i": 68,
+   "group": "Education students"
+  },
+  {
+   "i": 69,
+   "group": "Elderly fathers"
+  },
+  {
+   "i": 70,
+   "group": "Elders"
+  },
+  {
+   "i": 71,
+   "group": "Eupatridae"
+  },
+  {
+   "i": 72,
+   "group": "Eurypontidae"
+  },
+  {
+   "i": 73,
+   "group": "Exiled nobles"
+  },
+  {
+   "i": 74,
+   "group": "Exiles"
+  },
+  {
+   "i": 75,
+   "group": "Farmers"
+  },
+  {
+   "i": 76,
+   "group": "Fathers"
+  },
+  {
+   "i": 77,
+   "group": "Fetial priests"
+  },
+  {
+   "i": 78,
+   "group": "Flutegirls"
+  },
+  {
+   "i": 79,
+   "group": "Foreigners"
+  },
+  {
+   "i": 80,
+   "group": "Former officials under the oligarchy"
+  },
+  {
+   "i": 81,
+   "group": "Free men"
+  },
+  {
+   "i": 82,
+   "group": "Free non-citizens"
+  },
+  {
+   "i": 83,
+   "group": "Free persons"
+  },
+  {
+   "i": 84,
+   "group": "Free-born individuals"
+  },
+  {
+   "i": 85,
+   "group": "Freedmen"
+  },
+  {
+   "i": 86,
+   "group": "Freedom claimants"
+  },
+  {
+   "i": 87,
+   "group": "Freemen"
+  },
+  {
+   "i": 88,
+   "group": "Frontier landowners"
+  },
+  {
+   "i": 89,
+   "group": "Galli"
+  },
+  {
+   "i": 90,
+   "group": "Generals"
+  },
+  {
+   "i": 91,
+   "group": "Greeks"
+  },
+  {
+   "i": 92,
+   "group": "Guardians"
+  },
+  {
+   "i": 93,
+   "group": "Health-impaired infants"
+  },
+  {
+   "i": 94,
+   "group": "Heiresses"
+  },
+  {
+   "i": 95,
+   "group": "Heirs"
+  },
+  {
+   "i": 96,
+   "group": "Heirs of magistrates"
+  },
+  {
+   "i": 97,
+   "group": "Helots"
+  },
+  {
+   "i": 98,
+   "group": "Heretics"
+  },
+  {
+   "i": 99,
+   "group": "Hierophants"
+  }
+ ],
+ "parsed": [
+  {
+   "i": 50,
+   "group_meta": "Foreigners",
+   "reasoning": "Foreigners, even if conquered, belong to the Foreigners group."
+  },
+  {
+   "i": 51,
+   "group_meta": null,
+   "reasoning": "Consuls are a political office."
+  },
+  {
+   "i": 52,
+   "group_meta": null,
+   "reasoning": "Corn-controllers are public officials."
+  },
+  {
+   "i": 53,
+   "group_meta": null,
+   "reasoning": "Court physicians are defined by their profession and role."
+  },
+  {
+   "i": 54,
+   "group_meta": null,
+   "reasoning": "Dancers are a profession, not one of the seven groups."
+  },
+  {
+   "i": 55,
+   "group_meta": "Women",
+   "reasoning": "Daughters are female family members."
+  },
+  {
+   "i": 56,
+   "group_meta": "Women",
+   "reasoning": "Daughters of citizens are categorized by their status as women/daughters."
+  },
+  {
+   "i": 57,
+   "group_meta": "Women",
+   "reasoning": "Daughters are female family members."
+  },
+  {
+   "i": 58,
+   "group_meta": "Women",
+   "reasoning": "Daughters are female family members."
+  },
+  {
+   "i": 59,
+   "group_meta": null,
+   "reasoning": "Debtors represent a legal/financial status not covered by the seven groups."
+  },
+  {
+   "i": 60,
+   "group_meta": null,
+   "reasoning": "Defendants is a legal role."
+  },
+  {
+   "i": 61,
+   "group_meta": null,
+   "reasoning": "Defendants is a legal role."
+  },
+  {
+   "i": 62,
+   "group_meta": null,
+   "reasoning": "Descendants is a general genealogical category not specifically matching the seven groups."
+  },
+  {
+   "i": 63,
+   "group_meta": null,
+   "reasoning": "Dictators are a political office."
+  },
+  {
+   "i": 64,
+   "group_meta": "The poor",
+   "reasoning": "Paupers are specifically set apart by their poverty."
+  },
+  {
+   "i": 65,
+   "group_meta": null,
+   "reasoning": "Doctors are a profession."
+  },
+  {
+   "i": 66,
+   "group_meta": null,
+   "reasoning": "The educated elite is not defined by wealth, age, or citizenship in the seven categories."
+  },
+  {
+   "i": 67,
+   "group_meta": null,
+   "reasoning": "Education is a concept, not a group of people."
+  },
+  {
+   "i": 68,
+   "group_meta": "Minors",
+   "reasoning": "Students are typically categorized by youth."
+  },
+  {
+   "i": 69,
+   "group_meta": null,
+   "reasoning": "Fathers and the elderly are not among the seven groups."
+  },
+  {
+   "i": 70,
+   "group_meta": null,
+   "reasoning": "Elders/the elderly are not one of the seven groups."
+  },
+  {
+   "i": 71,
+   "group_meta": null,
+   "reasoning": "Eupatridae (nobles) are not one of the specific categories provided."
+  },
+  {
+   "i": 72,
+   "group_meta": null,
+   "reasoning": "Eurypontidae is a specific royal house/lineage, not one of the seven groups."
+  },
+  {
+   "i": 73,
+   "group_meta": null,
+   "reasoning": "Exiles and nobles are excluded from the seven groups."
+  },
+  {
+   "i": 74,
+   "group_meta": null,
+   "reasoning": "Exiles are not one of the seven groups."
+  },
+  {
+   "i": 75,
+   "group_meta": null,
+   "reasoning": "Farmers is a profession or occupation."
+  },
+  {
+   "i": 76,
+   "group_meta": null,
+   "reasoning": "Fathers are not among the seven groups."
+  },
+  {
+   "i": 77,
+   "group_meta": null,
+   "reasoning": "Priests are a religious office."
+  },
+  {
+   "i": 78,
+   "group_meta": "Women",
+   "reasoning": "Flutegirls are female entertainers."
+  },
+  {
+   "i": 79,
+   "group_meta": "Foreigners",
+   "reasoning": "Foreigners are specifically listed as one of the seven groups."
+  },
+  {
+   "i": 80,
+   "group_meta": null,
+   "reasoning": "Former officials are defined by their previous office."
+  },
+  {
+   "i": 81,
+   "group_meta": null,
+   "reasoning": "Free men (adult males) are not among the seven groups."
+  },
+  {
+   "i": 82,
+   "group_meta": "Foreigners",
+   "reasoning": "Non-citizens residing in the polity are foreigners."
+  },
+  {
+   "i": 83,
+   "group_meta": null,
+   "reasoning": "Free persons is too broad and does not map to a specific group like citizens or slaves."
+  },
+  {
+   "i": 84,
+   "group_meta": null,
+   "reasoning": "Free-born status is not one of the seven groups."
+  },
+  {
+   "i": 85,
+   "group_meta": null,
+   "reasoning": "Freedmen are no longer slaves but are not necessarily citizens; they are not one of the seven groups."
+  },
+  {
+   "i": 86,
+   "group_meta": null,
+   "reasoning": "Freedom claimants is a specific legal status not covered."
+  },
+  {
+   "i": 87,
+   "group_meta": null,
+   "reasoning": "Freemen is not one of the seven groups."
+  },
+  {
+   "i": 88,
+   "group_meta": "Wealthy citizens",
+   "reasoning": "Landowners are defined by property ownership."
+  },
+  {
+   "i": 89,
+   "group_meta": null,
+   "reasoning": "Galli are a specific religious group/priests and do not fit the seven categories."
+  },
+  {
+   "i": 90,
+   "group_meta": null,
+   "reasoning": "Generals are a military office."
+  },
+  {
+   "i": 91,
+   "group_meta": "Foreigners",
+   "reasoning": "In a Roman or non-Greek context, Greeks are foreigners/aliens."
+  },
+  {
+   "i": 92,
+   "group_meta": null,
+   "reasoning": "Guardians is a legal role."
+  },
+  {
+   "i": 93,
+   "group_meta": "Minors",
+   "reasoning": "Infants are set apart by their youth."
+  },
+  {
+   "i": 94,
+   "group_meta": "Women",
+   "reasoning": "Heiresses are specifically listed as part of the Women group."
+  },
+  {
+   "i": 95,
+   "group_meta": null,
+   "reasoning": "Heirs is a legal role regarding inheritance."
+  },
+  {
+   "i": 96,
+   "group_meta": null,
+   "reasoning": "Heirs of magistrates is a legal role related to an office holder."
+  },
+  {
+   "i": 97,
+   "group_meta": "Slaves",
+   "reasoning": "Helots are a specific group of unfree serfs/slaves."
+  },
+  {
+   "i": 98,
+   "group_meta": null,
+   "reasoning": "Heretics is a religious designation."
+  },
+  {
+   "i": 99,
+   "group_meta": null,
+   "reasoning": "Hierophants are a type of priest/office."
+  }
+ ],
+ "input_tokens": 1475,
+ "output_tokens": 1635
+}
