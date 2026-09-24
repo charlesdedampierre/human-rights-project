@@ -94,31 +94,31 @@ def is_our_book(record: dict, title: str, surnames: list[str]) -> bool:
     return same_title(title, record["title"]) and any(s.lower() in n for n in names for s in surnames)
 
 
-def openalex_citations(title: str, surnames: list[str]) -> tuple[int | None, tuple[str, ...]]:
-    params = {"filter": f"title.search:{normalize(title)}", "per_page": 50, "select": "id,title,cited_by_count,authorships"}
+def openalex_citations(title: str, surnames: list[str]) -> int | None:
+    params = {"filter": f"title.search:{normalize(title)}", "per_page": 50, "select": "title,cited_by_count,authorships"}
     answer = requests.get(OPENALEX, params=params | OPENALEX_KEY, timeout=30).json()
     if "results" not in answer:
         raise RuntimeError(f"OpenAlex refused '{title}': {answer.get('message', answer)}")
     records = answer["results"]
     kept = [r for r in records if r["title"] and is_our_book(r, title, surnames)]
     if not kept:
-        return None, ()
-    return sum(r["cited_by_count"] for r in kept), tuple(r["id"].removeprefix("https://openalex.org/") for r in kept)
+        return None
+    return sum(r["cited_by_count"] for r in kept)
 
 
 def rank_by_citations(books: list[dict]) -> None:
-    counts = sorted((b["citation_count"] for b in books if b["citation_count"] is not None), reverse=True)
+    counts = sorted((b["openalex_citation_count"] for b in books if b["openalex_citation_count"] is not None), reverse=True)
     for b in books:
-        if b["citation_count"] is not None:
-            b["popularity_ranking"] = counts.index(b["citation_count"]) + 1
-            b["field_provenance"]["popularity_ranking"] = {"inputs": ("Book.citation_count",), "rule": "Rank of the book's citation_count among the books, 1 the most cited; ties share a rank."}
+        if b["openalex_citation_count"] is not None:
+            b["popularity_ranking"] = counts.index(b["openalex_citation_count"]) + 1
+            b["field_provenance"]["popularity_ranking"] = {"inputs": ("Book.openalex_citation_count",), "rule": "Rank of the book's openalex_citation_count among the books, 1 the most cited; ties share a rank."}
 
 
 def to_book(row: dict) -> Book:
     authors = tuple(row["authors"].split(";"))
     surnames = [a.split()[-1] for a in authors]
     doc, match = search(row["title"], surnames, row["openlibrary_work"])
-    citation_count, openalex_works = openalex_citations(row["title"], surnames)
+    openalex_citation_count = openalex_citations(row["title"], surnames)
     book = {
         "title": row["title"],
         "authors": authors,
@@ -128,13 +128,12 @@ def to_book(row: dict) -> Book:
         "period_end": int(row["period_end"]),
         "language": row["language"],
         "retrieved_on": date.today(),
-        "citation_count": citation_count,
-        "openalex_works": openalex_works,
+        "openalex_citation_count": openalex_citation_count,
         "field_provenance": provenance(match, doc is not None),
     }
-    if openalex_works:
+    if openalex_citation_count is not None:
         citations = {"raw": (f"{OPENALEX}: cited_by_count",), "rule": CITATION_RULE, "retrieved_on": date.today()}
-        book["field_provenance"] |= {"citation_count": citations, "openalex_works": {**citations, "raw": (f"{OPENALEX}: id",)}}
+        book["field_provenance"]["openalex_citation_count"] = citations
     if doc:
         book |= {
             "subtitle": doc.get("subtitle"),
@@ -163,7 +162,7 @@ def main() -> None:
     OUT.write_text(json.dumps([b.model_dump(mode="json") for b in books], ensure_ascii=False, indent=1))
     missing = [b.title for b in books if b.openlibrary_match == "none"]
     print(f"{len(books)} books, {len(books) - len(missing)} found on Open Library. Not found: {missing}")
-    print(f"No citations on OpenAlex: {[b.title for b in books if b.citation_count is None]}")
+    print(f"No citations on OpenAlex: {[b.title for b in books if b.openalex_citation_count is None]}")
 
 
 if __name__ == "__main__":
