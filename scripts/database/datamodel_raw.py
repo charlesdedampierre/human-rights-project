@@ -117,3 +117,23 @@ class WikidataWork(BaseModel):
     form_of_creative_work: tuple[str, ...] = Field((), description="P7937, English labels, 'play'.")
     authors: tuple[str, ...] = Field((), description="P50, the qids of the item's authors, 'Q41683'. Joins CulturaIndividual.wikidata_id, which is how Work.creator can be checked against Wikidata.")
     retrieved_on: date | None = Field(None, description="The day the item was read from the Wikidata SPARQL endpoint. Wikidata changes continuously.")
+
+class Book(BaseModel):
+    """A modern scholarly book on the polities of ancient Greece, e.g. Josiah Ober, Mass and Elite in Democratic Athens (1989)."""
+
+    title: str = Field(..., description="The title as the project lists it, 'Mass and Elite in Democratic Athens'. data/clean/books/books_seed.tsv, chosen by hand.")
+    subtitle: str | None = Field(None, description="The subtitle, 'Rhetoric, Ideology, and the Power of the People'. Open Library.")
+    authors: tuple[str, ...] = Field(..., description="Authors, or editors of a collective volume, in title-page order, 'Josiah Ober'. books_seed.tsv.")
+    first_published: int = Field(..., description="Year of the first edition, 1989. books_seed.tsv, checked against Open Library's first_publish_year.")
+    polities: tuple[str, ...] = Field(..., description="The polities the book is about, set by hand: 'Athens', 'Sparta', 'Boeotia', 'Messenia', 'Rome', or 'Greek poleis' for a book on the Greek city-states at large. A comparative book lists several.")
+    period_start: int = Field(..., description="First year the book covers, negative for BC, -508 for Ober's Athenian Revolution. Set by hand, approximate.")
+    period_end: int = Field(..., description="Last year the book covers, -322. Set by hand, approximate.")
+    language: str = Field(..., description="Language the book was first written in, 'eng', 'ger'. books_seed.tsv.")
+    publishers: tuple[str, ...] = Field((), description="Every publisher of every edition Open Library records, 'Princeton University Press'. Not only the first edition's, and the list carries cataloguing noise.")
+    isbn_13: tuple[str, ...] = Field((), description="Every ISBN-13 Open Library holds for the work, across its editions and printings.")
+    number_of_pages: int | None = Field(None, description="Median page count over the editions, 399. Open Library number_of_pages_median.")
+    edition_count: int | None = Field(None, description="Number of editions Open Library records, a rough measure of the book's reach.")
+    subjects: tuple[str, ...] = Field((), description="Open Library subject headings, 'Athens (Greece) -- Politics and government'. Library cataloguing, uneven from book to book.")
+    openlibrary_work: str | None = Field(None, description="The Open Library work key, 'OL1824731W'; its page is https://openlibrary.org/works/OL1824731W. Empty when the book was not found.")
+    openlibrary_match: Literal["pinned", "title_author", "free_text", "none"] = Field("none", description="How the Open Library work was found: 'pinned', set by hand in books_seed.tsv where the search lands on the wrong work — Sparta: New Perspectives; 'title_author', by title and one author's surname, the returned title checked against ours; 'free_text', by a free search on both, which can land on the work in its original language — Loraux's Invention d'Athènes; 'none', not found.")
+    retrieved_on: date | None = Field(None, description="The day Open Library was read.")
