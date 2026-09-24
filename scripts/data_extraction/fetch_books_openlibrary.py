@@ -23,7 +23,13 @@ SEED_FIELDS = ("title", "authors", "first_published", "polities", "period_start"
 OPENLIBRARY_FIELDS = {"subtitle": "subtitle", "publishers": "publisher", "isbn_13": "isbn", "number_of_pages": "number_of_pages_median", "edition_count": "edition_count", "subjects": "subject", "openlibrary_work": "key"}
 CLAUDE = {
     "model_name": "claude-opus-5-5",
-    "reasoning": "Written by Claude from its own knowledge, not looked up, when Charles de Dampierre asked for a list of contemporary academic books on the polities of ancient Greece, such as Josiah Ober's.",
+    "reasoning": (
+        "Written by Claude from memory, when Charles de Dampierre asked for a list of contemporary academic books on the polities of ancient Greece, such as Josiah Ober's. "
+        "No search was run to find the books — no keywords, no catalogue, no inclusion criteria: Claude listed the scholars and themes it associates with the field "
+        "(Athenian democracy, Sparta, oligarchy, tyranny, federal states, citizenship and slavery, histories of the polis). "
+        "The list is therefore neither exhaustive nor reproducible, leans to well-known English-language books, and the polities and periods are Claude's estimates. "
+        "Open Library was queried afterwards, only to enrich books already chosen."
+    ),
 }
 MATCH_RULES = {
     "pinned": "The work set by hand in books_seed.tsv openlibrary_work, the search having landed on the wrong one.",

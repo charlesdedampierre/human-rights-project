@@ -137,7 +137,7 @@ class WikidataWork(BaseModel):
     retrieved_on: date | None = Field(None, description="The day the item was read from the Wikidata SPARQL endpoint. Wikidata changes continuously.")
 
 class Book(BaseModel):
-    """A modern scholarly book on the polities of ancient Greece, e.g. Josiah Ober, Mass and Elite in Democratic Athens (1989)."""
+    """A modern scholarly book on the polities of ancient Greece, e.g. Josiah Ober, Mass and Elite in Democratic Athens (1989). The 75 books were listed by Claude from memory, not found by a search: no keywords, catalogue or inclusion criteria, so the list is neither exhaustive nor reproducible. Open Library only enriched them afterwards."""
 
     title: str = Field(..., description="The title as the project lists it, 'Mass and Elite in Democratic Athens'. data/clean/books/books_seed.tsv, chosen by hand.")
     subtitle: str | None = Field(None, description="The subtitle, 'Rhetoric, Ideology, and the Power of the People'. Open Library.")
@@ -155,4 +155,4 @@ class Book(BaseModel):
     openlibrary_work: str | None = Field(None, description="The Open Library work key, 'OL1824731W'; its page is https://openlibrary.org/works/OL1824731W. Empty when the book was not found.")
     openlibrary_match: Literal["pinned", "title_author", "free_text", "none"] = Field("none", description="How the Open Library work was found: 'pinned', set by hand in books_seed.tsv where the search lands on the wrong work — Sparta: New Perspectives; 'title_author', by title and one author's surname, the returned title checked against ours; 'free_text', by a free search on both, which can land on the work in its original language — Loraux's Invention d'Athènes; 'none', not found.")
     retrieved_on: date | None = Field(None, description="The day Open Library was read.")
-    field_provenance: dict[str, Provenance] = Field({}, description="Where each value came from. The list of books and the fields of books_seed.tsv — authors, year, polities, period, language — were written by Claude (claude-opus-5-5) from its own knowledge, at Charles de Dampierre's request, and are a judgement, not a lookup; the Open Library fields were read from its search API.")
+    field_provenance: dict[str, Provenance] = Field({}, description="Where each value came from. The list of books and the fields of books_seed.tsv — authors, year, polities, period, language — were written by Claude (claude-opus-5-5) from memory, at Charles de Dampierre's request, with no search and no inclusion criteria, and are a judgement, not a lookup; the Open Library fields were read from its search API.")
