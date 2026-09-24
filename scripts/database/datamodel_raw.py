@@ -4,6 +4,24 @@ from typing import Literal
 from pydantic import BaseModel, Field
 
 
+class AIAnswer(BaseModel):
+    """Which model gave a value, with which prompt and why, e.g. google/gemini-3-flash-preview on prompt_polity_time.md."""
+
+    model_name: str | None = Field(None, description="The exact model id that answered, 'google/gemini-3-flash-preview', read from the run log of the classifier. The same prompt to another model gives other answers.")
+    prompt_id: str | None = Field(None, description="The prompt that was sent, by its file in scripts/classification/prompt/, 'core_prompt_V1.md'. The file is the prompt in full.")
+    reasoning: str | None = Field(None, description="Why the model gave this value, in its own words. Empty when the prompt asks for no justification — the group, resource and resource-type categories. One reasoning often covers several fields of a row, the whole extracted rule for instance, and is then repeated on each.")
+
+
+class Provenance(BaseModel):
+    """Where one value came from: the source read, the rule applied, or the model that judged it."""
+
+    raw: tuple[str, ...] = Field((), description="Where the value was read, as 'file: key' — 'classifications/core_v1_random100/tlg0004.tlg001.perseus-eng2.json: extracted_rules[0].group', 'perseus/perseus_authors_cleaned.tsv: impact_date'. Paths are under data/clean/.")
+    inputs: tuple[str, ...] = Field((), description="For a value computed from other fields of this database, those fields — the period from author_impact_date.")
+    rule: str | None = Field(None, description="For a computed value, what was done, in one sentence.")
+    ai_answer: AIAnswer | None = Field(None, description="Set when a language model produced the value — which model, which prompt, and why. A value with this is a judgement, not a lookup, and a rerun can change it.")
+    retrieved_on: date | None = Field(None, description="The day the source was read, for sources that change.")
+
+
 class PrintedSource(BaseModel):
     """The printed book a Perseus text was keyed from, e.g. Plutarch's Moralia, Loeb Classical Library, vol. 1, 1927."""
 
@@ -137,3 +155,4 @@ class Book(BaseModel):
     openlibrary_work: str | None = Field(None, description="The Open Library work key, 'OL1824731W'; its page is https://openlibrary.org/works/OL1824731W. Empty when the book was not found.")
     openlibrary_match: Literal["pinned", "title_author", "free_text", "none"] = Field("none", description="How the Open Library work was found: 'pinned', set by hand in books_seed.tsv where the search lands on the wrong work — Sparta: New Perspectives; 'title_author', by title and one author's surname, the returned title checked against ours; 'free_text', by a free search on both, which can land on the work in its original language — Loraux's Invention d'Athènes; 'none', not found.")
     retrieved_on: date | None = Field(None, description="The day Open Library was read.")
+    field_provenance: dict[str, Provenance] = Field({}, description="Where each value came from. The list of books and the fields of books_seed.tsv — authors, year, polities, period, language — were written by Claude (claude-opus-5-5) from its own knowledge, at Charles de Dampierre's request, and are a judgement, not a lookup; the Open Library fields were read from its search API.")

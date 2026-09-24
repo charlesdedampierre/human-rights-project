@@ -19,6 +19,30 @@ SEED = ROOT / "data" / "clean" / "books" / "books_seed.tsv"
 OUT = ROOT / "data" / "clean" / "books" / "books.json"
 SEARCH = "https://openlibrary.org/search.json"
 FIELDS = "key,title,subtitle,author_name,first_publish_year,publisher,isbn,number_of_pages_median,edition_count,subject"
+SEED_FIELDS = ("title", "authors", "first_published", "polities", "period_start", "period_end", "language")
+OPENLIBRARY_FIELDS = {"subtitle": "subtitle", "publishers": "publisher", "isbn_13": "isbn", "number_of_pages": "number_of_pages_median", "edition_count": "edition_count", "subjects": "subject", "openlibrary_work": "key"}
+CLAUDE = {
+    "model_name": "claude-opus-5-5",
+    "reasoning": "Written by Claude from its own knowledge, not looked up, when Charles de Dampierre asked for a list of contemporary academic books on the polities of ancient Greece, such as Josiah Ober's.",
+}
+MATCH_RULES = {
+    "pinned": "The work set by hand in books_seed.tsv openlibrary_work, the search having landed on the wrong one.",
+    "title_author": "First result of a search on the title before any colon and one author's surname, kept when its title starts like ours.",
+    "free_text": "First result of a free-text search on the title and first author's surname; can be the work in its original language.",
+    "none": "Nothing found.",
+}
+
+
+def provenance(match: str, found: bool) -> dict:
+    today = date.today()
+    prov = {f: {"raw": (f"books/books_seed.tsv: {f}",), "ai_answer": CLAUDE} for f in SEED_FIELDS}
+    prov["openlibrary_match"] = {"rule": MATCH_RULES[match]}
+    if found:
+        for field, key in OPENLIBRARY_FIELDS.items():
+            prov[field] = {"raw": (f"{SEARCH}: {key}",), "rule": MATCH_RULES[match], "retrieved_on": today}
+    if match == "pinned":
+        prov["openlibrary_work"] = {"raw": ("books/books_seed.tsv: openlibrary_work",), "ai_answer": CLAUDE, "rule": "Checked by Claude against the work's authors and title on Open Library."}
+    return prov
 
 
 def first_doc(**params) -> dict | None:
@@ -54,6 +78,7 @@ def to_book(row: dict) -> Book:
         "period_end": int(row["period_end"]),
         "language": row["language"],
         "retrieved_on": date.today(),
+        "field_provenance": provenance(match, doc is not None),
     }
     if doc:
         book |= {
