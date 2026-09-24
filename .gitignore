@@ -51,3 +51,6 @@ canonical-greekLit/
 
 # DuckDB
 data/database/
+
+# Book PDFs (copyrighted full texts, kept local)
+data/books/
