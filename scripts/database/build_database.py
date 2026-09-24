@@ -4,9 +4,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from database import load_cultura, load_field_sources, load_perseus, load_reference_tables, load_rules, load_wikidata_works, load_works
+from database import load_books, load_cultura, load_field_sources, load_perseus, load_reference_tables, load_rules, load_wikidata_works, load_works
 
-STEPS = [load_perseus, load_cultura, load_wikidata_works, load_rules, load_works, load_reference_tables, load_field_sources]
+STEPS = [load_perseus, load_cultura, load_wikidata_works, load_books, load_rules, load_works, load_reference_tables, load_field_sources]
 
 
 if __name__ == "__main__":
