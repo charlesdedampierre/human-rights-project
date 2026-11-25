@@ -1,0 +1,49 @@
+{
+ "work_id": "Shizheng lu (Lü Kun) (1598)",
+ "key": "shizheng_lu_lu_kun_1598",
+ "chinese_title_checked": "實政錄",
+ "versions": [
+  {
+   "version_id": "Shizheng lu (Lü Kun) (1598) | zh.wikisource",
+   "work_id": "Shizheng lu (Lü Kun) (1598)",
+   "title": "實政錄",
+   "language": "lzh",
+   "script": "traditional",
+   "is_translation": false,
+   "translators": [],
+   "edition": "Only part of 卷一 (吏承出身…) transcribed; no edition stated",
+   "publication_date": null,
+   "publisher": null,
+   "source": "zh.wikisource",
+   "url": "https://zh.wikisource.org/wiki/%E5%AF%A6%E6%94%BF%E9%8C%84",
+   "licence": "public domain (Wikisource)",
+   "file_path": "data/ming/works/texts/shizheng_lu_lu_kun_1598__zh.wikisource.txt",
+   "coverage": "excerpt",
+   "text_length": 1881,
+   "word_count": null,
+   "retrieved_on": "2026-11-25"
+  },
+  {
+   "version_id": "Shizheng lu (Lü Kun) (1598) | ctext",
+   "work_id": "Shizheng lu (Lü Kun) (1598)",
+   "title": "實政錄",
+   "language": "lzh",
+   "script": "traditional",
+   "is_translation": false,
+   "translators": [],
+   "edition": null,
+   "publication_date": null,
+   "publisher": null,
+   "source": "ctext",
+   "url": "https://ctext.org/wiki.pl?if=gb&res=827009",
+   "licence": null,
+   "file_path": null,
+   "coverage": "complete",
+   "text_length": null,
+   "word_count": null,
+   "retrieved_on": "2026-11-25"
+  }
+ ],
+ "chosen_version_id": "Shizheng lu (Lü Kun) (1598) | zh.wikisource",
+ "notes": "zh.wikisource has only 實政錄/卷一 (partial, 1,881 characters). archive.org 實政錄(一)-(九) (02087356-64.cn, Peking University Library) have OCR text but it is garbage. ctext has 實政錄 / 呂公實政錄 / 新吾呂先生實政錄 (res 827009, 7340673, 149534), not downloadable."
+}

@@ -1,0 +1,29 @@
+{
+ "work_id": "Songchuang mengyu (Zhang Han) (1593)",
+ "key": "songchuang_mengyu_zhang_han_1593",
+ "chinese_title_checked": "松窗夢語",
+ "versions": [
+  {
+   "version_id": "Songchuang mengyu (Zhang Han) (1593) | zh.wikisource",
+   "work_id": "Songchuang mengyu (Zhang Han) (1593)",
+   "title": "松窗夢語",
+   "language": "lzh",
+   "script": "traditional",
+   "is_translation": false,
+   "translators": [],
+   "edition": "8 juan; no edition stated (preface dated 萬曆癸巳)",
+   "publication_date": null,
+   "publisher": null,
+   "source": "zh.wikisource",
+   "url": "https://zh.wikisource.org/wiki/%E6%9D%BE%E7%AA%97%E5%A4%A2%E8%AA%9E",
+   "licence": "public domain (Wikisource)",
+   "file_path": "data/ming/works/texts/songchuang_mengyu_zhang_han_1593__zh.wikisource.txt",
+   "coverage": "complete",
+   "text_length": 85390,
+   "word_count": null,
+   "retrieved_on": "2026-11-25"
+  }
+ ],
+ "chosen_version_id": "Songchuang mengyu (Zhang Han) (1593) | zh.wikisource",
+ "notes": "zh.wikisource 松窗夢語 with 8 juan subpages (卷一-卷八), downloaded whole. archive.org 張恭懿松窗夢語 (02096824-27.cn) OCR is garbage."
+}

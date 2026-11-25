@@ -1,0 +1,29 @@
+{
+  "work_id": "Huang Ming tiao fa shi lei zuan (Jiajing era, 1522–1566)",
+  "key": "huang_ming_tiao_fa_shi_lei_zuan_jiajing_era_15221566",
+  "chinese_title_checked": "皇明條法事類纂",
+  "versions": [
+    {
+      "version_id": "Huang Ming tiao fa shi lei zuan (Jiajing era, 1522–1566) | archive.org",
+      "work_id": "Huang Ming tiao fa shi lei zuan (Jiajing era, 1522–1566)",
+      "title": "皇明條法事類纂",
+      "language": "lzh",
+      "script": "traditional",
+      "is_translation": false,
+      "translators": [],
+      "edition": "東京大学総合図書館藏抄本 (call no. A00:6290), 皇明條法事類纂デジタルアーカイブ; scans only, uploaded as ~1275 items (one per statute)",
+      "publication_date": null,
+      "publisher": null,
+      "source": "archive.org",
+      "url": "https://archive.org/search?query=collection%3Akoumin",
+      "licence": "University of Tokyo Library reuse terms",
+      "file_path": null,
+      "coverage": "complete",
+      "text_length": null,
+      "word_count": null,
+      "retrieved_on": "2026-11-25"
+    }
+  ],
+  "chosen_version_id": null,
+  "notes": "Title confirmed (Tokyo Univ. manuscript). zh.wikisource: no page. ctext searchtexts: no match. archive.org: the University of Tokyo manuscript is in collection 'koumin' (1275 items, one per regulation, e.g. koumin-ad1f8ea5-...), images only, metadata 'ocr: language not currently OCRable' (handwritten), so no text file. No downloadable text; scan-only version recorded, none chosen."
+}

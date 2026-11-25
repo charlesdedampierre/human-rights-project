@@ -1,0 +1,49 @@
+{
+ "work_id": "Xiyuan zaji (Xu Xian) (16th c.)",
+ "key": "xiyuan_zaji_xu_xian_16th_c",
+ "chinese_title_checked": "徐襄陽西園雜記 (by 徐咸)",
+ "versions": [
+  {
+   "version_id": "Xiyuan zaji (Xu Xian) (16th c.) | zh.wikisource",
+   "work_id": "Xiyuan zaji (Xu Xian) (16th c.)",
+   "title": "徐襄陽西園雜記",
+   "language": "lzh",
+   "script": "traditional",
+   "is_translation": false,
+   "translators": [],
+   "edition": "卷上 and 卷下; page marked 25% text quality; no edition stated",
+   "publication_date": null,
+   "publisher": null,
+   "source": "zh.wikisource",
+   "url": "https://zh.wikisource.org/wiki/%E5%BE%90%E8%A5%84%E9%99%BD%E8%A5%BF%E5%9C%92%E9%9B%9C%E8%A8%98",
+   "licence": "public domain (Wikisource)",
+   "file_path": "data/ming/works/texts/xiyuan_zaji_xu_xian_16th_c__zh.wikisource.txt",
+   "coverage": "complete",
+   "text_length": 44774,
+   "word_count": null,
+   "retrieved_on": "2026-11-25"
+  },
+  {
+   "version_id": "Xiyuan zaji (Xu Xian) (16th c.) | ctext",
+   "work_id": "Xiyuan zaji (Xu Xian) (16th c.)",
+   "title": "徐襄陽西園雜記",
+   "language": "lzh",
+   "script": "traditional",
+   "is_translation": false,
+   "translators": [],
+   "edition": null,
+   "publication_date": null,
+   "publisher": null,
+   "source": "ctext",
+   "url": "https://ctext.org/wiki.pl?if=gb&res=918570",
+   "licence": null,
+   "file_path": null,
+   "coverage": "complete",
+   "text_length": null,
+   "word_count": null,
+   "retrieved_on": "2026-11-25"
+  }
+ ],
+ "chosen_version_id": "Xiyuan zaji (Xu Xian) (16th c.) | zh.wikisource",
+ "notes": "Title correction: the work is catalogued as 徐襄陽西園雜記, by 徐咸 (Xu Xian, prefect of Xiangyang); no page 西園雜記. Wikisource text has both juan (44,774 characters)."
+}

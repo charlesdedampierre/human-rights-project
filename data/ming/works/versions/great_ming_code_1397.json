@@ -1,0 +1,29 @@
+{
+ "work_id": "Great Ming Code (1397)",
+ "key": "great_ming_code_1397",
+ "chinese_title_checked": "大明律",
+ "versions": [
+  {
+   "version_id": "Great Ming Code (1397) | zh.wikisource",
+   "work_id": "Great Ming Code (1397)",
+   "title": "大明律",
+   "language": "lzh",
+   "script": "traditional",
+   "is_translation": false,
+   "translators": [],
+   "edition": "大明律集解附例 (Wanli-era edition with 集解 commentary and the 問刑條例 sub-statutes after each article, incl. sub-statutes dated up to 萬曆二十三年); not the plain 1397 code. The Wikisource page is titled 大明律 but its headings read 大明律集解附例總目 / 大明律集解附例卷之一; page marked 50% text quality; no printed source edition stated",
+   "publication_date": null,
+   "publisher": null,
+   "source": "zh.wikisource",
+   "url": "https://zh.wikisource.org/wiki/%E5%A4%A7%E6%98%8E%E5%BE%8B",
+   "licence": "public domain (Wikisource)",
+   "file_path": "data/ming/works/texts/great_ming_code_1397__zh.wikisource.txt",
+   "coverage": "complete",
+   "text_length": 264369,
+   "word_count": null,
+   "retrieved_on": "2026-11-25"
+  }
+ ],
+ "chosen_version_id": "Great Ming Code (1397) | zh.wikisource",
+ "notes": "Already downloaded from zh.wikisource page 大明律 (31 pages: main + 30 juan subpages). Checked the text: it is the 大明律集解附例 edition (headings 大明律集解附例總目, 大明律集解名例, 集解 commentary, 問刑條例 sections, sub-statutes dated 萬曆十三-二十三年), not the bare 1397 code; the 460 articles of the 1397 code are all there. ctext has a plain 大明律 (res 931601, 3178155) but full texts need a paid key. English: Jiang Yonglin, The Great Ming Code (2005) is in copyright; archive.org copy (greatmingcodedam0000unse) is lending-only, no full text."
+}

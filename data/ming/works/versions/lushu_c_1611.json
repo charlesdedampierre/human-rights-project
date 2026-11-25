@@ -1,0 +1,29 @@
+{
+  "work_id": "Lushu (c.1611)",
+  "key": "lushu_c_1611",
+  "chinese_title_checked": "露書",
+  "versions": [
+    {
+      "version_id": "Lushu (c.1611) | ctext",
+      "work_id": "Lushu (c.1611)",
+      "title": "露書",
+      "language": "lzh",
+      "script": "traditional",
+      "is_translation": false,
+      "translators": [],
+      "edition": "ctext library scan OCR (OCR_PRIMARY), 姚旅撰",
+      "publication_date": null,
+      "publisher": null,
+      "source": "ctext",
+      "url": "https://ctext.org/wiki.pl?if=gb&res=816601",
+      "licence": null,
+      "file_path": null,
+      "coverage": "complete",
+      "text_length": null,
+      "word_count": null,
+      "retrieved_on": "2026-11-25"
+    }
+  ],
+  "chosen_version_id": "Lushu (c.1611) | ctext",
+  "notes": "Title verified on ctext (露書, 姚旅). zh.wikisource: none. archive.org has 露書 volumes from universallibrary (02095834.cn 露書(二) etc.) but their tesseract OCR is garbage (random characters/Latin), so not usable. Only the ctext OCR text exists; recorded with URL, no file."
+}

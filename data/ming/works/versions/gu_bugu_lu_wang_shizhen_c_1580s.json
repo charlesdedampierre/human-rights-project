@@ -1,0 +1,29 @@
+{
+ "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+ "key": "gu_bugu_lu_wang_shizhen_c_1580s",
+ "chinese_title_checked": "觚不觚錄",
+ "versions": [
+  {
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "title": "觚不觚錄",
+   "language": "lzh",
+   "script": "traditional",
+   "is_translation": false,
+   "translators": [],
+   "edition": "No edition stated (header carries the 四庫提要)",
+   "publication_date": null,
+   "publisher": null,
+   "source": "zh.wikisource",
+   "url": "https://zh.wikisource.org/wiki/%E8%A7%9A%E4%B8%8D%E8%A7%9A%E9%8C%84",
+   "licence": "public domain (Wikisource)",
+   "file_path": "data/ming/works/texts/gu_bugu_lu_wang_shizhen_c_1580s__zh.wikisource.txt",
+   "coverage": "complete",
+   "text_length": 10196,
+   "word_count": null,
+   "retrieved_on": "2026-11-25"
+  }
+ ],
+ "chosen_version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+ "notes": "zh.wikisource 觚不觚錄 is the full one-juan text (10,196 characters). A 四庫全書本 page 觚不觚録 (四庫全書本) also exists."
+}

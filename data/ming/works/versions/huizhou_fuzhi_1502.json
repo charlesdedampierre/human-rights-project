@@ -1,0 +1,29 @@
+{
+  "work_id": "Huizhou fuzhi (1502)",
+  "key": "huizhou_fuzhi_1502",
+  "chinese_title_checked": "弘治徽州府志",
+  "versions": [
+    {
+      "version_id": "Huizhou fuzhi (1502) | ctext",
+      "work_id": "Huizhou fuzhi (1502)",
+      "title": "弘治徽州府志",
+      "language": "lzh",
+      "script": "traditional",
+      "is_translation": false,
+      "translators": [],
+      "edition": "ctext library scan OCR (OCR_PRIMARY); 彭澤修, 汪舜民纂",
+      "publication_date": null,
+      "publisher": null,
+      "source": "ctext",
+      "url": "https://ctext.org/wiki.pl?if=gb&res=7999788",
+      "licence": null,
+      "file_path": null,
+      "coverage": "complete",
+      "text_length": null,
+      "word_count": null,
+      "retrieved_on": "2026-11-25"
+    }
+  ],
+  "chosen_version_id": "Huizhou fuzhi (1502) | ctext",
+  "notes": "Title verified on ctext (弘治徽州府志, 彭澤 / 汪舜民). zh.wikisource: none. archive.org: nothing. ctext only."
+}

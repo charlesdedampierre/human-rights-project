@@ -1,0 +1,49 @@
+{
+  "work_id": "Sichuan zongzhi (1617)",
+  "key": "sichuan_zongzhi_1617",
+  "chinese_title_checked": "萬曆四川總志",
+  "versions": [
+    {
+      "version_id": "Sichuan zongzhi (1617) | archive.org",
+      "work_id": "Sichuan zongzhi (1617)",
+      "title": "萬曆四川總志 二十七卷",
+      "language": "lzh",
+      "script": "traditional",
+      "is_translation": false,
+      "translators": [],
+      "edition": "(明)吴之皡, 杜應芳 纂修, 明萬曆刻本, National Library of China copy; 25 volumes on archive.org, first: nlc-892-cbm0826-370110. OCR text file exists but is unusable (woodblock scan, OCR is random characters); scan only.",
+      "publication_date": null,
+      "publisher": "明萬曆[1573-1620]",
+      "source": "archive.org",
+      "url": "https://archive.org/details/nlc-892-cbm0826-370110",
+      "licence": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "file_path": null,
+      "coverage": "complete",
+      "text_length": null,
+      "word_count": null,
+      "retrieved_on": "2026-11-25"
+    },
+    {
+      "version_id": "Sichuan zongzhi (1617) | ctext",
+      "work_id": "Sichuan zongzhi (1617)",
+      "title": "萬歷四川總志",
+      "language": "lzh",
+      "script": "traditional",
+      "is_translation": false,
+      "translators": [],
+      "edition": "虞懷忠 edition (the earlier Wanli edition, c. 1581), NOT the 1617 edition; recorded for reference",
+      "publication_date": null,
+      "publisher": null,
+      "source": "ctext",
+      "url": "https://ctext.org/library.pl?if=gb&res=547470",
+      "licence": null,
+      "file_path": null,
+      "coverage": "complete",
+      "text_length": null,
+      "word_count": null,
+      "retrieved_on": "2026-11-25"
+    }
+  ],
+  "chosen_version_id": "Sichuan zongzhi (1617) | archive.org",
+  "notes": "No English translation known for this work (no separate search made). Not on zh.wikisource. The edition by 吳之皡/杜應芳 (27 juan) is the late-Wanli Sichuan zongzhi; it is on archive.org as the NLC scan in 25 volumes (nlc-892-cbm0826-370110...370134), public domain, but the OCR text is unusable, so no file. ctext only has the 虞懷忠 Wanli edition (wb547470), a different, earlier edition. Check the date: library catalogues often date the 杜應芳 edition to Wanli 47 (1619) rather than 1617. Chinese title refined to 萬曆四川總志."
+}

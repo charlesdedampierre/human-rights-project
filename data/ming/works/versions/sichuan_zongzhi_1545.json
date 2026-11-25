@@ -1,0 +1,29 @@
+{
+  "work_id": "Sichuan zongzhi (1545)",
+  "key": "sichuan_zongzhi_1545",
+  "chinese_title_checked": "四川總志",
+  "versions": [
+    {
+      "version_id": "Sichuan zongzhi (1545) | ctext",
+      "work_id": "Sichuan zongzhi (1545)",
+      "title": "四川總志",
+      "language": "lzh",
+      "script": "traditional",
+      "is_translation": false,
+      "translators": [],
+      "edition": "Jiajing edition, 劉大謨 修, 楊慎 等纂 (ctext scan with OCR)",
+      "publication_date": null,
+      "publisher": null,
+      "source": "ctext",
+      "url": "https://ctext.org/library.pl?if=gb&res=71430",
+      "licence": null,
+      "file_path": null,
+      "coverage": "complete",
+      "text_length": null,
+      "word_count": null,
+      "retrieved_on": "2026-11-25"
+    }
+  ],
+  "chosen_version_id": "Sichuan zongzhi (1545) | ctext",
+  "notes": "No English translation known for this work (no separate search made). Not on zh.wikisource; no Jiajing-edition scan found on archive.org (only the Wanli edition, see sichuan_zongzhi_1617). ctext wb71430 '四川總志' by 劉大謨, 楊慎 is the Jiajing edition (needs paid key: no file). Title correct (often catalogued as 嘉靖四川總志)."
+}

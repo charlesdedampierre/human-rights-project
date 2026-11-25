@@ -1,0 +1,49 @@
+{
+ "work_id": "Da Ming huidian (1509; rev. 1587)",
+ "key": "da_ming_huidian_1509_rev_1587",
+ "chinese_title_checked": "大明會典 (萬曆重修本, 228 juan)",
+ "versions": [
+  {
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "title": "大明會典",
+   "language": "lzh",
+   "script": "traditional",
+   "is_translation": false,
+   "translators": [],
+   "edition": "Wanli revised edition (subpages include 重修凡例, 重修題本, 重修表及重修職名 and juan numbering of the 228-juan text, e.g. 卷之三十九 廩祿二); the page header notes are the 四庫提要 for the 正德 edition. Only ~20 juan transcribed (24 subpages)",
+   "publication_date": null,
+   "publisher": null,
+   "source": "zh.wikisource",
+   "url": "https://zh.wikisource.org/wiki/%E5%A4%A7%E6%98%8E%E6%9C%83%E5%85%B8",
+   "licence": "public domain (Wikisource)",
+   "file_path": "data/ming/works/texts/da_ming_huidian_1509_rev_1587__zh.wikisource.txt",
+   "coverage": "partial",
+   "text_length": 109471,
+   "word_count": null,
+   "retrieved_on": "2026-11-25"
+  },
+  {
+   "version_id": "Da Ming huidian (1509; rev. 1587) | ctext",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "title": "(萬曆)大明會典",
+   "language": "lzh",
+   "script": "traditional",
+   "is_translation": false,
+   "translators": [],
+   "edition": null,
+   "publication_date": null,
+   "publisher": null,
+   "source": "ctext",
+   "url": "https://ctext.org/wiki.pl?if=gb&res=706630",
+   "licence": null,
+   "file_path": null,
+   "coverage": "complete",
+   "text_length": null,
+   "word_count": null,
+   "retrieved_on": "2026-11-25"
+  }
+ ],
+ "chosen_version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+ "notes": "zh.wikisource 大明會典 has 24 subpages (well under the 600 threshold, so all downloaded), but they cover only a few juan, so coverage partial. 大明會典 (哈佛藏本) is a scan transcluded from Page: namespace (<pages index>), not extractable by the helper. archive.org nlc-892-cbm0714-* (NLC scans, 1644 imprint) have OCR text but it is garbage. ctext has (萬曆)大明會典 (res 706630, 823860), not downloadable."
+}

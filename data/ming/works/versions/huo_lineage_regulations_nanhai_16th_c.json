@@ -1,0 +1,49 @@
+{
+ "work_id": "Huo lineage regulations (Nanhai) (16th c.)",
+ "key": "huo_lineage_regulations_nanhai_16th_c",
+ "chinese_title_checked": "霍渭厓家訓 (no work titled 南海霍氏族規 found)",
+ "versions": [
+  {
+   "version_id": "Huo lineage regulations (Nanhai) (16th c.) | zh.wikisource",
+   "work_id": "Huo lineage regulations (Nanhai) (16th c.)",
+   "title": "霍渭厓家訓",
+   "language": "lzh",
+   "script": "traditional",
+   "is_translation": false,
+   "translators": [],
+   "edition": "Huo Tao's 家訓 is the code of the Huo lineage of Shitou, Nanhai (田圃, 倉廂, 冠婚, 祭祀, 蒙規…); only the 蒙規 chapter is on Wikisource",
+   "publication_date": null,
+   "publisher": null,
+   "source": "zh.wikisource",
+   "url": "https://zh.wikisource.org/wiki/%E9%9C%8D%E6%B8%AD%E5%8E%93%E5%AE%B6%E8%A8%93",
+   "licence": "public domain (Wikisource)",
+   "file_path": "data/ming/works/texts/huo_tao_lineage_instructions_1529__zh.wikisource.txt",
+   "coverage": "excerpt",
+   "text_length": 2195,
+   "word_count": null,
+   "retrieved_on": "2026-11-25"
+  },
+  {
+   "version_id": "Huo lineage regulations (Nanhai) (16th c.) | ctext",
+   "work_id": "Huo lineage regulations (Nanhai) (16th c.)",
+   "title": "霍渭厓家訓",
+   "language": "lzh",
+   "script": "traditional",
+   "is_translation": false,
+   "translators": [],
+   "edition": null,
+   "publication_date": null,
+   "publisher": null,
+   "source": "ctext",
+   "url": "https://ctext.org/wiki.pl?if=gb&res=492622",
+   "licence": null,
+   "file_path": null,
+   "coverage": "complete",
+   "text_length": null,
+   "word_count": null,
+   "retrieved_on": "2026-11-25"
+  }
+ ],
+ "chosen_version_id": "Huo lineage regulations (Nanhai) (16th c.) | zh.wikisource",
+ "notes": "No text titled 南海霍氏族規 on Wikisource, ctext or archive.org. The Huo lineage regulations of 16th-c. Nanhai are Huo Tao's 霍渭厓家訓 (the 石頭霍氏 lineage); recorded the same partial Wikisource text and the ctext full text. If the article means a separate genealogy (石頭霍氏族譜), no digital text was found."
+}

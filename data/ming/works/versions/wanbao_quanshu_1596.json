@@ -1,0 +1,29 @@
+{
+ "work_id": "Wanbao quanshu (1596)",
+ "key": "wanbao_quanshu_1596",
+ "chinese_title_checked": "萬寶全書 (1596 edition: 新板增補天下便用文林妙錦萬寶全書)",
+ "versions": [
+  {
+   "version_id": "Wanbao quanshu (1596) | ctext",
+   "work_id": "Wanbao quanshu (1596)",
+   "title": "新板增補天下便用文林妙錦萬寶全書",
+   "language": "lzh",
+   "script": "traditional",
+   "is_translation": false,
+   "translators": [],
+   "edition": null,
+   "publication_date": null,
+   "publisher": null,
+   "source": "ctext",
+   "url": "https://ctext.org/wiki.pl?if=gb&res=810303",
+   "licence": null,
+   "file_path": null,
+   "coverage": "complete",
+   "text_length": null,
+   "word_count": null,
+   "retrieved_on": "2026-11-25"
+  }
+ ],
+ "chosen_version_id": null,
+ "notes": "Not on zh.wikisource. archive.org has 文林妙錦萬寶全書 (koten-2ed9a6cb-…, University of Tokyo General Library) as images only, no text file. ctext has 新板增補天下便用文林妙錦萬寶全書 (res 810303, the 萬曆二十四年 1596 edition) and later 增補萬寶全書: recorded with URL, no file."
+}

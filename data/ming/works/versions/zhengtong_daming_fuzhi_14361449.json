@@ -1,0 +1,29 @@
+{
+  "work_id": "Zhengtong Daming fuzhi (1436–1449)",
+  "key": "zhengtong_daming_fuzhi_14361449",
+  "chinese_title_checked": "大名府志",
+  "versions": [
+    {
+      "version_id": "Zhengtong Daming fuzhi (1436–1449) | ctext",
+      "work_id": "Zhengtong Daming fuzhi (1436–1449)",
+      "title": "大名府志",
+      "language": "lzh",
+      "script": "traditional",
+      "is_translation": false,
+      "translators": [],
+      "edition": "郭程先 纂, composed 1449 (Zhengtong 14); ctext lists the scanned edition as 咸豐3年[1853]",
+      "publication_date": null,
+      "publisher": null,
+      "source": "ctext",
+      "url": "https://ctext.org/library.pl?if=gb&res=259381",
+      "licence": null,
+      "file_path": null,
+      "coverage": "complete",
+      "text_length": null,
+      "word_count": null,
+      "retrieved_on": "2026-11-25"
+    }
+  ],
+  "chosen_version_id": "Zhengtong Daming fuzhi (1436–1449) | ctext",
+  "notes": "No English translation known for this work (no separate search made). Not on zh.wikisource or archive.org. ctext wb259381 '大名府志' by 郭程先, composition date 1449, is the Zhengtong gazetteer (needs paid key: no file). The edition ctext cites is an 1853 reprint. Title: the book is titled 大名府志; '正統大名府志' is the catalogue form with the reign name."
+}

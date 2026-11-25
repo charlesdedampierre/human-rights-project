@@ -1,0 +1,29 @@
+{
+  "work_id": "Kanchu Bozhou shiqing shu (1487)",
+  "key": "kanchu_bozhou_shiqing_shu_1487",
+  "chinese_title_checked": "勘處播州事情疏",
+  "versions": [
+    {
+      "version_id": "Kanchu Bozhou shiqing shu (1487) | zh.wikisource",
+      "work_id": "Kanchu Bozhou shiqing shu (1487)",
+      "title": "勘處播州事情疏",
+      "language": "lzh",
+      "script": "simplified",
+      "is_translation": false,
+      "translators": [],
+      "edition": "（明）何喬新撰; single page, source edition not stated",
+      "publication_date": null,
+      "publisher": null,
+      "source": "zh.wikisource",
+      "url": "https://zh.wikisource.org/wiki/%E5%8B%98%E8%99%95%E6%92%AD%E5%B7%9E%E4%BA%8B%E6%83%85%E7%96%8F",
+      "licence": "public domain",
+      "file_path": "data/ming/works/texts/kanchu_bozhou_shiqing_shu_1487__zh.wikisource.txt",
+      "coverage": "complete",
+      "text_length": 21068,
+      "word_count": null,
+      "retrieved_on": "2026-11-25"
+    }
+  ],
+  "chosen_version_id": "Kanchu Bozhou shiqing shu (1487) | zh.wikisource",
+  "notes": "Title verified. zh.wikisource '勘處播州事情疏' (one page, simplified script) downloaded. Also on ctext (wb535881)."
+}

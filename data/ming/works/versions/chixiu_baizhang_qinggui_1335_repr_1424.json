@@ -1,0 +1,57 @@
+{
+  "work_id": "Chixiu Baizhang qinggui (1335; repr. 1424)",
+  "key": "chixiu_baizhang_qinggui_1335_repr_1424",
+  "chinese_title_checked": "敕修百丈清規",
+  "versions": [
+    {
+      "version_id": "Chixiu Baizhang qinggui (1335; repr. 1424) | other",
+      "work_id": "Chixiu Baizhang qinggui (1335; repr. 1424)",
+      "title": "The Baizhang Zen Monastic Regulations (Taishō Volume 48, Number 2025)",
+      "language": "eng",
+      "script": "latin",
+      "is_translation": true,
+      "translators": [
+        {
+          "name": "Shohei Ichimura",
+          "role": "translator"
+        }
+      ],
+      "edition": "BDK English Tripiṭaka Series (dBET PDF version, 2017)",
+      "publication_date": {
+        "year": 2006,
+        "precision": "year"
+      },
+      "publisher": "BDK America, Inc.",
+      "source": "other",
+      "url": "https://bdkamerica.org/download/1890",
+      "licence": "© 2006 Bukkyō Dendō Kyōkai and BDK America; all rights reserved; PDF distributed free by the publisher",
+      "file_path": "data/ming/works/texts/chixiu_baizhang_qinggui_1335_repr_1424__other.txt",
+      "coverage": "complete",
+      "text_length": 717975,
+      "word_count": 140337,
+      "retrieved_on": "2026-11-25"
+    },
+    {
+      "version_id": "Chixiu Baizhang qinggui (1335; repr. 1424) | zh.wikisource",
+      "work_id": "Chixiu Baizhang qinggui (1335; repr. 1424)",
+      "title": "敕修百丈清规",
+      "language": "lzh",
+      "script": "simplified",
+      "is_translation": false,
+      "translators": [],
+      "edition": "德煇奉勅重編, 大訢校正; with the 1424 (永樂/洪熙) 胡濙 memorial on the reprint; 8 juan",
+      "publication_date": null,
+      "publisher": null,
+      "source": "zh.wikisource",
+      "url": "https://zh.wikisource.org/wiki/%E6%95%95%E4%BF%AE%E7%99%BE%E4%B8%88%E6%B8%85%E8%A7%84",
+      "licence": "public domain",
+      "file_path": "data/ming/works/texts/chixiu_baizhang_qinggui_1335_repr_1424__zh.wikisource.txt",
+      "coverage": "complete",
+      "text_length": 72510,
+      "word_count": null,
+      "retrieved_on": "2026-11-25"
+    }
+  ],
+  "chosen_version_id": "Chixiu Baizhang qinggui (1335; repr. 1424) | other",
+  "notes": "English: BDK America's free PDF of Ichimura's complete translation (translated from Taishō T2025, the Chixiu Baizhang qinggui) - text extracted with pdftotext (helper does not handle PDFs), 426 pp. Chinese: zh.wikisource '敕修百丈清规' (simplified script; main + 8 juan), downloaded with the helper. ctext searchtexts: no match. archive.org: nothing. Chose the English translation per the brief."
+}

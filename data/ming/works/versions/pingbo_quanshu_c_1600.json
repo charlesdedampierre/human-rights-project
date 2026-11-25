@@ -1,0 +1,29 @@
+{
+  "work_id": "Pingbo quanshu (c. 1600)",
+  "key": "pingbo_quanshu_c_1600",
+  "chinese_title_checked": "平播全書",
+  "versions": [
+    {
+      "version_id": "Pingbo quanshu (c. 1600) | ctext",
+      "work_id": "Pingbo quanshu (c. 1600)",
+      "title": "平播全書",
+      "language": "lzh",
+      "script": "traditional",
+      "is_translation": false,
+      "translators": [],
+      "edition": "ctext OCR of the scanned copy (原書有些字跡不清、有些頁殘), 李化龍撰; other ctext copies wb2102097, wb684264, wb699756",
+      "publication_date": null,
+      "publisher": null,
+      "source": "ctext",
+      "url": "https://ctext.org/wiki.pl?if=gb&res=767483",
+      "licence": null,
+      "file_path": null,
+      "coverage": "complete",
+      "text_length": null,
+      "word_count": null,
+      "retrieved_on": "2026-11-25"
+    }
+  ],
+  "chosen_version_id": "Pingbo quanshu (c. 1600) | ctext",
+  "notes": "Title verified on ctext (平播全書, 李化龍). zh.wikisource: none. archive.org has 16 volumes (02081824.cn 平播全書(一)...) but the OCR is garbage. ctext only."
+}

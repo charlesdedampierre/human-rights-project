@@ -1,0 +1,29 @@
+{
+  "work_id": "Que'an Zeng xiansheng Xishu ping Man quan lu (1580)",
+  "key": "que_an_zeng_xiansheng_xishu_ping_man_quan_lu_1580",
+  "chinese_title_checked": "重刻確庵曾先生西蜀平蠻全錄",
+  "versions": [
+    {
+      "version_id": "Que'an Zeng xiansheng Xishu ping Man quan lu (1580) | ctext",
+      "work_id": "Que'an Zeng xiansheng Xishu ping Man quan lu (1580)",
+      "title": "重刻確庵曾先生西蜀平蠻全錄",
+      "language": "lzh",
+      "script": "traditional",
+      "is_translation": false,
+      "translators": [],
+      "edition": "ctext library scan OCR (OCR_PRIMARY), 曾省吾撰",
+      "publication_date": null,
+      "publisher": null,
+      "source": "ctext",
+      "url": "https://ctext.org/wiki.pl?if=gb&res=7884537",
+      "licence": null,
+      "file_path": null,
+      "coverage": "complete",
+      "text_length": null,
+      "word_count": null,
+      "retrieved_on": "2026-11-25"
+    }
+  ],
+  "chosen_version_id": "Que'an Zeng xiansheng Xishu ping Man quan lu (1580) | ctext",
+  "notes": "Title corrected: the extant edition is titled 重刻確庵曾先生西蜀平蠻全錄 (author 曾省吾, i.e. Zeng Que'an), per ctext. zh.wikisource and archive.org: nothing. ctext only."
+}

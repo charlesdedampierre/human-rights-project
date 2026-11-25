@@ -18,11 +18,16 @@ from pathlib import Path
 from urllib.parse import quote
 
 import requests
+from requests.adapters import HTTPAdapter
 from tqdm import tqdm
+from urllib3.util.retry import Retry
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "data" / "ming" / "works" / "texts"
 HEADERS = {"User-Agent": "research-text-collector/0.1 (academic use)"}
+# Wikisource answers 429 when many requests come from one address: wait and retry, honouring Retry-After
+SESSION = requests.Session()
+SESSION.mount("https://", HTTPAdapter(max_retries=Retry(total=8, backoff_factor=2, status_forcelist=(429, 500, 502, 503, 504), respect_retry_after_header=True)))
 
 
 def strip_wikitext(text: str) -> str:
@@ -43,27 +48,29 @@ def wikisource(lang: str, title: str) -> tuple[str, str, int]:
     api = f"https://{lang}.wikisource.org/w/api.php"
     pages, params = [title], {"action": "query", "list": "allpages", "apprefix": f"{title}/", "aplimit": 500, "format": "json"}
     while True:
-        data = requests.get(api, params=params, headers=HEADERS, timeout=60).json()
+        data = SESSION.get(api, params=params, headers=HEADERS, timeout=60).json()
         pages += [p["title"] for p in data["query"]["allpages"]]
         if "continue" not in data:
             break
         params.update(data["continue"])
 
     def raw(page: str) -> str:
-        r = requests.get(f"https://{lang}.wikisource.org/w/index.php", params={"title": page, "action": "raw"}, headers=HEADERS, timeout=60)
-        return strip_wikitext(r.text) if r.status_code == 200 else ""
+        r = SESSION.get(f"https://{lang}.wikisource.org/w/index.php", params={"title": page, "action": "raw"}, headers=HEADERS, timeout=60)
+        if r.status_code != 200:  # never write a text with a juan silently missing
+            raise RuntimeError(f"{page}: HTTP {r.status_code} after retries")
+        return strip_wikitext(r.text)
 
-    with ThreadPoolExecutor(8) as pool:
+    with ThreadPoolExecutor(4) as pool:
         texts = list(tqdm(pool.map(raw, pages), total=len(pages), desc=title))
     return "\n\n".join(t for t in texts if t), f"https://{lang}.wikisource.org/wiki/{quote(title)}", len(pages)
 
 
 def archive(identifier: str) -> tuple[str, str, int]:
-    files = requests.get(f"https://archive.org/metadata/{identifier}", headers=HEADERS, timeout=60).json().get("files", [])
+    files = SESSION.get(f"https://archive.org/metadata/{identifier}", headers=HEADERS, timeout=60).json().get("files", [])
     names = [f["name"] for f in files if f["name"].endswith("_djvu.txt")] or [f["name"] for f in files if f["name"].endswith(".txt")]
     if not names:
         raise SystemExit(f"{identifier}: no text file in the item")
-    text = requests.get(f"https://archive.org/download/{identifier}/{quote(names[0])}", headers=HEADERS, timeout=120).text
+    text = SESSION.get(f"https://archive.org/download/{identifier}/{quote(names[0])}", headers=HEADERS, timeout=120).text
     return text, f"https://archive.org/details/{identifier}", 1
 
 

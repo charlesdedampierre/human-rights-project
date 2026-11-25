@@ -1,0 +1,29 @@
+{
+  "work_id": "Libu zhigao (1602)",
+  "key": "libu_zhigao_1602",
+  "chinese_title_checked": "禮部志稿",
+  "versions": [
+    {
+      "version_id": "Libu zhigao (1602) | zh.wikisource",
+      "work_id": "Libu zhigao (1602)",
+      "title": "禮部志稿 (四庫全書本)",
+      "language": "lzh",
+      "script": "traditional",
+      "is_translation": false,
+      "translators": [],
+      "edition": "欽定四庫全書本, 史部職官類, 100 juan (unproofread transcription)",
+      "publication_date": null,
+      "publisher": null,
+      "source": "zh.wikisource",
+      "url": "https://zh.wikisource.org/wiki/%E7%A6%AE%E9%83%A8%E5%BF%97%E7%A8%BF%20%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29",
+      "licence": "public domain",
+      "file_path": "data/ming/works/texts/libu_zhigao_1602__zh.wikisource.txt",
+      "coverage": "complete",
+      "text_length": 970754,
+      "word_count": null,
+      "retrieved_on": "2026-11-25"
+    }
+  ],
+  "chosen_version_id": "Libu zhigao (1602) | zh.wikisource",
+  "notes": "Title verified. zh.wikisource '禮部志稿 (四庫全書本)' (106 pages: preface + 100 juan + extras) downloaded complete. Siku tiyao: officially compiled in 泰昌元年 (1620), heads 林堯俞 (and 俞汝楫); the list's date 1602 may be off. archive.org has Siku scan volumes (06046364.cn etc.) - not needed. ctext also has it (wb605595)."
+}

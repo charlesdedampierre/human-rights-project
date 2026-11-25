@@ -1,0 +1,29 @@
+{
+ "work_id": "Wang Shizhen (1590), Yanshantang Bieji",
+ "key": "wang_shizhen_1590_yanshantang_bieji",
+ "chinese_title_checked": "弇山堂別集",
+ "versions": [
+  {
+   "version_id": "Wang Shizhen (1590), Yanshantang Bieji | ctext",
+   "work_id": "Wang Shizhen (1590), Yanshantang Bieji",
+   "title": "弇山堂別集",
+   "language": "lzh",
+   "script": "traditional",
+   "is_translation": false,
+   "translators": [],
+   "edition": null,
+   "publication_date": null,
+   "publisher": null,
+   "source": "ctext",
+   "url": "https://ctext.org/wiki.pl?if=gb&res=874403",
+   "licence": null,
+   "file_path": null,
+   "coverage": "complete",
+   "text_length": null,
+   "word_count": null,
+   "retrieved_on": "2026-11-25"
+  }
+ ],
+ "chosen_version_id": null,
+ "notes": "Not on zh.wikisource (no page; search empty). archive.org 弇山堂別集 (06057270-91.cn, Zhejiang University Library scans, by juan groups) have OCR text but it is garbage. ctext has it (res 874403, 7697754, 724997): recorded with URL, no file, so no downloaded version is chosen."
+}

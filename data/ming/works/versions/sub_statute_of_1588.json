@@ -1,0 +1,29 @@
+{
+ "work_id": "sub-statute of 1588",
+ "key": "sub_statute_of_1588",
+ "chinese_title_checked": "萬曆十六年正月題奉欽依 (no work titled 萬曆十六年新題例 found)",
+ "versions": [
+  {
+   "version_id": "sub-statute of 1588 | zh.wikisource",
+   "work_id": "sub-statute of 1588",
+   "title": "大明律",
+   "language": "lzh",
+   "script": "traditional",
+   "is_translation": false,
+   "translators": [],
+   "edition": "大明律集解附例 (Wanli-era edition with 集解 commentary and the 問刑條例 sub-statutes after each article, incl. sub-statutes dated up to 萬曆二十三年); not the plain 1397 code. The Wikisource page is titled 大明律 but its headings read 大明律集解附例總目 / 大明律集解附例卷之一; page marked 50% text quality; no printed source edition stated. The 1588 sub-statute survives inside it as the entries headed '萬曆十六年正月內題奉欽依' (10 entries dated 萬曆十六年), e.g. the hired-labourer / bondservant sub-statute under 奴婢毆家長 ('今後官民之家凡倩工作之人立有文券議有年限者以雇工人論…縉紳之家比照奴婢律論')",
+   "publication_date": null,
+   "publisher": null,
+   "source": "zh.wikisource",
+   "url": "https://zh.wikisource.org/wiki/%E5%A4%A7%E6%98%8E%E5%BE%8B",
+   "licence": "public domain (Wikisource)",
+   "file_path": "data/ming/works/texts/great_ming_code_1397__zh.wikisource.txt",
+   "coverage": "complete",
+   "text_length": 264369,
+   "word_count": null,
+   "retrieved_on": "2026-11-25"
+  }
+ ],
+ "chosen_version_id": "sub-statute of 1588 | zh.wikisource",
+ "notes": "A single sub-statute, so the version is the larger work holding it: the 大明律集解附例 text on zh.wikisource (page 大明律). The title 萬曆十六年新題例 is not attested on Wikisource or ctext; in the code the entries read '萬曆十六年正月內題奉欽依'. Coverage 'complete' refers to the larger text."
+}

@@ -1,0 +1,29 @@
+{
+  "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+  "key": "biaojie_tang_ji_wen_zhengming_before_1559",
+  "chinese_title_checked": "褒節堂記",
+  "versions": [
+    {
+      "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+      "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+      "title": "甫田集 (四庫全書本)",
+      "language": "lzh",
+      "script": "traditional",
+      "is_translation": false,
+      "translators": [],
+      "edition": "欽定四庫全書本 甫田集 35 juan + 附錄; the 褒節堂記 is in 卷19 (its heading is lost in the transcription; the essay begins after 沈氏復姓記: '癸酉御史按河南上言汝寧民劉漢死妻余...乃作褒節之堂')",
+      "publication_date": null,
+      "publisher": null,
+      "source": "zh.wikisource",
+      "url": "https://zh.wikisource.org/wiki/%E7%94%AB%E7%94%B0%E9%9B%86%20%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29",
+      "licence": "public domain",
+      "file_path": "data/ming/works/texts/biaojie_tang_ji_wen_zhengming_before_1559__zh.wikisource.txt",
+      "coverage": "complete",
+      "text_length": 158849,
+      "word_count": null,
+      "retrieved_on": "2026-11-25"
+    }
+  ],
+  "chosen_version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+  "notes": "Survives in Wen Zhengming's 甫田集. zh.wikisource '甫田集 (四庫全書本)' (39 pages) downloaded complete; full-text search for '乃作褒節之堂' locates the essay in 甫田集 (四庫全書本)/卷19. Title 褒節堂記 confirmed by content. ctext also has 甫田集 (wb172723 etc.)."
+}

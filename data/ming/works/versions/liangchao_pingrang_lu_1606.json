@@ -1,0 +1,49 @@
+{
+  "work_id": "Liangchao pingrang lu (1606)",
+  "key": "liangchao_pingrang_lu_1606",
+  "chinese_title_checked": "兩朝平攘錄",
+  "versions": [
+    {
+      "version_id": "Liangchao pingrang lu (1606) | ctext",
+      "work_id": "Liangchao pingrang lu (1606)",
+      "title": "兩朝平攘錄",
+      "language": "lzh",
+      "script": "traditional",
+      "is_translation": false,
+      "translators": [],
+      "edition": "ctext scan with OCR (諸葛元聲撰); ctext notes some characters illegible and pages damaged",
+      "publication_date": null,
+      "publisher": null,
+      "source": "ctext",
+      "url": "https://ctext.org/library.pl?if=gb&res=923748",
+      "licence": null,
+      "file_path": null,
+      "coverage": "complete",
+      "text_length": null,
+      "word_count": null,
+      "retrieved_on": "2026-11-25"
+    },
+    {
+      "version_id": "Liangchao pingrang lu (1606) | archive.org",
+      "work_id": "Liangchao pingrang lu (1606)",
+      "title": "兩朝平攘錄",
+      "language": "lzh",
+      "script": "traditional",
+      "is_translation": false,
+      "translators": [],
+      "edition": "(明)諸葛元聲撰, 北京大學圖書館 copy; 4 volumes on archive.org, first: 02081820.cn. OCR text file exists but is unusable (woodblock scan, OCR is random characters); scan only.",
+      "publication_date": null,
+      "publisher": null,
+      "source": "archive.org",
+      "url": "https://archive.org/details/02081820.cn",
+      "licence": null,
+      "file_path": null,
+      "coverage": "complete",
+      "text_length": null,
+      "word_count": null,
+      "retrieved_on": "2026-11-25"
+    }
+  ],
+  "chosen_version_id": "Liangchao pingrang lu (1606) | ctext",
+  "notes": "No English translation known for this work (no separate search made). Not on zh.wikisource. ctext has the full text (wb923748, OCR, needs paid key: no file). archive.org has the Peking University scan in 4 volumes (02081820.cn-02081823.cn) but its OCR is unusable. Title confirmed by ctext and archive.org."
+}

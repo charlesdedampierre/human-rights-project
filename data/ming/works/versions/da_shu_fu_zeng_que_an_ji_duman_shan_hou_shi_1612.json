@@ -1,0 +1,49 @@
+{
+  "work_id": "Da shu fu Zeng Que'an ji Duman shan hou shi (1612)",
+  "key": "da_shu_fu_zeng_que_an_ji_duman_shan_hou_shi_1612",
+  "chinese_title_checked": "答蜀撫曾確菴計都蠻善後事",
+  "versions": [
+    {
+      "version_id": "Da shu fu Zeng Que'an ji Duman shan hou shi (1612) | zh.wikisource",
+      "work_id": "Da shu fu Zeng Que'an ji Duman shan hou shi (1612)",
+      "title": "答蜀撫曾確菴計都蠻善後事",
+      "language": "lzh",
+      "script": "traditional",
+      "is_translation": false,
+      "translators": [],
+      "edition": "張文忠公全集, 書牘六 (as given by the Wikisource header 'from=明張文忠公全集/書牘06'); the letter is also in 張太岳集",
+      "publication_date": null,
+      "publisher": null,
+      "source": "zh.wikisource",
+      "url": "https://zh.wikisource.org/wiki/%E7%AD%94%E8%9C%80%E6%92%AB%E6%9B%BE%E7%A2%BA%E8%8F%B4%E8%A8%88%E9%83%BD%E8%A0%BB%E5%96%84%E5%BE%8C%E4%BA%8B",
+      "licence": "public domain",
+      "file_path": "data/ming/works/texts/da_shu_fu_zeng_que_an_ji_duman_shan_hou_shi_1612__zh.wikisource.txt",
+      "coverage": "complete",
+      "text_length": 189,
+      "word_count": null,
+      "retrieved_on": "2026-11-25"
+    },
+    {
+      "version_id": "Da shu fu Zeng Que'an ji Duman shan hou shi (1612) | archive.org",
+      "work_id": "Da shu fu Zeng Que'an ji Duman shan hou shi (1612)",
+      "title": "新刻張太岳先生文集",
+      "language": "lzh",
+      "script": "traditional",
+      "is_translation": false,
+      "translators": [],
+      "edition": "(明)張居正撰, 新刻張太岳先生文集, 北京大學圖書館 copy; the letter is in the 書牘 section; 22 volumes on archive.org, first: 02100459.cn. OCR text file exists but is unusable (woodblock scan, OCR is random characters); scan only.",
+      "publication_date": null,
+      "publisher": null,
+      "source": "archive.org",
+      "url": "https://archive.org/details/02100459.cn",
+      "licence": null,
+      "file_path": null,
+      "coverage": "complete",
+      "text_length": null,
+      "word_count": null,
+      "retrieved_on": "2026-11-25"
+    }
+  ],
+  "chosen_version_id": "Da shu fu Zeng Que'an ji Duman shan hou shi (1612) | zh.wikisource",
+  "notes": "No English translation known for this work (no separate search made). The letter is on zh.wikisource as its own page, taken from 張文忠公全集 書牘六: downloaded (the whole letter, ~190 characters). Related letters to the same governor on Wikisource: 與蜀撫曾確菴計勦都蠻, 與蜀撫曾確菴計勦都蠻之始, 與曾確菴計平都蠻善後事 (書牘五). The full 張太岳集 is not on zh.wikisource; archive.org has the 新刻張太岳先生文集 scan (22 volumes) with unusable OCR. Title correction: 菴, not 庵 (答蜀撫曾確菴計都蠻善後事)."
+}

@@ -1,0 +1,29 @@
+{
+ "work_id": "Ming shi (1739)",
+ "key": "ming_shi_1739",
+ "chinese_title_checked": "明史",
+ "versions": [
+  {
+   "version_id": "Ming shi (1739) | zh.wikisource",
+   "work_id": "Ming shi (1739)",
+   "title": "明史",
+   "language": "lzh",
+   "script": "traditional",
+   "is_translation": false,
+   "translators": [],
+   "edition": "明史 336 juan (incl. 目錄), 張廷玉等奉敕撰; Wikisource header cites the 內府刊本 (四庫提要); 332 juan subpages",
+   "publication_date": null,
+   "publisher": null,
+   "source": "zh.wikisource",
+   "url": "https://zh.wikisource.org/wiki/%E6%98%8E%E5%8F%B2",
+   "licence": "public domain (Wikisource)",
+   "file_path": "data/ming/works/texts/ming_shi_1739__zh.wikisource.txt",
+   "coverage": "complete",
+   "text_length": 3375945,
+   "word_count": null,
+   "retrieved_on": "2026-11-25"
+  }
+ ],
+ "chosen_version_id": "Ming shi (1739) | zh.wikisource",
+ "notes": "zh.wikisource 明史 has 332 juan subpages (below the ~600 threshold), so downloaded whole; covers the juan the articles cite (66-67 輿服志, 77-82 食貨志, 123, 198, 212, 322). A separate 明史 (四庫全書本) also exists."
+}

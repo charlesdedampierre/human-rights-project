@@ -1,0 +1,57 @@
+{
+  "work_id": "Fuhui quanshu (1694)",
+  "key": "fuhui_quanshu_1694",
+  "chinese_title_checked": "福惠全書",
+  "versions": [
+    {
+      "version_id": "Fuhui quanshu (1694) | archive.org",
+      "work_id": "Fuhui quanshu (1694)",
+      "title": "A complete book concerning happiness and benevolence: a manual for local magistrates in seventeenth-century China",
+      "language": "eng",
+      "script": "latin",
+      "is_translation": true,
+      "translators": [
+        {
+          "name": "Djang Chu",
+          "role": "translator"
+        }
+      ],
+      "edition": null,
+      "publication_date": {
+        "year": 1984,
+        "precision": "year"
+      },
+      "publisher": "University of Arizona Press",
+      "source": "archive.org",
+      "url": "https://archive.org/details/completebookconc0000huan",
+      "licence": "in copyright; archive.org controlled lending only (access-restricted-item, text file returns 401)",
+      "file_path": null,
+      "coverage": "complete",
+      "text_length": null,
+      "word_count": null,
+      "retrieved_on": "2026-11-25"
+    },
+    {
+      "version_id": "Fuhui quanshu (1694) | ctext",
+      "work_id": "Fuhui quanshu (1694)",
+      "title": "福惠全書",
+      "language": "lzh",
+      "script": "traditional",
+      "is_translation": false,
+      "translators": [],
+      "edition": "punctuated ctext transcription, 黃六鴻 (workset wb995880; scan OCR wb851015 of 沙土園書行 edition)",
+      "publication_date": null,
+      "publisher": null,
+      "source": "ctext",
+      "url": "https://ctext.org/wiki.pl?if=gb&res=281633",
+      "licence": null,
+      "file_path": null,
+      "coverage": "complete",
+      "text_length": null,
+      "word_count": null,
+      "retrieved_on": "2026-11-25"
+    }
+  ],
+  "chosen_version_id": "Fuhui quanshu (1694) | ctext",
+  "notes": "Djang Chu's 1984 translation exists on archive.org (completebookconc0000huan) but is a borrow-only, access-restricted item; its djvu.txt returns HTTP 401, so not downloadable (in copyright). Chinese: zh.wikisource none; archive.org none; ctext has a punctuated text (wb281633). ctext only, no file."
+}

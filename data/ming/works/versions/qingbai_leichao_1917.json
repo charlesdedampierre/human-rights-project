@@ -1,0 +1,29 @@
+{
+ "work_id": "Qingbai leichao (1917)",
+ "key": "qingbai_leichao_1917",
+ "chinese_title_checked": "清稗類鈔",
+ "versions": [
+  {
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "work_id": "Qingbai leichao (1917)",
+   "title": "清稗類鈔",
+   "language": "lzh",
+   "script": "traditional",
+   "is_translation": false,
+   "translators": [],
+   "edition": "92 類 (main page + 112 subpages, /000-/108 and parts); header year 民國五 (1916 compilation; printed 1917)",
+   "publication_date": null,
+   "publisher": null,
+   "source": "zh.wikisource",
+   "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E7%A8%97%E9%A1%9E%E9%88%94",
+   "licence": "public domain (Wikisource)",
+   "file_path": "data/ming/works/texts/qingbai_leichao_1917__zh.wikisource.txt",
+   "coverage": "complete",
+   "text_length": 3062772,
+   "word_count": null,
+   "retrieved_on": "2026-11-25"
+  }
+ ],
+ "chosen_version_id": "Qingbai leichao (1917) | zh.wikisource",
+ "notes": "zh.wikisource 清稗類鈔 has 112 subpages (below the ~600 threshold), downloaded whole. Not a Ming work (Qing anecdotes), cited for later practice."
+}

@@ -1,0 +1,49 @@
+{
+ "work_id": "Ming huiyao (1887)",
+ "key": "ming_huiyao_1887",
+ "chinese_title_checked": "明會要 (by 龍文彬)",
+ "versions": [
+  {
+   "version_id": "Ming huiyao (1887) | zh.wikisource",
+   "work_id": "Ming huiyao (1887)",
+   "title": "明會要",
+   "language": "lzh",
+   "script": "traditional",
+   "is_translation": false,
+   "translators": [],
+   "edition": "47 subpages (例略 + about 46 of the 80 juan); no edition stated",
+   "publication_date": null,
+   "publisher": null,
+   "source": "zh.wikisource",
+   "url": "https://zh.wikisource.org/wiki/%E6%98%8E%E6%9C%83%E8%A6%81",
+   "licence": "public domain (Wikisource)",
+   "file_path": "data/ming/works/texts/ming_huiyao_1887__zh.wikisource.txt",
+   "coverage": "partial",
+   "text_length": 311200,
+   "word_count": null,
+   "retrieved_on": "2026-11-25"
+  },
+  {
+   "version_id": "Ming huiyao (1887) | ctext",
+   "work_id": "Ming huiyao (1887)",
+   "title": "明會要",
+   "language": "lzh",
+   "script": "traditional",
+   "is_translation": false,
+   "translators": [],
+   "edition": null,
+   "publication_date": null,
+   "publisher": null,
+   "source": "ctext",
+   "url": "https://ctext.org/wiki.pl?if=gb&res=130626",
+   "licence": null,
+   "file_path": null,
+   "coverage": "complete",
+   "text_length": null,
+   "word_count": null,
+   "retrieved_on": "2026-11-25"
+  }
+ ],
+ "chosen_version_id": "Ming huiyao (1887) | zh.wikisource",
+ "notes": "Author correction: Wikisource header gives 龍文杉 (typo); the compiler is 龍文彬. zh.wikisource has 46 of 80 juan, so partial. archive.org 明會要(一)-(二十八) (02088137-.cn, Peking University Library) OCR is garbage. ctext has it (res 130626, 873177)."
+}

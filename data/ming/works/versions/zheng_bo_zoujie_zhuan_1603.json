@@ -1,0 +1,49 @@
+{
+  "work_id": "Zheng Bo zoujie zhuan (1603)",
+  "key": "zheng_bo_zoujie_zhuan_1603",
+  "chinese_title_checked": "征播奏捷傳通俗演義",
+  "versions": [
+    {
+      "version_id": "Zheng Bo zoujie zhuan (1603) | ctext",
+      "work_id": "Zheng Bo zoujie zhuan (1603)",
+      "title": "征播奏捷傳通俗演義",
+      "language": "lzh",
+      "script": "traditional",
+      "is_translation": false,
+      "translators": [],
+      "edition": "ctext scan with OCR, by 名衢逸狂",
+      "publication_date": null,
+      "publisher": null,
+      "source": "ctext",
+      "url": "https://ctext.org/library.pl?if=gb&res=6123300",
+      "licence": null,
+      "file_path": null,
+      "coverage": "complete",
+      "text_length": null,
+      "word_count": null,
+      "retrieved_on": "2026-11-25"
+    },
+    {
+      "version_id": "Zheng Bo zoujie zhuan (1603) | ctext (wb1142406)",
+      "work_id": "Zheng Bo zoujie zhuan (1603)",
+      "title": "征播奏捷傳",
+      "language": "lzh",
+      "script": "traditional",
+      "is_translation": false,
+      "translators": [],
+      "edition": "ctext scan with OCR (second copy)",
+      "publication_date": null,
+      "publisher": null,
+      "source": "ctext",
+      "url": "https://ctext.org/library.pl?if=gb&res=1142406",
+      "licence": null,
+      "file_path": null,
+      "coverage": "complete",
+      "text_length": null,
+      "word_count": null,
+      "retrieved_on": "2026-11-25"
+    }
+  ],
+  "chosen_version_id": "Zheng Bo zoujie zhuan (1603) | ctext",
+  "notes": "No English translation known for this work (no separate search made). Not on zh.wikisource, not on archive.org. ctext has two copies (wb6123300 征播奏捷傳通俗演義 by 名衢逸狂; wb1142406 征播奏捷傳), needs paid key: no file. Full title is 征播奏捷傳通俗演義 (short form 征播奏捷傳 also correct)."
+}

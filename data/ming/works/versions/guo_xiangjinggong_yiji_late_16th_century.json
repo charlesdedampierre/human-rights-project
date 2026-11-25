@@ -1,0 +1,29 @@
+{
+  "work_id": "Guo Xiangjinggong yiji (late 16th century)",
+  "key": "guo_xiangjinggong_yiji_late_16th_century",
+  "chinese_title_checked": "郭襄靖公遺集",
+  "versions": [
+    {
+      "version_id": "Guo Xiangjinggong yiji (late 16th century) | ctext",
+      "work_id": "Guo Xiangjinggong yiji (late 16th century)",
+      "title": "郭襄靖公遺集",
+      "language": "lzh",
+      "script": "traditional",
+      "is_translation": false,
+      "translators": [],
+      "edition": "ctext OCR of the scanned copy (原書有些字跡不清、有些頁殘), 郭應聘撰",
+      "publication_date": null,
+      "publisher": null,
+      "source": "ctext",
+      "url": "https://ctext.org/wiki.pl?if=gb&res=831985",
+      "licence": null,
+      "file_path": null,
+      "coverage": "complete",
+      "text_length": null,
+      "word_count": null,
+      "retrieved_on": "2026-11-25"
+    }
+  ],
+  "chosen_version_id": "Guo Xiangjinggong yiji (late 16th century) | ctext",
+  "notes": "Title verified on ctext (郭襄靖公遺集, 郭應聘). zh.wikisource: none. archive.org has 19+ volumes (02100547.cn 郭襄靖公遺集(一)..., universallibrary, 存卷一至卷二十六) but the OCR is garbage, unusable. ctext only."
+}

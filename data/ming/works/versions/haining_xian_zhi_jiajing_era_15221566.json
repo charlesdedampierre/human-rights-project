@@ -1,0 +1,29 @@
+{
+  "work_id": "Haining xian zhi (Jiajing era, 1522–1566)",
+  "key": "haining_xian_zhi_jiajing_era_15221566",
+  "chinese_title_checked": "嘉靖海寧縣志",
+  "versions": [
+    {
+      "version_id": "Haining xian zhi (Jiajing era, 1522–1566) | ctext",
+      "work_id": "Haining xian zhi (Jiajing era, 1522–1566)",
+      "title": "嘉靖海寧縣志",
+      "language": "lzh",
+      "script": "traditional",
+      "is_translation": false,
+      "translators": [],
+      "edition": "ctext scan with OCR (Jiajing edition)",
+      "publication_date": null,
+      "publisher": null,
+      "source": "ctext",
+      "url": "https://ctext.org/library.pl?if=gb&res=6385167",
+      "licence": null,
+      "file_path": null,
+      "coverage": "complete",
+      "text_length": null,
+      "word_count": null,
+      "retrieved_on": "2026-11-25"
+    }
+  ],
+  "chosen_version_id": "Haining xian zhi (Jiajing era, 1522–1566) | ctext",
+  "notes": "No English translation known for this work (no separate search made). Not on zh.wikisource or archive.org. ctext wb6385167 嘉靖海寧縣志 (needs paid key: no file); ctext wb473377 海寧縣志 is the later Qing edition by 許三禮. Title confirmed."
+}

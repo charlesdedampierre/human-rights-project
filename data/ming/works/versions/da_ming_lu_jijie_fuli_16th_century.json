@@ -1,0 +1,29 @@
+{
+  "work_id": "Da Ming lü jijie fuli (16th century)",
+  "key": "da_ming_lu_jijie_fuli_16th_century",
+  "chinese_title_checked": "大明律集解附例",
+  "versions": [
+    {
+      "version_id": "Da Ming lü jijie fuli (16th century) | ctext",
+      "work_id": "Da Ming lü jijie fuli (16th century)",
+      "title": "大明律集解附例",
+      "language": "lzh",
+      "script": "traditional",
+      "is_translation": false,
+      "translators": [],
+      "edition": null,
+      "publication_date": null,
+      "publisher": null,
+      "source": "ctext",
+      "url": "https://ctext.org/wiki.pl?if=gb&res=936241",
+      "licence": null,
+      "file_path": null,
+      "coverage": "complete",
+      "text_length": null,
+      "word_count": null,
+      "retrieved_on": "2026-11-25"
+    }
+  ],
+  "chosen_version_id": "Da Ming lü jijie fuli (16th century) | ctext",
+  "notes": "Title verified on ctext (大明律集解附例, wb936241; ctext also has 明律集解附例 wb7978749, the scan OCR of a 明律集解附例 edition, likely the work of row 3). zh.wikisource: none (only 大明律). archive.org: nothing. ctext only."
+}

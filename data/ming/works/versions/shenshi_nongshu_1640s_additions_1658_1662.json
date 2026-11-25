@@ -1,0 +1,49 @@
+{
+  "work_id": "Shenshi nongshu (1640s; additions 1658, 1662)",
+  "key": "shenshi_nongshu_1640s_additions_1658_1662",
+  "chinese_title_checked": "沈氏農書 / 補農書",
+  "versions": [
+    {
+      "version_id": "Shenshi nongshu (1640s; additions 1658, 1662) | ctext:沈氏農書",
+      "work_id": "Shenshi nongshu (1640s; additions 1658, 1662)",
+      "title": "沈氏農書",
+      "language": "lzh",
+      "script": "traditional",
+      "is_translation": false,
+      "translators": [],
+      "edition": "學海類編本, 一卷 (ctext library scan OCR)",
+      "publication_date": null,
+      "publisher": null,
+      "source": "ctext",
+      "url": "https://ctext.org/wiki.pl?if=gb&res=790526",
+      "licence": null,
+      "file_path": null,
+      "coverage": "complete",
+      "text_length": null,
+      "word_count": null,
+      "retrieved_on": "2026-11-25"
+    },
+    {
+      "version_id": "Shenshi nongshu (1640s; additions 1658, 1662) | ctext:補農書",
+      "work_id": "Shenshi nongshu (1640s; additions 1658, 1662)",
+      "title": "補農書",
+      "language": "lzh",
+      "script": "traditional",
+      "is_translation": false,
+      "translators": [],
+      "edition": "punctuated ctext transcription, 張履祥",
+      "publication_date": null,
+      "publisher": null,
+      "source": "ctext",
+      "url": "https://ctext.org/wiki.pl?if=gb&res=977916",
+      "licence": null,
+      "file_path": null,
+      "coverage": "complete",
+      "text_length": null,
+      "word_count": null,
+      "retrieved_on": "2026-11-25"
+    }
+  ],
+  "chosen_version_id": "Shenshi nongshu (1640s; additions 1658, 1662) | ctext:沈氏農書",
+  "notes": "Titles verified on ctext: 沈氏農書 (學海類編, 1 juan) and 補農書 (張履祥, punctuated). zh.wikisource: no text (only a poem '讀張楊園先生補農書作'). archive.org: nothing. ctext only, no files."
+}
