@@ -1,0 +1,12 @@
+group,Office,Exams,No beating,No corvee,Leave register,Own property,Sue in court,Marry commoners,Wear silk,Stipend,Palace power
+Officials,1,1,1,1,1,1,1,1,1,0,0
+Degree holders,0,1,1,1,1,1,1,1,1,0,0
+Imperial clan,0,0,1,1,0,1,1,1,1,1,0
+Commoners,0,1,0,0,1,1,1,1,1,0,0
+Merchants,0,1,0,0,1,1,1,1,0,0,0
+Military households,0,1,0,0,0,1,1,1,1,0,0
+Artisan households,0,1,0,0,0,1,1,1,1,0,0
+Eunuchs,0,0,0,0,0,1,0,0,1,1,1
+Women,0,0,0,0,0,1,1,1,0,0,0
+Mean people,0,0,0,0,0,1,1,0,0,0,0
+"Slaves, bondservants",0,0,0,0,0,0,0,0,0,0,0

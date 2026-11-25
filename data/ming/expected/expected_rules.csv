@@ -1,0 +1,25 @@
+id,rule,group,criterion,resource,resource_type,direction,period
+1,Degree holders not beaten unless first stripped of degree,Shengyuan and above,Education,Freedom from corporal punishment,Bodily autonomy,+,All
+2,Officials judged under deliberation privileges (ba yi),"High officials, nobles",Occupation; Nobility,Special trial procedure,Legal standing,+,All
+3,Gentry exempt from labour service,"Officials, degree holders",Education,Freedom from corvee,Material wealth,+,All
+4,Exams open to commoner households,"Commoners, military, artisans",Occupation,Sit civil exams,Political power,+,All
+5,Mean people barred from exams,"Entertainers, prostitutes, yamen runners",Occupation,Sit civil exams,Political power,-,All
+6,Officials may not marry entertainers,Mean people,Occupation,Marriage with officials,Bodily autonomy,-,All
+7,Commoners forbidden to keep slaves,Commoners,Nobility,Owning slaves,Material wealth,-,Early
+8,Slave who strikes master punished more harshly,"Slaves, bondservants",Freedom,Equal punishment,Bodily autonomy,-,All
+9,Slaves may not accuse their master,"Slaves, bondservants",Freedom,Bring a lawsuit,Legal standing,-,All
+10,Hired labourers treated as quasi-servants in law,Hired labourers,Wealth,Equal legal status with employer,Legal standing,-,Late
+11,Military households bound to hereditary service,Military households,Occupation,Leave the register,Bodily autonomy,-,Early-mid
+12,Military colonies receive land,Military households,Occupation,Land allotment,Material wealth,+,Early
+13,"Artisans owe rotating service, later paid in silver",Artisan households,Occupation,Freedom from labour service,Material wealth,-,Early-mid
+14,Merchants forbidden to wear silk,Merchants,Occupation,Dress,Honor,-,Early
+15,Salt merchants' sons may sit exams locally,Merchants,Occupation,Sit civil exams,Political power,+,Mid-late
+16,Women excluded from exams and office,Women,Gender,Office holding,Political power,-,All
+17,Daughters inherit when there is no son,Daughters,Gender,Inherit property,Material wealth,+,All
+18,Widow who remarries loses dowry and husband's property,Widows,Gender,Keep property,Material wealth,-,From 1369
+19,Chaste widows honoured and household exempted,Chaste widows,Gender,"Arches, corvee exemption",Honor,+,From 1368
+20,Eunuchs run the palace secret police and drafting,Eunuchs,Health; Occupation,Political influence,Political power,+,Mid-late
+21,Imperial clansmen on state stipends,Imperial clan,Lineage,Stipend,Material wealth,+,All
+22,"Imperial clansmen barred from exams, office and trade",Imperial clan,Lineage,Office holding,Political power,-,Until c.1600
+23,Clergy need state ordination certificates,"Buddhist, Daoist clergy",Religion,Become ordained,Religious standing,-,All
+24,Mongols and Semu must marry Chinese,"Mongols, Central Asians",Ethnicity,Marry within the group,Bodily autonomy,-,Early

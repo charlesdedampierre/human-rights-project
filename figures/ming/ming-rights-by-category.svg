@@ -1,0 +1,397 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2242" height="1690" viewBox="0 0 2242 1690" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#111111" xmlns:c2pa="http://c2pa.org/manifest">
+<rect x="0" y="0" width="2242" height="1690" fill="#fff"/>
+<text x="191.0" y="62" font-size="20" font-weight="700" text-anchor="middle">All rights</text>
+<line x1="191.0" y1="96.0" x2="191.0" y2="192.0" stroke="#7d7d7d" stroke-width="1"/>
+<path d="M 191.0 192.0 Q 273.0 300.0 191.0 408.0" fill="none" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="191.0" y1="192.0" x2="95.0" y2="516.0" stroke="#7d7d7d" stroke-width="1"/>
+<path d="M 191.0 192.0 Q 279.0 354.0 191.0 516.0" fill="none" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="191.0" y1="192.0" x2="287.0" y2="516.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="191.0" y1="300.0" x2="287.0" y2="516.0" stroke="#7d7d7d" stroke-width="1"/>
+<path d="M 191.0 408.0 Q 279.0 564.0 191.0 720.0" fill="none" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="95.0" y1="516.0" x2="191.0" y2="720.0" stroke="#7d7d7d" stroke-width="1"/>
+<path d="M 191.0 516.0 Q 273.0 618.0 191.0 720.0" fill="none" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="287.0" y1="516.0" x2="191.0" y2="720.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="191.0" y1="720.0" x2="191.0" y2="816.0" stroke="#7d7d7d" stroke-width="1"/>
+<path d="M 191.0 624.0 Q 279.0 774.0 191.0 924.0" fill="none" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="191.0" y1="816.0" x2="191.0" y2="924.0" stroke="#7d7d7d" stroke-width="1"/>
+<circle cx="191.0" cy="96.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="155.7" y="104.5" width="70.6" height="14" fill="#fff"/>
+<text x="191.0" y="117.0" font-size="14" text-anchor="middle">Officials</text>
+<circle cx="191.0" cy="192.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="167.5" y="200.5" width="47.0" height="14" fill="#fff"/>
+<text x="191.0" y="213.0" font-size="14" text-anchor="middle">Degree</text>
+<rect x="163.6" y="215.5" width="54.9" height="14" fill="#fff"/>
+<text x="191.0" y="228.0" font-size="14" text-anchor="middle">holders</text>
+<circle cx="191.0" cy="408.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="159.6" y="416.5" width="62.7" height="14" fill="#fff"/>
+<text x="191.0" y="429.0" font-size="14" text-anchor="middle">Imperial</text>
+<rect x="175.3" y="431.5" width="31.4" height="14" fill="#fff"/>
+<text x="191.0" y="444.0" font-size="14" text-anchor="middle">clan</text>
+<circle cx="191.0" cy="300.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="159.6" y="308.5" width="62.7" height="14" fill="#fff"/>
+<text x="191.0" y="321.0" font-size="14" text-anchor="middle">Military</text>
+<rect x="151.8" y="323.5" width="78.4" height="14" fill="#fff"/>
+<text x="191.0" y="336.0" font-size="14" text-anchor="middle">households</text>
+<circle cx="95.0" cy="516.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="59.7" y="524.5" width="70.6" height="14" fill="#fff"/>
+<text x="95.0" y="537.0" font-size="14" text-anchor="middle">Commoners</text>
+<circle cx="191.0" cy="516.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="155.7" y="524.5" width="70.6" height="14" fill="#fff"/>
+<text x="191.0" y="537.0" font-size="14" text-anchor="middle">Merchants</text>
+<circle cx="287.0" cy="516.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="259.6" y="524.5" width="54.9" height="14" fill="#fff"/>
+<text x="287.0" y="537.0" font-size="14" text-anchor="middle">Artisan</text>
+<rect x="247.8" y="539.5" width="78.4" height="14" fill="#fff"/>
+<text x="287.0" y="552.0" font-size="14" text-anchor="middle">households</text>
+<circle cx="191.0" cy="624.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="163.6" y="632.5" width="54.9" height="14" fill="#fff"/>
+<text x="191.0" y="645.0" font-size="14" text-anchor="middle">Eunuchs</text>
+<circle cx="191.0" cy="720.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="171.4" y="728.5" width="39.2" height="14" fill="#fff"/>
+<text x="191.0" y="741.0" font-size="14" text-anchor="middle">Women</text>
+<circle cx="191.0" cy="816.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="175.3" y="824.5" width="31.4" height="14" fill="#fff"/>
+<text x="191.0" y="837.0" font-size="14" text-anchor="middle">Mean</text>
+<rect x="167.5" y="839.5" width="47.0" height="14" fill="#fff"/>
+<text x="191.0" y="852.0" font-size="14" text-anchor="middle">people</text>
+<circle cx="191.0" cy="924.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="163.6" y="932.5" width="54.9" height="14" fill="#fff"/>
+<text x="191.0" y="945.0" font-size="14" text-anchor="middle">Slaves,</text>
+<rect x="144.0" y="947.5" width="94.1" height="14" fill="#fff"/>
+<text x="191.0" y="960.0" font-size="14" text-anchor="middle">bondservants</text>
+<text x="717.0" y="62" font-size="20" font-weight="700" text-anchor="middle">Political</text>
+<line x1="717.0" y1="96.0" x2="477.0" y2="192.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="477.0" y1="192.0" x2="573.0" y2="300.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="573.0" y1="192.0" x2="573.0" y2="300.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="669.0" y1="192.0" x2="573.0" y2="300.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="765.0" y1="192.0" x2="573.0" y2="300.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="861.0" y1="192.0" x2="573.0" y2="300.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="957.0" y1="192.0" x2="573.0" y2="300.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="717.0" y1="96.0" x2="573.0" y2="192.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="717.0" y1="96.0" x2="669.0" y2="192.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="717.0" y1="96.0" x2="765.0" y2="192.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="717.0" y1="96.0" x2="861.0" y2="192.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="477.0" y1="192.0" x2="669.0" y2="300.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="573.0" y1="192.0" x2="669.0" y2="300.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="669.0" y1="192.0" x2="669.0" y2="300.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="765.0" y1="192.0" x2="669.0" y2="300.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="861.0" y1="192.0" x2="669.0" y2="300.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="957.0" y1="192.0" x2="669.0" y2="300.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="477.0" y1="192.0" x2="765.0" y2="300.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="573.0" y1="192.0" x2="765.0" y2="300.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="669.0" y1="192.0" x2="765.0" y2="300.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="765.0" y1="192.0" x2="765.0" y2="300.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="861.0" y1="192.0" x2="765.0" y2="300.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="957.0" y1="192.0" x2="765.0" y2="300.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="477.0" y1="192.0" x2="861.0" y2="300.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="573.0" y1="192.0" x2="861.0" y2="300.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="669.0" y1="192.0" x2="861.0" y2="300.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="765.0" y1="192.0" x2="861.0" y2="300.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="861.0" y1="192.0" x2="861.0" y2="300.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="957.0" y1="192.0" x2="861.0" y2="300.0" stroke="#7d7d7d" stroke-width="1"/>
+<circle cx="717.0" cy="96.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="681.7" y="104.5" width="70.6" height="14" fill="#fff"/>
+<text x="717.0" y="117.0" font-size="14" text-anchor="middle">Officials</text>
+<circle cx="477.0" cy="192.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="453.5" y="200.5" width="47.0" height="14" fill="#fff"/>
+<text x="477.0" y="213.0" font-size="14" text-anchor="middle">Degree</text>
+<rect x="449.6" y="215.5" width="54.9" height="14" fill="#fff"/>
+<text x="477.0" y="228.0" font-size="14" text-anchor="middle">holders</text>
+<circle cx="573.0" cy="300.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="541.6" y="308.5" width="62.7" height="14" fill="#fff"/>
+<text x="573.0" y="321.0" font-size="14" text-anchor="middle">Imperial</text>
+<rect x="557.3" y="323.5" width="31.4" height="14" fill="#fff"/>
+<text x="573.0" y="336.0" font-size="14" text-anchor="middle">clan</text>
+<circle cx="573.0" cy="192.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="541.6" y="200.5" width="62.7" height="14" fill="#fff"/>
+<text x="573.0" y="213.0" font-size="14" text-anchor="middle">Military</text>
+<rect x="533.8" y="215.5" width="78.4" height="14" fill="#fff"/>
+<text x="573.0" y="228.0" font-size="14" text-anchor="middle">households</text>
+<circle cx="669.0" cy="192.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="633.7" y="200.5" width="70.6" height="14" fill="#fff"/>
+<text x="669.0" y="213.0" font-size="14" text-anchor="middle">Commoners</text>
+<circle cx="765.0" cy="192.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="729.7" y="200.5" width="70.6" height="14" fill="#fff"/>
+<text x="765.0" y="213.0" font-size="14" text-anchor="middle">Merchants</text>
+<circle cx="861.0" cy="192.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="833.6" y="200.5" width="54.9" height="14" fill="#fff"/>
+<text x="861.0" y="213.0" font-size="14" text-anchor="middle">Artisan</text>
+<rect x="821.8" y="215.5" width="78.4" height="14" fill="#fff"/>
+<text x="861.0" y="228.0" font-size="14" text-anchor="middle">households</text>
+<circle cx="957.0" cy="192.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="929.6" y="200.5" width="54.9" height="14" fill="#fff"/>
+<text x="957.0" y="213.0" font-size="14" text-anchor="middle">Eunuchs</text>
+<circle cx="669.0" cy="300.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="649.4" y="308.5" width="39.2" height="14" fill="#fff"/>
+<text x="669.0" y="321.0" font-size="14" text-anchor="middle">Women</text>
+<circle cx="765.0" cy="300.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="749.3" y="308.5" width="31.4" height="14" fill="#fff"/>
+<text x="765.0" y="321.0" font-size="14" text-anchor="middle">Mean</text>
+<rect x="741.5" y="323.5" width="47.0" height="14" fill="#fff"/>
+<text x="765.0" y="336.0" font-size="14" text-anchor="middle">people</text>
+<circle cx="861.0" cy="300.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="833.6" y="308.5" width="54.9" height="14" fill="#fff"/>
+<text x="861.0" y="321.0" font-size="14" text-anchor="middle">Slaves,</text>
+<rect x="814.0" y="323.5" width="94.1" height="14" fill="#fff"/>
+<text x="861.0" y="336.0" font-size="14" text-anchor="middle">bondservants</text>
+<text x="1291.0" y="62" font-size="20" font-weight="700" text-anchor="middle">Legal</text>
+<line x1="1243.0" y1="96.0" x2="1195.0" y2="204.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1339.0" y1="96.0" x2="1195.0" y2="204.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1195.0" y1="204.0" x2="1147.0" y2="312.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1291.0" y1="204.0" x2="1147.0" y2="312.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1387.0" y1="204.0" x2="1147.0" y2="312.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1243.0" y1="96.0" x2="1291.0" y2="204.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1339.0" y1="96.0" x2="1291.0" y2="204.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1243.0" y1="96.0" x2="1387.0" y2="204.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1339.0" y1="96.0" x2="1387.0" y2="204.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1195.0" y1="204.0" x2="1243.0" y2="312.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1291.0" y1="204.0" x2="1243.0" y2="312.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1387.0" y1="204.0" x2="1243.0" y2="312.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1147.0" y1="312.0" x2="1243.0" y2="420.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1243.0" y1="312.0" x2="1243.0" y2="420.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1339.0" y1="312.0" x2="1243.0" y2="420.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1435.0" y1="312.0" x2="1243.0" y2="420.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1195.0" y1="204.0" x2="1339.0" y2="312.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1291.0" y1="204.0" x2="1339.0" y2="312.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1387.0" y1="204.0" x2="1339.0" y2="312.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1195.0" y1="204.0" x2="1435.0" y2="312.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1291.0" y1="204.0" x2="1435.0" y2="312.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1387.0" y1="204.0" x2="1435.0" y2="312.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1147.0" y1="312.0" x2="1339.0" y2="420.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1243.0" y1="312.0" x2="1339.0" y2="420.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1339.0" y1="312.0" x2="1339.0" y2="420.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1435.0" y1="312.0" x2="1339.0" y2="420.0" stroke="#7d7d7d" stroke-width="1"/>
+<circle cx="1243.0" cy="96.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="1207.7" y="104.5" width="70.6" height="14" fill="#fff"/>
+<text x="1243.0" y="117.0" font-size="14" text-anchor="middle">Officials</text>
+<circle cx="1339.0" cy="96.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="1315.5" y="104.5" width="47.0" height="14" fill="#fff"/>
+<text x="1339.0" y="117.0" font-size="14" text-anchor="middle">Degree</text>
+<rect x="1311.6" y="119.5" width="54.9" height="14" fill="#fff"/>
+<text x="1339.0" y="132.0" font-size="14" text-anchor="middle">holders</text>
+<circle cx="1195.0" cy="204.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="1163.6" y="212.5" width="62.7" height="14" fill="#fff"/>
+<text x="1195.0" y="225.0" font-size="14" text-anchor="middle">Imperial</text>
+<rect x="1179.3" y="227.5" width="31.4" height="14" fill="#fff"/>
+<text x="1195.0" y="240.0" font-size="14" text-anchor="middle">clan</text>
+<circle cx="1147.0" cy="312.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="1115.6" y="320.5" width="62.7" height="14" fill="#fff"/>
+<text x="1147.0" y="333.0" font-size="14" text-anchor="middle">Military</text>
+<rect x="1107.8" y="335.5" width="78.4" height="14" fill="#fff"/>
+<text x="1147.0" y="348.0" font-size="14" text-anchor="middle">households</text>
+<circle cx="1291.0" cy="204.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="1255.7" y="212.5" width="70.6" height="14" fill="#fff"/>
+<text x="1291.0" y="225.0" font-size="14" text-anchor="middle">Commoners</text>
+<circle cx="1387.0" cy="204.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="1351.7" y="212.5" width="70.6" height="14" fill="#fff"/>
+<text x="1387.0" y="225.0" font-size="14" text-anchor="middle">Merchants</text>
+<circle cx="1243.0" cy="312.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="1215.6" y="320.5" width="54.9" height="14" fill="#fff"/>
+<text x="1243.0" y="333.0" font-size="14" text-anchor="middle">Artisan</text>
+<rect x="1203.8" y="335.5" width="78.4" height="14" fill="#fff"/>
+<text x="1243.0" y="348.0" font-size="14" text-anchor="middle">households</text>
+<circle cx="1243.0" cy="420.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="1215.6" y="428.5" width="54.9" height="14" fill="#fff"/>
+<text x="1243.0" y="441.0" font-size="14" text-anchor="middle">Eunuchs</text>
+<circle cx="1339.0" cy="312.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="1319.4" y="320.5" width="39.2" height="14" fill="#fff"/>
+<text x="1339.0" y="333.0" font-size="14" text-anchor="middle">Women</text>
+<circle cx="1435.0" cy="312.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="1419.3" y="320.5" width="31.4" height="14" fill="#fff"/>
+<text x="1435.0" y="333.0" font-size="14" text-anchor="middle">Mean</text>
+<rect x="1411.5" y="335.5" width="47.0" height="14" fill="#fff"/>
+<text x="1435.0" y="348.0" font-size="14" text-anchor="middle">people</text>
+<circle cx="1339.0" cy="420.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="1311.6" y="428.5" width="54.9" height="14" fill="#fff"/>
+<text x="1339.0" y="441.0" font-size="14" text-anchor="middle">Slaves,</text>
+<rect x="1292.0" y="443.5" width="94.1" height="14" fill="#fff"/>
+<text x="1339.0" y="456.0" font-size="14" text-anchor="middle">bondservants</text>
+<text x="239.0" y="1038" font-size="20" font-weight="700" text-anchor="middle">Economic</text>
+<line x1="239.0" y1="1276.0" x2="95.0" y2="1384.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="239.0" y1="1276.0" x2="191.0" y2="1384.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="239.0" y1="1180.0" x2="239.0" y2="1276.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="95.0" y1="1072.0" x2="239.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="191.0" y1="1072.0" x2="239.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="287.0" y1="1072.0" x2="239.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="383.0" y1="1072.0" x2="239.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="239.0" y1="1276.0" x2="287.0" y2="1384.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="239.0" y1="1276.0" x2="383.0" y2="1384.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="95.0" y1="1384.0" x2="239.0" y2="1492.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="191.0" y1="1384.0" x2="239.0" y2="1492.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="287.0" y1="1384.0" x2="239.0" y2="1492.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="383.0" y1="1384.0" x2="239.0" y2="1492.0" stroke="#7d7d7d" stroke-width="1"/>
+<circle cx="95.0" cy="1072.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="59.7" y="1080.5" width="70.6" height="14" fill="#fff"/>
+<text x="95.0" y="1093.0" font-size="14" text-anchor="middle">Officials</text>
+<circle cx="191.0" cy="1072.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="167.5" y="1080.5" width="47.0" height="14" fill="#fff"/>
+<text x="191.0" y="1093.0" font-size="14" text-anchor="middle">Degree</text>
+<rect x="163.6" y="1095.5" width="54.9" height="14" fill="#fff"/>
+<text x="191.0" y="1108.0" font-size="14" text-anchor="middle">holders</text>
+<circle cx="287.0" cy="1072.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="255.6" y="1080.5" width="62.7" height="14" fill="#fff"/>
+<text x="287.0" y="1093.0" font-size="14" text-anchor="middle">Imperial</text>
+<rect x="271.3" y="1095.5" width="31.4" height="14" fill="#fff"/>
+<text x="287.0" y="1108.0" font-size="14" text-anchor="middle">clan</text>
+<circle cx="383.0" cy="1072.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="351.6" y="1080.5" width="62.7" height="14" fill="#fff"/>
+<text x="383.0" y="1093.0" font-size="14" text-anchor="middle">Military</text>
+<rect x="343.8" y="1095.5" width="78.4" height="14" fill="#fff"/>
+<text x="383.0" y="1108.0" font-size="14" text-anchor="middle">households</text>
+<circle cx="95.0" cy="1384.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="59.7" y="1392.5" width="70.6" height="14" fill="#fff"/>
+<text x="95.0" y="1405.0" font-size="14" text-anchor="middle">Commoners</text>
+<circle cx="191.0" cy="1384.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="155.7" y="1392.5" width="70.6" height="14" fill="#fff"/>
+<text x="191.0" y="1405.0" font-size="14" text-anchor="middle">Merchants</text>
+<circle cx="239.0" cy="1276.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="211.6" y="1284.5" width="54.9" height="14" fill="#fff"/>
+<text x="239.0" y="1297.0" font-size="14" text-anchor="middle">Artisan</text>
+<rect x="199.8" y="1299.5" width="78.4" height="14" fill="#fff"/>
+<text x="239.0" y="1312.0" font-size="14" text-anchor="middle">households</text>
+<circle cx="239.0" cy="1180.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="211.6" y="1188.5" width="54.9" height="14" fill="#fff"/>
+<text x="239.0" y="1201.0" font-size="14" text-anchor="middle">Eunuchs</text>
+<circle cx="287.0" cy="1384.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="267.4" y="1392.5" width="39.2" height="14" fill="#fff"/>
+<text x="287.0" y="1405.0" font-size="14" text-anchor="middle">Women</text>
+<circle cx="383.0" cy="1384.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="367.3" y="1392.5" width="31.4" height="14" fill="#fff"/>
+<text x="383.0" y="1405.0" font-size="14" text-anchor="middle">Mean</text>
+<rect x="359.5" y="1407.5" width="47.0" height="14" fill="#fff"/>
+<text x="383.0" y="1420.0" font-size="14" text-anchor="middle">people</text>
+<circle cx="239.0" cy="1492.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="211.6" y="1500.5" width="54.9" height="14" fill="#fff"/>
+<text x="239.0" y="1513.0" font-size="14" text-anchor="middle">Slaves,</text>
+<rect x="192.0" y="1515.5" width="94.1" height="14" fill="#fff"/>
+<text x="239.0" y="1528.0" font-size="14" text-anchor="middle">bondservants</text>
+<text x="909.0" y="1038" font-size="20" font-weight="700" text-anchor="middle">Religious &amp; family</text>
+<line x1="909.0" y1="1180.0" x2="861.0" y2="1288.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="573.0" y1="1072.0" x2="909.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="669.0" y1="1072.0" x2="909.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="765.0" y1="1072.0" x2="909.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="861.0" y1="1072.0" x2="909.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="957.0" y1="1072.0" x2="909.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1053.0" y1="1072.0" x2="909.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1149.0" y1="1072.0" x2="909.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1245.0" y1="1072.0" x2="909.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="909.0" y1="1180.0" x2="957.0" y2="1288.0" stroke="#7d7d7d" stroke-width="1"/>
+<circle cx="573.0" cy="1072.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="537.7" y="1080.5" width="70.6" height="14" fill="#fff"/>
+<text x="573.0" y="1093.0" font-size="14" text-anchor="middle">Officials</text>
+<circle cx="669.0" cy="1072.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="645.5" y="1080.5" width="47.0" height="14" fill="#fff"/>
+<text x="669.0" y="1093.0" font-size="14" text-anchor="middle">Degree</text>
+<rect x="641.6" y="1095.5" width="54.9" height="14" fill="#fff"/>
+<text x="669.0" y="1108.0" font-size="14" text-anchor="middle">holders</text>
+<circle cx="765.0" cy="1072.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="733.6" y="1080.5" width="62.7" height="14" fill="#fff"/>
+<text x="765.0" y="1093.0" font-size="14" text-anchor="middle">Imperial</text>
+<rect x="749.3" y="1095.5" width="31.4" height="14" fill="#fff"/>
+<text x="765.0" y="1108.0" font-size="14" text-anchor="middle">clan</text>
+<circle cx="861.0" cy="1072.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="829.6" y="1080.5" width="62.7" height="14" fill="#fff"/>
+<text x="861.0" y="1093.0" font-size="14" text-anchor="middle">Military</text>
+<rect x="821.8" y="1095.5" width="78.4" height="14" fill="#fff"/>
+<text x="861.0" y="1108.0" font-size="14" text-anchor="middle">households</text>
+<circle cx="957.0" cy="1072.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="921.7" y="1080.5" width="70.6" height="14" fill="#fff"/>
+<text x="957.0" y="1093.0" font-size="14" text-anchor="middle">Commoners</text>
+<circle cx="1053.0" cy="1072.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="1017.7" y="1080.5" width="70.6" height="14" fill="#fff"/>
+<text x="1053.0" y="1093.0" font-size="14" text-anchor="middle">Merchants</text>
+<circle cx="1149.0" cy="1072.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="1121.6" y="1080.5" width="54.9" height="14" fill="#fff"/>
+<text x="1149.0" y="1093.0" font-size="14" text-anchor="middle">Artisan</text>
+<rect x="1109.8" y="1095.5" width="78.4" height="14" fill="#fff"/>
+<text x="1149.0" y="1108.0" font-size="14" text-anchor="middle">households</text>
+<circle cx="861.0" cy="1288.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="833.6" y="1296.5" width="54.9" height="14" fill="#fff"/>
+<text x="861.0" y="1309.0" font-size="14" text-anchor="middle">Eunuchs</text>
+<circle cx="1245.0" cy="1072.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="1225.4" y="1080.5" width="39.2" height="14" fill="#fff"/>
+<text x="1245.0" y="1093.0" font-size="14" text-anchor="middle">Women</text>
+<circle cx="909.0" cy="1180.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="893.3" y="1188.5" width="31.4" height="14" fill="#fff"/>
+<text x="909.0" y="1201.0" font-size="14" text-anchor="middle">Mean</text>
+<rect x="885.5" y="1203.5" width="47.0" height="14" fill="#fff"/>
+<text x="909.0" y="1216.0" font-size="14" text-anchor="middle">people</text>
+<circle cx="957.0" cy="1288.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="929.6" y="1296.5" width="54.9" height="14" fill="#fff"/>
+<text x="957.0" y="1309.0" font-size="14" text-anchor="middle">Slaves,</text>
+<rect x="910.0" y="1311.5" width="94.1" height="14" fill="#fff"/>
+<text x="957.0" y="1324.0" font-size="14" text-anchor="middle">bondservants</text>
+<text x="1771.0" y="1038" font-size="20" font-weight="700" text-anchor="middle">Military</text>
+<line x1="1675.0" y1="1072.0" x2="1435.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1771.0" y1="1072.0" x2="1435.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1867.0" y1="1072.0" x2="1435.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1675.0" y1="1072.0" x2="1531.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1771.0" y1="1072.0" x2="1531.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1867.0" y1="1072.0" x2="1531.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1675.0" y1="1072.0" x2="1627.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1771.0" y1="1072.0" x2="1627.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1867.0" y1="1072.0" x2="1627.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1675.0" y1="1072.0" x2="1723.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1771.0" y1="1072.0" x2="1723.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1867.0" y1="1072.0" x2="1723.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1675.0" y1="1072.0" x2="1819.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1771.0" y1="1072.0" x2="1819.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1867.0" y1="1072.0" x2="1819.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1675.0" y1="1072.0" x2="1915.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1771.0" y1="1072.0" x2="1915.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1867.0" y1="1072.0" x2="1915.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1675.0" y1="1072.0" x2="2011.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1771.0" y1="1072.0" x2="2011.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1867.0" y1="1072.0" x2="2011.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1675.0" y1="1072.0" x2="2107.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1771.0" y1="1072.0" x2="2107.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="1867.0" y1="1072.0" x2="2107.0" y2="1180.0" stroke="#7d7d7d" stroke-width="1"/>
+<circle cx="1675.0" cy="1072.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="1639.7" y="1080.5" width="70.6" height="14" fill="#fff"/>
+<text x="1675.0" y="1093.0" font-size="14" text-anchor="middle">Officials</text>
+<circle cx="1435.0" cy="1180.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="1411.5" y="1188.5" width="47.0" height="14" fill="#fff"/>
+<text x="1435.0" y="1201.0" font-size="14" text-anchor="middle">Degree</text>
+<rect x="1407.6" y="1203.5" width="54.9" height="14" fill="#fff"/>
+<text x="1435.0" y="1216.0" font-size="14" text-anchor="middle">holders</text>
+<circle cx="1531.0" cy="1180.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="1499.6" y="1188.5" width="62.7" height="14" fill="#fff"/>
+<text x="1531.0" y="1201.0" font-size="14" text-anchor="middle">Imperial</text>
+<rect x="1515.3" y="1203.5" width="31.4" height="14" fill="#fff"/>
+<text x="1531.0" y="1216.0" font-size="14" text-anchor="middle">clan</text>
+<circle cx="1771.0" cy="1072.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="1739.6" y="1080.5" width="62.7" height="14" fill="#fff"/>
+<text x="1771.0" y="1093.0" font-size="14" text-anchor="middle">Military</text>
+<rect x="1731.8" y="1095.5" width="78.4" height="14" fill="#fff"/>
+<text x="1771.0" y="1108.0" font-size="14" text-anchor="middle">households</text>
+<circle cx="1627.0" cy="1180.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="1591.7" y="1188.5" width="70.6" height="14" fill="#fff"/>
+<text x="1627.0" y="1201.0" font-size="14" text-anchor="middle">Commoners</text>
+<circle cx="1723.0" cy="1180.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="1687.7" y="1188.5" width="70.6" height="14" fill="#fff"/>
+<text x="1723.0" y="1201.0" font-size="14" text-anchor="middle">Merchants</text>
+<circle cx="1819.0" cy="1180.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="1791.6" y="1188.5" width="54.9" height="14" fill="#fff"/>
+<text x="1819.0" y="1201.0" font-size="14" text-anchor="middle">Artisan</text>
+<rect x="1779.8" y="1203.5" width="78.4" height="14" fill="#fff"/>
+<text x="1819.0" y="1216.0" font-size="14" text-anchor="middle">households</text>
+<circle cx="1867.0" cy="1072.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="1839.6" y="1080.5" width="54.9" height="14" fill="#fff"/>
+<text x="1867.0" y="1093.0" font-size="14" text-anchor="middle">Eunuchs</text>
+<circle cx="1915.0" cy="1180.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="1895.4" y="1188.5" width="39.2" height="14" fill="#fff"/>
+<text x="1915.0" y="1201.0" font-size="14" text-anchor="middle">Women</text>
+<circle cx="2011.0" cy="1180.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="1995.3" y="1188.5" width="31.4" height="14" fill="#fff"/>
+<text x="2011.0" y="1201.0" font-size="14" text-anchor="middle">Mean</text>
+<rect x="1987.5" y="1203.5" width="47.0" height="14" fill="#fff"/>
+<text x="2011.0" y="1216.0" font-size="14" text-anchor="middle">people</text>
+<circle cx="2107.0" cy="1180.0" r="9.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="2079.6" y="1188.5" width="54.9" height="14" fill="#fff"/>
+<text x="2107.0" y="1201.0" font-size="14" text-anchor="middle">Slaves,</text>
+<rect x="2060.0" y="1203.5" width="94.1" height="14" fill="#fff"/>
+<text x="2107.0" y="1216.0" font-size="14" text-anchor="middle">bondservants</text>
+<line x1="60" y1="1624.0" x2="2182" y2="1624.0" stroke="#ededed" stroke-width="1"/>
+<text x="60" y="1650.0" font-size="11" fill="#7d7d7d">vertical position = number of rights the group holds within the panel (higher = more) · an edge joins a group to one directly above whose rights include all of its own · groups with identical rights sit side by side at the same level</text>
+<text x="60" y="1666.0" font-size="11" fill="#7d7d7d">Ming China (1368–1644): expected rights table updated with 163 rules extracted from 7 open-access texts · node size uniform (population shares not yet estimated)</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo0YjczOWJiMC0xYTY5LTRjM2QtOWZlYS1hNWUzYzMzMjJmNWMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaNEoAQ51ojw1rSRe9EsleegAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpiMDIxODU5My04ZDU0LTQxYzgtYjczMS00OGZhOTZlN2Q2MjlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNop/YaUlR07v8o+heuDTMeVgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggrc/1bMF/IXiHHrGcqEWx/L5zw1Mk7JPUB18zv658wEqkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaAgRYpV8I756pHajWjG3ERMAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIKL+R8CzHaGMKjlWqUoKAq0gC+LrdMfbh1DY2hdF9sFDZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GX50Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjRiNzM5YmIwLTFhNjktNGMzZC05ZmVhLWE1ZTNjMzMyMmY1Yy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmY0OTk0ZDljLThkMGItNGQzNC04MjI3LWQzMTg0Mzk5ZTdiM3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCtz/VswX8heIcesZyoRbH8vnPDUyTsk9QHXzO/rnzASqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggPy/piMRXTgr1noydfwtMyqCqnKq+FhxHQe3eZBnCpECiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg/UHWS1Aa5t9PzTJCkXfY9RefgxPiZoLK8CA/Zl3IiMp0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQN6c7/O9MMSpWkfHr2I2uIZj0VYXVAMbfzQPq8mbVBhC7gitDnUjPtqBY4CnqSI0lb/5PBI1e9teDeC3Qf5qqVk=</c2pa:manifest></metadata></svg>

@@ -1,0 +1,55 @@
+{
+ "changed": [
+  [
+   "Degree-holding gentry",
+   "Stipend",
+   [
+    "+56",
+    "+138*"
+   ]
+  ],
+  [
+   "Wealthy commoner",
+   "Own property",
+   [
+    "−18*"
+   ]
+  ],
+  [
+   "Wealthy commoner",
+   "No corvee",
+   [
+    "−27*"
+   ]
+  ],
+  [
+   "Commoner man",
+   "Stipend",
+   [
+    "+157",
+    "+138*"
+   ]
+  ],
+  [
+   "Commoner youth",
+   "Own property",
+   [
+    "−18*"
+   ]
+  ],
+  [
+   "Commoner woman",
+   "Own property",
+   [
+    "−18*"
+   ]
+  ]
+ ],
+ "domains": [
+  {
+   "cat": "Economic",
+   "table": "| Group | Own property | No corvée | Stipend | Wear silk | Held |\n| --- | --- | --- | --- | --- | --- |\n| Degree-holding gentry | ✓ (+40) |  | ✓ (+56, +138*) | ✓ (+29, +34) | 3 |\n| Imperial clansman |  |  | ✓ (+70, +71, +72) |  | 1 |\n| Military-household man | ✓ (+43, +83, +88) | ✓ (−79, +82, +86) | ✓ (+35, −41, +81, −85, …) | ✓ (+42) | 4 |\n| Wealthy commoner | – (−18*) | – (−27*) |  |  | 0 |\n| Commoner man | – (−18, −21, −22, +23) | ± (+19, −20, −27, +156) | ✓ (+138*, +157) |  | 1 |\n| Commoner youth | – (−18*) |  |  |  | 0 |\n| Commoner woman | – (−18*) |  |  | – (−10) | 0 |\n| Slave or bondservant | – (−136, −137) |  | ✓ (+138) |  | 1 |",
+   "png": "study1-economic.png"
+  }
+ ]
+}

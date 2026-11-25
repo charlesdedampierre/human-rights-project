@@ -1,0 +1,39 @@
+{
+ "n_cells": 33,
+ "n_pairs": 53,
+ "A": [
+  39,
+  28,
+  0.717948717948718
+ ],
+ "A_opposite": [
+  35,
+  28,
+  0.8
+ ],
+ "B": [
+  18,
+  7,
+  0.3888888888888889
+ ],
+ "B_opposite": [
+  14,
+  7,
+  0.5
+ ],
+ "C": [
+  14,
+  7,
+  0.5
+ ],
+ "D": [
+  18,
+  11,
+  0.6111111111111112
+ ],
+ "baseline": 0.5454545454545454,
+ "table": "| Test | Condition | Then | Result |\n| --- | --- | --- | --- |\n| A | a higher right is ✓ | the lower right is ✓ | 28 of 39 (72%) |\n| A, opposite direction | a lower right is ✓ | the higher right is ✓ | 28 of 35 (80%) |\n| B | a lower right is – | the higher right is – | 7 of 18 (39%) |\n| B, opposite direction | a higher right is – | the lower right is – | 7 of 14 (50%) |\n| C | a higher right is – | the lower right is – | 7 of 14 (50%) |\n| D | a higher right is – | the lower right is – | 11 of 18 (61%) |\n| Baseline | any decided cell | it is ✓ | 18 of 33 (55%) |",
+ "tier_table": "| Holding a right in tier | Groups | Their decided cells in lower tiers that are ✓ |\n| --- | --- | --- |\n| 2 Property | Degree-holding gentry, Military-household man | 3 of 5 |\n| 3 Family | Commoner woman, Degree-holding gentry | 2 of 3 |\n| 4 Status | Degree-holding gentry, Military-household man | 7 of 9 |\n| 5 Power | Degree-holding gentry, Military-household man | 9 of 11 |",
+ "errors_table": "| Group | Held (higher tier) | Denied (lower tier) |\n| --- | --- | --- |\n| Military-household man | Office (tier 5; +45, +46, +48) | No beating (tier 1; −28, −78) |\n| Military-household man | Own property (tier 2; +43, +83, +88) | No beating (tier 1; −28, −78) |\n| Military-household man | No corvée (tier 2; −79, +82, +86) | No beating (tier 1; −28, −78) |\n| Military-household man | Wear silk (tier 4; +42) | No beating (tier 1; −28, −78) |\n| Military-household man | Military command (tier 5; +45, +48) | No beating (tier 1; −28, −78) |\n| Military-household man | Office (tier 5; +45, +46, +48) | Leave register (tier 1; −76) |\n| Military-household man | Own property (tier 2; +43, +83, +88) | Leave register (tier 1; −76) |\n| Military-household man | No corvée (tier 2; −79, +82, +86) | Leave register (tier 1; −76) |\n| Military-household man | Wear silk (tier 4; +42) | Leave register (tier 1; −76) |\n| Military-household man | Military command (tier 5; +45, +48) | Leave register (tier 1; −76) |\n| Commoner woman | Ancestral rites (tier 3; +113) | Own property (tier 2; −18*) |",
+ "n_errors": 11
+}

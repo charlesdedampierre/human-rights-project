@@ -1,0 +1,32 @@
+[
+ {
+  "cat": "Political",
+  "table": "| Group | Office | Exams | Palace power | Held |\n| --- | --- | --- | --- | --- |\n| Degree-holding gentry | ✓ (+51) |  |  | 1 |\n| Imperial clansman | – (−74) |  |  | 0 |\n| Military-household man | ✓ (+45, +46, +48, +91, …) |  |  | 1 |\n| Palace eunuch |  |  | ✓ (+114, +115) | 1 |",
+  "png": "data-political.png"
+ },
+ {
+  "cat": "Legal",
+  "table": "| Group | No beating | Sue in court | Leave register | Held |\n| --- | --- | --- | --- | --- |\n| Military-household man | – (−28, −78) |  | – (−76) | 0 |\n| Commoner man | – (−1, −2, −143) |  |  | 0 |\n| Slave or bondservant | – (−121, −127) | – (−130) | ± (+131, −135) | 0 |",
+  "png": "data-legal.png"
+ },
+ {
+  "cat": "Economic",
+  "table": "| Group | Own property | No corvée | Stipend | Wear silk | Held |\n| --- | --- | --- | --- | --- | --- |\n| Degree-holding gentry | ✓ (+40) |  | ✓ (+56) | ✓ (+29, +34) | 3 |\n| Imperial clansman |  |  | ✓ (+70, +71, +72) |  | 1 |\n| Military-household man | ✓ (+43, +83, +88) | ✓ (−79, +82, +86) | ✓ (+35, −41, +81, −85, …) | ✓ (+42) | 4 |\n| Commoner man | – (−18, −21, −22, +23) | ± (+19, −20, −27, +156) | ✓ (+157) |  | 1 |\n| Commoner woman |  |  |  | – (−10) | 0 |\n| Slave or bondservant | – (−136, −137) |  | ✓ (+138) |  | 1 |",
+  "png": "data-economic.png"
+ },
+ {
+  "cat": "Religious & family",
+  "table": "| Group | Marry commoners | Ancestral rites | Held |\n| --- | --- | --- | --- |\n| Degree-holding gentry |  | ✓ (+53) | 1 |\n| Commoner woman |  | ✓ (+113) | 1 |\n| Slave or bondservant | ± (+132, −133) | – (−141, −142) | 0 |",
+  "png": "data-religious-family.png"
+ },
+ {
+  "cat": "Military",
+  "table": "| Group | Military command | Military rations & land | Held |\n| --- | --- | --- | --- |\n| Imperial clansman | – (−75) |  | 0 |\n| Military-household man | ✓ (+45, +48) | ✓ (+81, +83) | 2 |\n| Palace eunuch | ✓ (+114) |  | 1 |",
+  "png": "data-military.png"
+ },
+ {
+  "cat": "All rights",
+  "table": "| Group | Office | Exams | Palace power | No beating | Sue in court | Leave register | Own property | No corvée | Stipend | Wear silk | Marry commoners | Ancestral rites | Military command | Military rations & land | Held |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Degree-holding gentry | ✓ (+51) |  |  |  |  |  | ✓ (+40) |  | ✓ (+56) | ✓ (+29, +34) |  | ✓ (+53) |  |  | 5 |\n| Imperial clansman | – (−74) |  |  |  |  |  |  |  | ✓ (+70, +71, +72) |  |  |  | – (−75) |  | 1 |\n| Military-household man | ✓ (+45, +46, +48, +91, …) |  |  | – (−28, −78) |  | – (−76) | ✓ (+43, +83, +88) | ✓ (−79, +82, +86) | ✓ (+35, −41, +81, −85, …) | ✓ (+42) |  |  | ✓ (+45, +48) | ✓ (+81, +83) | 7 |\n| Commoner man |  |  |  | – (−1, −2, −143) |  |  | – (−18, −21, −22, +23) | ± (+19, −20, −27, +156) | ✓ (+157) |  |  |  |  |  | 1 |\n| Commoner woman |  |  |  |  |  |  |  |  |  | – (−10) |  | ✓ (+113) |  |  | 1 |\n| Palace eunuch |  |  | ✓ (+114, +115) |  |  |  |  |  |  |  |  |  | ✓ (+114) |  | 2 |\n| Slave or bondservant |  |  |  | – (−121, −127) | – (−130) | ± (+131, −135) | – (−136, −137) |  | ✓ (+138) |  | ± (+132, −133) | – (−141, −142) |  |  | 1 |",
+  "png": "data-all-rights.png"
+ }
+]

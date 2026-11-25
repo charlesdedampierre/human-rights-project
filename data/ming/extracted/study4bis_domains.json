@@ -1,0 +1,82 @@
+[
+ {
+  "cat": "Political",
+  "table": "| Group | Exams (2) | Office (1) | Palace power (1) | Score |\n| --- | --- | --- | --- | --- |\n| Degree-holding gentry | (✓) | ✓ | (✓) | 4 |\n| Palace eunuch | (✓) | (✓) | ✓ | 4 |\n| Imperial clansman | (✓) | – | (–) | 2 |\n| Military-household man | (–) | ✓ | (–) | 1 |\n| Wealthy commoner | (–) | (–) | (–) | 0 |\n| Commoner man | (–) | (–) | (–) | 0 |\n| Commoner youth | (–) | (–) | (–) | 0 |\n| Commoner woman | (–) | (–) | (–) | 0 |\n| Slave or bondservant | (–) | (–) | (–) | 0 |",
+  "png": "study4bis-political.png",
+  "score": {
+   "Degree-holding gentry": 4,
+   "Palace eunuch": 4,
+   "Imperial clansman": 2,
+   "Military-household man": 1,
+   "Wealthy commoner": 0,
+   "Commoner man": 0,
+   "Commoner youth": 0,
+   "Commoner woman": 0,
+   "Slave or bondservant": 0
+  }
+ },
+ {
+  "cat": "Legal",
+  "table": "| Group | No beating (5) | Leave register (5) | Sue in court (4) | Score |\n| --- | --- | --- | --- | --- |\n| Degree-holding gentry | (✓) | (✓) | (✓) | 14 |\n| Imperial clansman | (✓) | (✓) | (✓) | 14 |\n| Palace eunuch | (✓) | (✓) | (✓) | 14 |\n| Wealthy commoner | (✓) | (✓) | (–) | 10 |\n| Commoner youth | (✓) | (✓) | (–) | 10 |\n| Commoner woman | (✓) | (✓) | (–) | 10 |\n| Military-household man | – | – | (–) | 0 |\n| Commoner man | – | (–) | (–) | 0 |\n| Slave or bondservant | – | (–) | – | 0 |",
+  "png": "study4bis-legal.png",
+  "score": {
+   "Degree-holding gentry": 14,
+   "Imperial clansman": 14,
+   "Palace eunuch": 14,
+   "Wealthy commoner": 10,
+   "Commoner youth": 10,
+   "Commoner woman": 10,
+   "Military-household man": 0,
+   "Commoner man": 0,
+   "Slave or bondservant": 0
+  }
+ },
+ {
+  "cat": "Economic",
+  "table": "| Group | Stipend (5) | Own property (4) | No corvée (4) | Wear silk (2) | Score |\n| --- | --- | --- | --- | --- | --- |\n| Degree-holding gentry | ✓ | ✓ | (✓) | ✓ | 15 |\n| Imperial clansman | ✓ | (✓) | (✓) | (✓) | 15 |\n| Military-household man | ✓ | ✓ | ✓ | ✓ | 15 |\n| Palace eunuch | (✓) | (✓) | (✓) | (✓) | 15 |\n| Wealthy commoner | (✓) | – | – | (–) | 5 |\n| Commoner man | ✓ | – | (–) | (–) | 5 |\n| Commoner youth | (✓) | – | (–) | (–) | 5 |\n| Commoner woman | (✓) | – | (–) | – | 5 |\n| Slave or bondservant | ✓ | – | (–) | (–) | 5 |",
+  "png": "study4bis-economic.png",
+  "score": {
+   "Degree-holding gentry": 15,
+   "Imperial clansman": 15,
+   "Military-household man": 15,
+   "Palace eunuch": 15,
+   "Wealthy commoner": 5,
+   "Commoner man": 5,
+   "Commoner youth": 5,
+   "Commoner woman": 5,
+   "Slave or bondservant": 5
+  }
+ },
+ {
+  "cat": "Religious & family",
+  "table": "| Group | Marry commoners (3) | Ancestral rites (3) | Score |\n| --- | --- | --- | --- |\n| Degree-holding gentry | (✓) | ✓ | 6 |\n| Imperial clansman | (✓) | (✓) | 6 |\n| Palace eunuch | (✓) | (✓) | 6 |\n| Commoner woman | (–) | ✓ | 3 |\n| Military-household man | (–) | (–) | 0 |\n| Wealthy commoner | (–) | (–) | 0 |\n| Commoner man | (–) | (–) | 0 |\n| Commoner youth | (–) | (–) | 0 |\n| Slave or bondservant | (–) | – | 0 |",
+  "png": "study4bis-religious-family.png",
+  "score": {
+   "Degree-holding gentry": 6,
+   "Imperial clansman": 6,
+   "Palace eunuch": 6,
+   "Commoner woman": 3,
+   "Military-household man": 0,
+   "Wealthy commoner": 0,
+   "Commoner man": 0,
+   "Commoner youth": 0,
+   "Slave or bondservant": 0
+  }
+ },
+ {
+  "cat": "Military",
+  "table": "| Group | Military rations & land (5) | Military command (1) | Score |\n| --- | --- | --- | --- |\n| Degree-holding gentry | (✓) | (✓) | 6 |\n| Military-household man | ✓ | ✓ | 6 |\n| Palace eunuch | (✓) | ✓ | 6 |\n| Imperial clansman | (✓) | – | 5 |\n| Wealthy commoner | (✓) | (–) | 5 |\n| Commoner youth | (✓) | (–) | 5 |\n| Commoner woman | (✓) | (–) | 5 |\n| Commoner man | (–) | (–) | 0 |\n| Slave or bondservant | (–) | (–) | 0 |",
+  "png": "study4bis-military.png",
+  "score": {
+   "Degree-holding gentry": 6,
+   "Military-household man": 6,
+   "Palace eunuch": 6,
+   "Imperial clansman": 5,
+   "Wealthy commoner": 5,
+   "Commoner youth": 5,
+   "Commoner woman": 5,
+   "Commoner man": 0,
+   "Slave or bondservant": 0
+  }
+ }
+]

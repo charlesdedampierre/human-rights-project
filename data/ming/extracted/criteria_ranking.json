@@ -1,0 +1,245 @@
+[
+ {
+  "cat": "Political",
+  "table": "| Criterion | Office | Exams | Palace power | Rights |\n| --- | --- | --- | --- | --- |\n| Respectable status | ✓ |  | ✓ | 2 |\n| Male | ✓ |  | ✓ | 2 |\n| Adult | ✓ |  | ✓ | 2 |\n| Civilian register | ✓ |  |  | 1 |\n| Military register | ✓ |  |  | 1 |\n| Examination degree | ✓ |  |  | 1 |\n| Eunuch |  |  | ✓ | 1 |\n| Imperial descent |  |  |  | 0 |",
+  "png": "criteria-political.png",
+  "top": [
+   "Respectable status",
+   "Male",
+   "Adult"
+  ],
+  "access": {
+   "Respectable status": [
+    "Office",
+    "Palace power"
+   ],
+   "Male": [
+    "Office",
+    "Palace power"
+   ],
+   "Adult": [
+    "Office",
+    "Palace power"
+   ],
+   "Civilian register": [
+    "Office"
+   ],
+   "Military register": [
+    "Office"
+   ],
+   "Examination degree": [
+    "Office"
+   ],
+   "Imperial descent": [],
+   "Eunuch": [
+    "Palace power"
+   ]
+  }
+ },
+ {
+  "cat": "Legal",
+  "table": "| Criterion | No beating | Sue in court | Leave register | Rights |\n| --- | --- | --- | --- | --- |\n| Respectable status |  |  |  | 0 |\n| Male |  |  |  | 0 |\n| Adult |  |  |  | 0 |\n| Civilian register |  |  |  | 0 |\n| Military register |  |  |  | 0 |",
+  "png": "criteria-legal.png",
+  "top": [
+   "Respectable status",
+   "Male",
+   "Adult",
+   "Civilian register",
+   "Military register"
+  ],
+  "access": {
+   "Respectable status": [],
+   "Male": [],
+   "Adult": [],
+   "Civilian register": [],
+   "Military register": []
+  }
+ },
+ {
+  "cat": "Economic",
+  "table": "| Criterion | Own property | No corvée | Stipend | Wear silk | Rights |\n| --- | --- | --- | --- | --- | --- |\n| Respectable status | ✓ | ✓ | ✓ | ✓ | 4 |\n| Male | ✓ | ✓ | ✓ | ✓ | 4 |\n| Adult | ✓ | ✓ | ✓ | ✓ | 4 |\n| Military register | ✓ | ✓ | ✓ | ✓ | 4 |\n| Civilian register | ✓ |  | ✓ | ✓ | 3 |\n| Examination degree | ✓ |  | ✓ | ✓ | 3 |\n| Imperial descent |  |  | ✓ |  | 1 |",
+  "png": "criteria-economic.png",
+  "top": [
+   "Respectable status",
+   "Male",
+   "Adult",
+   "Military register"
+  ],
+  "access": {
+   "Respectable status": [
+    "Own property",
+    "No corvee",
+    "Stipend",
+    "Wear silk"
+   ],
+   "Male": [
+    "Own property",
+    "No corvee",
+    "Stipend",
+    "Wear silk"
+   ],
+   "Adult": [
+    "Own property",
+    "No corvee",
+    "Stipend",
+    "Wear silk"
+   ],
+   "Civilian register": [
+    "Own property",
+    "Stipend",
+    "Wear silk"
+   ],
+   "Military register": [
+    "Own property",
+    "No corvee",
+    "Stipend",
+    "Wear silk"
+   ],
+   "Examination degree": [
+    "Own property",
+    "Stipend",
+    "Wear silk"
+   ],
+   "Imperial descent": [
+    "Stipend"
+   ]
+  }
+ },
+ {
+  "cat": "Religious & family",
+  "table": "| Criterion | Marry commoners | Ancestral rites | Rights |\n| --- | --- | --- | --- |\n| Respectable status |  | ✓ | 1 |\n| Male |  | ✓ | 1 |\n| Adult |  | ✓ | 1 |\n| Civilian register |  | ✓ | 1 |\n| Examination degree |  | ✓ | 1 |",
+  "png": "criteria-religious-family.png",
+  "top": [
+   "Respectable status",
+   "Male",
+   "Adult",
+   "Civilian register",
+   "Examination degree"
+  ],
+  "access": {
+   "Respectable status": [
+    "Ancestral rites"
+   ],
+   "Male": [
+    "Ancestral rites"
+   ],
+   "Adult": [
+    "Ancestral rites"
+   ],
+   "Civilian register": [
+    "Ancestral rites"
+   ],
+   "Examination degree": [
+    "Ancestral rites"
+   ]
+  }
+ },
+ {
+  "cat": "Military",
+  "table": "| Criterion | Military command | Military rations & land | Rights |\n| --- | --- | --- | --- |\n| Respectable status | ✓ | ✓ | 2 |\n| Male | ✓ | ✓ | 2 |\n| Adult | ✓ | ✓ | 2 |\n| Military register | ✓ | ✓ | 2 |\n| Eunuch | ✓ |  | 1 |\n| Imperial descent |  |  | 0 |",
+  "png": "criteria-military.png",
+  "top": [
+   "Respectable status",
+   "Male",
+   "Adult",
+   "Military register"
+  ],
+  "access": {
+   "Respectable status": [
+    "Military command",
+    "Military rations & land"
+   ],
+   "Male": [
+    "Military command",
+    "Military rations & land"
+   ],
+   "Adult": [
+    "Military command",
+    "Military rations & land"
+   ],
+   "Military register": [
+    "Military command",
+    "Military rations & land"
+   ],
+   "Imperial descent": [],
+   "Eunuch": [
+    "Military command"
+   ]
+  }
+ },
+ {
+  "cat": "All rights",
+  "table": "| Criterion | Office | Exams | Palace power | No beating | Sue in court | Leave register | Own property | No corvée | Stipend | Wear silk | Marry commoners | Ancestral rites | Military command | Military rations & land | Rights |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Respectable status | ✓ |  | ✓ |  |  |  | ✓ | ✓ | ✓ | ✓ |  | ✓ | ✓ | ✓ | 9 |\n| Male | ✓ |  | ✓ |  |  |  | ✓ | ✓ | ✓ | ✓ |  | ✓ | ✓ | ✓ | 9 |\n| Adult | ✓ |  | ✓ |  |  |  | ✓ | ✓ | ✓ | ✓ |  | ✓ | ✓ | ✓ | 9 |\n| Military register | ✓ |  |  |  |  |  | ✓ | ✓ | ✓ | ✓ |  |  | ✓ | ✓ | 7 |\n| Civilian register | ✓ |  |  |  |  |  | ✓ |  | ✓ | ✓ |  | ✓ |  |  | 5 |\n| Examination degree | ✓ |  |  |  |  |  | ✓ |  | ✓ | ✓ |  | ✓ |  |  | 5 |\n| Eunuch |  |  | ✓ |  |  |  |  |  |  |  |  |  | ✓ |  | 2 |\n| Imperial descent |  |  |  |  |  |  |  |  | ✓ |  |  |  |  |  | 1 |",
+  "png": "criteria-all-rights.png",
+  "top": [
+   "Respectable status",
+   "Male",
+   "Adult"
+  ],
+  "access": {
+   "Respectable status": [
+    "Office",
+    "Palace power",
+    "Own property",
+    "No corvee",
+    "Stipend",
+    "Wear silk",
+    "Ancestral rites",
+    "Military command",
+    "Military rations & land"
+   ],
+   "Male": [
+    "Office",
+    "Palace power",
+    "Own property",
+    "No corvee",
+    "Stipend",
+    "Wear silk",
+    "Ancestral rites",
+    "Military command",
+    "Military rations & land"
+   ],
+   "Adult": [
+    "Office",
+    "Palace power",
+    "Own property",
+    "No corvee",
+    "Stipend",
+    "Wear silk",
+    "Ancestral rites",
+    "Military command",
+    "Military rations & land"
+   ],
+   "Civilian register": [
+    "Office",
+    "Own property",
+    "Stipend",
+    "Wear silk",
+    "Ancestral rites"
+   ],
+   "Military register": [
+    "Office",
+    "Own property",
+    "No corvee",
+    "Stipend",
+    "Wear silk",
+    "Military command",
+    "Military rations & land"
+   ],
+   "Examination degree": [
+    "Office",
+    "Own property",
+    "Stipend",
+    "Wear silk",
+    "Ancestral rites"
+   ],
+   "Imperial descent": [
+    "Stipend"
+   ],
+   "Eunuch": [
+    "Palace power",
+    "Military command"
+   ]
+  }
+ }
+]

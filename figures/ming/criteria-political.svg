@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="582" height="422" viewBox="0 0 582 422" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#111111">
+<rect x="0" y="0" width="582" height="422" fill="#fff"/>
+<text x="271.0" y="30" font-size="20" font-weight="700" text-anchor="middle">Political: criteria</text>
+<line x1="147.0" y1="70.0" x2="85.0" y2="184.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="271.0" y1="70.0" x2="85.0" y2="184.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="395.0" y1="70.0" x2="85.0" y2="184.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="147.0" y1="70.0" x2="209.0" y2="184.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="271.0" y1="70.0" x2="209.0" y2="184.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="395.0" y1="70.0" x2="209.0" y2="184.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="147.0" y1="70.0" x2="333.0" y2="184.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="271.0" y1="70.0" x2="333.0" y2="184.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="395.0" y1="70.0" x2="333.0" y2="184.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="85.0" y1="184.0" x2="271.0" y2="298.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="209.0" y1="184.0" x2="271.0" y2="298.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="333.0" y1="184.0" x2="271.0" y2="298.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="457.0" y1="184.0" x2="271.0" y2="298.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="147.0" y1="70.0" x2="457.0" y2="184.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="271.0" y1="70.0" x2="457.0" y2="184.0" stroke="#7d7d7d" stroke-width="1"/>
+<line x1="395.0" y1="70.0" x2="457.0" y2="184.0" stroke="#7d7d7d" stroke-width="1"/>
+<circle cx="147.0" cy="70.0" r="12.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="103.9" y="81.5" width="86.2" height="14" fill="#fff"/>
+<text x="147.0" y="94.0" font-size="14" text-anchor="middle">Respectable</text>
+<rect x="123.5" y="96.5" width="47.0" height="14" fill="#fff"/>
+<text x="147.0" y="109.0" font-size="14" text-anchor="middle">status</text>
+<circle cx="271.0" cy="70.0" r="12.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="255.3" y="81.5" width="31.4" height="14" fill="#fff"/>
+<text x="271.0" y="94.0" font-size="14" text-anchor="middle">Male</text>
+<circle cx="395.0" cy="70.0" r="12.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="375.4" y="81.5" width="39.2" height="14" fill="#fff"/>
+<text x="395.0" y="94.0" font-size="14" text-anchor="middle">Adult</text>
+<circle cx="85.0" cy="184.0" r="12.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="53.6" y="195.5" width="62.7" height="14" fill="#fff"/>
+<text x="85.0" y="208.0" font-size="14" text-anchor="middle">Civilian</text>
+<rect x="53.6" y="210.5" width="62.7" height="14" fill="#fff"/>
+<text x="85.0" y="223.0" font-size="14" text-anchor="middle">register</text>
+<circle cx="209.0" cy="184.0" r="12.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="177.6" y="195.5" width="62.7" height="14" fill="#fff"/>
+<text x="209.0" y="208.0" font-size="14" text-anchor="middle">Military</text>
+<rect x="177.6" y="210.5" width="62.7" height="14" fill="#fff"/>
+<text x="209.0" y="223.0" font-size="14" text-anchor="middle">register</text>
+<circle cx="333.0" cy="184.0" r="12.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="289.9" y="195.5" width="86.2" height="14" fill="#fff"/>
+<text x="333.0" y="208.0" font-size="14" text-anchor="middle">Examination</text>
+<rect x="309.5" y="210.5" width="47.0" height="14" fill="#fff"/>
+<text x="333.0" y="223.0" font-size="14" text-anchor="middle">degree</text>
+<circle cx="271.0" cy="298.0" r="12.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="239.6" y="309.5" width="62.7" height="14" fill="#fff"/>
+<text x="271.0" y="322.0" font-size="14" text-anchor="middle">Imperial</text>
+<rect x="243.6" y="324.5" width="54.9" height="14" fill="#fff"/>
+<text x="271.0" y="337.0" font-size="14" text-anchor="middle">descent</text>
+<circle cx="457.0" cy="184.0" r="12.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="433.5" y="195.5" width="47.0" height="14" fill="#fff"/>
+<text x="457.0" y="208.0" font-size="14" text-anchor="middle">Eunuch</text>
+</svg>

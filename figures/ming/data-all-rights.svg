@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1088" height="599" viewBox="0 0 1088 599" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#111111">
+<rect x="0" y="0" width="1088" height="599" fill="#fff"/>
+<text x="544" y="40" font-size="20" font-weight="700" text-anchor="middle">All rights</text>
+<path d="M 714.3 111.7 C 714.3 111.7 600.4 517.2 600.4 517.2" fill="none" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 714.3 111.7 C 714.3 111.7 475.8 105.2 333.8 206.1 C 205.4 297.3 164.3 517.2 164.3 517.2" fill="none" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 714.3 111.7 C 714.3 111.7 743.9 162.0 757.4 206.1 C 798.2 340.2 808.8 517.2 808.8 517.2" fill="none" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 429.6 247.8 C 429.6 247.8 600.4 517.2 600.4 517.2" fill="none" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 429.6 247.8 C 429.6 247.8 164.3 517.2 164.3 517.2" fill="none" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 429.6 247.8 C 429.6 247.8 372.6 517.2 372.6 517.2" fill="none" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 429.6 247.8 C 429.6 247.8 808.8 517.2 808.8 517.2" fill="none" stroke="#9a9a9a" stroke-width="1.3"/>
+<circle cx="429.6" cy="246.4" r="12.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="374.7" y="257.9" width="109.8" height="14" fill="#fff"/>
+<text x="429.6" y="270.4" font-size="14" text-anchor="middle">Degree-holding</text>
+<rect x="406.1" y="272.9" width="47.0" height="14" fill="#fff"/>
+<text x="429.6" y="285.4" font-size="14" text-anchor="middle">gentry</text>
+<circle cx="600.4" cy="518.6" r="12.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="569.1" y="530.1" width="62.7" height="14" fill="#fff"/>
+<text x="600.4" y="542.6" font-size="14" text-anchor="middle">Imperial</text>
+<rect x="569.1" y="545.1" width="62.7" height="14" fill="#fff"/>
+<text x="600.4" y="557.6" font-size="14" text-anchor="middle">clansman</text>
+<circle cx="714.3" cy="110.3" r="12.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="679.0" y="121.8" width="70.6" height="14" fill="#fff"/>
+<text x="714.3" y="134.3" font-size="14" text-anchor="middle">Military-</text>
+<rect x="663.4" y="136.8" width="101.9" height="14" fill="#fff"/>
+<text x="714.3" y="149.3" font-size="14" text-anchor="middle">household man</text>
+<circle cx="164.3" cy="518.6" r="12.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="132.9" y="530.1" width="62.7" height="14" fill="#fff"/>
+<text x="164.3" y="542.6" font-size="14" text-anchor="middle">Commoner</text>
+<rect x="152.6" y="545.1" width="23.5" height="14" fill="#fff"/>
+<text x="164.3" y="557.6" font-size="14" text-anchor="middle">man</text>
+<circle cx="372.6" cy="518.6" r="12.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="341.3" y="530.1" width="62.7" height="14" fill="#fff"/>
+<text x="372.6" y="542.6" font-size="14" text-anchor="middle">Commoner</text>
+<rect x="353.0" y="545.1" width="39.2" height="14" fill="#fff"/>
+<text x="372.6" y="557.6" font-size="14" text-anchor="middle">woman</text>
+<circle cx="981.0" cy="382.5" r="12.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="957.5" y="394.0" width="47.0" height="14" fill="#fff"/>
+<text x="981.0" y="406.5" font-size="14" text-anchor="middle">Palace</text>
+<rect x="957.5" y="409.0" width="47.0" height="14" fill="#fff"/>
+<text x="981.0" y="421.5" font-size="14" text-anchor="middle">eunuch</text>
+<circle cx="808.8" cy="518.6" r="12.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.6"/>
+<rect x="777.4" y="530.1" width="62.7" height="14" fill="#fff"/>
+<text x="808.8" y="542.6" font-size="14" text-anchor="middle">Slave or</text>
+<rect x="765.6" y="545.1" width="86.2" height="14" fill="#fff"/>
+<text x="808.8" y="557.6" font-size="14" text-anchor="middle">bondservant</text>
+</svg>

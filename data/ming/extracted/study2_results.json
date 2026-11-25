@@ -1,0 +1,195 @@
+[
+ {
+  "cat": "Political",
+  "table": "| Group | Office | Exams | Palace power | Lower | Upper |\n| --- | --- | --- | --- | --- | --- |\n| Degree-holding gentry | ✓ | ? | ? | 1 | 3 |\n| Imperial clansman | – | ? | ? | 0 | 2 |\n| Military-household man | ✓ | ? | ? | 1 | 3 |\n| Wealthy commoner | ? | ? | ? | 0 | 3 |\n| Commoner man | ? | ? | ? | 0 | 3 |\n| Artisan-household man | ? | ? | ? | 0 | 3 |\n| Commoner youth | ? | ? | ? | 0 | 3 |\n| Commoner woman | ? | ? | ? | 0 | 3 |\n| Palace eunuch | ? | ? | ✓ | 1 | 3 |\n| Slave or bondservant | ? | ? | ? | 0 | 3 |",
+  "png": "study2-political.png",
+  "certain": [
+   [
+    "Degree-holding gentry",
+    "Imperial clansman"
+   ],
+   [
+    "Military-household man",
+    "Imperial clansman"
+   ],
+   [
+    "Palace eunuch",
+    "Imperial clansman"
+   ]
+  ],
+  "only_lower": 18,
+  "only_upper": 6,
+  "n_lower": 21,
+  "n_upper": 9
+ },
+ {
+  "cat": "Legal",
+  "table": "| Group | No beating | Sue in court | Leave register | Lower | Upper |\n| --- | --- | --- | --- | --- | --- |\n| Degree-holding gentry | ? | ? | ? | 0 | 3 |\n| Imperial clansman | ? | ? | ? | 0 | 3 |\n| Military-household man | – | ? | – | 0 | 1 |\n| Wealthy commoner | ? | ? | ? | 0 | 3 |\n| Commoner man | – | ? | ? | 0 | 2 |\n| Artisan-household man | ? | ? | ? | 0 | 3 |\n| Commoner youth | ? | ? | ? | 0 | 3 |\n| Commoner woman | ? | ? | ? | 0 | 3 |\n| Palace eunuch | ? | ? | ? | 0 | 3 |\n| Slave or bondservant | – | – | ? | 0 | 1 |",
+  "png": "study2-legal.png",
+  "certain": [],
+  "only_lower": 0,
+  "only_upper": 23,
+  "n_lower": 0,
+  "n_upper": 23
+ },
+ {
+  "cat": "Economic",
+  "table": "| Group | Own property | No corvée | Stipend | Wear silk | Lower | Upper |\n| --- | --- | --- | --- | --- | --- | --- |\n| Degree-holding gentry | ✓ | ? | ✓ | ✓ | 3 | 4 |\n| Imperial clansman | ? | ? | ✓ | ? | 1 | 4 |\n| Military-household man | ✓ | ✓ | ✓ | ✓ | 4 | 4 |\n| Wealthy commoner | – | – | ? | ? | 0 | 2 |\n| Commoner man | – | ? | ✓ | ? | 1 | 3 |\n| Artisan-household man | ? | ? | ? | ? | 0 | 4 |\n| Commoner youth | – | ? | ? | ? | 0 | 3 |\n| Commoner woman | – | ? | ? | – | 0 | 2 |\n| Palace eunuch | ? | ? | ? | ? | 0 | 4 |\n| Slave or bondservant | – | ? | ✓ | ? | 1 | 3 |",
+  "png": "study2-economic.png",
+  "certain": [
+   [
+    "Degree-holding gentry",
+    "Wealthy commoner"
+   ],
+   [
+    "Degree-holding gentry",
+    "Commoner man"
+   ],
+   [
+    "Degree-holding gentry",
+    "Commoner youth"
+   ],
+   [
+    "Degree-holding gentry",
+    "Commoner woman"
+   ],
+   [
+    "Degree-holding gentry",
+    "Slave or bondservant"
+   ],
+   [
+    "Imperial clansman",
+    "Wealthy commoner"
+   ],
+   [
+    "Imperial clansman",
+    "Commoner youth"
+   ],
+   [
+    "Imperial clansman",
+    "Commoner woman"
+   ],
+   [
+    "Military-household man",
+    "Wealthy commoner"
+   ],
+   [
+    "Military-household man",
+    "Commoner man"
+   ],
+   [
+    "Military-household man",
+    "Commoner youth"
+   ],
+   [
+    "Military-household man",
+    "Commoner woman"
+   ],
+   [
+    "Military-household man",
+    "Slave or bondservant"
+   ],
+   [
+    "Commoner man",
+    "Wealthy commoner"
+   ],
+   [
+    "Commoner man",
+    "Commoner woman"
+   ],
+   [
+    "Slave or bondservant",
+    "Wealthy commoner"
+   ],
+   [
+    "Slave or bondservant",
+    "Commoner woman"
+   ]
+  ],
+  "only_lower": 15,
+  "only_upper": 14,
+  "n_lower": 32,
+  "n_upper": 31
+ },
+ {
+  "cat": "Religious & family",
+  "table": "| Group | Marry commoners | Ancestral rites | Lower | Upper |\n| --- | --- | --- | --- | --- |\n| Degree-holding gentry | ? | ✓ | 1 | 2 |\n| Imperial clansman | ? | ? | 0 | 2 |\n| Military-household man | ? | ? | 0 | 2 |\n| Wealthy commoner | ? | ? | 0 | 2 |\n| Commoner man | ? | ? | 0 | 2 |\n| Artisan-household man | ? | ? | 0 | 2 |\n| Commoner youth | ? | ? | 0 | 2 |\n| Commoner woman | ? | ✓ | 1 | 2 |\n| Palace eunuch | ? | ? | 0 | 2 |\n| Slave or bondservant | ? | – | 0 | 1 |",
+  "png": "study2-religious-family.png",
+  "certain": [
+   [
+    "Degree-holding gentry",
+    "Slave or bondservant"
+   ],
+   [
+    "Commoner woman",
+    "Slave or bondservant"
+   ]
+  ],
+  "only_lower": 14,
+  "only_upper": 7,
+  "n_lower": 16,
+  "n_upper": 9
+ },
+ {
+  "cat": "Military",
+  "table": "| Group | Military command | Military rations & land | Lower | Upper |\n| --- | --- | --- | --- | --- |\n| Degree-holding gentry | ? | ? | 0 | 2 |\n| Imperial clansman | – | ? | 0 | 1 |\n| Military-household man | ✓ | ✓ | 2 | 2 |\n| Wealthy commoner | ? | ? | 0 | 2 |\n| Commoner man | ? | ? | 0 | 2 |\n| Artisan-household man | ? | ? | 0 | 2 |\n| Commoner youth | ? | ? | 0 | 2 |\n| Commoner woman | ? | ? | 0 | 2 |\n| Palace eunuch | ✓ | ? | 1 | 2 |\n| Slave or bondservant | ? | ? | 0 | 2 |",
+  "png": "study2-military.png",
+  "certain": [
+   [
+    "Military-household man",
+    "Imperial clansman"
+   ],
+   [
+    "Palace eunuch",
+    "Imperial clansman"
+   ]
+  ],
+  "only_lower": 15,
+  "only_upper": 7,
+  "n_lower": 17,
+  "n_upper": 9
+ },
+ {
+  "cat": "All rights",
+  "table": "| Group | Office | Exams | Palace power | No beating | Sue in court | Leave register | Own property | No corvée | Stipend | Wear silk | Marry commoners | Ancestral rites | Military command | Military rations & land | Lower | Upper |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Degree-holding gentry | ✓ | ? | ? | ? | ? | ? | ✓ | ? | ✓ | ✓ | ? | ✓ | ? | ? | 5 | 14 |\n| Imperial clansman | – | ? | ? | ? | ? | ? | ? | ? | ✓ | ? | ? | ? | – | ? | 1 | 12 |\n| Military-household man | ✓ | ? | ? | – | ? | – | ✓ | ✓ | ✓ | ✓ | ? | ? | ✓ | ✓ | 7 | 12 |\n| Wealthy commoner | ? | ? | ? | ? | ? | ? | – | – | ? | ? | ? | ? | ? | ? | 0 | 12 |\n| Commoner man | ? | ? | ? | – | ? | ? | – | ? | ✓ | ? | ? | ? | ? | ? | 1 | 12 |\n| Artisan-household man | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | 0 | 14 |\n| Commoner youth | ? | ? | ? | ? | ? | ? | – | ? | ? | ? | ? | ? | ? | ? | 0 | 13 |\n| Commoner woman | ? | ? | ? | ? | ? | ? | – | ? | ? | – | ? | ✓ | ? | ? | 1 | 12 |\n| Palace eunuch | ? | ? | ✓ | ? | ? | ? | ? | ? | ? | ? | ? | ? | ✓ | ? | 2 | 14 |\n| Slave or bondservant | ? | ? | ? | – | – | ? | – | ? | ✓ | ? | ? | – | ? | ? | 1 | 10 |",
+  "png": "study2-all-rights.png",
+  "certain": [
+   [
+    "Degree-holding gentry",
+    "Imperial clansman"
+   ],
+   [
+    "Degree-holding gentry",
+    "Wealthy commoner"
+   ],
+   [
+    "Degree-holding gentry",
+    "Commoner man"
+   ],
+   [
+    "Degree-holding gentry",
+    "Commoner youth"
+   ],
+   [
+    "Degree-holding gentry",
+    "Commoner woman"
+   ],
+   [
+    "Degree-holding gentry",
+    "Slave or bondservant"
+   ],
+   [
+    "Palace eunuch",
+    "Wealthy commoner"
+   ],
+   [
+    "Palace eunuch",
+    "Commoner youth"
+   ]
+  ],
+  "only_lower": 20,
+  "only_upper": 18,
+  "n_lower": 28,
+  "n_upper": 26
+ }
+]

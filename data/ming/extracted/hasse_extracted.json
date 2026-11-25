@@ -1,0 +1,251 @@
+{
+ "upd": {
+  "Officials": {
+   "Office": 1,
+   "Exams": 1,
+   "No beating": 1,
+   "No corvee": 1,
+   "Leave register": 1,
+   "Own property": 1,
+   "Sue in court": 1,
+   "Marry commoners": 1,
+   "Wear silk": 1,
+   "Stipend": 1,
+   "Palace power": 0
+  },
+  "Degree holders": {
+   "Office": 0,
+   "Exams": 1,
+   "No beating": 1,
+   "No corvee": 1,
+   "Leave register": 1,
+   "Own property": 1,
+   "Sue in court": 1,
+   "Marry commoners": 1,
+   "Wear silk": 1,
+   "Stipend": 1,
+   "Palace power": 0
+  },
+  "Imperial clan": {
+   "Office": 0,
+   "Exams": 0,
+   "No beating": 1,
+   "No corvee": 1,
+   "Leave register": 0,
+   "Own property": 1,
+   "Sue in court": 1,
+   "Marry commoners": 1,
+   "Wear silk": 1,
+   "Stipend": 1,
+   "Palace power": 0
+  },
+  "Commoners": {
+   "Office": 0,
+   "Exams": 1,
+   "No beating": 0,
+   "No corvee": 0,
+   "Leave register": 1,
+   "Own property": 1,
+   "Sue in court": 1,
+   "Marry commoners": 1,
+   "Wear silk": 0,
+   "Stipend": 0,
+   "Palace power": 0
+  },
+  "Merchants": {
+   "Office": 0,
+   "Exams": 1,
+   "No beating": 0,
+   "No corvee": 0,
+   "Leave register": 1,
+   "Own property": 1,
+   "Sue in court": 1,
+   "Marry commoners": 1,
+   "Wear silk": 0,
+   "Stipend": 0,
+   "Palace power": 0
+  },
+  "Military households": {
+   "Office": 0,
+   "Exams": 1,
+   "No beating": 0,
+   "No corvee": 1,
+   "Leave register": 0,
+   "Own property": 1,
+   "Sue in court": 1,
+   "Marry commoners": 1,
+   "Wear silk": 1,
+   "Stipend": 1,
+   "Palace power": 0
+  },
+  "Artisan households": {
+   "Office": 0,
+   "Exams": 1,
+   "No beating": 0,
+   "No corvee": 0,
+   "Leave register": 0,
+   "Own property": 1,
+   "Sue in court": 1,
+   "Marry commoners": 1,
+   "Wear silk": 1,
+   "Stipend": 0,
+   "Palace power": 0
+  },
+  "Eunuchs": {
+   "Office": 0,
+   "Exams": 0,
+   "No beating": 0,
+   "No corvee": 0,
+   "Leave register": 0,
+   "Own property": 1,
+   "Sue in court": 0,
+   "Marry commoners": 0,
+   "Wear silk": 1,
+   "Stipend": 1,
+   "Palace power": 1
+  },
+  "Women": {
+   "Office": 0,
+   "Exams": 0,
+   "No beating": 0,
+   "No corvee": 0,
+   "Leave register": 0,
+   "Own property": 1,
+   "Sue in court": 1,
+   "Marry commoners": 1,
+   "Wear silk": 0,
+   "Stipend": 0,
+   "Palace power": 0
+  },
+  "Mean people": {
+   "Office": 0,
+   "Exams": 0,
+   "No beating": 0,
+   "No corvee": 0,
+   "Leave register": 0,
+   "Own property": 1,
+   "Sue in court": 1,
+   "Marry commoners": 0,
+   "Wear silk": 0,
+   "Stipend": 0,
+   "Palace power": 0
+  },
+  "Slaves/bondservants": {
+   "Office": 0,
+   "Exams": 0,
+   "No beating": 0,
+   "No corvee": 0,
+   "Leave register": 0,
+   "Own property": 0,
+   "Sue in court": 0,
+   "Marry commoners": 0,
+   "Wear silk": 0,
+   "Stipend": 0,
+   "Palace power": 0
+  }
+ },
+ "covers": [
+  [
+   "Officials",
+   "Degree holders"
+  ],
+  [
+   "Degree holders",
+   "Imperial clan"
+  ],
+  [
+   "Degree holders",
+   "Commoners"
+  ],
+  [
+   "Degree holders",
+   "Merchants"
+  ],
+  [
+   "Degree holders",
+   "Military households"
+  ],
+  [
+   "Military households",
+   "Artisan households"
+  ],
+  [
+   "Imperial clan",
+   "Women"
+  ],
+  [
+   "Commoners",
+   "Women"
+  ],
+  [
+   "Merchants",
+   "Women"
+  ],
+  [
+   "Artisan households",
+   "Women"
+  ],
+  [
+   "Women",
+   "Mean people"
+  ],
+  [
+   "Eunuchs",
+   "Slaves/bondservants"
+  ],
+  [
+   "Mean people",
+   "Slaves/bondservants"
+  ]
+ ],
+ "ties": [
+  [
+   "Commoners",
+   "Merchants"
+  ]
+ ],
+ "changes": [
+  [
+   "Slaves/bondservants",
+   "Leave register",
+   0,
+   "conflicting"
+  ],
+  [
+   "Slaves/bondservants",
+   "Marry commoners",
+   0,
+   "conflicting"
+  ],
+  [
+   "Commoners",
+   "Wear silk",
+   1,
+   0
+  ],
+  [
+   "Military households",
+   "Stipend",
+   0,
+   1
+  ],
+  [
+   "Military households",
+   "No corvee",
+   0,
+   1
+  ],
+  [
+   "Officials",
+   "Stipend",
+   0,
+   1
+  ],
+  [
+   "Degree holders",
+   "Stipend",
+   0,
+   1
+  ]
+ ]
+}

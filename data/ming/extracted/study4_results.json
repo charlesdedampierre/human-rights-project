@@ -1,0 +1,101 @@
+{
+ "study4": {
+  "table": "| Group | No beating (5) | Leave register (5) | Stipend (5) | Military rations & land (5) | Own property (4) | No corvée (4) | Sue in court (4) | Marry commoners (3) | Ancestral rites (3) | Wear silk (2) | Exams (2) | Office (1) | Palace power (1) | Military command (1) | Score |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Military-household man | – | – | ✓ | ✓ | ✓ | ✓ | ? | ? | ? | ✓ | ? | ✓ | ? | ✓ | 22 |\n| Degree-holding gentry | ? | ? | ✓ | ? | ✓ | ? | ? | ? | ✓ | ✓ | ? | ✓ | ? | ? | 15 |\n| Imperial clansman | ? | ? | ✓ | ? | ? | ? | ? | ? | ? | ? | ? | – | ? | – | 5 |\n| Commoner man | – | ? | ✓ | ? | – | ? | ? | ? | ? | ? | ? | ? | ? | ? | 5 |\n| Slave or bondservant | – | ? | ✓ | ? | – | ? | – | ? | – | ? | ? | ? | ? | ? | 5 |\n| Commoner woman | ? | ? | ? | ? | – | ? | ? | ? | ✓ | – | ? | ? | ? | ? | 3 |\n| Palace eunuch | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ✓ | ✓ | 2 |\n| Wealthy commoner | ? | ? | ? | ? | – | – | ? | ? | ? | ? | ? | ? | ? | ? | 0 |\n| Commoner youth | ? | ? | ? | ? | – | ? | ? | ? | ? | ? | ? | ? | ? | ? | 0 |",
+  "png": "study4-all-rights.png",
+  "score": {
+   "Military-household man": 22,
+   "Degree-holding gentry": 15,
+   "Imperial clansman": 5,
+   "Commoner man": 5,
+   "Slave or bondservant": 5,
+   "Commoner woman": 3,
+   "Palace eunuch": 2,
+   "Wealthy commoner": 0,
+   "Commoner youth": 0
+  }
+ },
+ "study4bis": {
+  "table": "| Group | No beating (5) | Leave register (5) | Stipend (5) | Military rations & land (5) | Own property (4) | No corvée (4) | Sue in court (4) | Marry commoners (3) | Ancestral rites (3) | Wear silk (2) | Exams (2) | Office (1) | Palace power (1) | Military command (1) | Score |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Degree-holding gentry | (✓) | (✓) | ✓ | (✓) | ✓ | (✓) | (✓) | (✓) | ✓ | ✓ | (✓) | ✓ | (✓) | (✓) | 45 |\n| Palace eunuch | (✓) | (✓) | (✓) | (✓) | (✓) | (✓) | (✓) | (✓) | (✓) | (✓) | (✓) | (✓) | ✓ | ✓ | 45 |\n| Imperial clansman | (✓) | (✓) | ✓ | (✓) | (✓) | (✓) | (✓) | (✓) | (✓) | (✓) | (✓) | – | (–) | – | 42 |\n| Commoner woman | (✓) | (✓) | (✓) | (✓) | – | (–) | (–) | (–) | ✓ | – | (–) | (–) | (–) | (–) | 23 |\n| Military-household man | – | – | ✓ | ✓ | ✓ | ✓ | (–) | (–) | (–) | ✓ | (–) | ✓ | (–) | ✓ | 22 |\n| Wealthy commoner | (✓) | (✓) | (✓) | (✓) | – | – | (–) | (–) | (–) | (–) | (–) | (–) | (–) | (–) | 20 |\n| Commoner youth | (✓) | (✓) | (✓) | (✓) | – | (–) | (–) | (–) | (–) | (–) | (–) | (–) | (–) | (–) | 20 |\n| Commoner man | – | (–) | ✓ | (–) | – | (–) | (–) | (–) | (–) | (–) | (–) | (–) | (–) | (–) | 5 |\n| Slave or bondservant | – | (–) | ✓ | (–) | – | (–) | – | (–) | – | (–) | (–) | (–) | (–) | (–) | 5 |",
+  "png": "study4bis-all-rights.png",
+  "score": {
+   "Degree-holding gentry": 45,
+   "Palace eunuch": 45,
+   "Imperial clansman": 42,
+   "Commoner woman": 23,
+   "Military-household man": 22,
+   "Wealthy commoner": 20,
+   "Commoner youth": 20,
+   "Commoner man": 5,
+   "Slave or bondservant": 5
+  }
+ },
+ "conflicts": [
+  [
+   "Military-household man",
+   "Exams"
+  ],
+  [
+   "Military-household man",
+   "Palace power"
+  ],
+  [
+   "Military-household man",
+   "Sue in court"
+  ],
+  [
+   "Military-household man",
+   "Marry commoners"
+  ],
+  [
+   "Military-household man",
+   "Ancestral rites"
+  ],
+  [
+   "Commoner man",
+   "Leave register"
+  ],
+  [
+   "Commoner man",
+   "Military rations & land"
+  ],
+  [
+   "Commoner woman",
+   "Sue in court"
+  ],
+  [
+   "Commoner woman",
+   "No corvee"
+  ],
+  [
+   "Commoner woman",
+   "Marry commoners"
+  ],
+  [
+   "Slave or bondservant",
+   "Leave register"
+  ],
+  [
+   "Slave or bondservant",
+   "No corvee"
+  ],
+  [
+   "Slave or bondservant",
+   "Military rations & land"
+  ]
+ ],
+ "resolved": {
+  "Military-household man|Sue in court": "denied (doubt)",
+  "Military-household man|Marry commoners": "denied (doubt)",
+  "Military-household man|Ancestral rites": "denied (doubt)",
+  "Military-household man|Exams": "denied (doubt)",
+  "Military-household man|Palace power": "denied (doubt)",
+  "Commoner man|Leave register": "denied (doubt)",
+  "Commoner man|Military rations & land": "denied (doubt)",
+  "Commoner woman|No corvee": "denied (doubt)",
+  "Commoner woman|Sue in court": "denied (doubt)",
+  "Commoner woman|Marry commoners": "denied (doubt)",
+  "Slave or bondservant|Leave register": "denied (doubt)",
+  "Slave or bondservant|Military rations & land": "denied (doubt)",
+  "Slave or bondservant|No corvee": "denied (doubt)"
+ }
+}
