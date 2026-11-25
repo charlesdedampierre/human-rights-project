@@ -1,0 +1,921 @@
+{
+ "work_id": "Chaoyi xian zhi (Zhengde era, 1506–1521)",
+ "version_id": "Chaoyi xian zhi (Zhengde era, 1506–1521) | zh.wikisource",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt": "primary_source_prompt.md",
+ "retrieved_on": "2026-11-25",
+ "rules": [
+  {
+   "rule_id": "chaoyi_xian_zhi_zhengde_era_15061521::0000.0::0",
+   "work_id": "Chaoyi xian zhi (Zhengde era, 1506–1521)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Upper households pay high corvée silver",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "household wealth grade"
+   ],
+   "verbatim": [
+    "聽差者官盡收銀而貯之庫上戸丁九錢至七錢中户丁六錢至四錢下户丁三錢至一錢畸零者丁一錢于是無空民矣"
+   ],
+   "verbatim_english": [
+    "For those subject to corvée, officials collect all the silver and store it in the treasury: upper households pay 0.9 to 0.7 tael per adult male, middle households 0.6 to 0.4, lower households 0.3 to 0.1, and marginal households 0.1 tael; thus there were no idle people."
+   ],
+   "location_in_text": "juan 1, Land tax (tianfu), corvée silver collection (tingcha zhe)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "upper-grade households",
+     "emic_label": "shanghu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "corvée silver levy",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "liability to pay graduated corvée silver",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 3319,
+   "verbatim_as_answered": null,
+   "version_id": "Chaoyi xian zhi (Zhengde era, 1506–1521) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "chaoyi_xian_zhi_zhengde_era_15061521::0000.0::1",
+   "work_id": "Chaoyi xian zhi (Zhengde era, 1506–1521)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Middle households pay medium corvée silver",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "household wealth grade"
+   ],
+   "verbatim": [
+    "聽差者官盡收銀而貯之庫上戸丁九錢至七錢中户丁六錢至四錢下户丁三錢至一錢畸零者丁一錢于是無空民矣"
+   ],
+   "verbatim_english": [
+    "For those subject to corvée, officials collect all the silver and store it in the treasury: upper households pay 0.9 to 0.7 tael per adult male, middle households 0.6 to 0.4, lower households 0.3 to 0.1, and marginal households 0.1 tael; thus there were no idle people."
+   ],
+   "location_in_text": "juan 1, Land tax (tianfu), corvée silver collection (tingcha zhe)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "middle-grade households",
+     "emic_label": "zhonghu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "corvée silver levy",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "liability to pay graduated corvée silver",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 3319,
+   "verbatim_as_answered": null,
+   "version_id": "Chaoyi xian zhi (Zhengde era, 1506–1521) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "chaoyi_xian_zhi_zhengde_era_15061521::0000.0::2",
+   "work_id": "Chaoyi xian zhi (Zhengde era, 1506–1521)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Lower households pay low corvée silver",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "household wealth grade"
+   ],
+   "verbatim": [
+    "聽差者官盡收銀而貯之庫上戸丁九錢至七錢中户丁六錢至四錢下户丁三錢至一錢畸零者丁一錢于是無空民矣"
+   ],
+   "verbatim_english": [
+    "For those subject to corvée, officials collect all the silver and store it in the treasury: upper households pay 0.9 to 0.7 tael per adult male, middle households 0.6 to 0.4, lower households 0.3 to 0.1, and marginal households 0.1 tael; thus there were no idle people."
+   ],
+   "location_in_text": "juan 1, Land tax (tianfu), corvée silver collection (tingcha zhe)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "lower-grade households",
+     "emic_label": "xiahu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "corvée silver levy",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "liability to pay graduated corvée silver",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 3319,
+   "verbatim_as_answered": null,
+   "version_id": "Chaoyi xian zhi (Zhengde era, 1506–1521) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "chaoyi_xian_zhi_zhengde_era_15061521::0000.0::3",
+   "work_id": "Chaoyi xian zhi (Zhengde era, 1506–1521)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Marginal households pay minimal corvée silver",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "marginal household status"
+   ],
+   "verbatim": [
+    "聽差者官盡收銀而貯之庫上戸丁九錢至七錢中户丁六錢至四錢下户丁三錢至一錢畸零者丁一錢于是無空民矣"
+   ],
+   "verbatim_english": [
+    "For those subject to corvée, officials collect all the silver and store it in the treasury: upper households pay 0.9 to 0.7 tael per adult male, middle households 0.6 to 0.4, lower households 0.3 to 0.1, and marginal households 0.1 tael; thus there were no idle people."
+   ],
+   "location_in_text": "juan 1, Land tax (tianfu), corvée silver collection (tingcha zhe)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "marginal households",
+     "emic_label": "jilingzhe",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "corvée silver levy",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "liability to pay graduated corvée silver",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 3319,
+   "verbatim_as_answered": null,
+   "version_id": "Chaoyi xian zhi (Zhengde era, 1506–1521) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "chaoyi_xian_zhi_zhengde_era_15061521::0000.0::4",
+   "work_id": "Chaoyi xian zhi (Zhengde era, 1506–1521)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Women forbidden needlework at Qingming",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "gender"
+   ],
+   "verbatim": [
+    "清明婦女盡出遊觀三日乃已不得舉女工云即舉之且盲"
+   ],
+   "verbatim_english": [
+    "At Qingming women all go out to view the sights for three days and then stop; they must not do women's work, for it is said that if they do they will go blind."
+   ],
+   "location_in_text": "juan 1, Customs (fengsu), Qingming customs",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "women",
+     "emic_label": "funü",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "needlework during Qingming",
+    "canonical_resource": null,
+    "resource_types": [
+     "Bodily autonomy"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "doing needlework during Qingming",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 2881,
+   "verbatim_as_answered": null,
+   "version_id": "Chaoyi xian zhi (Zhengde era, 1506–1521) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "chaoyi_xian_zhi_zhengde_era_15061521::0000.0::5",
+   "work_id": "Chaoyi xian zhi (Zhengde era, 1506–1521)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Married-out daughters welcomed home on festivals",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "marital status"
+   ],
+   "verbatim": [
+    "五月五日六月六日七月七日九月九日迎女之已嫁者"
+   ],
+   "verbatim_english": [
+    "On the fifth day of the fifth month, the sixth of the sixth, the seventh of the seventh, and the ninth of the ninth, they welcome home daughters who have already married."
+   ],
+   "location_in_text": "juan 1, Customs (fengsu), festival customs",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "married-out women",
+     "emic_label": "yijiazhe",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "natal family visits on festivals",
+    "canonical_resource": null,
+    "resource_types": [
+     "Bodily autonomy"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "festival visits to natal family",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 2917,
+   "verbatim_as_answered": null,
+   "version_id": "Chaoyi xian zhi (Zhengde era, 1506–1521) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "chaoyi_xian_zhi_zhengde_era_15061521::0000.1::0",
+   "work_id": "Chaoyi xian zhi (Zhengde era, 1506–1521)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Salt fields exempt from ordinary tax",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1510,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "salt-field land type"
+   ],
+   "verbatim": [
+    "朝邑鹽地雖暫堪耕種難保將來若便同常田徴税將貽禍無窮乃不徴"
+   ],
+   "verbatim_english": [
+    "Although the salt land of Chaoyi can temporarily be cultivated, it cannot be guaranteed for the future; if it were taxed like ordinary fields it would bring endless harm, and so it was not taxed."
+   ],
+   "location_in_text": "Local administration and taxation, entry for Zhengde gengwu (1510), Chaoyi salt flats",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "cultivators of Chaoyi salt fields",
+     "emic_label": "Chaoyi yandi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "tax exemption",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "exemption from taxation as ordinary fields",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 6469,
+   "verbatim_as_answered": null,
+   "version_id": "Chaoyi xian zhi (Zhengde era, 1506–1521) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "chaoyi_xian_zhi_zhengde_era_15061521::0000.1::1",
+   "work_id": "Chaoyi xian zhi (Zhengde era, 1506–1521)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "River-destroyed fields get lower tax",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1518,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "locality and river-destroyed fields"
+   ],
+   "verbatim": [
+    "朝邑太陽諸里民田圯于河㡬萬餘畝乞議處田税巡撫都御史鄭公移縣視狀知縣陵川王君請曰誠如民某言所圮田税宜從輕額都御史可其議"
+   ],
+   "verbatim_english": [
+    "The people of Taiyang and other wards in Chaoyi had fields collapse into the river, nearly more than ten thousand mu, and begged for consideration of the land tax. The grand coordinator censor Zheng transferred the matter to the county for inspection; Magistrate Wang of Lingchuan requested, 'If it is as the commoner says, the tax on the collapsed fields should be set at a lighter rate.' The grand coordinator approved his proposal."
+   ],
+   "location_in_text": "Local administration and taxation, entry for Zhengde wuyin (1518), Taiyang wards",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "residents of Taiyang and other wards in Chaoyi",
+     "emic_label": "Taiyang zhuli min",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "tax relief",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to reduced tax on river-destroyed fields",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 6522,
+   "verbatim_as_answered": null,
+   "version_id": "Chaoyi xian zhi (Zhengde era, 1506–1521) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "chaoyi_xian_zhi_zhengde_era_15061521::0000.1::2",
+   "work_id": "Chaoyi xian zhi (Zhengde era, 1506–1521)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Chaoyi commoners get relay assistance",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1519,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "county of residence"
+   ],
+   "verbatim": [
+    "朝邑民不任供送于是巡撫都御史鄭公下其事乃以郃陽馬騾二十夫百人澄城馬騾十有五夫八十人協濟朝邑"
+   ],
+   "verbatim_english": [
+    "The people of Chaoyi could not bear the supply and escort duties, so Grand Coordinator Censor Zheng handed down the matter and had Heyang supply twenty horses and mules and one hundred men, and Chengcheng supply fifteen horses and mules and eighty men, to assist Chaoyi."
+   ],
+   "location_in_text": "Local administration and taxation, entry for Zhengde jimao (1519), postal relay assistance",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "commoners of Chaoyi county",
+     "emic_label": "Chaoyi min",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "postal relay assistance",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "relief from postal relay supply through neighboring counties' horses and men",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 6762,
+   "verbatim_as_answered": null,
+   "version_id": "Chaoyi xian zhi (Zhengde era, 1506–1521) | zh.wikisource",
+   "also_serves": []
+  }
+ ]
+}

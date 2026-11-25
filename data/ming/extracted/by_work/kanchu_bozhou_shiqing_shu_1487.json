@@ -1,0 +1,1437 @@
+{
+ "work_id": "Kanchu Bozhou shiqing shu (1487)",
+ "version_id": "Kanchu Bozhou shiqing shu (1487) | zh.wikisource",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt": "primary_source_prompt.md",
+ "retrieved_on": "2026-11-25",
+ "rules": [
+  {
+   "rule_id": "kanchu_bozhou_shiqing_shu_1487::0000::0",
+   "work_id": "Kanchu Bozhou shiqing shu (1487)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Native offices barred from direct memorials",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1482,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "native official status"
+   ],
+   "verbatim": [
+    "土官衙门不许妄捏地方事情径自具　奏"
+   ],
+   "verbatim_english": [
+    "Native official offices are not permitted to fabricate local matters and memorialize directly."
+   ],
+   "location_in_text": "Chenghua 18 (1482), tenth month, Sun Ren's memorial on native official offices",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "native official offices",
+     "emic_label": "tuguan yamen",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "direct access to the throne",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to memorialize the throne directly",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 6849,
+   "verbatim_as_answered": null,
+   "version_id": "Kanchu Bozhou shiqing shu (1487) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "kanchu_bozhou_shiqing_shu_1487::0000::1",
+   "work_id": "Kanchu Bozhou shiqing shu (1487)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Native officials require memorial before arrest",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "native official status"
+   ],
+   "verbatim": [
+    "土官例该奏　请"
+   ],
+   "verbatim_english": [
+    "Native officials are by regulation to be memorialized to the throne [before action]."
+   ],
+   "location_in_text": "Chenghua 22 (1486), fifth month, He Qing's case",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "native officials",
+     "emic_label": "tuguan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "protection from summary arrest",
+    "canonical_resource": null,
+    "resource_types": [
+     "Legal standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "protection from summary arrest without memorial",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 12554,
+   "verbatim_as_answered": null,
+   "version_id": "Kanchu Bozhou shiqing shu (1487) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "kanchu_bozhou_shiqing_shu_1487::0000::2",
+   "work_id": "Kanchu Bozhou shiqing shu (1487)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Yang succession by legitimate son",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1475,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "lineage membership"
+   ],
+   "verbatim": [
+    "有安抚宋韬长官毛钊等俱称杨氏家法立嗣以嫡不肯保结"
+   ],
+   "verbatim_english": [
+    "The pacification commissioner Song Tao, the zhangguan Mao Zhao, and others all said that the Yang family law establishes the heir by the legitimate line and refused to guarantee [Yang You]."
+   ],
+   "location_in_text": "Chenghua 11 (1475), succession dispute, Song Tao and Mao Zhao's statement",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "Yang lineage",
+     "emic_label": "Yang shi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "succession to native office",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to succeed to the Yang office",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 2029,
+   "verbatim_as_answered": null,
+   "version_id": "Kanchu Bozhou shiqing shu (1487) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "kanchu_bozhou_shiqing_shu_1487::0000::3",
+   "work_id": "Kanchu Bozhou shiqing shu (1487)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Private castration into eunuch service forbidden",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "commoner or Miao status"
+   ],
+   "verbatim": [
+    "有杨辉亦不合收买土民并苗人曾保王寿陈玄即何宸玄大进保唐奴福庸范蛮罗保福元观音张沅何胜昌王福善宋庆祥王永贵石超祖张保吴诚四保张永富杨善琴童王庆仁寿李马龙章及巳故王景德禄寿云寿即童寿小邓即福寿私自阉割使唤"
+   ],
+   "verbatim_english": [
+    "Yang Hui also improperly bought native commoners and Miao people—Zeng Bao, Wang Shou, Chen Xuan (i.e., He Chenxuan), Da Jinbao, Tang Nu, Fu Yong, Fan Man, Luo Baofu, Yuan Guanyin, Zhang Yuan, He Shengchang, Wang Fushan, Song Qingxiang, Wang Yonggui, Shi Chaozu, Zhang Bao, Wu Cheng, Sibao, Zhang Yongfu, Yang Shan, Qintong, Wang Qing, Renshou, Li Ma, Long Zhang, and the deceased Wang Jing, De Lu, Shou Yun (i.e., Tong Shou), Xiao Deng (i.e., Fu Shou)—and privately castrated them to serve [as eunuchs]."
+   ],
+   "location_in_text": "Xuande-Zhengtong and Jingtai-Tianshun years, Yang Gang and Yang Hui's private castration",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "native commoners and Miao people",
+     "emic_label": "tumin bing miaoren",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "bodily autonomy",
+    "canonical_resource": null,
+    "resource_types": [
+     "Bodily autonomy"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "protection from private castration",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 1188,
+   "verbatim_as_answered": null,
+   "version_id": "Kanchu Bozhou shiqing shu (1487) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "kanchu_bozhou_shiqing_shu_1487::0000::4",
+   "work_id": "Kanchu Bozhou shiqing shu (1487)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Horse households serve only original corvée",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1483,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "horse household registration"
+   ],
+   "verbatim": [
+    "有颜珪因见杨辉存日将所属各驿马户分与渊及何清并伊宗族弟侄作佃户使唤苦被各家剥削多致迯窜劝杨爱更改旧獘杨爱准听将各家役占马户尽行清出止当本等差徭"
+   ],
+   "verbatim_english": [
+    "Yan Gui, seeing that in Yang Hui's lifetime the horse households of the various post stations had been distributed to Yuan, He Qing, and their clansmen and nephews to be used as tenants, and that they suffered exploitation by each household and many fled, urged Yang Ai to change the old abuse. Yang Ai agreed and cleared out all the horse households appropriated by each household, so that they only served their original corvée."
+   ],
+   "location_in_text": "Chenghua 19 (1483), Yan Gui's reform of horse households",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "post station horse households",
+     "emic_label": "mahu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "exemption from private tenant service",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "exemption from private tenant service",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 7558,
+   "verbatim_as_answered": null,
+   "version_id": "Kanchu Bozhou shiqing shu (1487) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "kanchu_bozhou_shiqing_shu_1487::0000::5",
+   "work_id": "Kanchu Bozhou shiqing shu (1487)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Native commoners pay grain and corvée",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1476,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "native commoner status"
+   ],
+   "verbatim": [
+    "有韩瑄回说各司土民一向纳粮当差不敢妄申"
+   ],
+   "verbatim_english": [
+    "Han Xuan replied that the native commoners of each office have always paid grain and served corvée and did not dare to make false petitions."
+   ],
+   "location_in_text": "Chenghua 12 (1476), Han Xuan's reply",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "native commoners",
+     "emic_label": "tumin",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "exemption from grain tax and corvée",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "duty to pay grain and serve corvée",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 2416,
+   "verbatim_as_answered": null,
+   "version_id": "Kanchu Bozhou shiqing shu (1487) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "kanchu_bozhou_shiqing_shu_1487::0000::6",
+   "work_id": "Kanchu Bozhou shiqing shu (1487)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Women punished in single clothing",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "gender"
+   ],
+   "verbatim": [
+    "赵氏菊花俱妇人各单衣决罚"
+   ],
+   "verbatim_english": [
+    "Zhao and Juhua, being women, are each to be punished by beating in single clothing."
+   ],
+   "location_in_text": "Final judgment, women's punishment",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "women",
+     "emic_label": "furen",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "punishment severity",
+    "canonical_resource": null,
+    "resource_types": [
+     "Legal standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "lighter punishment by beating in single clothing",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 20802,
+   "verbatim_as_answered": null,
+   "version_id": "Kanchu Bozhou shiqing shu (1487) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "kanchu_bozhou_shiqing_shu_1487::0000::7",
+   "work_id": "Kanchu Bozhou shiqing shu (1487)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Disabled persons may redeem punishment",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "disability"
+   ],
+   "verbatim": [
+    "长寿黄保义保曾保大进保吴庆福僧大朱保王寿福庸俱癈疾人依律收赎"
+   ],
+   "verbatim_english": [
+    "Changshou, Huang Bao, Yi Bao, Zeng Bao, Da Jinbao, Wu Qing, Fu Seng, Da Zhu Bao, Wang Shou, and Fu Yong are all disabled persons and are to redeem [punishment] according to the law."
+   ],
+   "location_in_text": "Final judgment, disabled persons' redemption",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "disabled persons",
+     "emic_label": "feijiren",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "punishment severity",
+    "canonical_resource": null,
+    "resource_types": [
+     "Legal standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to redeem punishment by payment",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 20814,
+   "verbatim_as_answered": null,
+   "version_id": "Kanchu Bozhou shiqing shu (1487) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "kanchu_bozhou_shiqing_shu_1487::0000::8",
+   "work_id": "Kanchu Bozhou shiqing shu (1487)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Powerful men seizing commoner women strangled",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "powerful status"
+   ],
+   "verbatim": [
+    "张深依豪势之人强夺良家女奸占为妾者律绞"
+   ],
+   "verbatim_english": [
+    "Zhang Shen is sentenced according to the law for a powerful person who forcibly seizes a commoner woman and rapes/keeps her as a concubine: strangulation."
+   ],
+   "location_in_text": "Final judgment, Zhang Shen's sentence",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "powerful persons",
+     "emic_label": "haoshi zhi ren",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "life",
+    "canonical_resource": null,
+    "resource_types": [
+     "Bodily autonomy"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "penalty of strangulation",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 20002,
+   "verbatim_as_answered": null,
+   "version_id": "Kanchu Bozhou shiqing shu (1487) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "kanchu_bozhou_shiqing_shu_1487::0000::9",
+   "work_id": "Kanchu Bozhou shiqing shu (1487)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Officials pay burial silver for public-duty killing",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "official status"
+   ],
+   "verbatim": [
+    "杨爱仍尽因公欧人至死本法每名追埋葬银一十两给付死者之家"
+   ],
+   "verbatim_english": [
+    "Yang Ai, according to the law for killing someone by beating in the course of public duty, is to pay ten taels of burial silver for each victim to the victim's family."
+   ],
+   "location_in_text": "Final judgment, Yang Ai's sentence",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "officials",
+     "emic_label": "guan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "punishment severity",
+    "canonical_resource": null,
+    "resource_types": [
+     "Legal standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "penalty of burial silver for killing in public duty",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 20129,
+   "verbatim_as_answered": null,
+   "version_id": "Kanchu Bozhou shiqing shu (1487) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "kanchu_bozhou_shiqing_shu_1487::0000::10",
+   "work_id": "Kanchu Bozhou shiqing shu (1487)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Military officers must request imperial approval",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "military office"
+   ],
+   "verbatim": [
+    "比依军官犯罪应请　旨而不请旨当该官律绞"
+   ],
+   "verbatim_english": [
+    "Analogously according to the law for a military officer who commits a crime requiring imperial approval but does not request it, the responsible official is strangled."
+   ],
+   "location_in_text": "Final judgment, Yang Ai's sentence",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "military officers",
+     "emic_label": "junguan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "life",
+    "canonical_resource": null,
+    "resource_types": [
+     "Bodily autonomy"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "duty to request imperial approval before punishment",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 20103,
+   "verbatim_as_answered": null,
+   "version_id": "Kanchu Bozhou shiqing shu (1487) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "kanchu_bozhou_shiqing_shu_1487::0000::11",
+   "work_id": "Kanchu Bozhou shiqing shu (1487)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Native official family barred from cross-border incitement",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1479,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "native official family"
+   ],
+   "verbatim": [
+    "行文四川巡抚等官戒谕杨辉父子母得越境煽惑地方"
+   ],
+   "verbatim_english": [
+    "The Sichuan grand coordinator and other officials were ordered to admonish Yang Hui and his sons not to cross the border to incite the local areas."
+   ],
+   "location_in_text": "Chenghua 15 (1479), Chen Yan's memorial",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "Yang Hui and his sons",
+     "emic_label": "Yang Hui fuzi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "territorial jurisdiction",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "prohibition on cross-border incitement",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 5260,
+   "verbatim_as_answered": null,
+   "version_id": "Kanchu Bozhou shiqing shu (1487) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "kanchu_bozhou_shiqing_shu_1487::0000::12",
+   "work_id": "Kanchu Bozhou shiqing shu (1487)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Horse drivers may not flee post service",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1479,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "post station horse driver"
+   ],
+   "verbatim": [
+    "乌江驿马夫梁元不合畏避走递艰难带同伊户丁梁章梁小羊梁竹梁河迯往安宁宣抚司打造铁器为生"
+   ],
+   "verbatim_english": [
+    "Liang Yuan, a horse driver at Wujiang post station, improperly feared the hardship of courier service and took his household members Liang Zhang, Liang Xiaoyang, Liang Zhu, and Liang He to flee to the Anning Pacification Office to make a living as ironworkers."
+   ],
+   "location_in_text": "Chenghua 15 (1479), second month, Liang Yuan's flight",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "post station horse drivers",
+     "emic_label": "mafu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "exemption from post station service",
+    "canonical_resource": null,
+    "resource_types": [
+     "Legal standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "duty to serve at the post station",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 4694,
+   "verbatim_as_answered": null,
+   "version_id": "Kanchu Bozhou shiqing shu (1487) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "kanchu_bozhou_shiqing_shu_1487::0000::13",
+   "work_id": "Kanchu Bozhou shiqing shu (1487)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Station households returned to station corvée",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1487,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "station household registration"
+   ],
+   "verbatim": [
+    "占役站户孙羊等退出当差"
+   ],
+   "verbatim_english": [
+    "The station households Sun Yang and others who were appropriated for service are to be returned to their corvée."
+   ],
+   "location_in_text": "Final judgment, return of station households",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "post station households",
+     "emic_label": "zhanhu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "station corvée",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "duty to serve station corvée",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 19878,
+   "verbatim_as_answered": null,
+   "version_id": "Kanchu Bozhou shiqing shu (1487) | zh.wikisource",
+   "also_serves": []
+  }
+ ]
+}

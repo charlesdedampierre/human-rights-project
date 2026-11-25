@@ -60,3 +60,9 @@ data/ming/books/
 
 # Ming: downloaded full texts of primary works (large; reproducible with download_work_versions.py)
 data/ming/works/texts/
+
+# Ming DuckDB (rebuilt by scripts/ming/build_database.py)
+data/ming/database/
+
+# Ming: cached DeepSeek answers with the passages sent (large; the rules are in by_work/<key>.json)
+data/ming/extracted/by_work/raw/

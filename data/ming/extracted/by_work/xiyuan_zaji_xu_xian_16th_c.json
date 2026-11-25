@@ -1,0 +1,1409 @@
+{
+ "work_id": "Xiyuan zaji (Xu Xian) (16th c.)",
+ "version_id": "Xiyuan zaji (Xu Xian) (16th c.) | zh.wikisource",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt": "primary_source_prompt.md",
+ "retrieved_on": "2026-11-25",
+ "rules": [
+  {
+   "rule_id": "xiyuan_zaji_xu_xian_16th_c::0000::0",
+   "work_id": "Xiyuan zaji (Xu Xian) (16th c.)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Founding merit descendants get command posts",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "descent from founding merit"
+   ],
+   "verbatim": [
+    "弘治間，禮科給事中吳仕偉建言，始詔訪常、李、湯、鄧及誠意之後，行取赴京。常曾孫復、鄧玄孫文炳、李玄孫睿、湯玄孫紹宗，各授南京錦衣衛指揮，俾奉其祀。"
+   ],
+   "verbatim_english": [
+    "During the Hongzhi era, the supervising secretary of the Rites Section, Wu Shiwei, proposed it, and an edict was first issued to seek out the descendants of Chang, Li, Tang, Deng, and Chengyi and bring them to the capital. Chang's great-grandson Fu, Deng's great-great-grandson Wenbing, Li's great-great-grandson Rui, and Tang's great-great-grandson Shaozong were each appointed commander in the Nanjing Jinyi Guard, to perform their sacrifices."
+   ],
+   "location_in_text": "juan 1, section on founding merit descendants (guochu gongchen)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "descendants of founding meritorious officials",
+     "emic_label": "kaiguo gongxun zisun",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "military command posts",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "appointment as guard commanders to perform ancestral sacrifices",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 1073,
+   "verbatim_as_answered": null,
+   "version_id": "Xiyuan zaji (Xu Xian) (16th c.) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "xiyuan_zaji_xu_xian_16th_c::0000::1",
+   "work_id": "Xiyuan zaji (Xu Xian) (16th c.)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Founding merit descendants enfeoffed as nobles",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "descent from founding merit"
+   ],
+   "verbatim": [
+    "嘉靖中，今皇上以開國元勳子孫宜與國同休，詔封常之後玄成懷遠侯，李之後沂臨淮侯，鄧之後繼坤定遠侯，湯之後祐賢靈壁侯。而誠意孫瑜，亦仍伯爵。"
+   ],
+   "verbatim_english": [
+    "In the Jiajing era, the present emperor, considering that the descendants of founding meritorious officials should share in the state's prosperity, issued an edict enfeoffing Chang's descendant Xuancheng as the Huaiyuan Marquis, Li's descendant Yi as the Linhuai Marquis, Deng's descendant Jikun as the Dingyuan Marquis, and Tang's descendant Youxian as the Lingbi Marquis. And Chengyi's grandson Yu also retained the rank of earl."
+   ],
+   "location_in_text": "juan 1, section on founding merit descendants (guochu gongchen)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "descendants of founding meritorious officials",
+     "emic_label": "kaiguo gongxun zisun",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "noble titles",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "hereditary noble titles",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 1161,
+   "verbatim_as_answered": null,
+   "version_id": "Xiyuan zaji (Xu Xian) (16th c.) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "xiyuan_zaji_xu_xian_16th_c::0000::2",
+   "work_id": "Xiyuan zaji (Xu Xian) (16th c.)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "High officials may attend congratulatory banquet",
+   "period": {
+    "name": "early Ming (1368–1435)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "official rank"
+   ],
+   "verbatim": [
+    "每歲孟春行禮，天子主祭天地日月，以下公卿大臣分獻，祭畢還朝，設慶成宴於奉天殿及丹墀內。文職五品以上，武職四品以上皆得與宴。"
+   ],
+   "verbatim_english": [
+    "Every year in the first month of spring the ceremony is held; the Son of Heaven presides over the sacrifice to Heaven, Earth, the sun, and the moon, while the dukes, ministers, and great officials below him make the separate offerings. After the sacrifice they return to court, and a congratulatory banquet is set up in the Fengtian Hall and on its vermilion steps. Civil officials of the fifth rank and above and military officials of the fourth rank and above may all attend the banquet."
+   ],
+   "location_in_text": "juan 1, section on suburban and ancestral sacrifices (jiaoshe zhi li)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "high civil and military officials",
+     "emic_label": "wen zhi wupin yishang, wu zhi sipin yishang",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "imperial banquet attendance",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "attendance at the imperial congratulatory banquet",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 16837,
+   "verbatim_as_answered": null,
+   "version_id": "Xiyuan zaji (Xu Xian) (16th c.) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "xiyuan_zaji_xu_xian_16th_c::0000::3",
+   "work_id": "Xiyuan zaji (Xu Xian) (16th c.)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Provincial eunuch supervisors abolished",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "eunuch office"
+   ],
+   "verbatim": [
+    "後又得張璁以正匡輔，盡革各省鎮守內臣。"
+   ],
+   "verbatim_english": [
+    "Later, with Zhang Cong uprightly assisting him, he abolished all provincial garrison eunuchs."
+   ],
+   "location_in_text": "juan 1, section on eunuchs under Jiajing (Jiajing yi huan)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "provincial garrison eunuchs",
+     "emic_label": "zhenshou neichen",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "provincial supervisory power",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "provincial supervisory posts",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 15161,
+   "verbatim_as_answered": null,
+   "version_id": "Xiyuan zaji (Xu Xian) (16th c.) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "xiyuan_zaji_xu_xian_16th_c::0000::4",
+   "work_id": "Xiyuan zaji (Xu Xian) (16th c.)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Directorate barred from memorials",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "eunuch office"
+   ],
+   "verbatim": [
+    "司禮監不得干預章奏。"
+   ],
+   "verbatim_english": [
+    "The Directorate of Ceremonial may not interfere in memorials."
+   ],
+   "location_in_text": "juan 1, section on eunuchs under Jiajing (Jiajing yi huan)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "Directorate of Ceremonial eunuchs",
+     "emic_label": "silijian",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "memorial influence",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "influence over memorials",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 15180,
+   "verbatim_as_answered": null,
+   "version_id": "Xiyuan zaji (Xu Xian) (16th c.) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "xiyuan_zaji_xu_xian_16th_c::0000::5",
+   "work_id": "Xiyuan zaji (Xu Xian) (16th c.)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Gentry sons first in school admission",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "family status"
+   ],
+   "verbatim": [
+    "童生入學，先盡鄉宦士夫子弟，而後及於民間富民。"
+   ],
+   "verbatim_english": [
+    "When youths enter school, the sons of local officials and gentry are first exhausted, and only then does it reach the rich commoners."
+   ],
+   "location_in_text": "juan 1, section on education officials (tixue)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "sons of local officials and gentry",
+     "emic_label": "xianghuan shifu zidi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "school admission",
+    "canonical_resource": null,
+    "resource_types": [
+     "Education"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "priority admission to local schools",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 18494,
+   "verbatim_as_answered": null,
+   "version_id": "Xiyuan zaji (Xu Xian) (16th c.) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "xiyuan_zaji_xu_xian_16th_c::0000::6",
+   "work_id": "Xiyuan zaji (Xu Xian) (16th c.)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Commoner youths barred from school",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "commoner status"
+   ],
+   "verbatim": [
+    "白丁子弟，欲進無階，乃以重賂夤緣仕宦。"
+   ],
+   "verbatim_english": [
+    "Commoner youths have no way to advance, so they use heavy bribes to curry favor with officials."
+   ],
+   "location_in_text": "juan 1, section on education officials (tixue)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "commoner youths without official status",
+     "emic_label": "baiding zidi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "school admission",
+    "canonical_resource": null,
+    "resource_types": [
+     "Education"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "access to school admission",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 18517,
+   "verbatim_as_answered": null,
+   "version_id": "Xiyuan zaji (Xu Xian) (16th c.) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "xiyuan_zaji_xu_xian_16th_c::0000::7",
+   "work_id": "Xiyuan zaji (Xu Xian) (16th c.)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Grand Secretariat chosen from Hanlin",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "Hanlin membership"
+   ],
+   "verbatim": [
+    "內閣之選，必由翰林。劉瑾變制，引用所私，至今公論不容。"
+   ],
+   "verbatim_english": [
+    "Selection to the Grand Secretariat must come from the Hanlin. Liu Jin changed the system and brought in his private favorites, and to this day public opinion does not tolerate it."
+   ],
+   "location_in_text": "juan 2, section on Yang Yiqing (Yang Sui'an)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "Hanlin officials",
+     "emic_label": "hanlin",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "Grand Secretariat appointment",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "eligibility for Grand Secretariat",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 28989,
+   "verbatim_as_answered": null,
+   "version_id": "Xiyuan zaji (Xu Xian) (16th c.) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "xiyuan_zaji_xu_xian_16th_c::0000::8",
+   "work_id": "Xiyuan zaji (Xu Xian) (16th c.)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Rank 3+ officials wear gold-thread caps",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "official rank"
+   ],
+   "verbatim": [
+    "近御製忠靖冠，為臣下燕居之服。所以明貴賤、別尊卑。三品以上飾以金線，四品以下飾以青線。"
+   ],
+   "verbatim_english": [
+    "Recently the emperor made the Zhongjing cap as a cap for officials in informal residence. It is meant to clarify noble and base and distinguish high and low. Those of the third rank and above decorate it with gold thread; those of the fourth rank and below decorate it with blue thread."
+   ],
+   "location_in_text": "juan 1, section on caps and dress (jinmao)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "officials of the third rank and above",
+     "emic_label": "sanpin yishang guanyuan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "sumptuary honor",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to gold-thread Zhongjing caps",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 17331,
+   "verbatim_as_answered": null,
+   "version_id": "Xiyuan zaji (Xu Xian) (16th c.) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "xiyuan_zaji_xu_xian_16th_c::0000::9",
+   "work_id": "Xiyuan zaji (Xu Xian) (16th c.)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Non-official families forbidden crown robes",
+   "period": {
+    "name": "early Ming (1368–1435)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "lack of official rank or imperial conferral"
+   ],
+   "verbatim": [
+    "非仕宦族有恩封者不敢用冠袍，今士民之家，遇嫁娶事，必假珠冠袍帶以榮。"
+   ],
+   "verbatim_english": [
+    "Those who were not official families with imperial conferral did not dare use crown and robe; now commoner and gentry households, on marriage occasions, invariably borrow pearl crowns, robes, and belts for glory."
+   ],
+   "location_in_text": "juan 1, section on caps and dress (jinmao)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "commoner and non-official households",
+     "emic_label": "shimin zhi jia",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "ceremonial dress",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "use of ceremonial crown and robe",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 17474,
+   "verbatim_as_answered": null,
+   "version_id": "Xiyuan zaji (Xu Xian) (16th c.) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "xiyuan_zaji_xu_xian_16th_c::0000::10",
+   "work_id": "Xiyuan zaji (Xu Xian) (16th c.)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Commoner households conscripted one in three",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "household registration"
+   ],
+   "verbatim": [
+    "有司籍民兵捍禦，率三丁抽一名為驍勇，不盈其數，捶責裏老。不得已，將不成丁者皆報為成丁。"
+   ],
+   "verbatim_english": [
+    "The authorities registered militia to defend against the rebels, generally taking one out of every three adult males and calling them brave warriors; when the quota was not filled, they beat and reproached the village elders. In desperation, they reported those not yet adult as adults."
+   ],
+   "location_in_text": "juan 1, section on Liu Liu rebellion (Liu Liu zhi luan)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "commoner households",
+     "emic_label": "minhu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "militia conscription",
+    "canonical_resource": null,
+    "resource_types": [
+     "Bodily autonomy"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "militia service duty",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 7145,
+   "verbatim_as_answered": null,
+   "version_id": "Xiyuan zaji (Xu Xian) (16th c.) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "xiyuan_zaji_xu_xian_16th_c::0000::11",
+   "work_id": "Xiyuan zaji (Xu Xian) (16th c.)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Daoist priests given top official rank",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "religious title"
+   ],
+   "verbatim": [
+    "初用邵真人，繼用陶真人，官皆極品。后妃而下，法服以從。"
+   ],
+   "verbatim_english": [
+    "At first Shao Zhenren was employed, then Tao Zhenren; both were given the highest official rank. Empress and concubines and below followed in Daoist ritual dress."
+   ],
+   "location_in_text": "juan 2, section on Jiajing emperor's Daoist devotion (Jiajing fengdao)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "Daoist priests holding the title Zhenren",
+     "emic_label": "zhenren",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "official rank",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "highest official rank",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 21191,
+   "verbatim_as_answered": null,
+   "version_id": "Xiyuan zaji (Xu Xian) (16th c.) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "xiyuan_zaji_xu_xian_16th_c::0000::12",
+   "work_id": "Xiyuan zaji (Xu Xian) (16th c.)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Palace eunuchs confined to quarters",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "palace service"
+   ],
+   "verbatim": [
+    "至文華殿，親寫禁約，令各宮內官守門者，各於本宮止宿，不得往來溷亂傳說。雖仁壽宮內官亦不得擅入矣。"
+   ],
+   "verbatim_english": [
+    "He went to the Wenhua Hall and personally wrote a prohibition, ordering the eunuch gatekeepers of each palace to stay overnight in their own palace and not to go back and forth spreading gossip. Even the eunuchs of Renshou Palace were not allowed to enter without authorization."
+   ],
+   "location_in_text": "juan 1, section on Jiajing emperor's early reign (Jiajing chuzheng)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "palace eunuchs",
+     "emic_label": "gongzhong neiguan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "freedom of movement",
+    "canonical_resource": null,
+    "resource_types": [
+     "Bodily autonomy"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "freedom of movement and communication",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 11340,
+   "verbatim_as_answered": null,
+   "version_id": "Xiyuan zaji (Xu Xian) (16th c.) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "xiyuan_zaji_xu_xian_16th_c::0000::13",
+   "work_id": "Xiyuan zaji (Xu Xian) (16th c.)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "One emperor one empress in temple",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "status as formally installed principal empress"
+   ],
+   "verbatim": [
+    "我朝祖宗以來，皆是一帝一後。今若並祔，乃從朕壞起。"
+   ],
+   "verbatim_english": [
+    "Since the founding of our dynasty, the ancestors have always had one emperor and one empress. If now they are co-enshrined, it will be starting the breach with me."
+   ],
+   "location_in_text": "juan 1, section on Empress Dowager Xiaozhuang's burial (Xiaozhuang huangtaihou)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "principal empresses",
+     "emic_label": "zheng hou",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "ritual co-enshrinement",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "co-enshrinement in the ancestral temple",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 5159,
+   "verbatim_as_answered": null,
+   "version_id": "Xiyuan zaji (Xu Xian) (16th c.) | zh.wikisource",
+   "also_serves": []
+  }
+ ]
+}

@@ -1,0 +1,609 @@
+{
+ "work_id": "Wanli wugong lu (1612)",
+ "version_id": "Wanli wugong lu (1612) | zh.wikisource",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt": "primary_source_prompt.md",
+ "retrieved_on": "2026-11-25",
+ "rules": [
+  {
+   "rule_id": "wanli_wugong_lu_1612::0000::0",
+   "work_id": "Wanli wugong lu (1612)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "South Pass allotted 699 tribute certificates",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "pass affiliation"
+   ],
+   "verbatim": [
+    "南關凡六百九十九道。"
+   ],
+   "verbatim_english": [
+    "The South Pass is allotted 699 certificates."
+   ],
+   "location_in_text": "Dong sanbian 2, Dais Shang liezhuan",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "South Pass Haxi",
+     "emic_label": "nanguan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "tribute certificates",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "allocation of 699 tribute certificates",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 8303,
+   "verbatim_as_answered": null,
+   "version_id": "Wanli wugong lu (1612) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "wanli_wugong_lu_1612::0000::1",
+   "work_id": "Wanli wugong lu (1612)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "North Pass allotted 300 tribute certificates",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "pass affiliation"
+   ],
+   "verbatim": [
+    "北關凡三百道。"
+   ],
+   "verbatim_english": [
+    "The North Pass is allotted 300 certificates."
+   ],
+   "location_in_text": "Dong sanbian 2, Dais Shang liezhuan",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "North Pass Haxi",
+     "emic_label": "beiguan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "tribute certificates",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "allocation of 300 tribute certificates",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 8313,
+   "verbatim_as_answered": null,
+   "version_id": "Wanli wugong lu (1612) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "wanli_wugong_lu_1612::0000::2",
+   "work_id": "Wanli wugong lu (1612)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "One horse tribute per certificate",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "holding tribute certificates"
+   ],
+   "verbatim": [
+    "每一道驗馬一匹入貢。"
+   ],
+   "verbatim_english": [
+    "For each certificate, one horse is inspected and submitted as tribute."
+   ],
+   "location_in_text": "Dong sanbian 2, Dais Shang liezhuan",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "Haxi certificate holders of the two passes",
+     "emic_label": "liang guan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "tribute horses",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "obligation to submit one horse per certificate",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 8320,
+   "verbatim_as_answered": null,
+   "version_id": "Wanli wugong lu (1612) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "wanli_wugong_lu_1612::0000::3",
+   "work_id": "Wanli wugong lu (1612)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Haxi road yi share trade profits",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "control of the Haxi trade route"
+   ],
+   "verbatim": [
+    "必取道海西。行夷遮道分其利。然後入中國。"
+   ],
+   "verbatim_english": [
+    "They must take the route through Haxi; the road yi block the way and share the profits, and only then enter China."
+   ],
+   "location_in_text": "Dong sanbian 2, Bu Zhai and Nalin Boluo liezhuan",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "Haxi road yi",
+     "emic_label": "xingyi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "trade profits",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to intercept and share trade profits",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 15107,
+   "verbatim_as_answered": null,
+   "version_id": "Wanli wugong lu (1612) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "wanli_wugong_lu_1612::0000::4",
+   "work_id": "Wanli wugong lu (1612)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "River yi lose trade profits to Haxi",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "trade route through Haxi"
+   ],
+   "verbatim": [
+    "必取道海西。行夷遮道分其利。然後入中國。"
+   ],
+   "verbatim_english": [
+    "They must take the route through Haxi; the road yi block the way and share the profits, and only then enter China."
+   ],
+   "location_in_text": "Dong sanbian 2, Bu Zhai and Nalin Boluo liezhuan",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "river yi traders",
+     "emic_label": "Jiangshang zhi yi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "trade profits",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to free passage and full trade profits",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 15107,
+   "verbatim_as_answered": null,
+   "version_id": "Wanli wugong lu (1612) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "wanli_wugong_lu_1612::0000::5",
+   "work_id": "Wanli wugong lu (1612)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "115+ heads earns trial zhenfu post",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "military merit (115+ heads)"
+   ],
+   "verbatim": [
+    "報捷舍餘人等。凡報擒斬一百一十五名顆以上。皆授試所鎭撫故也。"
+   ],
+   "verbatim_english": [
+    "For victory-reporting supernumeraries and others, all who report capturing or beheading 115 or more heads are appointed as trial zhenfu, according to precedent."
+   ],
+   "location_in_text": "Dong sanbian 2, Bu Zhai and Nalin Boluo liezhuan",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "victory-reporting supernumerary soldiers and others",
+     "emic_label": "baojie sheyu rendeng",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "official appointment",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "appointment as trial zhenfu",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 15008,
+   "verbatim_as_answered": null,
+   "version_id": "Wanli wugong lu (1612) | zh.wikisource",
+   "also_serves": []
+  }
+ ]
+}

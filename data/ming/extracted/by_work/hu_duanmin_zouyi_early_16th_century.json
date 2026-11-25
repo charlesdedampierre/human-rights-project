@@ -1,0 +1,3817 @@
+{
+ "work_id": "Hu Duanmin zouyi (early 16th century)",
+ "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt": "primary_source_prompt.md",
+ "retrieved_on": "2026-11-25",
+ "rules": [
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0000::0",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Military officer descendants inherit after test",
+   "period": {
+    "name": "early Ming (1368–1435)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "hereditary military status"
+   ],
+   "verbatim": [
+    "昔我太祖高皇帝優厚功臣雖定軍官子孫皆得世襲然必比試得中而後用之固不以生民膏血養無能之人也"
+   ],
+   "verbatim_english": [
+    "In the past, my Taizu Gao Huangdi treated meritorious officials generously; although he fixed that the sons and grandsons of military officers might all inherit, they still had to pass the military test before being employed, and he would not nourish incompetent men with the people's fat and blood."
+   ],
+   "location_in_text": "Memorial on reducing redundant salaries and selecting officers (Tai rong shi yi xuan jiangxiao), citing Taizu Gaohuangdi",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "military officer descendants",
+     "emic_label": "junguan zisun",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "hereditary military office",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "hereditary military office",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 3515,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0000::1",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Military officers redeem minor crimes and keep rank",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "military office"
+   ],
+   "verbatim": [
+    "若軍官有犯私罪該笞者附過收贖杖罪解見任降等叙用該罷職不叙者降充總旗該徒流者照依地里逺近發各衛充軍若建立事功不次擢用"
+   ],
+   "verbatim_english": [
+    "If a military officer commits a private crime punishable by beating, the offense is recorded and he may redeem it; if punishable by beating with a staff, he is removed from his current post and given a lower rank for employment; if he should be dismissed and not employed, he is reduced to company commander; if punishable by penal servitude or exile, he is sent according to distance to a guard as a soldier; if he establishes merit, he may be promoted out of turn."
+   ],
+   "location_in_text": "Memorial on reducing redundant salaries and selecting officers (Tai rong shi yi xuan jiangxiao), quoting the Great Ming Code",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "military officers",
+     "emic_label": "junguan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "legal exemption and office retention",
+    "canonical_resource": null,
+    "resource_types": [
+     "Legal standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "redemption of beating and retention of office for private crimes",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 3566,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0000::2",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Repeated deserters punished under law",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "military household registration"
+   ],
+   "verbatim": [
+    "軍士在迯二次三次者悉依大明律科斷"
+   ],
+   "verbatim_english": [
+    "Soldiers who desert a second or third time are all to be judged and punished according to the Great Ming Code."
+   ],
+   "location_in_text": "Memorial on reviewing military strength (Yue junshi yi xiu wubei)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "soldiers",
+     "emic_label": "junshi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "impunity for desertion",
+    "canonical_resource": null,
+    "resource_types": [
+     "Legal standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "liability to punishment for repeated desertion",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 5160,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0000::3",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Women forbidden to ride official horses",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "gender"
+   ],
+   "verbatim": [
+    "舊聞有禁官馬不許兩人並騎亦不許婦女騎坐及䭾載他物"
+   ],
+   "verbatim_english": [
+    "I have long heard there is a prohibition: official horses may not be ridden by two people together, nor may women ride them or use them to carry other goods."
+   ],
+   "location_in_text": "Memorial on Liaodong military administration, section on horse regulations",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "women",
+     "emic_label": "funü",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "use of official horses",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "use of official horses",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 42774,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0000::4",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "In-laws barred from army and government",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "marriage alliance with the imperial family"
+   ],
+   "verbatim": [
+    "國朝外戚遵奉祖宗舊制自來不曽典兵預政"
+   ],
+   "verbatim_english": [
+    "The imperial affinal kin of our dynasty have followed the old ancestral system and have never from the beginning held military command or participated in government."
+   ],
+   "location_in_text": "Memorial on urgent tasks of governance (Chen yan zhidao jiwu), passage on waioqi",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "imperial affinal kin",
+     "emic_label": "waioqi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "military command and political office",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "military command and political office",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 37381,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0000::5",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Princely orders need imperial approval",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "imperial prince establishment"
+   ],
+   "verbatim": [
+    "凡遇王府發放事務必須奏准方許奉行違者重治"
+   ],
+   "verbatim_english": [
+    "Whenever a princely household issues a matter, it must be memorialized and approved before it may be carried out; violators are to be severely punished."
+   ],
+   "location_in_text": "Memorial on Jiangxi local affairs, citing Taizong precedent on wangfu",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "princely households",
+     "emic_label": "wangfu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "independent administrative authority",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "issuing and executing orders without prior imperial approval",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 14936,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0000::6",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Silent officials impeached by censors",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "officeholding"
+   ],
+   "verbatim": [
+    "若知而不言茍延歲月者在内從監察御史在外從按察司紏舉"
+   ],
+   "verbatim_english": [
+    "If one knows and yet does not speak, merely delaying month after month, then within the capital the investigating censors and outside the capital the surveillance commissions are to impeach him."
+   ],
+   "location_in_text": "Memorial on local affairs, quoting the Great Ming Code",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "officials",
+     "emic_label": "neiwai daxiao guanyuan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "impunity for failing to report",
+    "canonical_resource": null,
+    "resource_types": [
+     "Legal standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "duty to report problems and liability to impeachment for silence",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 15098,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0001::0",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Prefects and subprefects exempt from kneeling",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "office"
+   ],
+   "verbatim": [
+    "且又立為定制知府知州見上司不行跪禮以重其職"
+   ],
+   "verbatim_english": [
+    "It was also established as a fixed rule that prefects and subprefects do not kneel before their superiors, in order to honor their office."
+   ],
+   "location_in_text": "Memorial on personnel, Guanren zeli, section on local officials",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "prefects and subprefects",
+     "emic_label": "zhifu zhizhou",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "ritual deference",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "exemption from kneeling before superiors",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 61396,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0001::1",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Collateral kin barred from noble inheritance",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "lineage, not direct descendant"
+   ],
+   "verbatim": [
+    "今争襲者曰萱曰輔曰葵則皆旁枝非林子孫其不當襲也明矣"
+   ],
+   "verbatim_english": [
+    "Those now contending for inheritance, Xuan, Fu, and Kui, are all collateral branches, not descendants of Lin; it is clear they should not inherit."
+   ],
+   "location_in_text": "Memorial on the Changhua bo Shao lineage inheritance",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "collateral branches of a noble lineage",
+     "emic_label": "pangzhi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "noble title",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to inherit a noble title",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 78334,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0001::2",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Censors forbidden to detour home on duty",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "censorial office"
+   ],
+   "verbatim": [
+    "今後御史公差俱不許枉道回家違者聽所在官司舉奏容隱的一體查究不饒"
+   ],
+   "verbatim_english": [
+    "Hereafter, censors on official business are all forbidden to detour home; violators are to be reported by the local authorities, and those who conceal it will be investigated and punished without leniency."
+   ],
+   "location_in_text": "Memorial on Liu Zan's accusation of Wang Chaoyong, imperial rescript",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "censors",
+     "emic_label": "yushi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "travel home during official business",
+    "canonical_resource": null,
+    "resource_types": [
+     "Legal standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "freedom to travel home while on official business",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 79815,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0001::3",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Unrelated accusations not accepted",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "matter not concerning oneself"
+   ],
+   "verbatim": [
+    "凡奏告不干巳事立案不行"
+   ],
+   "verbatim_english": [
+    "All accusations that do not concern oneself are to be filed and not acted upon."
+   ],
+   "location_in_text": "Memorial on Liu Zan's accusation of Wang Chaoyong, precedents section",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "petitioners and accusers",
+     "emic_label": "zougao ren",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "legal standing to accuse",
+    "canonical_resource": null,
+    "resource_types": [
+     "Legal standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to have an accusation docketed",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 79860,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0001::4",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Dismissed evaluation officials barred from appeal",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "dismissal by court evaluation"
+   ],
+   "verbatim": [
+    "朝覲考黜官不許奏復雖有重禁"
+   ],
+   "verbatim_english": [
+    "Officials dismissed at the court audience and evaluation are not permitted to petition for reinstatement, although there are severe prohibitions."
+   ],
+   "location_in_text": "Memorial on personnel, Guanren zeli, court evaluation section",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "officials dismissed after court evaluation",
+     "emic_label": "chaojin kaochu guan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "reinstatement after dismissal",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to petition for reinstatement",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 83170,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0001::5",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Official craftsmen not promoted for routine work",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "official artisan status"
+   ],
+   "verbatim": [
+    "今趙奎等嵗食官廪成此工作乃其職分豈應更加陞賞"
+   ],
+   "verbatim_english": [
+    "Now Zhao Kui and the others receive official grain year after year and complete this work; it is their duty, so how should they be further promoted and rewarded?"
+   ],
+   "location_in_text": "Memorial requesting withdrawal of promotions for craftsmen, Qi hui chengming yi quan shengde er bao zhian shu",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "official craftsmen",
+     "emic_label": "guanjiang",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "promotion and rank",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to promotion or reward for completing work",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 54962,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0001::6",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Non-Hanlin ministers barred from Grand Secretariat",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "lack of Hanlin origin"
+   ],
+   "verbatim": [
+    "大臣非翰林出身者不許推入内閣"
+   ],
+   "verbatim_english": [
+    "Ministers who are not of Hanlin origin are not permitted to be recommended into the Grand Secretariat."
+   ],
+   "location_in_text": "Memorial on Grand Secretariat and Hanlin appointments, section on Hanlin monopoly",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "ministers not of Hanlin origin",
+     "emic_label": "fei hanlin chushen dachen",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "appointment to the Grand Secretariat",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "eligibility for appointment to the Grand Secretariat",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 51512,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0001::7",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Hanlin posts reserved for first-class jinshi",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "examination rank and Hanlin training"
+   ],
+   "verbatim": [
+    "限定翰林院官必是進士第一甲及庶吉士原係内閣取中教養之人為其門生者方得選用"
+   ],
+   "verbatim_english": [
+    "It was stipulated that Hanlin officials must be first-class jinshi or Hanlin bachelors originally selected and trained by the Grand Secretariat as its disciples before they could be chosen."
+   ],
+   "location_in_text": "Memorial on Grand Secretariat and Hanlin appointments, section on Hanlin monopoly",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "first-class jinshi and Hanlin bachelors",
+     "emic_label": "jinshi diyi jia ji shujishi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "appointment to the Hanlin Academy",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "eligibility for appointment to the Hanlin Academy",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 51391,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0001::8",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Shop households conscripted for government supplies",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "registered shop household"
+   ],
+   "verbatim": [
+    "上元江寧二縣顔料舖户陳鑑謝雨等連名狀告鑑等賣物當行編充前役遞年各衙門賠累消乏"
+   ],
+   "verbatim_english": [
+    "Chen Jian, Xie Yu, and others, pigment shop households of Shangyuan and Jiangning counties, jointly complained that they were enrolled in the previous service for selling goods and year after year suffered losses in the various offices."
+   ],
+   "location_in_text": "Memorial on Nanjing Ministry of Works purchases, complaint of Shangyuan and Jiangning shop households",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "pigment shop households",
+     "emic_label": "yanliao puhu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "corvée supply service",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "exemption from government supply service",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 63616,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0001::9",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "High civil officials must recommend prefects",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "civil office and rank"
+   ],
+   "verbatim": [
+    "是在京在外有材識敏達操存端謹志慕循良堪任知府的著兩京文職三品以上官各將平昔所知疏名上薦"
+   ],
+   "verbatim_english": [
+    "Those in the capital and the provinces who are intelligent, prudent, and aspire to good governance and are fit to serve as prefects: civil officials of the third rank and above in the two capitals are each to recommend by name those they have known."
+   ],
+   "location_in_text": "Memorial responding to the edict on recommending prefects",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "capital and provincial civil officials of the third rank and above",
+     "emic_label": "liangjing wenzhi sanpin yishang guan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "recommendation duty",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "duty to recommend candidates for prefect",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 62522,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0002::0",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Native offices may be hereditary",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "native office status"
+   ],
+   "verbatim": [
+    "我祖宗庸建爾各土官衙門原許世襲"
+   ],
+   "verbatim_english": [
+    "Our ancestors established each native official office and originally permitted hereditary succession."
+   ],
+   "location_in_text": "juan 10, Memorial on Muslims entering the border, section on Mangbu native officials",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "native officials",
+     "emic_label": "tuguan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "hereditary native office",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "hereditary succession to native office",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 101540,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0002::1",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Native officials exempt from capital visit",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "native office status"
+   ],
+   "verbatim": [
+    "其有訟則速為之勘剖該襲則早為勘保而不必其至京"
+   ],
+   "verbatim_english": [
+    "If they have litigation, quickly investigate and decide; if succession is due, early verify and guarantee it, and they need not come to the capital."
+   ],
+   "location_in_text": "juan 9, 'Yu tuyi' (Managing native barbarians)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "native officials",
+     "emic_label": "tuguan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "obligation to visit capital",
+    "canonical_resource": null,
+    "resource_types": [
+     "Legal standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "exemption from coming to capital for succession",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 95001,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0002::2",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Native officials must report marriages",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "native office status"
+   ],
+   "verbatim": [
+    "宜令土官娶妻生子及妻喪再娶子䘮續生俱遞申合于上司"
+   ],
+   "verbatim_english": [
+    "It should be ordered that native officials, when taking wives and having sons, and when a wife dies and they remarry or a son dies and they have further sons, all report successively to the superior office."
+   ],
+   "location_in_text": "juan 9, 'Yu tuyi' (Managing native barbarians)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "native officials",
+     "emic_label": "tuguan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "reporting of marriages and births",
+    "canonical_resource": null,
+    "resource_types": [
+     "Legal standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "duty to report marriages and births",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 95253,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0002::3",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Rebel native officials attacked by neighbors",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "native office status"
+   ],
+   "verbatim": [
+    "其若仇殺不聽分解及為叛亂兼併者則命其隣黨合而征之"
+   ],
+   "verbatim_english": [
+    "If they engage in vendetta and do not listen to mediation, or rebel and annex, then order their neighboring groups to unite and attack them."
+   ],
+   "location_in_text": "juan 9, 'Yu tuyi' (Managing native barbarians)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "native officials",
+     "emic_label": "tuguan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "territorial autonomy",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "territorial autonomy",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": false,
+   "verbatim_check": "not found",
+   "verbatim_offset": null,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0002::4",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Native chief offices may self-administer",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "native chief office status"
+   ],
+   "verbatim": [
+    "爾能各守其地土管束其人民而供其差發三年之内保無一人作亂者聽爾逕屬布政司或四川或貴州皆隨爾所願再不上立府治以管束爾等"
+   ],
+   "verbatim_english": [
+    "If you can each guard your territory, control your people, and provide your corvée, and guarantee that no one rebels within three years, you may directly belong to the provincial administration, whether Sichuan or Guizhou, according to your wish; no prefecture will be established above to control you."
+   ],
+   "location_in_text": "juan 10, Memorial on Muslims entering the border, section on Mangbu native officials",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "four native chief offices",
+     "emic_label": "sizhangguansi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "direct provincial administration",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to direct provincial administration",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": false,
+   "verbatim_check": "not found",
+   "verbatim_offset": null,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0002::5",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Rebel chief office collectively punished",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "native chief office status"
+   ],
+   "verbatim": [
+    "三年之内若有一人作亂則三人共滅之所分其地"
+   ],
+   "verbatim_english": [
+    "If within three years one person rebels, the three others shall together destroy him and divide his land."
+   ],
+   "location_in_text": "juan 10, Memorial on Muslims entering the border, section on Mangbu native officials",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "four native chief offices",
+     "emic_label": "sizhangguansi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "territory",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to retain territory",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 101785,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0002::6",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Native headmen promoted for quelling rebellion",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "native office status"
+   ],
+   "verbatim": [
+    "有能為我官府定亂功多者即陞其官安撫宣撫以上皆可漸得"
+   ],
+   "verbatim_english": [
+    "Anyone who can quell disorder for our government with much merit shall have his office raised; pacification commissioners and above may all be gradually obtained."
+   ],
+   "location_in_text": "juan 10, Memorial on Muslims entering the border, section on Mangbu native officials",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "native officials",
+     "emic_label": "tuguan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "promotion",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to promotion",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 101805,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0002::7",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Wasteland reclaimers tax-exempt forever",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "reclaiming wasteland"
+   ],
+   "verbatim": [
+    "今若查比北直欽奉太宗皇帝聖旨事理聴令各屯原額抛荒及空閑地土不拘土客官民軍舍盡力開墾永不起科則有利無害而人樂於興種矣"
+   ],
+   "verbatim_english": [
+    "If now, following the precedent of the North Zhili region and the imperial instruction of Emperor Taizong, all original and abandoned or vacant lands in the military colonies, regardless of local or guest officials, commoners, or military households, are allowed to be reclaimed with full effort and never taxed, then there will be benefit without harm and people will be happy to cultivate."
+   ],
+   "location_in_text": "juan 9, 'Zu bian chu' (Sufficient border storage), first method 'Guang tun zhong'",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "local and guest officials, commoners, and military households",
+     "emic_label": "tuke guanmin junshe",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "tax exemption",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "exemption from tax",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": false,
+   "verbatim_check": "not found",
+   "verbatim_offset": null,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0002::8",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Exiled convicts assigned as military servants",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "exile status"
+   ],
+   "verbatim": [
+    "至於南方謫彼充軍為民人犯宜責拘解當房眞正家小到彼盡撥各武職員下作為伴當責之收管使其開種而照名代出本處軍伴操守則彼勢難逃而人可漸多種可漸廣矣"
+   ],
+   "verbatim_english": [
+    "As for criminals in the south sentenced to military exile or commoner status, they should be ordered to be arrested and sent with their true household members to that place, all assigned under military officers as servants, ordered to supervise them and make them cultivate; and in place of their names they shall provide local military companions for garrison duty. Then they will find it hard to escape and people can gradually increase and cultivation can gradually expand."
+   ],
+   "location_in_text": "juan 9, 'Zu bian chu' (Sufficient border storage), first method 'Guang tun zhong'",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "convicts exiled to military service or commoner status",
+     "emic_label": "zhechongjun weimin renfan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "personal freedom",
+    "canonical_resource": null,
+    "resource_types": [
+     "Bodily autonomy"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to personal freedom",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 96188,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0002::9",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Salt boilers restricted to licensed buyers",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "salt production"
+   ],
+   "verbatim": [
+    "灶煎私鹽宜於出塲總路設立闗市守把止許賣與商人有引之人"
+   ],
+   "verbatim_english": [
+    "Private salt boiled by salt households should have checkpoints set up on the main roads from the salt fields, only permitting sale to licensed merchants."
+   ],
+   "location_in_text": "juan 9, 'Zu bian chu' (Sufficient border storage), second method 'Xing yan li'",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "salt boilers",
+     "emic_label": "zaoding",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "salt trade",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to sell salt",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 115092,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0002::10",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Local buyers need salt license",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "local residence"
+   ],
+   "verbatim": [
+    "本處軍民願買者亦湏納官得引始聴"
+   ],
+   "verbatim_english": [
+    "Local military households and commoners who wish to buy must also pay the government and obtain a license before being allowed to do so."
+   ],
+   "location_in_text": "juan 9, 'Zu bian chu' (Sufficient border storage), second method 'Xing yan li'",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "local military households and commoners",
+     "emic_label": "benchu junmin",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "salt purchase",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to buy salt",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 115119,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0002::11",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Tribute envoys limited to fifteen",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "tribute mission"
+   ],
+   "verbatim": [
+    "但今毎起入闗止許十人多不過十五人其多餘人數勒令回國"
+   ],
+   "verbatim_english": [
+    "But now each tribute mission entering the pass is permitted only ten people, at most no more than fifteen; the extra people are ordered to return to their country."
+   ],
+   "location_in_text": "juan 10, Memorial on Muslims entering the border, section on tribute regulations",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "tribute envoys",
+     "emic_label": "gongshi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "entry into China",
+    "canonical_resource": null,
+    "resource_types": [
+     "Legal standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to enter China",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 109662,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0002::12",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Disobedient tribute envoys punished",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "tribute mission"
+   ],
+   "verbatim": [
+    "敢有似前驕縱不聽約束者輕則編置兩廣重則斬首地方"
+   ],
+   "verbatim_english": [
+    "Anyone who dares, as before, to be arrogant and disobedient will, if the case is light, be settled in Guangdong and Guangxi; if heavy, be beheaded locally."
+   ],
+   "location_in_text": "juan 10, Memorial on Muslims entering the border, section on tribute regulations",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "tribute envoys",
+     "emic_label": "gongshi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "life",
+    "canonical_resource": null,
+    "resource_types": [
+     "Bodily autonomy"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to life",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 109734,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0002::13",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Military office holders may redeem by rice",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "military office"
+   ],
+   "verbatim": [
+    "如新例軍職立功者許贖米五十石即令還職"
+   ],
+   "verbatim_english": [
+    "As in the new regulation, military office holders who achieve merit are permitted to redeem themselves with fifty shi of rice and are immediately ordered to return to office."
+   ],
+   "location_in_text": "juan 9, 'Zheng miu wu' (Correcting errors)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "military office holders",
+     "emic_label": "junzhi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "office",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to return to office",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 97284,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0002::14",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Border military officials exempt from transfer",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "border garrison office"
+   ],
+   "verbatim": [
+    "宜令巡撫量罰邉糧若干或令降級或令減俸就彼差操免其調衞"
+   ],
+   "verbatim_english": [
+    "It should be ordered that the grand coordinator assess a fine of border grain, or order demotion, or order salary reduction, and let them serve there, exempting them from transfer to another guard."
+   ],
+   "location_in_text": "juan 9, 'Zheng miu wu' (Correcting errors)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "border garrison military officials",
+     "emic_label": "bianwei wuzhi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "exemption from transfer",
+    "canonical_resource": null,
+    "resource_types": [
+     "Legal standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "exemption from transfer",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 97400,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0002::15",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Officials punished for relatives' false promotion",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "official status"
+   ],
+   "verbatim": [
+    "其有聽容子孫弟姪夤緣似前冒陞者文官除名再不叙用武職掲黄永不許襲"
+   ],
+   "verbatim_english": [
+    "If any allow their sons, grandsons, younger brothers, or nephews to use connections to falsely obtain promotion as before, civil officials shall be removed from the rolls and never employed again; military officials shall be yellow-registered and never permitted to inherit."
+   ],
+   "location_in_text": "juan 9, 'Jue yuan' (Cutting off the source)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "civil and military officials",
+     "emic_label": "wenguan wuzhi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "office and inheritance",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to office and inheritance",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": false,
+   "verbatim_check": "not found",
+   "verbatim_offset": null,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0002::16",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Cattle households supply ten men per cow",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "cattle-raising household"
+   ],
+   "verbatim": [
+    "額養黃犍母牛共四百二十一隻毎隻取人丁十丁餧養共占人丁四千二百一十丁"
+   ],
+   "verbatim_english": [
+    "The established quota of yellow oxen and cows totals 421 head; each head requires ten adult males to feed it, occupying 4,210 adult males in total."
+   ],
+   "location_in_text": "juan 10, Memorial on cattle households in Yangzhou, Lu, Fengyang, and Chu",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "cattle-raising households",
+     "emic_label": "niuhu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "corvée labor",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "duty to provide ten men per cow",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": false,
+   "verbatim_check": "not found",
+   "verbatim_offset": null,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0002::17",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Newly submitted people receive aid",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "new submission"
+   ],
+   "verbatim": [
+    "其新附願歸原土者聽歸原土其不願歸不敢歸者措給牛緞種子聽其趂時耕牧為築城池堅固約以世為我臣不侵不叛"
+   ],
+   "verbatim_english": [
+    "Newly submitted people who wish to return to their original land may do so; those unwilling or afraid to return shall be provided with cattle, cloth, and seed, allowed to farm and pasture in season, and city walls shall be built for them, with a covenant that they shall forever be our subjects and not invade or rebel."
+   ],
+   "location_in_text": "juan 10, Memorial on Muslims entering the border, section on surrendered people",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "newly submitted people",
+     "emic_label": "xinfu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "material aid",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to material aid and protection",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 111093,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0002::18",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Military colony families may keep harvest",
+   "period": {
+    "name": "early Ming (1368–1435)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1404,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "military colony household"
+   ],
+   "verbatim": [
+    "又查出水樂二年令各衛所屯田官員軍餘家人自願耕種不拘頃畝任其開墾子粒自收不許比較"
+   ],
+   "verbatim_english": [
+    "Also, it was found that in the second year of Yongle it was ordered that officials and surplus family members of military colonies who voluntarily cultivated could cultivate without limit to the acreage, keep the grain themselves, and not be subject to comparison."
+   ],
+   "location_in_text": "juan 9, 'Zu bian chu' (Sufficient border storage), first method 'Guang tun zhong'",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "military colony officials and surplus military family members",
+     "emic_label": "tuntian guanyuan junyu jiaren",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "grain harvest",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to keep harvest without comparison",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 114777,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0002::19",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Border military households tax-exempt",
+   "period": {
+    "name": "early Ming (1368–1435)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1404,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "border military household"
+   ],
+   "verbatim": [
+    "及令大同宣府遼東陜西沿邉空閑之處許官軍户下人丁儘力耕種免納子粒"
+   ],
+   "verbatim_english": [
+    "And it was ordered that in the vacant border lands of Datong, Xuanfu, Liaodong, and Shaanxi, subordinate people of officials and military households were permitted to cultivate with full effort and exempted from grain tax."
+   ],
+   "location_in_text": "juan 9, 'Zu bian chu' (Sufficient border storage), first method 'Guang tun zhong'",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "subordinate people of officials and military households",
+     "emic_label": "guanjun huxia rending",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "grain tax",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "exemption from grain tax",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 114816,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "hu_duanmin_zouyi_early_16th_century::0002::20",
+   "work_id": "Hu Duanmin zouyi (early 16th century)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "False merit claimants beheaded",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "false merit claim"
+   ],
+   "verbatim": [
+    "今後官舍軍民人等敢有再圖以前奏帶冒功陞職者必行斬首地方"
+   ],
+   "verbatim_english": [
+    "From now on, if officials, military households, commoners, or others dare again to seek to falsely claim merit and be promoted as before, they shall certainly be beheaded locally."
+   ],
+   "location_in_text": "juan 9, 'Jue yuan' (Cutting off the source)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "officials, military households, and commoners",
+     "emic_label": "guanshe junmin rendeng",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "life",
+    "canonical_resource": null,
+    "resource_types": [
+     "Bodily autonomy"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to life",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 97098,
+   "verbatim_as_answered": null,
+   "version_id": "Hu Duanmin zouyi (early 16th century) | zh.wikisource",
+   "also_serves": []
+  }
+ ]
+}

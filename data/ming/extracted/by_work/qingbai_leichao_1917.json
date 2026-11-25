@@ -1,0 +1,6329 @@
+{
+ "work_id": "Qingbai leichao (1917)",
+ "version_id": "Qingbai leichao (1917) | zh.wikisource",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt": "primary_source_prompt.md",
+ "retrieved_on": "2026-11-25",
+ "rules": [
+  {
+   "rule_id": "qingbai_leichao_1917::0000::0",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Song village exempt from grain and cloth tribute",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "residence in an isolated mountain village"
+   ],
+   "verbatim": [
+    "自宋以來，歷元、明迄國朝，村人曾無斗粟尺帛之供，而地方官以其負嵎，不易征勦，亦竟純事放任不加干涉。"
+   ],
+   "verbatim_english": [
+    "From the Song dynasty onward, through the Yuan and Ming down to the present dynasty, the villagers have never supplied a peck of grain or a bolt of cloth, and because the local officials considered their stronghold difficult to attack, they simply left them alone without interference."
+   ],
+   "location_in_text": "Geography, Songcun",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "Song village residents",
+     "emic_label": "Songcun cunren",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "grain and cloth tribute",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "exemption from grain and cloth tribute",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 50337,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0002::0",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Ming court officials denied horses in Forbidden City",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "official status at court"
+   ],
+   "verbatim": [
+    "明制，朝臣皆自左右長安門步行至午門，從無賜禁城騎馬者，故閣臣沈鯉扶病入掖垣，屢至顛仆。"
+   ],
+   "verbatim_english": [
+    "Under the Ming system, all court officials walked from the Left and Right Chang'an Gates to the Wu Gate; none were ever granted the privilege of riding a horse inside the Forbidden City, so the Grand Secretary Shen Li, when ill, entered the palace precincts and repeatedly stumbled."
+   ],
+   "location_in_text": "section Chaoma jianyu zhi ci (Court horses and sedan chairs), Ming-Qing comparison",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "court officials",
+     "emic_label": "chaochen",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "right to ride a horse in imperial city",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to ride a horse into the Forbidden City",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 152302,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0003.1::0",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Eunuchs schooled in Inner School",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "castration and palace service"
+   ],
+   "verbatim": [
+    "明制：內監入選，例入內書堂讀書。凡收入宮中年十歲上下者，二三百人，入內書堂讀書。"
+   ],
+   "verbatim_english": [
+    "Ming system: when eunuchs are selected, they customarily enter the Inner School to study. All those taken into the palace around ten years old, two or three hundred people, enter the Inner School to study."
+   ],
+   "location_in_text": "Section 'Gaozong gai neijian dushu zhi zhi' (Gaozong changes the system of eunuch schooling)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "palace eunuchs",
+     "emic_label": "neijian",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "education",
+    "canonical_resource": null,
+    "resource_types": [
+     "Education"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "education in the Inner School",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 213012,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0003.1::1",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Yangtze fishermen tribute shad annually",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "occupation (fishing)"
+   ],
+   "verbatim": [
+    "長江漁船，每歲四月，向有貢獻鰣魚之例，沿明制也。"
+   ],
+   "verbatim_english": [
+    "Yangtze fishing boats had, every year in the fourth month, the established practice of contributing shad, following the Ming system."
+   ],
+   "location_in_text": "Section 'Tezhi mian gong Changjiang shiyu' (Special edict exempting tribute of Yangtze shad)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "Yangtze fishing boats/fishermen",
+     "emic_label": "Changjiang yuchuan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "shad tribute",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "annual tribute of shad",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 201256,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0003.1::2",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Commoners pay fine rice tribute to princely households",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "residence in specified counties"
+   ],
+   "verbatim": [
+    "蓋事起於明，明以此貢王府之用，相傳廚房米為王所食，宮眷米為妃嬪所食。"
+   ],
+   "verbatim_english": [
+    "This practice began in the Ming; the Ming used it as tribute for the use of princely households. It was said that the kitchen rice was eaten by the prince and the palace-consort rice by the consorts."
+   ],
+   "location_in_text": "Section 'Guangdong gong mi' (Guangdong tribute rice)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "commoners in Panyu, Huaxian, and Yangchun counties",
+     "emic_label": "min",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "fine white rice",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "tribute of fine white rice",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 200963,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0004.1::0",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Wu people pay extra winter rice tax",
+   "period": {
+    "name": "early Ming (1368–1435)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "regional origin (Wu)"
+   ],
+   "verbatim": [
+    "明初，虐待吳人，民田每畝，於丁糧之外，別徵冬米，後謂之漕，官書尚稱米，所謂正兌米、改兌米是也。"
+   ],
+   "verbatim_english": [
+    "In the early Ming, the Wu people were harshly treated: for each mu of private land, in addition to the land and poll tax, winter rice was separately levied; later this was called cao, though official documents still called it rice, namely the so-called zhengdui rice and gaidui rice."
+   ],
+   "location_in_text": "Su cao section, early Ming taxation of Wu people",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "people of Wu (Jiangnan/Suzhou region)",
+     "emic_label": "wuren",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "exemption from extra winter rice levy",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "exemption from extra winter rice levy",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 264119,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0004.1::1",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Menials denied white grain",
+   "period": {
+    "name": "early Ming (1368–1435)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "servile/low status"
+   ],
+   "verbatim": [
+    "其始，宮府、親藩、大官、閹宦皆食白糧，後漸減省，不令廝養同享精鑿之奉，乃改若干白糧之額為米。"
+   ],
+   "verbatim_english": [
+    "At first, the palace households, imperial princes, high officials, and eunuchs all ate white grain; later it was gradually reduced, and menials were not allowed to share the same finely polished food, so some white-grain quotas were converted to ordinary rice."
+   ],
+   "location_in_text": "Su cao section, white grain (bailiang)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "menials",
+     "emic_label": "siyang",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "access to white grain (fine rice)",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "access to white grain",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 264178,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0004.1::2",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Poor military households bear transport corvée",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "wealth/poverty within military households"
+   ],
+   "verbatim": [
+    "時富軍營脫，貧軍充運行，月糧又不時給，漕胥陋規多，軍每稱貸以應之。"
+   ],
+   "verbatim_english": [
+    "At that time wealthy soldiers managed to evade, while poor soldiers were assigned to transport duty; their monthly rations were also not paid on time, and the grain-transport clerks had many irregular fees, so soldiers often borrowed to meet them."
+   ],
+   "location_in_text": "Cai Xiangmin chu cao bi section, late Ming military transport",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "poor military households",
+     "emic_label": "pinjun",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "exemption from grain transport corvée",
+    "canonical_resource": null,
+    "resource_types": [
+     "Bodily autonomy"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "exemption from grain transport corvée",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 263434,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0004.1::3",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Wealthy military households evade transport corvée",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "wealth/poverty within military households"
+   ],
+   "verbatim": [
+    "時富軍營脫，貧軍充運行，月糧又不時給，漕胥陋規多，軍每稱貸以應之。"
+   ],
+   "verbatim_english": [
+    "At that time wealthy soldiers managed to evade, while poor soldiers were assigned to transport duty; their monthly rations were also not paid on time, and the grain-transport clerks had many irregular fees, so soldiers often borrowed to meet them."
+   ],
+   "location_in_text": "Cai Xiangmin chu cao bi section, late Ming military transport",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "wealthy military households",
+     "emic_label": "fujun",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "exemption from grain transport corvée",
+    "canonical_resource": null,
+    "resource_types": [
+     "Bodily autonomy"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "exemption from grain transport corvée",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 263434,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0004::0",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Wu people pay extra winter rice",
+   "period": {
+    "name": "early Ming (1368–1435)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "regional origin"
+   ],
+   "verbatim": [
+    "明初，虐待吳人，民田每畝，於丁糧之外，別徵冬米，後謂之漕，官書尚稱米，所謂正兌米、改兌米是也。"
+   ],
+   "verbatim_english": [
+    "In the early Ming, the people of Wu were treated harshly: for each mu of private land, in addition to the ding and grain taxes, winter rice was separately levied; later this was called cao, though official documents still call it rice—the so-called zhengdui rice and gaidui rice."
+   ],
+   "location_in_text": "Su cao (Su grain transport), opening paragraph",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "people of Wu",
+     "emic_label": "Wuren",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "extra winter rice levy",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "exemption from extra winter rice levy",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 264119,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0004::1",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Wealthy soldiers escape grain transport",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "wealth within the military"
+   ],
+   "verbatim": [
+    "時富軍營脫，貧軍充運行，月糧又不時給，漕胥陋規多，軍每稱貸以應之。"
+   ],
+   "verbatim_english": [
+    "At that time wealthy soldiers managed to evade service, while poor soldiers were filled into transport duty; monthly grain rations were also not paid on time, and the petty exactions of grain-transport clerks were many, so soldiers often borrowed to meet them."
+   ],
+   "location_in_text": "Cao bi (Grain transport abuses), paragraph on late Ming military transport",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "wealthy soldiers",
+     "emic_label": "fujun",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "exemption from grain transport",
+    "canonical_resource": null,
+    "resource_types": [
+     "Legal standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "exemption from grain transport service",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 263434,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0004::2",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Poor soldiers forced into grain transport",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "wealth within the military"
+   ],
+   "verbatim": [
+    "時富軍營脫，貧軍充運行，月糧又不時給，漕胥陋規多，軍每稱貸以應之。"
+   ],
+   "verbatim_english": [
+    "At that time wealthy soldiers managed to evade service, while poor soldiers were filled into transport duty; monthly grain rations were also not paid on time, and the petty exactions of grain-transport clerks were many, so soldiers often borrowed to meet them."
+   ],
+   "location_in_text": "Cao bi (Grain transport abuses), paragraph on late Ming military transport",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "poor soldiers",
+     "emic_label": "pinjun",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "exemption from grain transport",
+    "canonical_resource": null,
+    "resource_types": [
+     "Legal standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "exemption from grain transport service",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 263434,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0006::0",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Examination candidates restricted to home prefecture",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "household registration"
+   ],
+   "verbatim": [
+    "明制設科取士，士子起家應童子試，即有籍。籍有儒、官、民、軍、醫、匠之屬，分別流品，以試於其郡，即不得就他郡試。"
+   ],
+   "verbatim_english": [
+    "Under the Ming system of examinations, when a candidate began by taking the child examination, he already had a household registration. Registrations were of the Confucian, official, commoner, military, medical, and artisan types, distinguishing status streams; he took the examination in his own prefecture and was not permitted to take it in another prefecture."
+   ],
+   "location_in_text": "Kaoshi zhi jiguan (Examination registration), Ming examination registration system",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "examination candidates",
+     "emic_label": "shizi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "examination eligibility outside home prefecture",
+    "canonical_resource": null,
+    "resource_types": [
+     "Education"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to sit examinations in another prefecture",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 345071,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0008::0",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Connected exam candidates buy success",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "wealth and connections"
+   ],
+   "verbatim": [
+    "科場之事，明季即有以關節進者。每科五六月間，房考就聘之期，則先為道地，或晉謁，或為之行金以賄諸上臺，使得棘闈之聘，後分房驗取，如操券而得也，每榜發，不下數十人。"
+   ],
+   "verbatim_english": [
+    "In the examination field, already in the late Ming there were those who advanced through connections. In the fifth and sixth months of each examination cycle, when the time came to appoint the room examiners, they would first lay the groundwork, either by visiting them or by sending money to bribe the higher authorities so that they would be appointed to the examination hall; later, when the papers were divided among the rooms and graded, they would obtain success as if holding a contract, and at each announcement of results there were no fewer than several dozen such people."
+   ],
+   "location_in_text": "Shunzhi jiawu yiqian kechang an (Examination cases before Shunzhi jiawu), discussion of late Ming examination fraud",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "examination candidates using connections and bribes",
+     "emic_label": "yi guanjie jin zhe",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "examination success",
+    "canonical_resource": null,
+    "resource_types": [
+     "Education"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "admission through examinations",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 486817,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0008::1",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Ming exam cheats lightly punished",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "examination fraud"
+   ],
+   "verbatim": [
+    "明代程敏政、唐寅之事，沈同和、趙鳴陽之事，關節槍替，經人舉發，無過蹉跌而止。"
+   ],
+   "verbatim_english": [
+    "In the Ming dynasty, in the cases of Cheng Minzheng and Tang Yin, and of Shen Tonghe and Zhao Mingyang, involving connections and substitutes, when these were exposed by others, the matter went no further than a stumble."
+   ],
+   "location_in_text": "Shunzhi dingyou Shuntian kechang an (Shuntian examination case of Shunzhi dingyou), opening discussion of Ming examination cases",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "examination candidates who used connections or substitutes",
+     "emic_label": "guanjie qiangti",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "leniency in punishment for examination fraud",
+    "canonical_resource": null,
+    "resource_types": [
+     "Legal standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "lenient punishment for examination fraud",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 488045,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0012.1::0",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Kong descendants preferred for Qufu magistrate",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "descent from Confucius"
+   ],
+   "verbatim": [
+    "山東曲阜縣，向由衍聖公保選孔氏子孫中之諳習治體者，任知縣事，蓋明例，而本朝因之者也。"
+   ],
+   "verbatim_english": [
+    "In Shandong's Qufu County, it was formerly the practice for the Duke for Fulfilling the Sage to select from among the descendants of Confucius those versed in the principles of governance to serve as county magistrate; this was a Ming rule, and our dynasty has followed it."
+   ],
+   "location_in_text": "改孔氏族人宰曲阜縣之例 (Changing the rule for Kong clan members governing Qufu county)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "descendants of Confucius",
+     "emic_label": "Kong shi zisun",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "Qufu county magistracy",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "eligibility for appointment as Qufu county magistrate",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 698550,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0012.1::1",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Nobles and commissioners appointed as seal-holding commanders",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "noble or military commission rank"
+   ],
+   "verbatim": [
+    "明以公侯伯都督掛印，充各處總兵官，國朝仍明之舊而損益之。"
+   ],
+   "verbatim_english": [
+    "The Ming appointed dukes, marquises, earls, and chief military commissioners to hold seals and serve as regional commanders in various places; our dynasty has followed the Ming precedent with modifications."
+   ],
+   "location_in_text": "掛印總兵 (Seal-holding regional commanders)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "dukes, marquises, earls, and chief military commissioners",
+     "emic_label": "gong hou bo dudu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "seal-holding regional command",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "appointment as regional commander with seal",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 705918,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0013::0",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Native chieftain offices hereditary",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "hereditary native office"
+   ],
+   "verbatim": [
+    "滇、黔、蜀、桂有土司，官皆世襲，大率沿明之舊。"
+   ],
+   "verbatim_english": [
+    "In Yunnan, Guizhou, Sichuan, and Guangxi there are native chieftains; their offices are all hereditary, largely following the old Ming system."
+   ],
+   "location_in_text": "Tusi guanzhi (Native chieftain offices), opening",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "native chieftains",
+     "emic_label": "tusi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "office succession",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "hereditary succession to office",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 709786,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0013::1",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Touring censors may impeach governors",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "office"
+   ],
+   "verbatim": [
+    "明時雖有巡按，然御史秩卑，雖許其參劾督撫，然巡按果有不職，督撫亦得參劾，相維相制，故無大害。"
+   ],
+   "verbatim_english": [
+    "In Ming times there were indeed touring censors, but the censors' rank was low; although they were permitted to impeach provincial governors, if a touring censor was incompetent, the governors could also impeach him, so that each checked the other and no great harm resulted."
+   ],
+   "location_in_text": "Xu Lizhai jianzhi jian xunan (Xu Lizhai advises against appointing touring censors), discussion of Ming touring censors",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "touring censors",
+     "emic_label": "xunan yushi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "impeachment authority",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to impeach provincial governors",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 758062,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0013::2",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Governors may impeach touring censors",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "office"
+   ],
+   "verbatim": [
+    "明時雖有巡按，然御史秩卑，雖許其參劾督撫，然巡按果有不職，督撫亦得參劾，相維相制，故無大害。"
+   ],
+   "verbatim_english": [
+    "In Ming times there were indeed touring censors, but the censors' rank was low; although they were permitted to impeach provincial governors, if a touring censor was incompetent, the governors could also impeach him, so that each checked the other and no great harm resulted."
+   ],
+   "location_in_text": "Xu Lizhai jianzhi jian xunan (Xu Lizhai advises against appointing touring censors), discussion of Ming touring censors",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "provincial governors",
+     "emic_label": "dufu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "impeachment authority",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to impeach touring censors",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 758062,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0017::0",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Officials barred from home province",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "native province"
+   ],
+   "verbatim": [
+    "蓋官吏之不能筮仕本省，在明已然。"
+   ],
+   "verbatim_english": [
+    "For officials' inability to take up office in their home province was already so in the Ming."
+   ],
+   "location_in_text": "Kedi keguan (Guest emperor, guest official)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "officials",
+     "emic_label": "guanli",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "official posts in home province",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "appointment to office in native province",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 936116,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0017::1",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Miao chieftains hereditary and autonomous",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "indigenous chieftaincy"
+   ],
+   "verbatim": [
+    "治之之法，自元、明以來，每用羈縻政策，官其酋長，仍其舊俗，設宣慰、宣撫、招討、安撫長官等諸土司，及土府、土州縣，並令其世襲，掌自治權。"
+   ],
+   "verbatim_english": [
+    "The method of governing them, from Yuan and Ming times, was generally to use a loose-rein policy: appointing their chieftains as officials, following their old customs, establishing offices such as Xuanwei, Xuanfu, Zhaotao, and Anfu commissioners, as well as native prefectures and counties, and allowing them to inherit the office and hold autonomous power."
+   ],
+   "location_in_text": "Miaozu tusi zhi youlai (Origin of Miao native offices)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "Miao chieftains",
+     "emic_label": "Miao zu qiu zhang",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "political power over Miao areas",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "hereditary office and autonomous rule",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 961899,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0017::2",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Ming granted Buddhist titles to Fan leaders",
+   "period": {
+    "name": "early Ming (1368–1435)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "tribal religious affiliation"
+   ],
+   "verbatim": [
+    "以其崇尚佛教也，授以國師、禪師名號。"
+   ],
+   "verbatim_english": [
+    "Because they revered Buddhism, [the Ming] granted them the titles of National Preceptor and Chan Master."
+   ],
+   "location_in_text": "Qinghai fanzu (Qinghai Fan tribes)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "Tibetan tribal people (Fan)",
+     "emic_label": "Fan zu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "religious titles",
+    "canonical_resource": null,
+    "resource_types": [
+     "Religious standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "titles of National Preceptor and Chan Master",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 957936,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0017::3",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Fan tribes kept separate",
+   "period": {
+    "name": "early Ming (1368–1435)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "tribal division"
+   ],
+   "verbatim": [
+    "以其強大易亂也，使分部不相統屬。"
+   ],
+   "verbatim_english": [
+    "Because they were strong and prone to disorder, [the Ming] made their divisions not subordinate to one another."
+   ],
+   "location_in_text": "Qinghai fanzu (Qinghai Fan tribes)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "Tibetan tribal people (Fan)",
+     "emic_label": "Fan zu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "unified political authority",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "unified command over all Fan tribes",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 957954,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0017::4",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Taoist priests allowed as court musicians",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "religious affiliation"
+   ],
+   "verbatim": [
+    "國初，沿明例，以道士充太常寺樂官。"
+   ],
+   "verbatim_english": [
+    "At the beginning of the dynasty, following the Ming precedent, Taoist priests were used to fill the post of music officials in the Court of Imperial Sacrifices."
+   ],
+   "location_in_text": "Gechu daoshi chong yueguan (Abolishing Taoists as music officials)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "Taoist priests",
+     "emic_label": "daoshi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "court music office",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "appointment as music official in Court of Imperial Sacrifices",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 977380,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0017::5",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Ming granted red robes to Dharma kings",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "religious title"
+   ],
+   "verbatim": [
+    "蓋明代諸法王皆賜紅綺禪衣，號為紅教。"
+   ],
+   "verbatim_english": [
+    "For in the Ming dynasty all the Dharma kings were granted red silk Zen robes, and were called the Red Sect."
+   ],
+   "location_in_text": "Hongjiao xian yu Huangjiao (Red Sect before Yellow Sect)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "Tibetan Buddhist Dharma kings",
+     "emic_label": "zhu fawang",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "religious honor",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "red silk Zen robe",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 971776,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0018::0",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Qingzhen followers must worship Heaven and repay emperor",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1489,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "religious affiliation"
+   ],
+   "verbatim": [
+    "受君之恩，□君之祿，惟盡禮拜告天之誠，報國忠君之意。"
+   ],
+   "verbatim_english": [
+    "Having received the ruler's grace and enjoyed the ruler's salary, they should exhaust the sincerity of worship and prayer to Heaven and the intention of repaying the state and being loyal to the ruler."
+   ],
+   "location_in_text": "Hongzhi inscription (1489), on repaying the ruler's grace",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "followers of the Qingzhen (Yicileye) religion",
+     "emic_label": "benjiao",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "loyalty and worship",
+    "canonical_resource": null,
+    "resource_types": [
+     "Religious standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "duty to worship Heaven and be loyal to the emperor",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 983566,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0018::1",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Yicileye followers must fast and worship sincerely",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1512,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "religious affiliation"
+   ],
+   "verbatim": [
+    "道行於齋戒，必嚴必敬；道行於祭祖，必孝必誠；道行於禮拜，祝贊上天，生育萬物，動容周旋之際，一本乎誠敬也。"
+   ],
+   "verbatim_english": [
+    "The Way operates in fasting: one must be strict and reverent; in ancestral sacrifice: one must be filial and sincere; in worship: praising Heaven that gives birth to all things, in every movement and interaction, all is rooted in sincerity and reverence."
+   ],
+   "location_in_text": "Zhengde inscription (1512), on the Way in fasting, ancestral sacrifice, and worship",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "followers of the Yicileye religion",
+     "emic_label": "ye shi jiao zhe",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "religious observance",
+    "canonical_resource": null,
+    "resource_types": [
+     "Religious standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "duty to fast, sacrifice to ancestors, and worship Heaven",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 984256,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0018::2",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Yicileye community supports the destitute",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1512,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "destitution and disability"
+   ],
+   "verbatim": [
+    "至於鰥寡孤獨疲癃殘疾者，莫不周恤賑給，俾不至於失所。貧而娶妻不得娶，與葬埋不能葬者，莫不極力相助。凡婚資喪具，無不舉焉。"
+   ],
+   "verbatim_english": [
+    "As for widowers, widows, orphans, the solitary, the sick, and the disabled, they all relieve and succor them so that they do not lose their place. For the poor who cannot marry or cannot bury, they all exert themselves to help. All marriage expenses and funeral implements are provided."
+   ],
+   "location_in_text": "Zhengde inscription (1512), on relief for widows, orphans, the disabled, and the poor",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "destitute and disabled members of the Yicileye community",
+     "emic_label": "guan gua gu du pi long can ji zhe",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "charity and support",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to charity and support",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 984308,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0018::3",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Yicileye followers observe mourning and honest measures",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1512,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "religious affiliation"
+   ],
+   "verbatim": [
+    "及至居喪禁忌葷酒，殯殮不尚繁文，循由禮制，一不信於邪術，下至權度斗斛輕重長短，一無所敢欺於人。"
+   ],
+   "verbatim_english": [
+    "When in mourning, they taboo meat and wine; in funerals they do not favor elaborate display, but follow ritual regulations, and do not believe in evil arts. Down to weights and measures of light and heavy, long and short, they dare not cheat anyone."
+   ],
+   "location_in_text": "Zhengde inscription (1512), on mourning and honest measures",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "followers of the Yicileye religion",
+     "emic_label": "ye shi jiao zhe",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "mourning practice and commercial honesty",
+    "canonical_resource": null,
+    "resource_types": [
+     "Religious standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "duty to observe mourning taboos and use honest weights and measures",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 984368,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0018::4",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Mongol widows married to husband's kin",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "widowhood"
+   ],
+   "verbatim": [
+    "蓋匈奴之俗，父死，妻其後母，兄弟亡，亦收其妻，元人入主中原，其風不改，明時三娘子歷配俺答三世，為時固未遠也。"
+   ],
+   "verbatim_english": [
+    "For the Xiongnu custom, when the father died, one took his stepmother as wife; when a brother died, one also took his wife. When the Yuan entered and ruled the Central Plains, this custom did not change. In the Ming, San Niangzi successively married three generations of Anda, so the time was not far off."
+   ],
+   "location_in_text": "section Menggu guishuang bu zai jia, on the old levirate custom",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "Mongol widows",
+     "emic_label": "Menggu guafu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "marital autonomy",
+    "canonical_resource": null,
+    "resource_types": [
+     "Bodily autonomy"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "choice of marriage partner",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 1002662,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0019::0",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Capital officials addressed as lao xiansheng",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "capital office"
+   ],
+   "verbatim": [
+    "明時，京官自閣臣以至大少九卿皆稱老先生，門生稱座主，亦如之，蓋稱謂之最尊者也。"
+   ],
+   "verbatim_english": [
+    "In the Ming, capital officials from grand secretaries down to the lesser Nine Ministers were all called lao xiansheng; students addressing their examination patrons did the same, for this was the most honorable form of address."
+   ],
+   "location_in_text": "section Xiansheng daren lao xiansheng",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "capital officials from grand secretaries down to the lesser Nine Ministers",
+     "emic_label": "jingguan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "honorific title lao xiansheng",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "use of the honorific lao xiansheng",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 1085575,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0019::1",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Only high officials called laoye",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "office rank"
+   ],
+   "verbatim": [
+    "明時縉紳，惟九卿稱老爺，詞林稱老爺，外任司道以上稱老爺，餘止稱爺，稱老爹而已。"
+   ],
+   "verbatim_english": [
+    "In the Ming, among the gentry, only the Nine Ministers, Hanlin officials, and provincial officials of daosi rank and above were called laoye; the rest were only called ye or laodie."
+   ],
+   "location_in_text": "section Dalaoye laoye",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "high civil officials (Nine Ministers, Hanlin, and provincial daosi and above)",
+     "emic_label": "jiuqing, cilin, wairen sidao yishang",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "honorific title laoye",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "exclusive use of the honorific laoye",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 1086460,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0019::2",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Literary society members called themselves shedi",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "literary-society membership"
+   ],
+   "verbatim": [
+    "明季時，文杜行，往來投刺者無不稱社弟。"
+   ],
+   "verbatim_english": [
+    "In the late Ming, literary societies flourished, and all who exchanged calling cards called themselves shedi."
+   ],
+   "location_in_text": "section Shengzu jin cheng shedi mengdi, opening",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "people exchanging calling cards in late Ming literary societies",
+     "emic_label": "wanglai touci zhe",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "honorific self-designation shedi",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "use of the self-designation shedi",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 1088895,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0021::0",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Imperial kiln restricted to tribute porcelain",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "imperial kiln status"
+   ],
+   "verbatim": [
+    "江西景德鎮原有御窰一所，創始於明萬曆時，專造進貢瓷器以供皇室之用，歲費國帑十餘萬金。"
+   ],
+   "verbatim_english": [
+    "Jingdezhen in Jiangxi originally had an imperial kiln, founded in the Wanli era of the Ming, exclusively making tribute porcelain for the use of the imperial household, spending over 100,000 taels of state funds annually."
+   ],
+   "location_in_text": "Porcelain making, Imperial kiln (ci zhi yuyao)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "imperial kiln",
+     "emic_label": "yuyao",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "porcelain production for non-imperial use",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "exclusive production of tribute porcelain for the imperial household",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 1187048,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0021::1",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Sun descendants monopolize shop profits",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "lineage"
+   ],
+   "verbatim": [
+    "自明至乾隆間，凡二百餘年，子孫尚食其利，無他姓頂替者。"
+   ],
+   "verbatim_english": [
+    "From the Ming to the Qianlong period, for over two hundred years, his descendants still enjoyed the profits, and no other surname replaced them."
+   ],
+   "location_in_text": "Sun Chunyang sets up shop in Suzhou (Sun Chunyang she si yu Su)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "descendants of the Sun family",
+     "emic_label": "Sun shi zisun",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "shop profits",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "exclusive right to shop profits",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 1154540,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0021::2",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Zhu clan members return to ancestral home",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "lineage"
+   ],
+   "verbatim": [
+    "雖有以仕宦商賈外出者，晚歲歸老，無不返其故宅，聚族而居，歷三百餘年之久，且自天啟至光緒，未嘗析爨，實為海內所僅見。"
+   ],
+   "verbatim_english": [
+    "Although some went out as officials or merchants, in old age they all returned to their old residence and lived together as a clan, for over three hundred years, and from Tianqi to Guangxu they never divided the household, which is truly rare in the world."
+   ],
+   "location_in_text": "Hangzhou has Zhu Yangxin pharmacy (Hangzhou you Zhu Yangxin yaoshi)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "descendants of the Zhu family",
+     "emic_label": "Zhu shi zisun",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "freedom of residence",
+    "canonical_resource": null,
+    "resource_types": [
+     "Bodily autonomy"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "duty to return to ancestral home in old age and co-reside",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 1161308,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0029::0",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Commoners conscripted for palace works",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "commoner status"
+   ],
+   "verbatim": [
+    "紫禁城內一切工作，俱派民間，今皆現錢雇覓。"
+   ],
+   "verbatim_english": [
+    "All work inside the Forbidden City was assigned to the common people; nowadays it is all hired with ready money."
+   ],
+   "location_in_text": "Section 'Shengzu gongzhong feiyong shao yu Ming' (Palace expenses under Shengzu less than under the Ming), Kangxi's edict to the Grand Secretaries",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "commoners",
+     "emic_label": "minjian",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "corvée labor",
+    "canonical_resource": null,
+    "resource_types": [
+     "Bodily autonomy"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "duty to perform palace construction labor",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 1608318,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0032::0",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Late Ming officials formed factional networks",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "late Ming literati-official status"
+   ],
+   "verbatim": [
+    "明季士大夫特重聲氣，故復社廢興，幾與國運相終始。"
+   ],
+   "verbatim_english": [
+    "In the late Ming, scholar-officials particularly valued social connections, so the rise and fall of the Restoration Society almost coincided with the fate of the dynasty."
+   ],
+   "location_in_text": "section 'Shidafu yi Fushe tong shengqi' (Scholar-officials used the Fushe to make connections)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "scholar-officials",
+     "emic_label": "shidafu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "political connections",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "forming literary-political associations and networks",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 1790605,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0038::0",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Fan descendants may read library books",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "lineage membership and ambition"
+   ],
+   "verbatim": [
+    "范氏立法盡善，其書不借人，子孫有志者，就閣讀之，故無散佚之患。"
+   ],
+   "verbatim_english": [
+    "The Fan family's rules were thoroughly good: their books were not lent to others, and descendants with ambition could read them in the pavilion, so there was no danger of dispersal and loss."
+   ],
+   "location_in_text": "Section 'Fan shi cangshu yu Tianyi ge' (Fan family library at Tianyi Pavilion)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "Fan lineage descendants with scholarly ambition",
+     "emic_label": "子孫有志者",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "access to library books",
+    "canonical_resource": null,
+    "resource_types": [
+     "Education"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to read books in the Tianyi Pavilion",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 2112805,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0038::1",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Outsiders not lent Fan library books",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "non-membership in the Fan lineage"
+   ],
+   "verbatim": [
+    "范氏立法盡善，其書不借人，子孫有志者，就閣讀之，故無散佚之患。"
+   ],
+   "verbatim_english": [
+    "The Fan family's rules were thoroughly good: their books were not lent to others, and descendants with ambition could read them in the pavilion, so there was no danger of dispersal and loss."
+   ],
+   "location_in_text": "Section 'Fan shi cangshu yu Tianyi ge' (Fan family library at Tianyi Pavilion)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "outsiders (non-Fan people)",
+     "emic_label": "人",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "borrowing library books",
+    "canonical_resource": null,
+    "resource_types": [
+     "Education"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "borrowing books from the Tianyi Pavilion",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 2112805,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0040::0",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Entertainers registered as official prostitutes",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "entry into the jiaofang"
+   ],
+   "verbatim": [
+    "入教坊者準為官妓，另報丁口賦稅。"
+   ],
+   "verbatim_english": [
+    "Those who enter the jiaofang are permitted to be official prostitutes and must separately report for poll tax."
+   ],
+   "location_in_text": "Qingbai leichao, Jin Qizhong cang Ming jiaofang guitiao bei tuo (Jin Qizhong's rubbing of the Ming Jiaofang regulations stele)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "persons entering the entertainment quarter",
+     "emic_label": "ru jiaofang zhe",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "official prostitute status",
+    "canonical_resource": null,
+    "resource_types": [
+     "Legal standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "permission to serve as official prostitute",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 2236725,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0040::1",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Entertainers pay separate poll tax",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "entry into the jiaofang"
+   ],
+   "verbatim": [
+    "入教坊者準為官妓，另報丁口賦稅。"
+   ],
+   "verbatim_english": [
+    "Those who enter the jiaofang are permitted to be official prostitutes and must separately report for poll tax."
+   ],
+   "location_in_text": "Qingbai leichao, Jin Qizhong cang Ming jiaofang guitiao bei tuo (Jin Qizhong's rubbing of the Ming Jiaofang regulations stele)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "persons entering the entertainment quarter",
+     "emic_label": "ru jiaofang zhe",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "poll-tax obligation",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "duty to report for separate poll tax",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 2236725,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0040::2",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Descendants may sit exams after three generations",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "three generations after removal from the register"
+   ],
+   "verbatim": [
+    "及報明脫籍過三代者，準其捐考。"
+   ],
+   "verbatim_english": [
+    "Those who have reported and left the register for more than three generations are permitted to donate for examination."
+   ],
+   "location_in_text": "Qingbai leichao, Jin Qizhong cang Ming jiaofang guitiao bei tuo (Jin Qizhong's rubbing of the Ming Jiaofang regulations stele)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "persons out of the prostitute register for three generations",
+     "emic_label": "tuoji guo san dai zhe",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "examination eligibility",
+    "canonical_resource": null,
+    "resource_types": [
+     "Education"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "eligibility to donate for examination",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 2236741,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0040::3",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Husbands must wear green markers",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "marriage to an official prostitute"
+   ],
+   "verbatim": [
+    "官妓之夫，綠巾綠帶，著豬皮靴，出行路側，至路心被撻，勿論，老病不準乘輿馬，跨一木，令二人肩之。"
+   ],
+   "verbatim_english": [
+    "The husbands of official prostitutes wear green headcloths and green belts and pigskin boots; when they go out they walk at the side of the road; if they reach the middle of the road and are beaten, no inquiry is to be made; if old or ill they are not permitted to ride in a sedan or on a horse, but must straddle a wooden bar carried by two men."
+   ],
+   "location_in_text": "Qingbai leichao, Jin Qizhong cang Ming jiaofang guitiao bei tuo (Jin Qizhong's rubbing of the Ming Jiaofang regulations stele)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "husbands of official prostitutes",
+     "emic_label": "guanji zhi fu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "sumptuary honor",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "freedom of dress",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 2236756,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0040::4",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Husbands may be beaten with impunity",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "marriage to an official prostitute"
+   ],
+   "verbatim": [
+    "官妓之夫，綠巾綠帶，著豬皮靴，出行路側，至路心被撻，勿論，老病不準乘輿馬，跨一木，令二人肩之。"
+   ],
+   "verbatim_english": [
+    "The husbands of official prostitutes wear green headcloths and green belts and pigskin boots; when they go out they walk at the side of the road; if they reach the middle of the road and are beaten, no inquiry is to be made; if old or ill they are not permitted to ride in a sedan or on a horse, but must straddle a wooden bar carried by two men."
+   ],
+   "location_in_text": "Qingbai leichao, Jin Qizhong cang Ming jiaofang guitiao bei tuo (Jin Qizhong's rubbing of the Ming Jiaofang regulations stele)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "husbands of official prostitutes",
+     "emic_label": "guanji zhi fu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "legal protection from assault",
+    "canonical_resource": null,
+    "resource_types": [
+     "Legal standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "legal protection from assault",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 2236756,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0040::5",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Husbands denied sedan or horse",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "marriage to an official prostitute"
+   ],
+   "verbatim": [
+    "官妓之夫，綠巾綠帶，著豬皮靴，出行路側，至路心被撻，勿論，老病不準乘輿馬，跨一木，令二人肩之。"
+   ],
+   "verbatim_english": [
+    "The husbands of official prostitutes wear green headcloths and green belts and pigskin boots; when they go out they walk at the side of the road; if they reach the middle of the road and are beaten, no inquiry is to be made; if old or ill they are not permitted to ride in a sedan or on a horse, but must straddle a wooden bar carried by two men."
+   ],
+   "location_in_text": "Qingbai leichao, Jin Qizhong cang Ming jiaofang guitiao bei tuo (Jin Qizhong's rubbing of the Ming Jiaofang regulations stele)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "husbands of official prostitutes",
+     "emic_label": "guanji zhi fu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "sedan or horse transport",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to ride in a sedan or on a horse",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 2236756,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0047::0",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Music households remain in register",
+   "period": {
+    "name": "early Ming (1368–1435)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "hereditary registration in the entertainment office"
+   ],
+   "verbatim": [
+    "江寧教坊之樂戶，有明初沒入教坊者，頓、脫諸姓是也，至本朝猶未脫籍。"
+   ],
+   "verbatim_english": [
+    "The music households of the Nanjing entertainment office include those who were confiscated into the entertainment office in the early Ming, the Dun and Tuo surnames; down to the present dynasty they have still not been removed from the register."
+   ],
+   "location_in_text": "section 'Jiangning zhi ji', entry on Dun Jinlan's family background",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "music households registered in the Nanjing entertainment office",
+     "emic_label": "yuehu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "legal standing",
+    "canonical_resource": null,
+    "resource_types": [
+     "Legal standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "freedom from hereditary music-household registration",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 2611647,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0047::1",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Chancellors and eunuchs share power",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "office"
+   ],
+   "verbatim": [
+    "明與宰相、太監共天下，本朝則與胥吏共天下耳。"
+   ],
+   "verbatim_english": [
+    "The Ming shared the realm with grand secretaries and eunuchs; the present dynasty shares it with clerks."
+   ],
+   "location_in_text": "section 'Li li li', quotation of Guo Songtao",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "chancellors and eunuchs",
+     "emic_label": "zaixiang, taijian",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "political power",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "share imperial power",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 2622260,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0047::2",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Military conscripts guard examination cells",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "military status"
+   ],
+   "verbatim": [
+    "明代科舉，功令極嚴，故派軍役守之，以防槍替、傳遞。"
+   ],
+   "verbatim_english": [
+    "In the Ming, the regulations for the civil examinations were extremely strict, so military conscripts were assigned to guard them in order to prevent impersonation and passing notes."
+   ],
+   "location_in_text": "section 'Hao jun', Ming examination guards",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "military conscripts",
+     "emic_label": "junyi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "freedom from corvée",
+    "canonical_resource": null,
+    "resource_types": [
+     "Bodily autonomy"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "duty to guard examination cells",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 2628177,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0050::0",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Jiangnan rich forbidden private return",
+   "period": {
+    "name": "early Ming (1368–1435)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "regional origin and wealth"
+   ],
+   "verbatim": [
+    "揣其乞食之由，則以明太祖念濠州為發祥之地，亂後，人少地荒，徙江南富民十四萬以實之，私歸者有重罪。"
+   ],
+   "verbatim_english": [
+    "Considering the reason for their begging, it was because Ming Taizu, mindful that Haozhou was the place of his auspicious rise, after the chaos there were few people and much wasteland, so he moved 140,000 wealthy households from Jiangnan to populate it; those who privately returned were guilty of a serious crime."
+   ],
+   "location_in_text": "Fengyang people's reason for begging (Fengyang ren qishi zhi you)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "wealthy households of Jiangnan",
+     "emic_label": "Jiangnan fumin",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "freedom to return home",
+    "canonical_resource": null,
+    "resource_types": [
+     "Legal standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to return home for tomb worship",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 2743609,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0054::0",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Xiucai wear lanshan and have retinue",
+   "period": {
+    "name": "early Ming (1368–1435)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "degree-holder status"
+   ],
+   "verbatim": [
+    "蓋明初秀才襴衫，前後飛魚補。騎驢，有傘，絹用青色，止一圍，門斗隨之，是實沿用明服也。"
+   ],
+   "verbatim_english": [
+    "For in early Ming, xiucai wore lanshan with flying-fish patches front and back. They rode donkeys, had umbrellas, used blue silk, only one surround, and a school servant followed them; this was in fact continuing Ming dress."
+   ],
+   "location_in_text": "Section 'Shizi chu fu lanshan' (Students' first wearing of lanshan)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "xiucai (licentiates)",
+     "emic_label": "xiucai",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "lanshan and retinue privileges",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to wear lanshan with flying-fish patch and have umbrella and attendant",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 3019841,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0054::1",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Eunuchs granted mang robes",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "eunuch office"
+   ],
+   "verbatim": [
+    "其賜司禮大璫，始於太祖時之剛丙，後王振、汪直諸閹繼之。"
+   ],
+   "verbatim_english": [
+    "The granting of mang robes to the Director of Ceremonial eunuchs began with Gang Bing in the Taizu era; later Wang Zhen, Wang Zhi, and other eunuchs continued it."
+   ],
+   "location_in_text": "Section 'Mangpao' (Mang robes), quoting Shen Defu's Yejian bian",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "Director of Ceremonial eunuchs",
+     "emic_label": "sili dadang",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "mang robes",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to receive mang robes",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 3019948,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0054::2",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Grand secretaries granted red mang robes",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1503,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "Grand Secretariat office"
+   ],
+   "verbatim": [
+    "宏治癸亥二月，孝宗久違豫，大安時，內閣為劉健、李東陽、謝遷，俱拜大紅蟒衣之賜，輔弼得蟒衣始此。"
+   ],
+   "verbatim_english": [
+    "In the second month of the guihai year of Hongzhi, when Emperor Xiaozong had long been unwell and then recovered, the Grand Secretariat—Liu Jian, Li Dongyang, and Xie Qian—all received the bestowal of great red mang robes; from this, grand secretaries obtained mang robes."
+   ],
+   "location_in_text": "Section 'Mangpao' (Mang robes), quoting Shen Defu's Yejian bian",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "grand secretaries",
+     "emic_label": "fubi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "red mang robes",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to receive red mang robes",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 3019975,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0055.0::0",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Imperial concubines wear phoenix crown",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "imperial concubine status"
+   ],
+   "verbatim": [
+    "明時，皇妃常服，花釵鳳冠。"
+   ],
+   "verbatim_english": [
+    "In Ming times, imperial concubines wore flower-hairpin phoenix crowns as ordinary dress."
+   ],
+   "location_in_text": "鳳冠 (fengguan) section",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "imperial concubines",
+     "emic_label": "huangfei",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "phoenix crown",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to wear flower-hairpin phoenix crown as ordinary dress",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 3027652,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0055.0::1",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Titled women wear xiapei",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "titled status through husband or son"
+   ],
+   "verbatim": [
+    "霞帔，婦人禮服也，明代九品以上之命婦皆用之。"
+   ],
+   "verbatim_english": [
+    "Xiapei is women's ceremonial dress; in the Ming dynasty all titled women of the ninth rank and above wore it."
+   ],
+   "location_in_text": "霞帔 (xiapei) section",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "titled women of the ninth rank and above",
+     "emic_label": "mingfu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "xiapei",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to wear xiapei",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 3028333,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0055.0::2",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Commoners may borrow ninth-rank dress at marriage",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "commoner status"
+   ],
+   "verbatim": [
+    "以庶人婚嫁，得假用九品服，於是爭相沿用，流俗不察，謂為嫡妻之例服。"
+   ],
+   "verbatim_english": [
+    "Because commoners at marriage were permitted to borrow ninth-rank dress, they vied to use it, and vulgar custom, failing to understand, called it the regular dress of the principal wife."
+   ],
+   "location_in_text": "霞帔 (xiapei) section",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "commoners",
+     "emic_label": "shuren",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "use of ninth-rank official dress",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to borrow ninth-rank official dress at marriage",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 3028355,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0055.0::3",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Civil officials wear bird rank badges",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "civil official rank category"
+   ],
+   "verbatim": [
+    "以所補之物，分其等級，文職以鳥，武職以獸，蓋始於明也。"
+   ],
+   "verbatim_english": [
+    "The objects attached to the robe distinguished their ranks: civil officials used birds, military officials used beasts; this began in the Ming."
+   ],
+   "location_in_text": "補服 (bufu) section",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "civil officials",
+     "emic_label": "wenzhi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "bird rank badge",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to wear bird rank badge",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 3028643,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0055.0::4",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Military officials wear beast rank badges",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "military official rank category"
+   ],
+   "verbatim": [
+    "以所補之物，分其等級，文職以鳥，武職以獸，蓋始於明也。"
+   ],
+   "verbatim_english": [
+    "The objects attached to the robe distinguished their ranks: civil officials used birds, military officials used beasts; this began in the Ming."
+   ],
+   "location_in_text": "補服 (bufu) section",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "military officials",
+     "emic_label": "wuzhi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "beast rank badge",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to wear beast rank badge",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 3028643,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0055.0::5",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Commoners may borrow phoenix crown at marriage",
+   "period": {
+    "name": "early Ming (1368–1435)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "commoner status"
+   ],
+   "verbatim": [
+    "其平民嫁女，亦有假用鳳冠者，相傳謂出於明初馬后之特典。"
+   ],
+   "verbatim_english": [
+    "Among the common people, when marrying off a daughter, some also borrowed the phoenix crown; tradition says this came from a special grace of Empress Ma in the early Ming."
+   ],
+   "location_in_text": "鳳冠 (fengguan) section",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "commoners",
+     "emic_label": "pingmin",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "phoenix crown",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to borrow phoenix crown for a daughter's wedding",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 3027665,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0055::0",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Imperial consorts wear phoenix crowns",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "imperial consort status"
+   ],
+   "verbatim": [
+    "明時，皇妃常服，花釵鳳冠。"
+   ],
+   "verbatim_english": [
+    "In Ming times, imperial consorts' ordinary dress was a flower-hairpin phoenix crown."
+   ],
+   "location_in_text": "Fengguan section",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "imperial consorts",
+     "emic_label": "huangfei",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "phoenix crown and flower hairpin",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to wear flower-hairpin phoenix crown as ordinary dress",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 3027652,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0055::1",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Titled women wear xiapei",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "official rank of husband or son, ninth rank and above"
+   ],
+   "verbatim": [
+    "霞帔，婦人禮服也，明代九品以上之命婦皆用之。"
+   ],
+   "verbatim_english": [
+    "The xiapei is a woman's ceremonial dress; in the Ming dynasty all titled women of the ninth rank and above wore it."
+   ],
+   "location_in_text": "Xiapei section",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "titled women",
+     "emic_label": "mingfu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "wearing of xiapei",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to wear xiapei ceremonial scarf",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 3028333,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "qingbai_leichao_1917::0055::2",
+   "work_id": "Qingbai leichao (1917)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Commoners may borrow rank-nine dress at marriage",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "commoner status"
+   ],
+   "verbatim": [
+    "然《續通典》所載，則曰庶人婚嫁，但得假用九品服。"
+   ],
+   "verbatim_english": [
+    "However, what the Xu Tongdian records says is that when commoners marry, they may only borrow the use of ninth-rank dress."
+   ],
+   "location_in_text": "Fengguan section",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "commoners",
+     "emic_label": "shuren",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "use of ninth-rank official dress at marriage",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to borrow ninth-rank official dress for a wedding",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 3027692,
+   "verbatim_as_answered": null,
+   "version_id": "Qingbai leichao (1917) | zh.wikisource",
+   "also_serves": []
+  }
+ ]
+}

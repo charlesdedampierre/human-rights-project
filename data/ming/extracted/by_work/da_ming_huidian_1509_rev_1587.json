@@ -1,0 +1,5461 @@
+{
+ "work_id": "Da Ming huidian (1509; rev. 1587)",
+ "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt": "primary_source_prompt.md",
+ "retrieved_on": "2026-11-25",
+ "rules": [
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0000::0",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Imperial clansmen eligible for office",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "imperial clan descent"
+   ],
+   "verbatim": [
+    "凡郡王子孫，有文武才能堪任用者，大宗正院具以名聞。朝廷考驗，換授官職。其陞轉如常選法。"
+   ],
+   "verbatim_english": [
+    "For sons and grandsons of commandery princes who have civil or military talent fit for appointment, the Clan Court reports their names; the court tests them and confers office, and their promotions follow the normal selection law."
+   ],
+   "location_in_text": "Zongrenfu, Zongshi shiwu",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "sons and grandsons of commandery princes",
+     "emic_label": "junwang zisun",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "appointment to office",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "appointment to office",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 10473,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0000::1",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Clansmen exempt from corporal punishment",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "imperial clan descent"
+   ],
+   "verbatim": [
+    "如或有犯，宗正院取問明白，具實聞奏；輕則量罪降等，重則黜為庶人；但明賞罰，不加刑責。"
+   ],
+   "verbatim_english": [
+    "If they commit offenses, the Clan Court interrogates them clearly and reports the facts; for minor offenses it reduces their rank according to the crime, for serious ones it reduces them to commoner status; it only makes rewards and punishments clear and does not apply corporal punishment."
+   ],
+   "location_in_text": "Zongrenfu, Zongshi shiwu",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "sons and grandsons of commandery princes",
+     "emic_label": "junwang zisun",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "exemption from corporal punishment",
+    "canonical_resource": null,
+    "resource_types": [
+     "Legal standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "exemption from corporal punishment",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 10516,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0000::2",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Princes receive military escort",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "imperial title"
+   ],
+   "verbatim": [
+    "凡親王出府，兵部奏撥儀衛司、群牧所等衙門官軍旗校人等隨侍，行本府，轉送各長史司，啟王知會。在外無行。"
+   ],
+   "verbatim_english": [
+    "When an imperial prince leaves the palace, the Ministry of War memorializes to assign officers, soldiers, banner guards, and other personnel from the Ceremonial Guard Office and Pasturage Office to attend him; the matter is sent to the Clan Court and then to the princes' secretariat to inform the prince. This does not apply outside the capital."
+   ],
+   "location_in_text": "Zongrenfu, Zongshi shiwu",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "imperial princes",
+     "emic_label": "qinwang",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "military escort",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "military escort",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 10768,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0000::3",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Princely households may request stipend",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "imperial clan"
+   ],
+   "verbatim": [
+    "凡各王府，奏請祿米，戶部行本府；查勘相同，回報施行。"
+   ],
+   "verbatim_english": [
+    "Whenever princely households memorialize for grain stipend, the Ministry of Revenue refers the matter to the Clan Court; if investigation matches, it reports back and the matter is implemented."
+   ],
+   "location_in_text": "Zongrenfu, Zongshi shiwu",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "princely households",
+     "emic_label": "gewangfu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "grain stipend",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "request grain stipend",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 10740,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0000::4",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Princes' fathers-in-law receive title",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "affinal kin of imperial prince"
+   ],
+   "verbatim": [
+    "凡親王妃父、原無官者、授兵馬指揮職銜。"
+   ],
+   "verbatim_english": [
+    "The father of a principal prince's wife, if he originally held no office, is granted the honorary title of military commandant."
+   ],
+   "location_in_text": "Libu, Wenxuan qingli si, Xuanguan",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "fathers of principal princes' wives",
+     "emic_label": "qinwang fei fu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "honorary military command title",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "honorary military command title",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 58880,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0000::5",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Commandery princes' fathers-in-law titled",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "affinal kin of commandery prince"
+   ],
+   "verbatim": [
+    "郡王妃父、授兵馬副指揮職銜。俱不任事"
+   ],
+   "verbatim_english": [
+    "The father of a commandery prince's wife is granted the honorary title of deputy military commandant. Neither actually serves in office."
+   ],
+   "location_in_text": "Libu, Wenxuan qingli si, Xuanguan",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "fathers of commandery princes' wives",
+     "emic_label": "junwang fei fu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "honorary deputy military command title",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "honorary deputy military command title",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 58903,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0000::6",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Royal in-laws barred from capital posts",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "affinal kin of imperial house"
+   ],
+   "verbatim": [
+    "凡文職本身、并族屬有女為王妃、或夫淑恭宜安人、男為儀賓、各見在、及有子孫者、不許陞除京職。"
+   ],
+   "verbatim_english": [
+    "Civil officials themselves, or their kinsmen, who have a daughter who is a prince's wife, or a wife who is a lady of the ranks shu, gong, yi, or an, or a son who is an imperial son-in-law, while those relatives are alive or have descendants, are not permitted to be promoted or appointed to capital offices."
+   ],
+   "location_in_text": "Libu, Wenxuan qingli si, Xuanguan",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "civil officials with royal affinal kin",
+     "emic_label": "wen zhi benshen ji zushu you nü wei wangfei zhe",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "eligibility for capital office",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "eligibility for capital office",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 58925,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0000::7",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Certain natives barred from Revenue Ministry",
+   "period": {
+    "name": "early Ming (1368–1435)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1393,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "native place"
+   ],
+   "verbatim": [
+    "凡戶部官。洪武二十六年奏准、不得用浙江江西蘇松人"
+   ],
+   "verbatim_english": [
+    "For officials of the Ministry of Revenue, it was memorial-approved in Hongwu 26 that people from Zhejiang, Jiangxi, Suzhou, and Songjiang may not be employed."
+   ],
+   "location_in_text": "Libu, Wenxuan qingli si, Xuanguan",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "people from Zhejiang, Jiangxi, Suzhou, and Songjiang",
+     "emic_label": "Zhejiang Jiangxi Su Song ren",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "appointment to Ministry of Revenue",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "appointment to Ministry of Revenue",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 57364,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0000::8",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Censorial officials protected from obstruction",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1439,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "censorial office"
+   ],
+   "verbatim": [
+    "凡都察院並監察御史、按察司，綱紀所繫，其任非輕，行事之際，一應諸衙門官員人等，不許挾私沮壞，違者杖八十。"
+   ],
+   "verbatim_english": [
+    "All officials of the Censorate, investigating censors, and surveillance commissions are tied to discipline and their charge is weighty; when they act, officials and others of all offices are not permitted to obstruct them out of private spite, and violators receive 80 strokes."
+   ],
+   "location_in_text": "Duchayuan, Fengxian zongli, Zhengtong si nian ding",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "censors and surveillance officials",
+     "emic_label": "duchayuan jiancha yushi anchasi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "protection from obstruction",
+    "canonical_resource": null,
+    "resource_types": [
+     "Legal standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "protection from obstruction",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 50153,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0000::9",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Censors punished more for soliciting",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1439,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "censorial office"
+   ],
+   "verbatim": [
+    "凡都察院官及監察御史、按察司官吏人等，不許於各衙門囑託公事，違者比常人加三等，有贓者從重論。"
+   ],
+   "verbatim_english": [
+    "Officials of the Censorate, investigating censors, and surveillance commission staff are not allowed to solicit business in other offices; violators are punished three degrees heavier than ordinary persons, and those with bribes are punished more severely."
+   ],
+   "location_in_text": "Duchayuan, Fengxian zongli, Zhengtong si nian ding",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "censors and surveillance officials",
+     "emic_label": "duchayuan guan ji jiancha yushi anchasi guanli",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "leniency in punishment for soliciting",
+    "canonical_resource": null,
+    "resource_types": [
+     "Legal standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "leniency in punishment for soliciting",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 50232,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0000::10",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Censors may speak frankly",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1439,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "censorial office"
+   ],
+   "verbatim": [
+    "凡國家政令得失、軍民利病，一切興利除害等事，並聽監察御史、按察司官，各陳所見，直言無隱。"
+   ],
+   "verbatim_english": [
+    "On all gains and losses in state policy, benefits and harms to soldiers and commoners, and all matters of promoting benefits and removing harms, investigating censors and surveillance officials are permitted to state their views and speak frankly without concealment."
+   ],
+   "location_in_text": "Duchayuan, Fengxian zongli, Zhengtong si nian ding",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "censors and surveillance officials",
+     "emic_label": "jiancha yushi anchasi guan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "right to speak frankly on state affairs",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to speak frankly on state affairs",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 50647,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0000::11",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Clerks executed for changing duties",
+   "period": {
+    "name": "early Ming (1368–1435)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "clerical service"
+   ],
+   "verbatim": [
+    "各房吏典、不許那移管事。違者處斬"
+   ],
+   "verbatim_english": [
+    "Clerks of each bureau are not permitted to be shifted to manage other duties; violators are beheaded."
+   ],
+   "location_in_text": "Libu, Wenxuan qingli si, Guanji xuzhi / Daoren xuzhi",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "office clerks",
+     "emic_label": "gefang lidian",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "life",
+    "canonical_resource": null,
+    "resource_types": [
+     "Bodily autonomy"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "life",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 27951,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0000::12",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Physicians inherit posts",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "hereditary medical household"
+   ],
+   "verbatim": [
+    "凡醫士，俱以父祖世業代補，或令在外訪保醫官醫士以充。"
+   ],
+   "verbatim_english": [
+    "All physicians are to be replaced by those whose fathers and grandfathers followed the profession, or local medical officials and physicians are to be sought and recommended to fill posts."
+   ],
+   "location_in_text": "Taiyiyuan, Yishi tiaoli",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "physicians",
+     "emic_label": "yishi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "physician post",
+    "canonical_resource": null,
+    "resource_types": [
+     "Education"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to fill physician post",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 52210,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0000::13",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Medical servicemen exempt from corvée",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "medical service in Imperial Medical Academy"
+   ],
+   "verbatim": [
+    "凡本院取充醫役者，洪武以來，例免原籍民差。"
+   ],
+   "verbatim_english": [
+    "All who are taken into medical service in this academy have, since the Hongwu reign, been exempt by precedent from corvée in their native place."
+   ],
+   "location_in_text": "Taiyiyuan, Yiyi tiaoli",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "medical service personnel",
+     "emic_label": "yiyi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "exemption from native corvée",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "exemption from native corvée",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 54367,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0000::14",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Lineal medical heirs may enter academy",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1571,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "lineal descent in medical household"
+   ],
+   "verbatim": [
+    "凡醫丁告補，隆慶五年奏準：查係年近嫡派子孫方準行院結勘，送院習學。"
+   ],
+   "verbatim_english": [
+    "For medical household dependents applying to fill posts, it was memorial-approved in Longqing 5: only those verified as close lineal descendants are allowed to be examined by the academy and sent to study there."
+   ],
+   "location_in_text": "Taiyiyuan, Yiding tiaoli",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "medical household dependents",
+     "emic_label": "yiding",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "eligibility to enter medical academy",
+    "canonical_resource": null,
+    "resource_types": [
+     "Education"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "eligibility to enter medical academy",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 53253,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0000::15",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Distant medical kin barred from applying",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1571,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "distant collateral descent"
+   ],
+   "verbatim": [
+    "其年遠難憑，及旁枝遠族，不許一概妄告。"
+   ],
+   "verbatim_english": [
+    "Those whose descent is too distant to verify, and distant collateral branches, are not allowed to make indiscriminate claims."
+   ],
+   "location_in_text": "Taiyiyuan, Yiding tiaoli",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "distant collateral branches of medical households",
+     "emic_label": "pangzhi yuanzu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "right to apply for medical service",
+    "canonical_resource": null,
+    "resource_types": [
+     "Education"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to apply for medical service",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 53343,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0000::16",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Paid admission to Academy banned",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1521,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "silver payment"
+   ],
+   "verbatim": [
+    "生員納銀入監、大壞選法、今後再不許奏開"
+   ],
+   "verbatim_english": [
+    "Students paying silver to enter the National Academy greatly damages selection; from now on memorials to open this are never again permitted."
+   ],
+   "location_in_text": "Libu, Wenxuan qingli si, Xuanguan (Jiansheng ruxuan)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "students buying admission to National Academy",
+     "emic_label": "shengyuan na yin ru jian",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "admission to National Academy",
+    "canonical_resource": null,
+    "resource_types": [
+     "Education"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "admission to National Academy",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 59765,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::0",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Monitor students barred from distant selection",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1548,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "student status"
+   ],
+   "verbatim": [
+    "不許監生告選"
+   ],
+   "verbatim_english": [
+    "Monitor students are not permitted to apply for selection."
+   ],
+   "location_in_text": "Ministry of Personnel, Selection, remote appointments, Jiajing 27",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "monitor students",
+     "emic_label": "jiansheng",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "selection for distant posts",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "applying for distant official posts",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 60550,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::1",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Provincial graduates barred from prefectural vice-prefect",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1551,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "examination degree"
+   ],
+   "verbatim": [
+    "其除授資格、舉人不得除府同知。歲貢不得除知州。援例不得除通判推官。"
+   ],
+   "verbatim_english": [
+    "As for appointment qualifications, provincial graduates may not be appointed prefectural vice-prefects; tribute students may not be appointed prefects; irregularly selected students may not be appointed assistant prefects or judicial officials."
+   ],
+   "location_in_text": "Ministry of Personnel, Selection, remote appointments, Jiajing 30",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "provincial graduates",
+     "emic_label": "juren",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "prefectural vice-prefect post",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "appointment as prefectural vice-prefect",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 60611,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::2",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Tribute students barred from prefectural posts",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1551,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "examination degree"
+   ],
+   "verbatim": [
+    "其除授資格、舉人不得除府同知。歲貢不得除知州。援例不得除通判推官。"
+   ],
+   "verbatim_english": [
+    "As for appointment qualifications, provincial graduates may not be appointed prefectural vice-prefects; tribute students may not be appointed prefects; irregularly selected students may not be appointed assistant prefects or judicial officials."
+   ],
+   "location_in_text": "Ministry of Personnel, Selection, remote appointments, Jiajing 30",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "tribute students",
+     "emic_label": "suigong",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "prefect post",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "appointment as prefect",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 60611,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::3",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Irregular students barred from assistant prefect posts",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1551,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "examination degree"
+   ],
+   "verbatim": [
+    "其除授資格、舉人不得除府同知。歲貢不得除知州。援例不得除通判推官。"
+   ],
+   "verbatim_english": [
+    "As for appointment qualifications, provincial graduates may not be appointed prefectural vice-prefects; tribute students may not be appointed prefects; irregularly selected students may not be appointed assistant prefects or judicial officials."
+   ],
+   "location_in_text": "Ministry of Personnel, Selection, remote appointments, Jiajing 30",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "irregularly selected students",
+     "emic_label": "yuanli",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "assistant prefect and judicial posts",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "appointment as assistant prefect or judicial official",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 60611,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::4",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Border posts reserved for northerners",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1552,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "native place"
+   ],
+   "verbatim": [
+    "邊方州縣等官、專用北人"
+   ],
+   "verbatim_english": [
+    "Officials for border prefectures and counties are exclusively to be northerners."
+   ],
+   "location_in_text": "Ministry of Personnel, Selection, border appointments, Jiajing 31",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "northerners",
+     "emic_label": "beiren",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "border prefectural and county posts",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "appointment to border prefectural and county posts",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 60709,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::5",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Guangxi students and clerks may serve locally",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "native place"
+   ],
+   "verbatim": [
+    "舊例監生吏員、係廣西人、除州縣正官外。不拘本地、皆許選補。"
+   ],
+   "verbatim_english": [
+    "Under the old regulations, monitor students and clerks who are Guangxi natives, except for principal prefectural and county posts, are all permitted to be selected locally without restriction."
+   ],
+   "location_in_text": "Ministry of Personnel, Selection, local appointment, old regulations",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "Guangxi monitor students and clerks",
+     "emic_label": "Guangxi jiansheng liyuan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "local appointment",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "appointment to local posts except principal county and prefectural posts",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 60906,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::6",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Yunnan instructors may serve in province",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "native place"
+   ],
+   "verbatim": [
+    "教官係雲南人、許選本省"
+   ],
+   "verbatim_english": [
+    "Instructors who are Yunnan natives are permitted to be selected in their own province."
+   ],
+   "location_in_text": "Ministry of Personnel, Selection, local appointment, old regulations",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "Yunnan instructors",
+     "emic_label": "Yunnan jiaoguan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "provincial teaching post",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "appointment within own province",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 60935,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::7",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Local posts opened to certain minor officials",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1571,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "office type"
+   ],
+   "verbatim": [
+    "學官、倉官、驛遞官、閘壩官。俱得選授本省隔府地方"
+   ],
+   "verbatim_english": [
+    "Education officials, granary officials, post-station officials, and sluice-gate officials may all be selected for posts in another prefecture of their own province."
+   ],
+   "location_in_text": "Ministry of Personnel, Selection, local appointment, Longqing 5",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "education, granary, post-station, and sluice-gate officials",
+     "emic_label": "xueguan, cangguan, yidiguan, zhabaguan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "local appointment",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "appointment in another prefecture of same province",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 61103,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::8",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Farmers eligible for clerk service",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "household occupation"
+   ],
+   "verbatim": [
+    "凡僉充吏役。例於農民、身家無過、年三十以下能書者、選用。但曾經各衙門主寫文案、攢造文冊、及充隸兵與市民、並不許濫充"
+   ],
+   "verbatim_english": [
+    "In selecting clerks for service, the regular rule is to choose from commoner farmers who are without fault in person or household, under thirty years of age, and able to write. But those who have served as clerks writing documents in yamen, compiling registers, or who have served as yamen runners or soldiers, as well as urban residents, are all not permitted to be indiscriminately filled."
+   ],
+   "location_in_text": "Ministry of Personnel, Appointment of clerks, selection of clerks",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "commoner farmers",
+     "emic_label": "nongmin",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "clerk service posts",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "eligibility for clerk service",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 69932,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::9",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Runners and townsmen barred from clerk service",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "occupational status"
+   ],
+   "verbatim": [
+    "凡僉充吏役。例於農民、身家無過、年三十以下能書者、選用。但曾經各衙門主寫文案、攢造文冊、及充隸兵與市民、並不許濫充"
+   ],
+   "verbatim_english": [
+    "In selecting clerks for service, the regular rule is to choose from commoner farmers who are without fault in person or household, under thirty years of age, and able to write. But those who have served as clerks writing documents in yamen, compiling registers, or who have served as yamen runners or soldiers, as well as urban residents, are all not permitted to be indiscriminately filled."
+   ],
+   "location_in_text": "Ministry of Personnel, Appointment of clerks, selection of clerks",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "yamen runners, soldiers, and urban residents",
+     "emic_label": "libing, shimin",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "clerk service posts",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "eligibility for clerk service",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 69932,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::10",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Military households with five males may serve",
+   "period": {
+    "name": "early Ming (1368–1435)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1395,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "household registration"
+   ],
+   "verbatim": [
+    "正軍戶、五丁者、充吏。四丁不許。"
+   ],
+   "verbatim_english": [
+    "Regular military households with five adult males may fill clerk service; those with four are not permitted."
+   ],
+   "location_in_text": "Ministry of Personnel, Appointment of clerks, Hongwu 28",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "regular military households",
+     "emic_label": "zhengjunhu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "clerk service posts",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "eligibility for clerk service",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 70003,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::11",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Station households with four males may serve",
+   "period": {
+    "name": "early Ming (1368–1435)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1395,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "household registration"
+   ],
+   "verbatim": [
+    "水馬驛站貼軍雜役養馬等項人戶、四丁以上者、充吏。三丁不許。"
+   ],
+   "verbatim_english": [
+    "Households attached to water and horse stations, military support, miscellaneous corvée, and horse-raising, with four or more adult males, may fill clerk service; those with three are not permitted."
+   ],
+   "location_in_text": "Ministry of Personnel, Appointment of clerks, Hongwu 28",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "station, military-support, and horse-raising households",
+     "emic_label": "shuima yizhan tiejun zayi yangma dengxiang renhu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "clerk service posts",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "eligibility for clerk service",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 70019,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::12",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Civilian households with two literate males may serve",
+   "period": {
+    "name": "early Ming (1368–1435)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1395,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "household registration"
+   ],
+   "verbatim": [
+    "民戶、兩丁識字。亦許勾充"
+   ],
+   "verbatim_english": [
+    "Civilian households with two literate adult males are also permitted to be conscripted to fill clerk service."
+   ],
+   "location_in_text": "Ministry of Personnel, Appointment of clerks, Hongwu 28",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "civilian households",
+     "emic_label": "minhu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "clerk service posts",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "eligibility for clerk service",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 70048,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::13",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Laicized clergy barred from clerk service",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1438,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "religious status"
+   ],
+   "verbatim": [
+    "還俗僧道、營充吏役、罷歸為民"
+   ],
+   "verbatim_english": [
+    "Laicized Buddhist and Daoist clergy who seek to fill clerk service are to be dismissed and returned to commoner status."
+   ],
+   "location_in_text": "Ministry of Personnel, Appointment of clerks, Zhengtong 3",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "laicized Buddhist and Daoist clergy",
+     "emic_label": "huansu sengdao",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "clerk service posts",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "eligibility for clerk service",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 70155,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::14",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Jiangnan natives barred from Ministry of Revenue clerkships",
+   "period": {
+    "name": "early Ming (1368–1435)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1393,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "native place"
+   ],
+   "verbatim": [
+    "凡戶部吏。洪武二十六年奏准、不許用江浙蘇松人"
+   ],
+   "verbatim_english": [
+    "For clerks of the Ministry of Revenue, it was approved in Hongwu 26 that natives of Jiang, Zhe, Suzhou, and Songjiang are not to be employed."
+   ],
+   "location_in_text": "Ministry of Personnel, Appointment of clerks, Ministry of Revenue clerks, Hongwu 26",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "natives of Jiang, Zhe, Suzhou, and Songjiang",
+     "emic_label": "Jiangzhe Susong ren",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "Ministry of Revenue clerk posts",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "eligibility for Ministry of Revenue clerk posts",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 73244,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::15",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Offenders barred from censorate clerkships",
+   "period": {
+    "name": "early Ming (1368–1435)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1371,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "criminal record"
+   ],
+   "verbatim": [
+    "不許用曾犯姦貪罪名之人"
+   ],
+   "verbatim_english": [
+    "Persons who have previously committed sexual or corrupting crimes are not permitted to be employed."
+   ],
+   "location_in_text": "Ministry of Personnel, Appointment of clerks, Hongwu 4",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "persons previously convicted of sexual or corrupting crimes",
+     "emic_label": "zengfan jiantan zuiming zhi ren",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "censorate and surveillance commission clerk posts",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "eligibility for censorate and surveillance clerkships",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 73229,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::16",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Native clerks denied regular promotion",
+   "period": {
+    "name": "early Ming (1368–1435)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "native place"
+   ],
+   "verbatim": [
+    "凡雲南貴州四川土吏。洪武年間、不與出身。考滿後、仍發原衙門著役"
+   ],
+   "verbatim_english": [
+    "For native clerks of Yunnan, Guizhou, and Sichuan during the Hongwu period, they were not given regular official status; after completing their service examinations, they were still sent back to their original yamen for duty."
+   ],
+   "location_in_text": "Ministry of Personnel, Appointment of clerks, native clerks, Hongwu period",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "native clerks of Yunnan, Guizhou, and Sichuan",
+     "emic_label": "Yunnan Guizhou Sichuan tuli",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "official rank and promotion",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "regular official status and promotion",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 74544,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::17",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Consort relatives barred from inheriting titles",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1529,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "kinship to imperial consorts"
+   ],
+   "verbatim": [
+    "外戚封爵、除開國佐命、靖難元勳、及由軍功者、照舊襲封。其餘戚里恩封、子孫俱不許承襲"
+   ],
+   "verbatim_english": [
+    "For enfeoffment of imperial consort relatives, except for founding supporters, Jingnan merit officials, and those enfeoffed for military merit, who inherit as before, the descendants of all other consort-kin enfeoffments by grace are not permitted to inherit."
+   ],
+   "location_in_text": "Ministry of Personnel, Enfeoffment, hereditary enfeoffment, Jiajing 8",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "imperial consort relatives",
+     "emic_label": "waiqi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "noble title inheritance",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "inheritance of noble title",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 76290,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::18",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Daoist clergy barred from court ritual posts",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1567,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "religious status"
+   ],
+   "verbatim": [
+    "又議准、太常少卿、俱於進士內選用。道流不得冒濫"
+   ],
+   "verbatim_english": [
+    "It was also approved that vice-ministers of the Court of Imperial Sacrifices are all to be selected from metropolitan graduates; Daoist clergy may not usurp these posts."
+   ],
+   "location_in_text": "Ministry of Personnel, Selection, Court of Imperial Sacrifices, Longqing 1",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "Daoist clergy",
+     "emic_label": "daoliu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "Court of Imperial Sacrifices posts",
+    "canonical_resource": null,
+    "resource_types": [
+     "Religious standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "appointment as chief minister of the Court of Imperial Sacrifices",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 64428,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::19",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Non-jinshi officials capped below chief posts",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1567,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "examination background"
+   ],
+   "verbatim": [
+    "太常寺別途出身者、官至少卿而止。鴻臚寺別途出身者、官至左少卿而止。三六九年考滿、止許加俸、不許陞卿"
+   ],
+   "verbatim_english": [
+    "Those from other backgrounds in the Court of Imperial Sacrifices may reach only vice-minister; those from other backgrounds in the Court of State Ceremonial may reach only left vice-minister. On completing three, six, or nine years of service, they may only receive salary increases and may not be promoted to chief minister."
+   ],
+   "location_in_text": "Ministry of Personnel, Selection, Court of Imperial Sacrifices and Court of State Ceremonial, Longqing 1",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "officials from non-jinshi backgrounds",
+     "emic_label": "bietu chushen zhe",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "chief court posts",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "promotion to chief minister of Court of Imperial Sacrifices or Court of State Ceremonial",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 64374,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::20",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Ennobled women forbidden to remarry",
+   "period": {
+    "name": "early Ming (1368–1435)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1393,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "marriage status"
+   ],
+   "verbatim": [
+    "凡婦人因夫子得封者、不許再嫁。如不遵守、將所授誥敕追奪、斷罪離異"
+   ],
+   "verbatim_english": [
+    "Women who have received noble titles through their husbands or sons are not permitted to remarry. If they do not obey, the patents and edicts granted to them are to be revoked, and they are to be punished and divorced."
+   ],
+   "location_in_text": "Ministry of Personnel, Enfeoffment, revocation of patents, Hongwu 26",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "women ennobled through husband or son",
+     "emic_label": "yin fuzi defeng furen",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "right to remarry",
+    "canonical_resource": null,
+    "resource_types": [
+     "Bodily autonomy"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "remarriage",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 82463,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::21",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Remarried and base women denied honors",
+   "period": {
+    "name": "early Ming (1368–1435)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1393,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "marriage and servile status"
+   ],
+   "verbatim": [
+    "凡曾祖父母、祖父母、父母、曾犯十惡姦盜除名等罪、及例所封妻、不是以禮娶到正室、或係再醮娼優婢妾、並不許申請"
+   ],
+   "verbatim_english": [
+    "Where great-grandparents, grandparents, or parents have committed the ten abominations, sexual offenses, theft, or other crimes and been struck from the rolls, or where a wife to be enfeoffed was not taken as a principal wife with proper rites, or is a remarried woman, prostitute, entertainer, or concubine, application is in all cases not permitted."
+   ],
+   "location_in_text": "Ministry of Personnel, Enfeoffment, suspension of grants, Hongwu 26",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "remarried women, prostitutes, and concubines",
+     "emic_label": "zaijiao changyou biqie",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "honorary patents",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "application for honorary titles",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 82304,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::22",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Officials killed for remonstrance get hereditary privilege",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1521,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "loyal death"
+   ],
+   "verbatim": [
+    "凡文武官、死於忠諫者、正德十六年詔、廕一子送監讀書"
+   ],
+   "verbatim_english": [
+    "For civil and military officials who died in loyal remonstrance, a Zhengde 16 edict granted hereditary privilege to one son to study in the Directorate of Education."
+   ],
+   "location_in_text": "Ministry of Personnel, Enfeoffment, hereditary privilege, Zhengde 16",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "civil and military officials who died in loyal remonstrance",
+     "emic_label": "wenwuguan siyu zhongjian zhe",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "hereditary privilege",
+    "canonical_resource": null,
+    "resource_types": [
+     "Education"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "hereditary privilege for one son",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 80187,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::23",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Princess descendants may enter Directorate",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1539,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "royal descent"
+   ],
+   "verbatim": [
+    "凡公主子孫、有志向學者。嘉靖十八年詔。許廕一人送監讀書"
+   ],
+   "verbatim_english": [
+    "For descendants of princesses who aspire to learning, a Jiajing 18 edict permitted one person to receive hereditary privilege and study in the Directorate of Education."
+   ],
+   "location_in_text": "Ministry of Personnel, Enfeoffment, hereditary privilege, Jiajing 18",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "descendants of princesses",
+     "emic_label": "gongzhu zisun",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "hereditary privilege",
+    "canonical_resource": null,
+    "resource_types": [
+     "Education"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "hereditary privilege for one son",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 80216,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::24",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Selected ladies' fathers get stipendiary teaching title",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1585,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "kinship to selected lady"
+   ],
+   "verbatim": [
+    "淑女父、添注京學訓導職銜、止許帶俸、不得到任管事。如係廩生者、方得實授。有志應舉、不願就官者、聽。"
+   ],
+   "verbatim_english": [
+    "Fathers of selected ladies are to be given the title of instructor in the capital school, but may only draw salary and may not take up the duties. If they are stipendiary students, they may receive substantive appointment. Those who aspire to sit the examinations and do not wish to take office are to be permitted."
+   ],
+   "location_in_text": "Ministry of Personnel, Selection, Wanli 13",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "fathers of selected ladies",
+     "emic_label": "shunü fu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "teaching title and stipend",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "honorary teaching title and stipend",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 66012,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::25",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Three selection paths may be used together",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1530,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "examination background"
+   ],
+   "verbatim": [
+    "凡科舉歲貢薦舉出身官。嘉靖九年詔、許三途並用、但有真才實德者、不拘資格、一體超擢"
+   ],
+   "verbatim_english": [
+    "For officials from examination, tribute, and recommendation backgrounds, a Jiajing 9 edict permitted the three paths to be used together; those with true talent and solid virtue are to be promoted exceptionally without being limited by qualification."
+   ],
+   "location_in_text": "Ministry of Personnel, Selection, promotion, Jiajing 9",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "officials from examination, tribute, and recommendation backgrounds",
+     "emic_label": "keju suigong jianju chushen guan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "official promotion",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "promotion without regard to qualification",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 66081,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::26",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Relatives in same office must avoid each other",
+   "period": {
+    "name": "early Ming (1368–1435)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1368,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "kinship"
+   ],
+   "verbatim": [
+    "又令、內外管屬衙門官吏、有係父子兄弟叔姪者、皆從卑迴避"
+   ],
+   "verbatim_english": [
+    "It was also ordered that where officials and clerks in inner and outer subordinate yamen are related as father and son, brothers, or uncle and nephew, the junior is in all cases to avoid the post."
+   ],
+   "location_in_text": "Ministry of Personnel, Selection, avoidance, Hongwu 1",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "fathers, sons, brothers, and uncles/nephews",
+     "emic_label": "fuzi xiongdi shuzhi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "official post",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "holding office in same jurisdiction",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 67466,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::27",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Princely in-laws transferred to outer posts",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1500,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "marriage alliance"
+   ],
+   "verbatim": [
+    "京官與\n\n　　王府結親者、俱改調外任。若\n\n　　王府官。不拘軍民職、但與\n\n　　王同城居住者、俱改調"
+   ],
+   "verbatim_english": [
+    "Capital officials who have married into princely houses are all to be transferred to outer posts. As for princely establishment officials, regardless of civil or military office, all who reside in the same city as the prince are to be transferred."
+   ],
+   "location_in_text": "Ministry of Personnel, Selection, transfer, Hongzhi 13",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "capital officials married into princely houses",
+     "emic_label": "jingguan yu wangfu jieqin zhe",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "capital office",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "holding capital office",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact after ignoring whitespace and Unicode variants",
+   "verbatim_offset": 67567,
+   "verbatim_as_answered": "京官與王府結親者、俱改調外任。若王府官。不拘軍民職、但與王同城居住者、俱改調",
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::28",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Native inheritance claims barred after ten years",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1489,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "native office"
+   ],
+   "verbatim": [
+    "弘治二年奏准、十年外、文書到部者、不准承襲"
+   ],
+   "verbatim_english": [
+    "In Hongzhi 2 it was approved that where documents arrive at the ministry more than ten years later, inheritance is not permitted."
+   ],
+   "location_in_text": "Ministry of Personnel, Enfeoffment, native official inheritance, Hongzhi 2",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "native officials",
+     "emic_label": "tuguan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "native office inheritance",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "inheritance of native office",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 76680,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::29",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Noble inheritance goes to principal line",
+   "period": {
+    "name": "early Ming (1368–1435)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1393,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "noble descent"
+   ],
+   "verbatim": [
+    "受封官身死、須以嫡長男承襲。如嫡長男事故、則嫡孫承襲。如無嫡子嫡孫、以嫡次子孫承襲。"
+   ],
+   "verbatim_english": [
+    "When an enfeoffed official dies, the principal eldest son must inherit. If the principal eldest son is deceased or incapacitated, the principal grandson inherits. If there is no principal son or grandson, the principal second son's descendants inherit."
+   ],
+   "location_in_text": "Ministry of Personnel, Enfeoffment, hereditary enfeoffment, Hongwu 26",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "descendants of dukes, marquises, and earls",
+     "emic_label": "gonghoubo zisun",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "noble title",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "inheritance of noble title",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 75943,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::30",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Border officials promoted faster",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1552,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "border service"
+   ],
+   "verbatim": [
+    "三年以上、參政參議、徑轉布政參政。副使僉事、徑轉按察使副使。知府、徑轉參政。"
+   ],
+   "verbatim_english": [
+    "After three years or more, administration vice-commissioners and assistant administration commissioners may directly transfer to provincial administration commissioners; vice surveillance commissioners and assistant surveillance commissioners may directly transfer to surveillance commissioners and vice commissioners; prefects may directly transfer to administration vice-commissioners."
+   ],
+   "location_in_text": "Ministry of Personnel, Selection, border officials, Jiajing 31",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "border provincial and circuit officials",
+     "emic_label": "bianfang sidao deng guan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "promotion",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "accelerated promotion",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 65259,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::31",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Princely officials eligible for regular promotion",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1529,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "office type"
+   ],
+   "verbatim": [
+    "任滿九年、聽該府具奏、查果才行可稱、曾經撫按旌舉者、與別衙門官一體敘用"
+   ],
+   "verbatim_english": [
+    "After completing nine years, the princely establishment may memorialize; if investigation shows their conduct and ability are commendable and they have been praised and recommended by grand coordinators and censors, they are to be used in the same way as officials of other yamen."
+   ],
+   "location_in_text": "Ministry of Personnel, Selection, princely officials, Jiajing 8",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "princely establishment officials",
+     "emic_label": "wangfuguan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "official promotion",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "regular official promotion",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 65630,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::32",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Tribute instructors may become county magistrates",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1563,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "examination background"
+   ],
+   "verbatim": [
+    "州縣正官缺。將歲貢出身教官、曾經薦舉、及考語優者、陞補"
+   ],
+   "verbatim_english": [
+    "When principal prefectural and county posts are vacant, instructors from tribute-student backgrounds who have been recommended and whose evaluations are excellent are to be promoted to fill them."
+   ],
+   "location_in_text": "Ministry of Personnel, Selection, education officials, Jiajing 42",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "senior instructors from tribute-student background",
+     "emic_label": "suigong chushen jiaoguan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "principal local posts",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "appointment as principal prefectural or county official",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 65927,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::33",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Local officials with outstanding records get early promotion",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1526,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "office rank"
+   ],
+   "verbatim": [
+    "知府、知州、知縣、歷任六年、果政蹟卓異者、加陞職銜、照舊管事。九年考稱、從加職上、不次陞擢"
+   ],
+   "verbatim_english": [
+    "Prefects, department magistrates, and county magistrates who have served six years and whose administrative achievements are truly outstanding are to receive increased rank and continue managing affairs as before. If at the nine-year evaluation they are rated competent, they are to be promoted exceptionally from their increased rank."
+   ],
+   "location_in_text": "Ministry of Personnel, Selection, local officials, Jiajing 5",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "prefects, department magistrates, and county magistrates",
+     "emic_label": "zhifu, zhizhou, zhixian",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "official rank and promotion",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "promotion and rank increase",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 65776,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::34",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Prefects and magistrates promoted after two evaluations",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1574,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "office rank"
+   ],
+   "verbatim": [
+    "今後守令、大約以兩考為期。知府歷俸六年上下、乃得陞遷。政成之日、果歷三考、得陞布政按察使。"
+   ],
+   "verbatim_english": [
+    "Henceforth prefects and magistrates are generally to be evaluated on a two-evaluation cycle. Prefects may be promoted only after about six years of service. When their administration is complete and they have indeed served three evaluations, they may be promoted to provincial administration commissioner or surveillance commissioner."
+   ],
+   "location_in_text": "Ministry of Personnel, Selection, local officials, Wanli 2",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "prefects and magistrates",
+     "emic_label": "shouling",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "official promotion",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "promotion",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 65854,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "da_ming_huidian_1509_rev_1587::0001::35",
+   "work_id": "Da Ming huidian (1509; rev. 1587)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Salt posts reserved for degree holders",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1568,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "examination background"
+   ],
+   "verbatim": [
+    "運同、運副、運判、不拘常調遷謫、俱于科目出身人員內選用"
+   ],
+   "verbatim_english": [
+    "Salt administration vice-commissioners, assistant commissioners, and judges, regardless of ordinary transfer or demotion, are all to be selected from persons with examination-degree backgrounds."
+   ],
+   "location_in_text": "Ministry of Personnel, Selection, salt administration, Longqing 2",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "salt administration officials",
+     "emic_label": "yuntong, yunfu, yunpan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "salt administration posts",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "appointment to salt administration posts",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 65409,
+   "verbatim_as_answered": null,
+   "version_id": "Da Ming huidian (1509; rev. 1587) | zh.wikisource",
+   "also_serves": []
+  }
+ ]
+}

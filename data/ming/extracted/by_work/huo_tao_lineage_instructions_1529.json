@@ -1,0 +1,927 @@
+{
+ "work_id": "Huo Tao lineage instructions (1529)",
+ "version_id": "Huo Tao lineage instructions (1529) | zh.wikisource",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt": "primary_source_prompt.md",
+ "retrieved_on": "2026-11-25",
+ "rules": [
+  {
+   "rule_id": "huo_tao_lineage_instructions_1529::0000::0",
+   "work_id": "Huo Tao lineage instructions (1529)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Children trained in moral self-cultivation",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "childhood"
+   ],
+   "verbatim": [
+    "童蒙以養心為本，心正則聰明。"
+   ],
+   "verbatim_english": [
+    "For children, nourishing the mind is fundamental; when the mind is correct, they are intelligent."
+   ],
+   "location_in_text": "Meng gui, Meng gui 1 (Meng gui yi), opening statement",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "children receiving elementary education",
+     "emic_label": "tongmeng",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "moral education",
+    "canonical_resource": null,
+    "resource_types": [
+     "Education"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "instruction in moral self-cultivation",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 54,
+   "verbatim_as_answered": null,
+   "version_id": "Huo Tao lineage instructions (1529) | zh.wikisource",
+   "also_serves": [
+    "Huo lineage regulations (Nanhai) (16th c.)"
+   ]
+  },
+  {
+   "rule_id": "huo_tao_lineage_instructions_1529::0000::1",
+   "work_id": "Huo Tao lineage instructions (1529)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Elders receive morning inquiries from children",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "seniority"
+   ],
+   "verbatim": [
+    "凡人家於童子，始能行能言，晨朝即引至尊長寢所，教之問曰：“尊長興否何如？昨日冷暖何如？”"
+   ],
+   "verbatim_english": [
+    "In every household, when a child can walk and speak, at dawn he is led to the elders' bedroom and taught to ask: “Are the elders well? How were their cold and warmth yesterday?”"
+   ],
+   "location_in_text": "Meng gui, Meng gui 2 (Meng gui er), first precept Filial piety (Xiao qin)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "elders",
+     "emic_label": "zunzhang",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "deference",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "deference from children",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 539,
+   "verbatim_as_answered": null,
+   "version_id": "Huo Tao lineage instructions (1529) | zh.wikisource",
+   "also_serves": [
+    "Huo lineage regulations (Nanhai) (16th c.)"
+   ]
+  },
+  {
+   "rule_id": "huo_tao_lineage_instructions_1529::0000::2",
+   "work_id": "Huo Tao lineage instructions (1529)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Children yield seat and food to elders",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "childhood and seniority"
+   ],
+   "verbatim": [
+    "凡坐必教之讓坐，食必教之讓食，行必教之讓行。"
+   ],
+   "verbatim_english": [
+    "Whenever sitting, they are taught to yield their seat; when eating, to yield their food; when walking, to yield the way."
+   ],
+   "location_in_text": "Meng gui, Meng gui 2 (Meng gui er), second precept Fraternal respect (Di zhang)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "children",
+     "emic_label": "tongzi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "precedence",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "duty to yield precedence to elders",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 667,
+   "verbatim_as_answered": null,
+   "version_id": "Huo Tao lineage instructions (1529) | zh.wikisource",
+   "also_serves": [
+    "Huo lineage regulations (Nanhai) (16th c.)"
+   ]
+  },
+  {
+   "rule_id": "huo_tao_lineage_instructions_1529::0000::3",
+   "work_id": "Huo Tao lineage instructions (1529)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "School precedence follows age, not class",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "age within school"
+   ],
+   "verbatim": [
+    "迨入小學，不別貧富貴賤，坐立行俱以齒。"
+   ],
+   "verbatim_english": [
+    "When they enter the elementary school, no distinction is made between poor and rich, noble and base; sitting, standing, and walking are all ordered by age."
+   ],
+   "location_in_text": "Meng gui, Meng gui 2 (Meng gui er), second precept Fraternal respect (Di zhang)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "schoolchildren",
+     "emic_label": "tongzi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "precedence",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "precedence by age regardless of wealth or status",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 721,
+   "verbatim_as_answered": null,
+   "version_id": "Huo Tao lineage instructions (1529) | zh.wikisource",
+   "also_serves": [
+    "Huo lineage regulations (Nanhai) (16th c.)"
+   ]
+  },
+  {
+   "rule_id": "huo_tao_lineage_instructions_1529::0000::4",
+   "work_id": "Huo Tao lineage instructions (1529)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Young children listen but do not sing",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "age"
+   ],
+   "verbatim": [
+    "十歲以下，聽而不歌。"
+   ],
+   "verbatim_english": [
+    "Those ten years and under listen but do not sing."
+   ],
+   "location_in_text": "Meng gui, Meng gui 3 (Meng gui san), third precept Singing (Yong ge)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "children aged ten and under",
+     "emic_label": "shi sui yi xia",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "participation in singing",
+    "canonical_resource": null,
+    "resource_types": [
+     "Education"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "duty to listen without singing",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 1711,
+   "verbatim_as_answered": null,
+   "version_id": "Huo Tao lineage instructions (1529) | zh.wikisource",
+   "also_serves": [
+    "Huo lineage regulations (Nanhai) (16th c.)"
+   ]
+  },
+  {
+   "rule_id": "huo_tao_lineage_instructions_1529::0000::5",
+   "work_id": "Huo Tao lineage instructions (1529)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Older children sing only at assemblies",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "age"
+   ],
+   "verbatim": [
+    "十八以上，朔望大合歌乃歌。"
+   ],
+   "verbatim_english": [
+    "Those eighteen and above sing only at the great assembly on the new and full moon."
+   ],
+   "location_in_text": "Meng gui, Meng gui 3 (Meng gui san), third precept Singing (Yong ge)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "children aged eighteen and above",
+     "emic_label": "shi ba sui yi shang",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "participation in singing",
+    "canonical_resource": null,
+    "resource_types": [
+     "Education"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "participation in daily singing",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 1721,
+   "verbatim_as_answered": null,
+   "version_id": "Huo Tao lineage instructions (1529) | zh.wikisource",
+   "also_serves": [
+    "Huo lineage regulations (Nanhai) (16th c.)"
+   ]
+  },
+  {
+   "rule_id": "huo_tao_lineage_instructions_1529::0000::6",
+   "work_id": "Huo Tao lineage instructions (1529)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Older students enforce ritual discipline",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "age and student status"
+   ],
+   "verbatim": [
+    "命十五以上童生二人糾不如儀者，初犯誨之，再犯罰出位拱立，三犯罰跪，四犯斥出。"
+   ],
+   "verbatim_english": [
+    "Two students aged fifteen and above are ordered to correct those who fail ritual propriety: first offense, admonish them; second offense, punish by standing outside their seat with hands folded; third offense, punish by kneeling; fourth offense, expel them."
+   ],
+   "location_in_text": "Meng gui, Meng gui 3 (Meng gui san), third precept Singing (Yong ge)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "students aged fifteen and above",
+     "emic_label": "shi wu sui yi shang tongsheng",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "disciplinary authority",
+    "canonical_resource": null,
+    "resource_types": [
+     "Legal standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "authority to correct and punish peers",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 1673,
+   "verbatim_as_answered": null,
+   "version_id": "Huo Tao lineage instructions (1529) | zh.wikisource",
+   "also_serves": [
+    "Huo lineage regulations (Nanhai) (16th c.)"
+   ]
+  },
+  {
+   "rule_id": "huo_tao_lineage_instructions_1529::0000::7",
+   "work_id": "Huo Tao lineage instructions (1529)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Young children taught sitting posture daily",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "age"
+   ],
+   "verbatim": [
+    "童子十歲以下，日巳刻，教之學古人坐法，使知古人收斂身心之要。"
+   ],
+   "verbatim_english": [
+    "Children ten years and under are daily at the si hour taught the ancient sitting method, so they know the essentials of the ancients' restraining of body and mind."
+   ],
+   "location_in_text": "Meng gui, Meng gui 3 (Meng gui san), fourth precept Practicing rituals (Xi li)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "children aged ten and under",
+     "emic_label": "tongzi shi sui yi xia",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "ritual education",
+    "canonical_resource": null,
+    "resource_types": [
+     "Education"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "instruction in ancient sitting method",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 1963,
+   "verbatim_as_answered": null,
+   "version_id": "Huo Tao lineage instructions (1529) | zh.wikisource",
+   "also_serves": [
+    "Huo lineage regulations (Nanhai) (16th c.)"
+   ]
+  },
+  {
+   "rule_id": "huo_tao_lineage_instructions_1529::0000::8",
+   "work_id": "Huo Tao lineage instructions (1529)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Older youths practice major rituals monthly",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "age"
+   ],
+   "verbatim": [
+    "十五以上，每月朔二日、望十六日，習冠禮、婚禮、祭禮、射禮，喪禮年終一習，以孤子為喪主，暇日講明可也。"
+   ],
+   "verbatim_english": [
+    "Those fifteen and above, on the second day of each new moon and the sixteenth of each full moon, practice capping, marriage, sacrifice, and archery rites; funeral rites are practiced once at year's end, with an orphan as chief mourner; on leisure days they may be explained."
+   ],
+   "location_in_text": "Meng gui, Meng gui 3 (Meng gui san), fourth precept Practicing rituals (Xi li)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "youths aged fifteen and above",
+     "emic_label": "shi wu sui yi shang",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "ritual education",
+    "canonical_resource": null,
+    "resource_types": [
+     "Education"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "instruction in capping, marriage, sacrifice, and archery rites",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 2031,
+   "verbatim_as_answered": null,
+   "version_id": "Huo Tao lineage instructions (1529) | zh.wikisource",
+   "also_serves": [
+    "Huo lineage regulations (Nanhai) (16th c.)"
+   ]
+  }
+ ]
+}

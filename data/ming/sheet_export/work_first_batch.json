@@ -1,0 +1,419 @@
+[
+ {
+  "wikidata_id": "Q1037282",
+  "title": "Great Ming Code (Da Ming lü)",
+  "kind": "Law code",
+  "date_as_written": "1397",
+  "period_covered": "1368–1644: Ming law, in force from its final version (1397) to the end of the dynasty",
+  "description": "The Ming dynasty's penal code (大明律). First drafted in 1367 and issued in its final form in 1397, it is organised by the Six Ministries and sets crimes and punishments that differ by legal status (officials, commoners, servants, slaves).",
+  "cited_in": [
+   "Chevaleyre 2023",
+   "Ha 2024",
+   "Jiang 1996",
+   "Luo 2026",
+   "Moll-Murata 2011",
+   "Robinson 2017",
+   "Zurndorfer 2011",
+   "Zurndorfer 2023"
+  ],
+  "cited_as": [
+   "Great Ming Code (1397)",
+   "Da Ming lü (1397)"
+  ],
+  "date_type": "Promulgation of the final version",
+  "authors": [],
+  "original_title": "Da Ming lü 大明律",
+  "english_translation": "Jiang Yonglin, The Great Ming Code / Da Ming lü (University of Washington Press, 2005)",
+  "sheet_row": 2
+ },
+ {
+  "wikidata_id": null,
+  "title": "Collected Commentaries on the Ming Code, with Sub-statutes (Ming lü jijie fuli)",
+  "kind": "Annotated edition of the code",
+  "date_as_written": "1610",
+  "period_covered": "1397–1610: the Code and the sub-statutes in force up to 1610",
+  "description": "A 1610 annotated edition of the Ming Code by Gao Ju, giving commentaries on each article with the later sub-statutes (li) attached.",
+  "cited_in": [
+   "Chevaleyre 2023"
+  ],
+  "cited_as": [
+   "Gao Ju, Ming lü jijie fuli (1610)"
+  ],
+  "date_type": "Publication",
+  "authors": [],
+  "original_title": null,
+  "english_translation": null,
+  "sheet_row": 3
+ },
+ {
+  "wikidata_id": null,
+  "title": "Sub-statute of 1588",
+  "kind": "Sub-statute to the code",
+  "date_as_written": "1588",
+  "period_covered": "1588–1644",
+  "description": "A sub-statute (li) added to the Ming Code in 1588. Chevaleyre uses it for the legal line between hired workers and bondservants inside households.",
+  "cited_in": [
+   "Chevaleyre 2023"
+  ],
+  "cited_as": [
+   "sub-statute of 1588"
+  ],
+  "date_type": "Promulgation",
+  "authors": [],
+  "original_title": null,
+  "english_translation": null,
+  "sheet_row": 4
+ },
+ {
+  "wikidata_id": null,
+  "title": "Regulations for Trying Punishments (Wenxing tiaoli)",
+  "kind": "Supplementary penal regulations",
+  "date_as_written": "1500; rev. 1550, 1585",
+  "period_covered": "1500–1644: rules added from 1500, revised 1550 and 1585",
+  "description": "Supplementary penal regulations (問刑條例) that updated the Code with case-based rules: first compiled in 1500, revised in 1550 and 1585.",
+  "cited_in": [
+   "Luo 2026",
+   "Zurndorfer 2023"
+  ],
+  "cited_as": [
+   "revised penal regulations (wenxing tiaoli) (1500; rev. 1550, 1585)"
+  ],
+  "date_type": "Promulgation; revisions",
+  "authors": [],
+  "original_title": null,
+  "english_translation": null,
+  "sheet_row": 5
+ },
+ {
+  "wikidata_id": "Q11087765",
+  "title": "Grand Pronouncements to Military Officials (Dagao wuchen)",
+  "kind": "Imperial pronouncements",
+  "date_as_written": "1388",
+  "period_covered": "c. 1385–1388: cases from the Hongwu reign",
+  "description": "One part of the Hongwu emperor's Grand Pronouncements (Dagao). It lists officers' abuses and their punishments as warnings to the army.",
+  "cited_in": [
+   "Ha 2024"
+  ],
+  "cited_as": [
+   "Dagao wuchen (1388)"
+  ],
+  "date_type": "Promulgation",
+  "authors": [],
+  "original_title": null,
+  "english_translation": null,
+  "sheet_row": 6
+ },
+ {
+  "wikidata_id": "Q3369469",
+  "title": "Collected Statutes of the Ming (Da Ming huidian)",
+  "kind": "Collected statutes",
+  "date_as_written": "1509; rev. 1587",
+  "period_covered": "1368–1587: institutions from the founding of the Ming to the 1587 edition",
+  "description": "The official compendium of Ming administrative rules, arranged by government office. First printed in 1509 and enlarged in 1587.",
+  "cited_in": [
+   "Dauncey 2003",
+   "Fei 2012",
+   "Ha 2024",
+   "Robinson 2017",
+   "Tsurumi 1996"
+  ],
+  "cited_as": [
+   "Da Ming huidian (1509; rev. 1587)"
+  ],
+  "date_type": "Publication of the first edition; revised edition",
+  "authors": [],
+  "original_title": null,
+  "english_translation": null,
+  "sheet_row": 7
+ },
+ {
+  "wikidata_id": "Q28763",
+  "title": "History of Ming (Ming shi)",
+  "kind": "Official history",
+  "date_as_written": "1739",
+  "period_covered": "1368–1644: the whole Ming dynasty",
+  "description": "The official history of the Ming dynasty, compiled by the Qing court and completed in 1739.",
+  "cited_in": [
+   "Dauncey 2003"
+  ],
+  "cited_as": [
+   "Ming shi (1739)"
+  ],
+  "date_type": "Completion",
+  "authors": [],
+  "original_title": null,
+  "english_translation": null,
+  "sheet_row": 8
+ },
+ {
+  "wikidata_id": "Q28772",
+  "title": "Veritable Records of the Ming (Ming shilu)",
+  "kind": "Veritable records",
+  "date_as_written": "1418–1630s",
+  "period_covered": "1368–1627: reign by reign, Hongwu to Tianqi (no records for the last emperor)",
+  "description": "Court chronicles compiled after each emperor's reign from palace documents, recording edicts, memorials and appointments day by day. Parts cited: Hongwu emperor's records (Taizu shilu, finished 1418, Q11087775) and Xuande emperor's records (Xuanzong shilu, 1438, juan 53, folio 12a).",
+  "cited_in": [
+   "Dauncey 2003",
+   "Fei 2012",
+   "Ha 2024",
+   "Robinson 2017",
+   "Robinson 2025",
+   "Tsurumi 1996",
+   "Yang 2025",
+   "Zurndorfer 2023"
+  ],
+  "cited_as": [
+   "Ming shilu (compiled reign by reign, 1418–1630s)",
+   "Ming Taizu shilu (1418)",
+   "Ming Xuanzong shilu 53.12a (1438)",
+   "Ming Xuanzong shilu (1438)",
+   "Ming Shenzong shilu (1630)"
+  ],
+  "date_type": "Compilation period",
+  "authors": [],
+  "original_title": null,
+  "english_translation": null,
+  "sheet_row": 9
+ },
+ {
+  "wikidata_id": null,
+  "title": "Family Instructions of Huo Tao (Huo Tao jiaxun)",
+  "kind": "Lineage instructions",
+  "date_as_written": "1529",
+  "period_covered": "c. 1529 onward: rules set for the Huo lineage in Huo Tao's time",
+  "description": "Family instructions written in 1529 by the official Huo Tao for his lineage in Guangdong. They regulate property, labour, ritual and discipline, including how servants are treated.",
+  "cited_in": [
+   "Chevaleyre 2023",
+   "Schneewind 2025"
+  ],
+  "cited_as": [
+   "Huo Tao lineage instructions (1529)",
+   "Huo Tao, Family Admonitions (1529)"
+  ],
+  "date_type": "Composition",
+  "authors": [
+   {
+    "name": "Huo Tao",
+    "wikidata_id": "Q15903781"
+   }
+  ],
+  "original_title": null,
+  "english_translation": null,
+  "sheet_row": 10
+ },
+ {
+  "wikidata_id": null,
+  "title": "Regulations of the Huo lineage of Nanhai",
+  "kind": "Lineage regulations",
+  "date_as_written": "16th c.",
+  "period_covered": "16th century",
+  "description": "Rules of the Huo lineage of Nanhai (Guangdong), 16th century. Probably tied to Huo Tao's instructions, but the article does not say so.",
+  "cited_in": [
+   "Chevaleyre 2023"
+  ],
+  "cited_as": [
+   "Huo lineage regulations (Nanhai) (16th c.)"
+  ],
+  "date_type": "Composition (approximate)",
+  "authors": [],
+  "original_title": null,
+  "english_translation": null,
+  "sheet_row": 11
+ },
+ {
+  "wikidata_id": null,
+  "title": "Lineage regulations (unspecified)",
+  "kind": "Lineage regulations",
+  "date_as_written": null,
+  "period_covered": "Ming (not dated more precisely in the article)",
+  "description": "Lineage rules (zugui) that the article does not identify more precisely.",
+  "cited_in": [
+   "Chevaleyre 2023"
+  ],
+  "cited_as": [
+   "lineage regulations"
+  ],
+  "date_type": "Unknown",
+  "authors": [],
+  "original_title": null,
+  "english_translation": null,
+  "sheet_row": 12
+ },
+ {
+  "wikidata_id": null,
+  "title": "Bondservant sale contracts (nubi contracts)",
+  "kind": "Contracts",
+  "date_as_written": null,
+  "period_covered": "Ming (each contract has its own date)",
+  "description": "Contracts for the sale of people as bondservants (nubi), recording the price, the parties and the terms of service.",
+  "cited_in": [
+   "Chevaleyre 2023"
+  ],
+  "cited_as": [
+   "nubi sale contracts"
+  ],
+  "date_type": "Unknown (each contract has its own date)",
+  "authors": [],
+  "original_title": null,
+  "english_translation": null,
+  "sheet_row": 13
+ },
+ {
+  "wikidata_id": null,
+  "title": "Record of Practical Governance (Shizheng lu)",
+  "kind": "Official's writings on governance",
+  "date_as_written": "1598",
+  "period_covered": "1590s: Lü Kun's years as a provincial official",
+  "description": "Lü Kun's instructions and proposals as a provincial official, on local administration, relief, taxes and social order.",
+  "cited_in": [
+   "Dauncey 2003"
+  ],
+  "cited_as": [
+   "Shizheng lu (Lü Kun) (1598)"
+  ],
+  "date_type": "Publication",
+  "authors": [
+   {
+    "name": "Lü Kun",
+    "wikidata_id": "Q10918321"
+   }
+  ],
+  "original_title": null,
+  "english_translation": null,
+  "sheet_row": 14
+ },
+ {
+  "wikidata_id": null,
+  "title": "A Goblet That Is No Goblet (Gu bu gu lu)",
+  "kind": "Private notes",
+  "date_as_written": "c. 1580s",
+  "period_covered": "16th century, compared with early-Ming custom",
+  "description": "Wang Shizhen's notes on how official etiquette and status markers changed during the Ming; he laments that proper distinctions had decayed.",
+  "cited_in": [
+   "Dauncey 2003"
+  ],
+  "cited_as": [
+   "Gu Bugu lu (Wang Shizhen) (c. 1580s)"
+  ],
+  "date_type": "Composition (approximate)",
+  "authors": [
+   {
+    "name": "Wang Shizhen",
+    "wikidata_id": "Q6127545"
+   }
+  ],
+  "original_title": null,
+  "english_translation": null,
+  "sheet_row": 15
+ },
+ {
+  "wikidata_id": null,
+  "title": "Separate Collection from Yanshan Hall (Yanshantang bieji)",
+  "kind": "Private notes",
+  "date_as_written": "1590",
+  "period_covered": "1368–1580s: the Ming up to Wang Shizhen's time",
+  "description": "Wang Shizhen's historical notes and tables on Ming institutions, nobles and officials.",
+  "cited_in": [
+   "Zhao 2026"
+  ],
+  "cited_as": [
+   "Wang Shizhen (1590), Yanshantang Bieji"
+  ],
+  "date_type": "Publication",
+  "authors": [
+   {
+    "name": "Wang Shizhen",
+    "wikidata_id": "Q6127545"
+   }
+  ],
+  "original_title": null,
+  "english_translation": null,
+  "sheet_row": 16
+ },
+ {
+  "wikidata_id": null,
+  "title": "Dream Talks by the Pine Window (Songchuang mengyu)",
+  "kind": "Private notes",
+  "date_as_written": "1593",
+  "period_covered": "c. 1530s–1593: Zhang Han's career and later life",
+  "description": "Zhang Han's memoir as an official on late-Ming customs, regional trade, crafts and the economy.",
+  "cited_in": [
+   "Dauncey 2003"
+  ],
+  "cited_as": [
+   "Songchuang mengyu (Zhang Han) (1593)"
+  ],
+  "date_type": "Completion",
+  "authors": [
+   {
+    "name": "Zhang Han",
+    "wikidata_id": "Q11068754"
+   }
+  ],
+  "original_title": null,
+  "english_translation": null,
+  "sheet_row": 17
+ },
+ {
+  "wikidata_id": null,
+  "title": "Miscellaneous Notes from the Western Garden (Xiyuan zaji)",
+  "kind": "Private notes",
+  "date_as_written": "16th c.",
+  "period_covered": "Early to mid-16th century",
+  "description": "Xu Xian's 16th-century notes on customs, anecdotes and events.",
+  "cited_in": [
+   "Dauncey 2003"
+  ],
+  "cited_as": [
+   "Xiyuan zaji (Xu Xian) (16th c.)"
+  ],
+  "date_type": "Composition (approximate)",
+  "authors": [
+   {
+    "name": "Xu Xian",
+    "wikidata_id": "Q45492199"
+   }
+  ],
+  "original_title": null,
+  "english_translation": null,
+  "sheet_row": 18
+ },
+ {
+  "wikidata_id": "Q11087943",
+  "title": "Essential Institutions of the Ming (Ming huiyao)",
+  "kind": "Later compilation",
+  "date_as_written": "1887",
+  "period_covered": "1368–1644: the whole Ming dynasty",
+  "description": "An institutional compendium of the Ming compiled by Long Wenbin and published in 1887, arranged by topic from official sources.",
+  "cited_in": [
+   "Chevaleyre 2023"
+  ],
+  "cited_as": [
+   "Ming huiyao (1887)"
+  ],
+  "date_type": "Publication",
+  "authors": [],
+  "original_title": null,
+  "english_translation": null,
+  "sheet_row": 19
+ },
+ {
+  "wikidata_id": "Q15934424",
+  "title": "Classified Anthology of Petty Matters from the Qing (Qingbai leichao)",
+  "kind": "Later compilation",
+  "date_as_written": "1917",
+  "period_covered": "1644–1911: the Qing dynasty",
+  "description": "Xu Ke's anthology of Qing anecdotes and notes, arranged in about 90 categories. Wikidata gives 1916 as its publication date; the article gives 1917.",
+  "cited_in": [
+   "Dauncey 2003"
+  ],
+  "cited_as": [
+   "Qingbai leichao (1917)"
+  ],
+  "date_type": "Publication",
+  "authors": [],
+  "original_title": null,
+  "english_translation": null,
+  "sheet_row": 20
+ }
+]

@@ -1,0 +1,3809 @@
+{
+ "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+ "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt": "primary_source_prompt.md",
+ "retrieved_on": "2026-11-25",
+ "rules": [
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0000::0",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Upright officials accused of seeking fame",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "making proposals"
+   ],
+   "verbatim": [
+    "而士之用世亦惟持重博大為宜或稍出亷隅有所建畫徃徃得喜事狥名之謗及今百餘年所以消沮浮薄崇長忠厚誠不為無益也"
+   ],
+   "verbatim_english": [
+    "Yet scholars in public service should only be steady and broad; if someone slightly shows integrity and makes proposals, they often get the accusation of being fond of trouble and seeking fame, and for over a hundred years this has suppressed the frivolous and promoted honesty, truly not without benefit."
+   ],
+   "location_in_text": "juan 16, preface for Wang Jingzhi (Wang Jingzhi xu)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "scholars/officials in public service",
+     "emic_label": "shi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "reputation",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "reputation for integrity",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 49065,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0001::0",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Censors chosen from good local officials",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "official performance"
+   ],
+   "verbatim": [
+    "國家之制特重臺臣而其任也徃徃選於有司之良惟其職與民親而所理錢榖獄訟與夫簿書期㑹皆官常所急既久而習可以推衍宏致故其授不得不重而於其中尤重進士之科"
+   ],
+   "verbatim_english": [
+    "The state system gives special weight to censors, and their appointment is often selected from good local officials; because their duties bring them close to the people and the finances, litigation, and documents they handle are all urgent official business, after long experience they can extend and broaden it, so their appointment must be weighty, and among them the jinshi examination is especially valued."
+   ],
+   "location_in_text": "juan 15, preface on the selection of censors (Tai chen)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "good local officials",
+     "emic_label": "yousi zhi liang",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "appointment as censor",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "appointment as censor",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 52331,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0001::1",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "High offices reserved for jinshi",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "examination degree"
+   ],
+   "verbatim": [
+    "凡世之大官膴仕悉階進士以升進士之升有司禮部實操之樞焉"
+   ],
+   "verbatim_english": [
+    "All the great officials and high posts in the world advance through the jinshi; the pivot of jinshi advancement is actually controlled by the local officials and the Ministry of Rites."
+   ],
+   "location_in_text": "juan 15, preface on the state examination system (Qushi zhi zhi)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "jinshi degree holders",
+     "emic_label": "jinshi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "high office",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "access to high office",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 52825,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0001::2",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Regional censors judge all subordinate officials",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "office"
+   ],
+   "verbatim": [
+    "今之制凡倉儲學校軍政茶馬鹽鐵之屬並御史闗决然皆不相侵越而廵按御史獨得綜理而所部百官聽其軒輊事竣例以數語標刺其名上諸天官卿天官卿按以黜陟恒十九焉"
+   ],
+   "verbatim_english": [
+    "Under the present system, matters of granaries, schools, military administration, tea and horses, salt and iron all come under censorial decision, yet they do not encroach on one another; only the regional inspecting censor has comprehensive management, and all officials in his jurisdiction submit to his judgments. When his task is done, by rule he writes a few words assessing their names and sends them to the Minister of Personnel, who uses them for promotion and demotion in about nine cases out of ten."
+   ],
+   "location_in_text": "juan 15, preface for Censor Wu (Jiancha yushi Wu Gong)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "regional inspecting censors",
+     "emic_label": "xun'an yushi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "authority over officials",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "authority over subordinate officials",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 53527,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0001::3",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Yibang graduates confined to school posts",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "examination rank"
+   ],
+   "verbatim": [
+    "國朝之制雅重進士之科而乙榜即進士之副然今之髙官要職非進士不畀而乙榜例得學職一墮其中輒不復省録浮沉常調或終其身"
+   ],
+   "verbatim_english": [
+    "The dynasty's system highly values the jinshi examination, and the yibang is the jinshi's secondary list; yet today high offices and important posts are not given to non-jinshi, while yibang graduates as a rule receive school posts. Once they fall into that, they are never reconsidered, drifting in ordinary appointments, sometimes for the rest of their lives."
+   ],
+   "location_in_text": "juan 16, preface for Lu Shiming (Lu Jun Shiming)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "second-class examination graduates (yibang)",
+     "emic_label": "yibang",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "high office",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "access to high office",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 56112,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0001::4",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Xianggong get small counties, one grade lower",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "examination rank"
+   ],
+   "verbatim": [
+    "其次則鄉貢鄉貢率起自冗散其得邑往往鄙小其畀授率下進士一等"
+   ],
+   "verbatim_english": [
+    "Next are the xianggong; xianggong generally rise from redundant and scattered posts, the counties they obtain are often petty and small, and their appointments are as a rule one grade below those of jinshi."
+   ],
+   "location_in_text": "juan 16, preface on entry into office (Rushi zhi zhi)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "provincial examination graduates (xianggong)",
+     "emic_label": "xianggong",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "county appointment",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "county appointment and rank",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 56751,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0001::5",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Only school graduates may rise to office",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "school registration"
+   ],
+   "verbatim": [
+    "蓋仕者必選自有司舉於禮部然後登用於朝然非學校無自而升也故進雖多途惟學校之出為正而他途者不與"
+   ],
+   "verbatim_english": [
+    "For one who takes office must be selected from those recommended by the local officials and promoted by the Ministry of Rites before being employed at court; yet without the school there is no way to rise. Therefore, although there are many paths into office, only those who come out of the schools are orthodox, and those from other paths are not included."
+   ],
+   "location_in_text": "juan 18, record of rebuilding the Changzhou county school (Changzhou xian chongxiu ruxue ji)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "school students",
+     "emic_label": "xuesheng",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "eligibility for office",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "eligibility for office",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 67277,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0001::6",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Chaste widows honored only if widowed before 30 and past 50",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "chastity and age"
+   ],
+   "verbatim": [
+    "於此有限列焉年未三十而寡及五十而後旌未及五十與三十而寡者不與也"
+   ],
+   "verbatim_english": [
+    "Here there is a fixed limit: those who were widowed before thirty and are commended after fifty; those who have not reached fifty and those widowed at thirty are not included."
+   ],
+   "location_in_text": "juan 18, record of the Hall of Commended Chastity (Baojie tang ji)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "chaste widows",
+     "emic_label": "jiefu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "state honor",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "state commendation",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 66364,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0001::7",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "High officials may use lower officials as servants",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "high office"
+   ],
+   "verbatim": [
+    "故事卿監從臣得役辦事官擁輿持刺往往皆其人"
+   ],
+   "verbatim_english": [
+    "By precedent, ministers, directors, and attending officials may conscript 辦事官 to carry their sedan chairs and hold their visiting cards; often these are the very men."
+   ],
+   "location_in_text": "juan 24, biography of Lü (Lü gong xingzhuang)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "ministers and court attendants",
+     "emic_label": "qingjian congchen",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "labor service",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to conscript 辦事官 for sedan and cards",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 98024,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0001::8",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Chongming taxes reduced by nine-tenths",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "county residence"
+   ],
+   "verbatim": [
+    "崇明為蘓屬邑治大海中僅若一島故雖稱内服而不得與列邑比其官府制度賦出章程視列邑率損十九"
+   ],
+   "verbatim_english": [
+    "Chongming is a subordinate county of Suzhou, situated in the great sea like a single island; therefore, although it is called an inner territory, it cannot be compared with the other counties. Its government system and tax regulations are reduced by nine-tenths compared with the other counties."
+   ],
+   "location_in_text": "juan 15, preface for Wu Jun of Chongming (Chongming Wu Jun)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "people of Chongming",
+     "emic_label": "Chongming min",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "tax burden",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "reduced tax quota",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 51864,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0002.0.0::0",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Honorary titles for officials' parents and wives",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "relation to an official"
+   ],
+   "verbatim": [
+    "御史杜忠上其績誥授奉直大夫貤封其父母若妻皆如制"
+   ],
+   "verbatim_english": [
+    "The censor Du Zhong reported his achievements; he was granted the title Fengzhi dafu, and his parents and wife were conferred titles according to regulations."
+   ],
+   "location_in_text": "Shen Lin xingzhuang, early official career, grant of title (gaoshou)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "officials' parents and wives",
+     "emic_label": "fumu ruo qi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "honorary titles",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "receipt of honorary titles",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 98832,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0002.0.0::1",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Official descendants enter National University by privilege",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "hereditary official privilege"
+   ],
+   "verbatim": [
+    "孫男四人大謨以公䕃為國子生次某某某孫女二人"
+   ],
+   "verbatim_english": [
+    "Among his four grandsons, Damo entered the National University by his grandfather's official privilege; the next were so-and-so; and two granddaughters."
+   ],
+   "location_in_text": "Shen Lin xingzhuang, final genealogy of descendants (sun nan)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "officials' grandsons",
+     "emic_label": "sun nan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "admission to National University",
+    "canonical_resource": null,
+    "resource_types": [
+     "Education"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "admission to National University by hereditary privilege",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 100341,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0002.0.0::2",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Foreign envoys forbidden to trade",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "foreign tribute status"
+   ],
+   "verbatim": [
+    "時海外諸番入貢者多挾贋貨貿市於閩監舶者利其賄不禁或不時得賄即忿鬬成隙公謂此非來逺之道且傷國體即下令絶不許通至今以為法"
+   ],
+   "verbatim_english": [
+    "At that time, many overseas foreign tribute envoys brought counterfeit goods to trade in Fujian; the port officials profited from their bribes and did not prohibit it, or if they did not get bribes in time they grew angry and fought, creating feuds. Liu said this was not the way to treat distant people and harmed national dignity, so he ordered it completely forbidden, and to this day it is regarded as law."
+   ],
+   "location_in_text": "Liu Ying xingzhuang, Fujian circuit, foreign tribute trade",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "foreign tribute envoys",
+     "emic_label": "haiwai zhufan rugongzhe",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "trade access in Fujian",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to trade in Fujian",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 101894,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0002.0.0::3",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Native chiefs replaced by regular officials",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "native hereditary office"
+   ],
+   "verbatim": [
+    "改置諸長官為流官"
+   ],
+   "verbatim_english": [
+    "The various native chiefs were changed and replaced by regular officials."
+   ],
+   "location_in_text": "Shen Lin xingzhuang, Guizhou campaign, reorganization of native offices",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "native chiefs",
+     "emic_label": "zhuzhangguan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "hereditary office",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "hereditary native office",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 100006,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0002.0.0::4",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Native auxiliaries registered as commoners",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "native hereditary status"
+   ],
+   "verbatim": [
+    "悉貴前二衞諸土舍悉令占數為編户"
+   ],
+   "verbatim_english": [
+    "All the native auxiliaries of the former two guards of Guizhou were ordered to register as commoner households."
+   ],
+   "location_in_text": "Shen Lin xingzhuang, Guizhou campaign, reorganization of native offices",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "native hereditary military households",
+     "emic_label": "tushe",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "native household status",
+    "canonical_resource": null,
+    "resource_types": [
+     "Legal standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "separate native household registration",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 100014,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0002.0.1::0",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Grave robbers and evil shamans face execution",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "criminal and ritual status"
+   ],
+   "verbatim": [
+    "在法發塜邪巫皆重辟若曹奈何蹈之"
+   ],
+   "verbatim_english": [
+    "According to the law, opening graves and evil shamans both carry heavy capital punishment; how can you do this?"
+   ],
+   "location_in_text": "Wen Sen zhuang, prohibition of drought demon rites",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "grave robbers and evil shamans",
+     "emic_label": "fa zhong xie wu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "life",
+    "canonical_resource": null,
+    "resource_types": [
+     "Bodily autonomy"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "exemption from capital punishment",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 108395,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0002.0.1::1",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Tribute students limited to school posts",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "tribute route"
+   ],
+   "verbatim": [
+    "然例止得學官當道者惜之勒令卒業太學以需他用"
+   ],
+   "verbatim_english": [
+    "However, by regulation he could only obtain a school official post; those in authority pitied him and ordered him to finish his studies at the Imperial University to await other employment."
+   ],
+   "location_in_text": "Dai xiansheng zhuan, tribute students at the Ministry of Rites",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "tribute students",
+     "emic_label": "gong li bu zhe",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "official posts",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "appointment to office",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 111623,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0002.0.1::2",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Rich households assigned stableman corvée",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "wealth"
+   ],
+   "verbatim": [
+    "故事州縣圉夫率用富人以便供需公特簡下户充之"
+   ],
+   "verbatim_english": [
+    "In the old practice, prefectural and county stablemen were usually drawn from rich households to facilitate supply; the duke specially selected lower households to fill them."
+   ],
+   "location_in_text": "Wen Sen zhuang, corvée in Yuncheng",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "rich households",
+     "emic_label": "furen",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "corvée duty as yufu",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "corvée duty as county stableman",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 109405,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0002.0.1::3",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Jinshi degree holders favored",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "examination degree"
+   ],
+   "verbatim": [
+    "屬時方重進士而庸視他途自顧晚暮不欲與時流相取下"
+   ],
+   "verbatim_english": [
+    "At the time, jinshi were highly valued while other routes were treated as mediocre; considering himself late in years, he did not wish to compete with the current stream."
+   ],
+   "location_in_text": "Gu Chunqian zhuan, official career and examination routes",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "metropolitan degree holders",
+     "emic_label": "jinshi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "honor and respect",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "honor and preferment",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 116237,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0002.0.1::4",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Other routes treated as inferior",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "non-jinshi entry"
+   ],
+   "verbatim": [
+    "屬時方重進士而庸視他途自顧晚暮不欲與時流相取下"
+   ],
+   "verbatim_english": [
+    "At the time, jinshi were highly valued while other routes were treated as mediocre; considering himself late in years, he did not wish to compete with the current stream."
+   ],
+   "location_in_text": "Gu Chunqian zhuan, official career and examination routes",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "other routes to office",
+     "emic_label": "ta tu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "honor and respect",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "honor and preferment",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 116237,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0002.0.1::5",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Royal law does not reach non-Han natives",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "ethnicity and frontier residence"
+   ],
+   "verbatim": [
+    "黎平古之荒服雖名列郡而夷獠雜居鳥言卉服侏離獷悍既不可以訓而王法亦有所不加前政往往禽獸畜之"
+   ],
+   "verbatim_english": [
+    "Liping was an ancient wild frontier; although listed as a prefecture, non-Han natives lived mixed together, speaking bird language and wearing grass garments, wild and fierce, not amenable to instruction, and royal law did not reach them; previous administrations often treated them like beasts."
+   ],
+   "location_in_text": "Zhang Kai zhuan, Liping prefecture and non-Han natives",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "non-Han natives",
+     "emic_label": "yiliao",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "legal standing",
+    "canonical_resource": null,
+    "resource_types": [
+     "Legal standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "legal protection and standing",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 114590,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0002.0.1::6",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Officials selected by examination",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "examination route"
+   ],
+   "verbatim": [
+    "近時以科目取士凡魁瑋傑特之士胥此焉出"
+   ],
+   "verbatim_english": [
+    "In recent times, officials are selected by the examination system; all outstanding and extraordinary men come from this."
+   ],
+   "location_in_text": "Dai xiansheng zhuan, conclusion on examination recruitment",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "scholars",
+     "emic_label": "shi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "official posts",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "access to office",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 112107,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0002.1::0",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Capital officials' leave limited to one year",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "official status"
+   ],
+   "verbatim": [
+    "時逆瑾用事京朝官在告不得逾年逾者罷叙"
+   ],
+   "verbatim_english": [
+    "At the time when the rebel Liu Jin was in power, capital officials on leave were not allowed to exceed one year; those who exceeded it were dismissed from office."
+   ],
+   "location_in_text": "Biography of Zhou Lun (Zhou Gong), before juan 28, on Liu Jin's administration",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "capital officials",
+     "emic_label": "jingchao guan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "leave of absence",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "leave of absence",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 120249,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0002.1::1",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Death sentences reviewed every five years",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "death sentence"
+   ],
+   "verbatim": [
+    "本朝慎重刑獄每五年則命廷臣審録中外殺囚"
+   ],
+   "verbatim_english": [
+    "This dynasty takes criminal cases seriously; every five years it orders court officials to review capital prisoners inside and outside the capital."
+   ],
+   "location_in_text": "Biography of Zhou Lun (Zhou Gong), memorial on criminal justice",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "prisoners sentenced to death",
+     "emic_label": "zhongwai shaqiu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "judicial review of death sentences",
+    "canonical_resource": null,
+    "resource_types": [
+     "Legal standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to periodic judicial review",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 121113,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0002.1::2",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Descendants barred from official career",
+   "period": {
+    "name": "early Ming (1368–1435)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "lineage"
+   ],
+   "verbatim": [
+    "兄仁懲義死非罪戒後人勿得踐仕籍"
+   ],
+   "verbatim_english": [
+    "His elder brother Ren, grieving that Yi had died for no crime, warned later generations not to enter the official register."
+   ],
+   "location_in_text": "Biography of Huang You, family precept after Huang Yi's death",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "descendants of Huang Yi",
+     "emic_label": "houren",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "official career",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "eligibility for official office",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 126143,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0002.1::3",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Powerful families seize military colony land",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "powerful status"
+   ],
+   "verbatim": [
+    "在河南兼理屯田時田多為藩府乾沒及勢家漁取或假中官芘覆厭抑詆讕莫能致詰"
+   ],
+   "verbatim_english": [
+    "When he concurrently managed military colonies in Henan, the fields were mostly embezzled by princely establishments and seized by powerful families, or under eunuch protection they suppressed and slandered so that no one could investigate."
+   ],
+   "location_in_text": "Biography of Wu Yu, Henan military colonies",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "princely establishments and powerful families",
+     "emic_label": "fanfu ji shijia",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "military colony land",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "ownership or use of military colony land",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 130167,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0002.1::4",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Commoners tortured into false confessions",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "commoner status"
+   ],
+   "verbatim": [
+    "無已取平民被誣者掠立成獄付縣杖之日以百數"
+   ],
+   "verbatim_english": [
+    "In the end they took innocent commoners, tortured them into fabricated cases, sent them to the county to be beaten, a hundred a day."
+   ],
+   "location_in_text": "Biography of Peng Fang, Xinhui",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "commoners",
+     "emic_label": "pingmin",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "bodily autonomy",
+    "canonical_resource": null,
+    "resource_types": [
+     "Bodily autonomy"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "bodily autonomy and legal protection",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 132140,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0002.1::5",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Officials cannot retire before age",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "age"
+   ],
+   "verbatim": [
+    "既舉最當遷而君雅有歸志遂上䟽乞骸骨朝廷以年未及不許"
+   ],
+   "verbatim_english": [
+    "When his term was up he should have been promoted, but he had long had the wish to return, so he submitted a memorial begging to retire; the court refused because his age had not reached the limit."
+   ],
+   "location_in_text": "Biography of Qian Gui, on his request to retire",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "officials",
+     "emic_label": "guan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "retirement",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to retire",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 133258,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0002.1::6",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Dress colors fixed by rank",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "official rank"
+   ],
+   "verbatim": [
+    "品官服色各有限列今任意被服無復等威"
+   ],
+   "verbatim_english": [
+    "The dress colors of ranked officials each have fixed categories; now they wear them arbitrarily, and there is no longer hierarchical dignity."
+   ],
+   "location_in_text": "Biography of Zhou Lun (Zhou Gong), memorial on court ceremony",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "ranked officials",
+     "emic_label": "pinguan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "dress colors",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to wear rank-appropriate dress colors",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 121084,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0002.2::0",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Native officials hold hereditary posts",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "native hereditary office"
+   ],
+   "verbatim": [
+    "其屬景東諸郡皆土官世職梟獍傲王法有所不治公皆以正臨之莫不偃帖向化"
+   ],
+   "verbatim_english": [
+    "The dependent Jingdong and other prefectures all had native officials holding hereditary posts; they were fierce and arrogant, and there were places where royal law did not govern. He confronted them all with rectitude, and none failed to submit and turn toward civilization."
+   ],
+   "location_in_text": "Epitaph for Sheng Gong (Sheng gong muzhiming), section on Yunnan circuit and Jingdong native officials",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "native officials (hereditary local chieftains)",
+     "emic_label": "tuguan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "hereditary local office",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "hereditary appointment to local office",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 138135,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0002.2::1",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Native officials outside royal law",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "native hereditary office"
+   ],
+   "verbatim": [
+    "其屬景東諸郡皆土官世職梟獍傲王法有所不治公皆以正臨之莫不偃帖向化"
+   ],
+   "verbatim_english": [
+    "The dependent Jingdong and other prefectures all had native officials holding hereditary posts; they were fierce and arrogant, and there were places where royal law did not govern. He confronted them all with rectitude, and none failed to submit and turn toward civilization."
+   ],
+   "location_in_text": "Epitaph for Sheng Gong (Sheng gong muzhiming), section on Yunnan circuit and Jingdong native officials",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "native officials (hereditary local chieftains)",
+     "emic_label": "tuguan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "legal exemption",
+    "canonical_resource": null,
+    "resource_types": [
+     "Legal standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "exemption from royal law",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 138135,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0002.2::2",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Right commissioners avoid power",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "office and precedent"
+   ],
+   "verbatim": [
+    "故事右轄多循黙逺權具位而已"
+   ],
+   "verbatim_english": [
+    "By precedent, right commissioners mostly kept silent, stayed away from power, and merely filled the office."
+   ],
+   "location_in_text": "Epitaph for Sheng Gong (Sheng gong muzhiming), section on Shandong right provincial administration commissioner (Shandong you buzhengshi)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "right provincial administration commissioners",
+     "emic_label": "youxia",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "political power",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "exercise of political authority",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 138586,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0003::0",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Hongwu merged most Buddhist temples",
+   "period": {
+    "name": "early Ming (1368–1435)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "religious institution"
+   ],
+   "verbatim": [
+    "吾蘇故多佛刹經洪武釐革多所廢斥郡城所存僅叢林十有七其餘寺院菴堂無慮千數悉從歸併"
+   ],
+   "verbatim_english": [
+    "Our Suzhou formerly had many Buddhist temples; after the Hongwu reorganization many were abolished, and in the prefectural city only seventeen major monasteries remained. The remaining temples and shrines, numbering no fewer than a thousand, were all merged."
+   ],
+   "location_in_text": "juan 34, Record of the Dayun Nunnery (Dayun an bei), opening",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "Buddhist monasteries and temples",
+     "emic_label": "siyuan antang",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "religious standing",
+    "canonical_resource": null,
+    "resource_types": [
+     "Religious standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to maintain separate monasteries",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 161095,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0003::1",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Students exempt from corvée",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "student status"
+   ],
+   "verbatim": [
+    "或言學官造士例復其身不在科讁之列"
+   ],
+   "verbatim_english": [
+    "Someone said that by precedent, students trained by school officials are exempted in person and are not on the corvée/levy list."
+   ],
+   "location_in_text": "juan 33, Tomb inscription of Qian Pan (Qian Pan muzhiming), early life",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "students trained by school officials",
+     "emic_label": "xueguan zaoshi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "corvée",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "exemption from corvée",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 151714,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0003::2",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Right vice commissioners lack power",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "office"
+   ],
+   "verbatim": [
+    "故事右轄多循黙逺權無所事事"
+   ],
+   "verbatim_english": [
+    "By precedent, right vice commissioners are mostly silent and distant from power, with nothing to do."
+   ],
+   "location_in_text": "juan 34, Spirit-way stele of He Zhao (He Zhao shen dao bei), Fujian appointment",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "right vice commissioners",
+     "emic_label": "youxia",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "political power",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "authority over provincial administration",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 157483,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0003::3",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Hanlin seating follows entry order",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "order of entry"
+   ],
+   "verbatim": [
+    "故事翰林以入之先後爲坐次"
+   ],
+   "verbatim_english": [
+    "By precedent, Hanlin officials take their seating order according to the order in which they entered."
+   ],
+   "location_in_text": "juan 36, Appendix, biography of Wen Zhengming (Wen Zhengming fulu), Hanlin service",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "Hanlin officials",
+     "emic_label": "hanlin",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "honor",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "precedence in seating",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 163117,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0003::4",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Princely relatives barred from inner transfer",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "kinship with princes"
+   ],
+   "verbatim": [
+    "比嵗限以藩府戚屬不得内徙"
+   ],
+   "verbatim_english": [
+    "In recent years, officials have been restricted by being relatives of princely establishments and may not be transferred inward."
+   ],
+   "location_in_text": "Tomb inscription of Gu Lin (Gu gong muzhiming), Hunan governorship memorials",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "relatives of princely establishments serving as officials",
+     "emic_label": "fanfu qishu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "political power",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "transfer to inner/capital posts",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 146232,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "biaojie_tang_ji_wen_zhengming_before_1559::0003::5",
+   "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Inner drafting officials barred from ministries",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "office"
+   ],
+   "verbatim": [
+    "故事無有自内制出理部事者"
+   ],
+   "verbatim_english": [
+    "By precedent, no one from the inner drafting goes out to manage ministry affairs."
+   ],
+   "location_in_text": "Tomb inscription of Wu Yipeng (Wu gong muzhiming), early career",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "inner drafting officials",
+     "emic_label": "neizhi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "political power",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "appointment to ministry posts",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 143405,
+   "verbatim_as_answered": null,
+   "version_id": "Biaojie tang ji (Wen Zhengming, before 1559) | zh.wikisource",
+   "also_serves": []
+  }
+ ]
+}

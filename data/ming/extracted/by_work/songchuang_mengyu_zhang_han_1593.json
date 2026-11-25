@@ -1,0 +1,2621 @@
+{
+ "work_id": "Songchuang mengyu (Zhang Han) (1593)",
+ "version_id": "Songchuang mengyu (Zhang Han) (1593) | zh.wikisource",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt": "primary_source_prompt.md",
+ "retrieved_on": "2026-11-25",
+ "rules": [
+  {
+   "rule_id": "songchuang_mengyu_zhang_han_1593::0000::0",
+   "work_id": "Songchuang mengyu (Zhang Han) (1593)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Only royal women may wear jade and phoenix dress",
+   "period": {
+    "name": "early Ming (1368–1435)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "royal rank and gender"
+   ],
+   "verbatim": [
+    "如翡翠珠冠、龍鳳服飾，惟皇后、王妃始得為服；"
+   ],
+   "verbatim_english": [
+    "For example, jadeite and pearl crowns and dragon-and-phoenix garments: only the empress and princely consorts are permitted to wear them;"
+   ],
+   "location_in_text": "juan 7, Fengsu ji, dress regulations (fushi)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "empresses and princely consorts",
+     "emic_label": "huanghou, wangfei",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "jadeite pearl crowns and dragon-phoenix garments",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to wear jadeite pearl crowns and dragon-phoenix garments",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 18433,
+   "verbatim_as_answered": null,
+   "version_id": "Songchuang mengyu (Zhang Han) (1593) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "songchuang_mengyu_zhang_han_1593::0000::1",
+   "work_id": "Songchuang mengyu (Zhang Han) (1593)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Surrendered famine bandits exempt from prosecution",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1566,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "famine banditry and surrender with official warrant"
+   ],
+   "verbatim": [
+    "民窮為盜，原非本心，律有明條，許得自首。凡收執憲票者，聽復業生理，官司不得追究。"
+   ],
+   "verbatim_english": [
+    "When the people are poor and become bandits, this is originally not their true intent; the law has clear provisions permitting them to surrender. All who hold a warrant are allowed to return to their occupations and livelihood, and officials may not pursue them."
+   ],
+   "location_in_text": "juan 1, Huan you ji, surrender of famine bandits in Shaanxi",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "poor people driven to banditry who surrender with a warrant",
+     "emic_label": "min qiong wei dao zhe",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "legal immunity and return to occupation",
+    "canonical_resource": null,
+    "resource_types": [
+     "Legal standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "exemption from prosecution and right to resume work",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 7730,
+   "verbatim_as_answered": null,
+   "version_id": "Songchuang mengyu (Zhang Han) (1593) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "songchuang_mengyu_zhang_han_1593::0000::2",
+   "work_id": "Songchuang mengyu (Zhang Han) (1593)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Cultivators gain permanent tenure after three years",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "cultivation of a fugitive household's abandoned fields for over three years"
+   ],
+   "verbatim": [
+    "逃者當年來還，佃人除工費，均分花息。二年還，給三之一。三年，給四之一。出三年不反，給佃人永遠管業。"
+   ],
+   "verbatim_english": [
+    "If the fugitive returns in the same year, the tenant, after deducting labor costs, divides the harvest equally. If he returns in the second year, he is given one third. In the third year, one fourth. If after three years he does not return, the tenant is given permanent management."
+   ],
+   "location_in_text": "juan 1, Huan you ji, Luyang abandoned land",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "tenant cultivators of abandoned land",
+     "emic_label": "dianren",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "tenure of abandoned land",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "permanent tenure of abandoned land",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 4204,
+   "verbatim_as_answered": null,
+   "version_id": "Songchuang mengyu (Zhang Han) (1593) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "songchuang_mengyu_zhang_han_1593::0000::3",
+   "work_id": "Songchuang mengyu (Zhang Han) (1593)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Clan members required to attend ancestral rites",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "agnatic clan membership"
+   ],
+   "verbatim": [
+    "仍為約曰：「凡我同宗，月輪一人司香。元旦必集，春秋祀必集，毋以事免。」"
+   ],
+   "verbatim_english": [
+    "He further made a covenant: \"All of my clansmen shall take turns, one each month, to tend the incense. On New Year's Day they must assemble; at the spring and autumn sacrifices they must assemble; none may be excused on account of business.\""
+   ],
+   "location_in_text": "juan 7, Fengsu ji, ancestral hall covenant (jiamiao zhi li)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "members of the same clan",
+     "emic_label": "tongzong",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "exemption from ancestral ritual duties",
+    "canonical_resource": null,
+    "resource_types": [
+     "Religious standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "exemption from ancestral sacrifice attendance and incense duty",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 19155,
+   "verbatim_as_answered": null,
+   "version_id": "Songchuang mengyu (Zhang Han) (1593) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "songchuang_mengyu_zhang_han_1593::0000::4",
+   "work_id": "Songchuang mengyu (Zhang Han) (1593)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Zhang descendants forbidden Buddhist rites",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "agnatic descent in the Zhang family"
+   ],
+   "verbatim": [
+    "余家有介然祖訓戒「無作佛事」，自祖父以來，世能守之。"
+   ],
+   "verbatim_english": [
+    "My family has the ancestral precept of Jieran warning \"do not perform Buddhist services\"; from my grandfather onward, generations have been able to keep it."
+   ],
+   "location_in_text": "juan 7, Fengsu ji, family precept",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "members of my family",
+     "emic_label": "wo jia",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "performance of Buddhist services",
+    "canonical_resource": null,
+    "resource_types": [
+     "Religious standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to perform Buddhist ceremonies",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 18043,
+   "verbatim_as_answered": null,
+   "version_id": "Songchuang mengyu (Zhang Han) (1593) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "songchuang_mengyu_zhang_han_1593::0000::5",
+   "work_id": "Songchuang mengyu (Zhang Han) (1593)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Maritime groups registered as soldiers",
+   "period": {
+    "name": "early Ming (1368–1435)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "maritime livelihood and unregistered status"
+   ],
+   "verbatim": [
+    "又命南雄侯趙庸招蜑戶、島人、漁丁、賈豎，自淮、浙至閩、廣幾萬人，盡籍為兵，分十千戶所，於是羣不逞皆得衣食於縣官。"
+   ],
+   "verbatim_english": [
+    "He also ordered the Marquis of Nanxiong, Zhao Yong, to recruit boat households, islanders, fishermen and merchants, nearly ten thousand people from Huai and Zhe to Fujian and Guang, all registering them as soldiers and dividing them among ten thousand-household garrisons; thus the unruly multitudes all obtained food and clothing from the county officials."
+   ],
+   "location_in_text": "juan 3, Dongwo ji, early Ming coastal defense",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "boat households, islanders, fishermen and merchants",
+     "emic_label": "danzhu, daoren, yuding, jiashu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "government provisions and military registration",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "registration as soldiers with government food and clothing",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": false,
+   "verbatim_check": "not found",
+   "verbatim_offset": null,
+   "verbatim_as_answered": null,
+   "version_id": "Songchuang mengyu (Zhang Han) (1593) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "songchuang_mengyu_zhang_han_1593::0000::6",
+   "work_id": "Songchuang mengyu (Zhang Han) (1593)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Surrendered Yao leaders eligible for native office",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1567,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "surrender through a guarantor and three years without offense"
+   ],
+   "verbatim": [
+    "聽各悉心悔過，勿生疑慮。瑤總瑤老，投招主引赴軍門者，量行犒賞；三年無過，奏授土巡檢之職。沿江一帶，闢地開墟，與民交易。"
+   ],
+   "verbatim_english": [
+    "They are permitted to repent sincerely and not harbor doubts. Yao chiefs and elders who come to the military gate through a sponsoring guarantor shall be rewarded according to circumstances; if for three years they commit no offense, they will be memorialized and granted the post of native inspector. Along the river, land shall be opened and markets established for trade with the people."
+   ],
+   "location_in_text": "juan 1, Huan you ji, Liangguang Yao/Zhuang pacification",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "Yao chiefs and elders who surrender",
+     "emic_label": "Yao zong, Yao lao",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "native official post and market access",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "eligibility for native inspector post and market trade",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 8816,
+   "verbatim_as_answered": null,
+   "version_id": "Songchuang mengyu (Zhang Han) (1593) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "songchuang_mengyu_zhang_han_1593::0000::7",
+   "work_id": "Songchuang mengyu (Zhang Han) (1593)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Nanjing officials must visit Xiaoling",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "appointment to office in Nanjing"
+   ],
+   "verbatim": [
+    "我朝間亦謁陵，而南京孝陵則百官莅任者必往躬謁，永永為例。"
+   ],
+   "verbatim_english": [
+    "Our dynasty also occasionally visits the tombs, and in the case of the Xiaoling in Nanjing, all officials taking up office must go in person to pay their respects, forever as a rule."
+   ],
+   "location_in_text": "juan 7, Fengsu ji, tomb worship (muji)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "officials appointed in Nanjing",
+     "emic_label": "Nanjing baiguan liren zhe",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "exemption from tomb-visit duty",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "exemption from mandatory visit to Xiaoling",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 16645,
+   "verbatim_as_answered": null,
+   "version_id": "Songchuang mengyu (Zhang Han) (1593) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "songchuang_mengyu_zhang_han_1593::0001::0",
+   "work_id": "Songchuang mengyu (Zhang Han) (1593)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Jinshi favored in official recommendations",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "examination degree (jinshi)"
+   ],
+   "verbatim": [
+    "若夫薦舉之數，多重甲科、輕貢舉。"
+   ],
+   "verbatim_english": [
+    "As for the number of recommendations, many favor jinshi degree holders and slight tribute graduates."
+   ],
+   "location_in_text": "Huan you ji, on official selection and recommendations (quanxuan)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "metropolitan examination degree holders (jinshi)",
+     "emic_label": "jiake",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "official recommendations",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "receiving official recommendations",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 54532,
+   "verbatim_as_answered": null,
+   "version_id": "Songchuang mengyu (Zhang Han) (1593) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "songchuang_mengyu_zhang_han_1593::0001::1",
+   "work_id": "Songchuang mengyu (Zhang Han) (1593)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Tribute graduates slighted in recommendations",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "examination degree (non-jinshi)"
+   ],
+   "verbatim": [
+    "若夫薦舉之數，多重甲科、輕貢舉。"
+   ],
+   "verbatim_english": [
+    "As for the number of recommendations, many favor jinshi degree holders and slight tribute graduates."
+   ],
+   "location_in_text": "Huan you ji, on official selection and recommendations (quanxuan)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "tribute and school graduates (gongju)",
+     "emic_label": "gongju",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "official recommendations",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "receiving official recommendations",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 54532,
+   "verbatim_as_answered": null,
+   "version_id": "Songchuang mengyu (Zhang Han) (1593) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "songchuang_mengyu_zhang_han_1593::0001::2",
+   "work_id": "Songchuang mengyu (Zhang Han) (1593)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Purchased clerks barred from principal posts",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "purchased clerk status"
+   ],
+   "verbatim": [
+    "以至納粟吏員等項，果有才能超卓者，亦許奏補以府州縣佐，但不推陞正官。"
+   ],
+   "verbatim_english": [
+    "Even among grain-purchasing clerks and the like, those truly of outstanding ability are permitted to be recommended to fill prefectural and county assistant posts, but they are not to be promoted to principal officials."
+   ],
+   "location_in_text": "Huan you ji, on official selection and appointments (quanxuan)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "grain-purchasing clerks",
+     "emic_label": "nasu liyuan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "eligibility for principal official posts",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "eligibility for principal official posts",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 54929,
+   "verbatim_as_answered": null,
+   "version_id": "Songchuang mengyu (Zhang Han) (1593) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "songchuang_mengyu_zhang_han_1593::0001::3",
+   "work_id": "Songchuang mengyu (Zhang Han) (1593)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Tribute magistrates eligible for censor posts",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "tribute-student status and office"
+   ],
+   "verbatim": [
+    "歲貢知縣累屬薦揚者，亦查照舊例，一體行取，選授科道，并推陞兩京部寺等官。"
+   ],
+   "verbatim_english": [
+    "Tribute-student county magistrates who have repeatedly received recommendations are also, in accordance with old precedent, uniformly summoned and selected for the censorate and surveillance posts, and promoted to the two capitals' ministries and courts."
+   ],
+   "location_in_text": "Huan you ji, on official selection and appointments (quanxuan)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "tribute-student county magistrates",
+     "emic_label": "suigong zhixian",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "selection as censors and capital promotion",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "selection as censors and capital promotion",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 54963,
+   "verbatim_as_answered": null,
+   "version_id": "Songchuang mengyu (Zhang Han) (1593) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "songchuang_mengyu_zhang_han_1593::0001::4",
+   "work_id": "Songchuang mengyu (Zhang Han) (1593)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Impeached officials permanently barred from office",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "impeachment and dismissal"
+   ],
+   "verbatim": [
+    "其罷閒宜別者，以方面有司曾經論劾為民閒住者，俱於考察時申請永不敍用。"
+   ],
+   "verbatim_english": [
+    "Those who should be distinguished as dismissed and idle: provincial and local officials who have been impeached and reduced to commoners are all to petition at the time of evaluation for permanent non-employment."
+   ],
+   "location_in_text": "Huan you ji, on evaluation and dismissal of officials (quanxuan)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "impeached provincial and local officials dismissed as commoners",
+     "emic_label": "lunhe wei min xianzhu zhe",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "eligibility for reappointment",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "eligibility for reappointment",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 53877,
+   "verbatim_as_answered": null,
+   "version_id": "Songchuang mengyu (Zhang Han) (1593) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "songchuang_mengyu_zhang_han_1593::0001::5",
+   "work_id": "Songchuang mengyu (Zhang Han) (1593)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Retired officials may be re-employed",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "voluntary retirement"
+   ],
+   "verbatim": [
+    "如自願致仕，不繫論劾者，查果才堪用世，行足表俗，不妨敍錄。"
+   ],
+   "verbatim_english": [
+    "If one voluntarily retires and is not involved in impeachment, and investigation shows his talent can be used in the world and his conduct can serve as a model, there is no harm in reemploying him."
+   ],
+   "location_in_text": "Huan you ji, on evaluation and dismissal of officials (quanxuan)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "voluntarily retired officials not impeached",
+     "emic_label": "ziyuan zhishi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "eligibility for reappointment",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "eligibility for reappointment",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 53935,
+   "verbatim_as_answered": null,
+   "version_id": "Songchuang mengyu (Zhang Han) (1593) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "songchuang_mengyu_zhang_han_1593::0001::6",
+   "work_id": "Songchuang mengyu (Zhang Han) (1593)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Education officials appointed in home province",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "education office"
+   ],
+   "verbatim": [
+    "如府佐縣貳，則遷調鄰省；府縣教職，則銓選本省；至今為例。"
+   ],
+   "verbatim_english": [
+    "For prefectural assistants and county vice-magistrates, they are transferred to neighboring provinces; for prefectural and county education officials, they are selected and appointed in their own province; to this day this is precedent."
+   ],
+   "location_in_text": "Huan you ji, on transfers of local officials (quanxuan)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "prefectural and county education officials",
+     "emic_label": "fuxian jiaozhi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "appointment in home province",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "appointment in home province",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 53849,
+   "verbatim_as_answered": null,
+   "version_id": "Songchuang mengyu (Zhang Han) (1593) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "songchuang_mengyu_zhang_han_1593::0001::7",
+   "work_id": "Songchuang mengyu (Zhang Han) (1593)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Assistant officials transferred to neighboring provinces",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "prefectural and county assistant office"
+   ],
+   "verbatim": [
+    "如府佐縣貳，則遷調鄰省；府縣教職，則銓選本省；至今為例。"
+   ],
+   "verbatim_english": [
+    "For prefectural assistants and county vice-magistrates, they are transferred to neighboring provinces; for prefectural and county education officials, they are selected and appointed in their own province; to this day this is precedent."
+   ],
+   "location_in_text": "Huan you ji, on transfers of local officials (quanxuan)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "prefectural assistants and county vice-magistrates",
+     "emic_label": "fuzuo xian'er",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "appointment in home province",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "appointment in home province",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 53849,
+   "verbatim_as_answered": null,
+   "version_id": "Songchuang mengyu (Zhang Han) (1593) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "songchuang_mengyu_zhang_han_1593::0001::8",
+   "work_id": "Songchuang mengyu (Zhang Han) (1593)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Prince stipends repeatedly reduced",
+   "period": {
+    "name": "early Ming (1368–1435)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "imperial princely rank"
+   ],
+   "verbatim": [
+    "國初，親王歲祿五萬，他賜予尤多。不數歲，裁為萬石。後以民貧賦少，給代、肅諸王僅五百石，多至千石。"
+   ],
+   "verbatim_english": [
+    "At the founding of the dynasty, a prince's annual stipend was 50,000 shi, and other grants were even more. Within a few years it was cut to 10,000 shi. Later, because the people were poor and taxes few, the princes of Dai and Su were given only 500 shi, at most 1,000 shi."
+   ],
+   "location_in_text": "Zongfan ji, on imperial clan stipends",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "imperial princes (qinwang)",
+     "emic_label": "qinwang",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "annual grain stipend",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "annual grain stipend",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 56952,
+   "verbatim_as_answered": null,
+   "version_id": "Songchuang mengyu (Zhang Han) (1593) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "songchuang_mengyu_zhang_han_1593::0001::9",
+   "work_id": "Songchuang mengyu (Zhang Han) (1593)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Clan generals may enter civil office",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "imperial clan rank"
+   ],
+   "verbatim": [
+    "又祖訓：凡將軍以下有才能者，得改官陞轉，如銓選法。"
+   ],
+   "verbatim_english": [
+    "The ancestral instruction also says: all clan members of the rank of general and below who have talent may change office and be promoted, as in the regular selection law."
+   ],
+   "location_in_text": "Zongfan ji, on ancestral instructions for clan office",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "imperial clan members of rank general and below",
+     "emic_label": "jiangjun yixia",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "eligibility for civil office",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "eligibility for civil office",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 57036,
+   "verbatim_as_answered": null,
+   "version_id": "Songchuang mengyu (Zhang Han) (1593) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "songchuang_mengyu_zhang_han_1593::0001::10",
+   "work_id": "Songchuang mengyu (Zhang Han) (1593)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Clansmen evade land tax",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "imperial clan status"
+   ],
+   "verbatim": [
+    "考求其故，咸謂膏腴之地，蓋為宗室占買，而應納稅糧，又復恃勢不納。"
+   ],
+   "verbatim_english": [
+    "Investigating the cause, it is commonly said that the fertile land has been occupied and purchased by imperial clansmen, and that the tax grain due is again withheld by reliance on their power."
+   ],
+   "location_in_text": "Zongfan ji, on clan land and taxes",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "imperial clansmen",
+     "emic_label": "zongshi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "exemption from land tax",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "exemption from land tax on purchased fields",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 57524,
+   "verbatim_as_answered": null,
+   "version_id": "Songchuang mengyu (Zhang Han) (1593) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "songchuang_mengyu_zhang_han_1593::0001::11",
+   "work_id": "Songchuang mengyu (Zhang Han) (1593)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Confined clansmen barred from outside contact",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "confinement as a clan punishment"
+   ],
+   "verbatim": [
+    "若閒宅，初議王府差委內臣旗校，有司差委巡捕官員，內外防禁，鎖鑰封閉，五日一啟巡風，人役晝夜守護，不許私自出入、交通外人，防範頗周。"
+   ],
+   "verbatim_english": [
+    "As for idle residences, initially it was proposed that the princely establishment send inner officials and banner guards, and the local authorities send patrol officers, to guard inside and out, lock and seal the gates, open them once every five days for patrol, with guards on duty day and night, not permitting private exit or entry or communication with outsiders; the precautions were quite complete."
+   ],
+   "location_in_text": "Zongfan ji, on confinement of clan members",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "imperial clansmen confined in idle residences",
+     "emic_label": "zongshi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "freedom of movement and contact",
+    "canonical_resource": null,
+    "resource_types": [
+     "Bodily autonomy"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "freedom of movement and contact",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 58750,
+   "verbatim_as_answered": null,
+   "version_id": "Songchuang mengyu (Zhang Han) (1593) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "songchuang_mengyu_zhang_han_1593::0001::12",
+   "work_id": "Songchuang mengyu (Zhang Han) (1593)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Retired officials receive rice and servants",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1588,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "seniority and retirement"
+   ],
+   "verbatim": [
+    "萬曆戊子，臺長吴公時來疏請間舉曠典，以優老臣。奉旨：「張某等都著照恩詔事例，給與月米歲夫。」"
+   ],
+   "verbatim_english": [
+    "In the wuzi year of Wanli, Censor-in-Chief Wu Shilai memorialized requesting an occasional grand ceremony to honor old officials. By imperial decree: 'Zhang and the others are all to be given monthly rice and annual servants according to the grace decree.'"
+   ],
+   "location_in_text": "Shengyu ji, on grace for retired officials",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "retired senior officials",
+     "emic_label": "laochen",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "monthly rice and annual servants",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "monthly rice and annual servants",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 68881,
+   "verbatim_as_answered": null,
+   "version_id": "Songchuang mengyu (Zhang Han) (1593) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "songchuang_mengyu_zhang_han_1593::0001::13",
+   "work_id": "Songchuang mengyu (Zhang Han) (1593)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Border reclaimers get permanent tax exemption",
+   "period": {
+    "name": "early Ming (1368–1435)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "reclamation of abandoned land"
+   ],
+   "verbatim": [
+    "國初因田磽瘠，賦稅不給，拋荒者聽令開墾，永不起科，故塞下充實。"
+   ],
+   "verbatim_english": [
+    "At the founding of the dynasty, because the fields were sterile and taxes insufficient, those who abandoned land were allowed to reclaim and cultivate it, and it was permanently exempted from taxation, so the frontier became full."
+   ],
+   "location_in_text": "Sannong ji, on reclaiming abandoned border land",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "reclaimers of abandoned border land",
+     "emic_label": "paohuang zhe",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "tax exemption on reclaimed land",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "tax exemption on reclaimed land",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 77324,
+   "verbatim_as_answered": null,
+   "version_id": "Songchuang mengyu (Zhang Han) (1593) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "songchuang_mengyu_zhang_han_1593::0001::14",
+   "work_id": "Songchuang mengyu (Zhang Han) (1593)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Wealthy households avoid land tax",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "wealth and power"
+   ],
+   "verbatim": [
+    "若江北近京之地，則富強之家開墾田土，多不認糧，惟小民原額舊田，始有糧稅。"
+   ],
+   "verbatim_english": [
+    "In the area north of the Yangzi near the capital, wealthy and powerful households reclaim fields but mostly do not register grain tax; only the original old fields of the small people are subject to grain tax."
+   ],
+   "location_in_text": "Sannong ji, on land tax inequality",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "wealthy and powerful households",
+     "emic_label": "fuqiang zhi jia",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "exemption from land tax",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "exemption from land tax",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 79319,
+   "verbatim_as_answered": null,
+   "version_id": "Songchuang mengyu (Zhang Han) (1593) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "songchuang_mengyu_zhang_han_1593::0001::15",
+   "work_id": "Songchuang mengyu (Zhang Han) (1593)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Small commoners bear land tax",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "commoner smallholding"
+   ],
+   "verbatim": [
+    "若江北近京之地，則富強之家開墾田土，多不認糧，惟小民原額舊田，始有糧稅。"
+   ],
+   "verbatim_english": [
+    "In the area north of the Yangzi near the capital, wealthy and powerful households reclaim fields but mostly do not register grain tax; only the original old fields of the small people are subject to grain tax."
+   ],
+   "location_in_text": "Sannong ji, on land tax inequality",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "small commoners with original fields",
+     "emic_label": "xiaomin",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "exemption from land tax",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "exemption from land tax",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 79319,
+   "verbatim_as_answered": null,
+   "version_id": "Songchuang mengyu (Zhang Han) (1593) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "songchuang_mengyu_zhang_han_1593::0001::16",
+   "work_id": "Songchuang mengyu (Zhang Han) (1593)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Artisans bound to artisan register",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "artisan household registration"
+   ],
+   "verbatim": [
+    "自後工少人多，漸加疏放，令其自為工作，至今隸於匠籍。"
+   ],
+   "verbatim_english": [
+    "Afterwards, as work was little and people many, they were gradually released and allowed to work for themselves, but to this day they are still enrolled in the artisan register."
+   ],
+   "location_in_text": "Baigong ji, on artisan registration",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "artisan households",
+     "emic_label": "jiangji",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "freedom from hereditary artisan registration",
+    "canonical_resource": null,
+    "resource_types": [
+     "Legal standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "freedom from hereditary artisan registration",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 79980,
+   "verbatim_as_answered": null,
+   "version_id": "Songchuang mengyu (Zhang Han) (1593) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "songchuang_mengyu_zhang_han_1593::0001::17",
+   "work_id": "Songchuang mengyu (Zhang Han) (1593)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Merchants taxed at customs and markets",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "merchant status"
+   ],
+   "verbatim": [
+    "蓋以各處商人所過關津，或勒令卸車泊舟、搜檢囊匣者有之，或高估價值、多索鈔貫者有之。所至關津既已稅矣，而市易之處又復稅之。"
+   ],
+   "verbatim_english": [
+    "This is because at the customs barriers through which merchants of various places pass, some are forced to unload carts or moor boats and have their bags searched, and some are charged excessively high valuations or made to pay extra cash. Having already been taxed at the customs barriers they pass, they are taxed again at the market where they trade."
+   ],
+   "location_in_text": "Shanggu ji, on commercial taxes",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "merchants",
+     "emic_label": "shangren",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "freedom from extra commercial taxes",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "freedom from extra commercial taxes",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 85950,
+   "verbatim_as_answered": null,
+   "version_id": "Songchuang mengyu (Zhang Han) (1593) | zh.wikisource",
+   "also_serves": []
+  }
+ ]
+}

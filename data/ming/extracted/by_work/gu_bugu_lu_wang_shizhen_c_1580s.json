@@ -1,0 +1,4121 @@
+{
+ "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+ "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt": "primary_source_prompt.md",
+ "retrieved_on": "2026-11-25",
+ "rules": [
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.0::0",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Border commanders capped below Grand Guardian",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "frontier military command"
+   ],
+   "verbatim": [
+    "國朝邊帥，無加宮保以上者，其官至左都督而止。"
+   ],
+   "verbatim_english": [
+    "In our dynasty, border commanders are never granted titles above Grand Guardian; their office stops at Left Commander-in-Chief."
+   ],
+   "location_in_text": "Gu Bugu lu, section on border commanders (bian shuai)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "border commanders",
+     "emic_label": "bian shuai",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "honorary titles above gongbao",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "receiving honorary titles above Grand Guardian",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 214,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.0::1",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Retired senior civil officials promoted one grade",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1567,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "civil rank and honorable retirement"
+   ],
+   "verbatim": [
+    "隆慶即位，恩詔文職五品以上以禮致仕者，進階一級。"
+   ],
+   "verbatim_english": [
+    "On the Longqing emperor's accession, a grace edict promoted by one grade all civil officials of the fifth rank and above who retired with honors."
+   ],
+   "location_in_text": "Gu Bugu lu, section on Longqing accession edict (Longqing jiwie)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "civil officials of the fifth rank and above who retired with honors",
+     "emic_label": "wen zhi wu pin yi shang yi li zhi shi zhe",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "rank promotion",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "promotion by one grade on retirement",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 377,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.0::2",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Assessed officials excluded from amnesty restoration",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "involvement in court audience and assessment"
+   ],
+   "verbatim": [
+    "故每遇恩詔，於冠帶閑住致仕為民復官冠帶者，必曰不系朝覲考察。"
+   ],
+   "verbatim_english": [
+    "Therefore at every grace edict, for those restored to office and cap after having been retired, dismissed, or reduced to commoner status, it was always stated that they were not involved in court audience or assessment."
+   ],
+   "location_in_text": "Gu Bugu lu, section on grand assessments and grace edicts (daji jingcha)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "officials restored to cap and belt after retirement or dismissal as commoners",
+     "emic_label": "guan dai xian zhu zhi shi wei min fu guan guan dai zhe",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "restoration of office and cap",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "restoration to office and cap on a grace edict",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 923,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.0::3",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Nanjing office heads addressed as qing",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "headship of Nanjing central offices"
+   ],
+   "verbatim": [
+    "南京六部都察院之長，嘉靖以前，有乞休及起用而辭者，往往奉旨不允，而稱卿以留之。"
+   ],
+   "verbatim_english": [
+    "Before the Jiajing reign, heads of the Nanjing Six Ministries and Censorate who asked to retire or declined reappointment were often not permitted by imperial decree and were addressed as qing to retain them."
+   ],
+   "location_in_text": "Gu Bugu lu, section on Nanjing ministries and Censorate (Nanjing liu bu du cha yuan)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "heads of the Nanjing Six Ministries and Censorate",
+     "emic_label": "Nanjing liu bu du cha yuan zhi zhang",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "honorific address qing",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "being addressed as qing and retained in office",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 1002,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.0::4",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Frontier commanders addressed as qing",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "frontier command with seal"
+   ],
+   "verbatim": [
+    "成化以前，諸邊掛印總兵，雖都督僉事，未有不稱卿者。"
+   ],
+   "verbatim_english": [
+    "Before the Chenghua reign, all frontier seal-holding commanders, even if only assistant commissioners-in-chief, were invariably addressed as qing."
+   ],
+   "location_in_text": "Gu Bugu lu, section on commanders and forms of address (zong bing cheng qing)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "frontier seal-holding commanders",
+     "emic_label": "zhu bian gua yin zong bing",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "honorific address qing",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "being addressed as qing",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 1139,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.0::5",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Noble commanders addressed as qing",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "noble title and military command"
+   ],
+   "verbatim": [
+    "正德以前，侯伯為總兵，亦未有不稱卿者。"
+   ],
+   "verbatim_english": [
+    "Before the Zhengde reign, marquises and earls who served as commanders were also invariably addressed as qing."
+   ],
+   "location_in_text": "Gu Bugu lu, section on commanders and forms of address (zong bing cheng qing)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "marquises and earls serving as commanders",
+     "emic_label": "hou bo wei zong bing",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "honorific address qing",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "being addressed as qing",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 1164,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.0::6",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Nobles must ride horses, not sedans",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "meritorious military status and noble rank"
+   ],
+   "verbatim": [
+    "高帝不欲勛武臣廢習騎射，故雖公侯極品而出必乘馬，上下不用床杌。"
+   ],
+   "verbatim_english": [
+    "The Hongwu emperor did not want meritorious military officials to neglect practicing riding and archery, so even dukes and marquises of the highest rank had to ride horses when going out; they did not use sedan chairs."
+   ],
+   "location_in_text": "Gu Bugu lu, section on meritorious officials and sedan chairs (xun wu chen cheng ma)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "meritorious military officials and nobles",
+     "emic_label": "xun wu chen",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "use of sedan chairs",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "riding horses instead of using sedan chairs",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 1775,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.0::7",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Eunuchs barred from court dress",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "palace eunuch status"
+   ],
+   "verbatim": [
+    "竊疑夫高帝制內臣常服紗帽，與群臣不同。亦不許用朝冠服及幕頭公服，豈有服祭服禮？"
+   ],
+   "verbatim_english": [
+    "I suspect that the Hongwu emperor regulated eunuchs' ordinary dress as gauze caps, different from the officials; they were also not permitted to use court caps and robes or official robes—how could they have the ritual of wearing sacrificial dress?"
+   ],
+   "location_in_text": "Gu Bugu lu, section on eunuchs and ceremonial dress (nei chen ji fu)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "eunuchs",
+     "emic_label": "nei chen",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "court and official dress",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "wearing court caps, robes, and official robes",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 1942,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.0::8",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Princes omit personal names in letters",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "imperial kinship"
+   ],
+   "verbatim": [
+    "親王體至尊，於中外文武大臣處，投剌作書，有稱王者，有稱別號者，不書名。"
+   ],
+   "verbatim_english": [
+    "Imperial princes, being of the most honorable status, when sending cards or writing letters to civil and military officials at court and in the provinces, sometimes called themselves 'Prince' and sometimes used a sobriquet; they did not write their personal names."
+   ],
+   "location_in_text": "Gu Bugu lu, section on imperial princes' correspondence (qin wang tou ci)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "imperial princes",
+     "emic_label": "qin wang",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "personal name in correspondence",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "writing one's personal name in letters to officials",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 2086,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.0::9",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Jinyiwei officers wear special court uniform",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "membership in the Jinyiwei"
+   ],
+   "verbatim": [
+    "大朝賀，文武群臣，皆具朝冠服。獨錦衣衛官，衣緋繡袍紗帽靴帶，蓋以便於承旨捕執人，百年來未有之改。"
+   ],
+   "verbatim_english": [
+    "At grand court congratulations, all civil and military officials wore court caps and robes. Only officers of the Embroidered Uniform Guard wore crimson embroidered robes, gauze caps, boots, and belts, so as to be ready to arrest people on imperial orders; for a hundred years this had not been changed."
+   ],
+   "location_in_text": "Gu Bugu lu, section on court congratulations and dress (da chao he)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "Embroidered Uniform Guard officers",
+     "emic_label": "Jinyiwei guan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "court ceremonial dress",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "wearing court ceremonial dress at grand congratulations",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 2407,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.0::10",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Hanlin readers bow in courtyard",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "Hanlin Academy subordinate office"
+   ],
+   "verbatim": [
+    "而翰林侍讀侍講品故同中允。然以本院屬官故，揖則中庭，出則卑導。"
+   ],
+   "verbatim_english": [
+    "The Hanlin readers and lecturers had the same rank as the zhongyun, but because they were subordinate officials of the academy, they bowed in the courtyard and went out with a lower escort."
+   ],
+   "location_in_text": "Gu Bugu lu, section on Hanlin precedence (Hanlin shi du shi jiang)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "Hanlin readers and lecturers",
+     "emic_label": "Hanlin shi du shi jiang",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "ceremonial precedence",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "bowing inside the gate and receiving double escort",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 3103,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.0::11",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Zhanshi ranks below Dali qing",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "office of the Zhanshifu"
+   ],
+   "verbatim": [
+    "詹事府詹事班在大理卿下，累科試讀卷可考。"
+   ],
+   "verbatim_english": [
+    "The Chief of the Household of the Heir Apparent ranked below the Chief of the Court of Judicial Review, as can be verified from successive examination reading lists."
+   ],
+   "location_in_text": "Gu Bugu lu, section on Zhanshifu precedence (Zhanshifu zhanshi ban)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "Chief of the Household of the Heir Apparent",
+     "emic_label": "Zhanshifu zhanshi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "court precedence",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "ranking above the Chief of the Court of Judicial Review",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 3295,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.0::12",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Hanlin academicians use single red cards",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "Hanlin academic office"
+   ],
+   "verbatim": [
+    "故事吏部尚書體最重，六卿以下投皆用雙摺剌，惟翰林光學以單紅刺相往返。"
+   ],
+   "verbatim_english": [
+    "By precedent the Minister of Personnel had the heaviest protocol: all the six ministers and below used double-fold cards when calling on him, but only Hanlin academicians exchanged single red cards with him."
+   ],
+   "location_in_text": "Gu Bugu lu, section on Minister of Personnel protocol (li bu shang shu ti)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "Hanlin academicians",
+     "emic_label": "Hanlin guang xue",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "single red calling card",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "using single red calling cards with the Minister of Personnel",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 3371,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.0::13",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Censors perform subordinate rites",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "Censorate office"
+   ],
+   "verbatim": [
+    "正德以前，都御史曾於都察院上任者，御史執屬官禮。"
+   ],
+   "verbatim_english": [
+    "Before the Zhengde reign, censors performed subordinate official rites toward a Censor-in-Chief who had taken office in the Censorate."
+   ],
+   "location_in_text": "Gu Bugu lu, section on Censorate protocol (du yushi yu yushi)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "censors",
+     "emic_label": "du yushi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "exemption from subordinate official rites",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "performing subordinate official rites to the Censor-in-Chief",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 4429,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.0::14",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Experienced officials assigned to judicial cases",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "seniority and prison experience in the Ministry of Justice"
+   ],
+   "verbatim": [
+    "如淮安理刑，必用半年之外曾經提牢過者，南北決囚三人，必於主事中差資最深者，毫髮不敢亂。"
+   ],
+   "verbatim_english": [
+    "For example, for judicial cases in Huai'an, they always used someone who had served as prison warden for more than half a year; for the three execution reviews in the north and south, they always selected from among the bureau directors those with the deepest seniority, not daring to deviate in the slightest."
+   ],
+   "location_in_text": "Gu Bugu lu, section on Ministry of Justice assignments (xing bu li xing)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "Ministry of Justice bureau directors",
+     "emic_label": "xing bu zhu shi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "assignment to judicial posts",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "being assigned to Huai'an judicial cases and execution reviews",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 4539,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.0::15",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Returned capital officials take central gate",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "capital or Hanlin status and return home"
+   ],
+   "verbatim": [
+    "百年前，京堂翰林諸公使事還裏，及以禮致仕若在告者，謁巡按巡察司兵道，則入中門走甬道。巡撫布政司府州縣，則由傍門走東階。"
+   ],
+   "verbatim_english": [
+    "A hundred years ago, capital officials and Hanlin members returning home after official missions, or retired with honors or on leave, when visiting regional inspectors and defense circuits, entered by the central gate and walked the raised path; when visiting grand coordinators, provincial administration commissions, prefectures, and counties, they used the side gate and walked the east steps."
+   ],
+   "location_in_text": "Gu Bugu lu, section on returned officials' local protocol (Jingtang Hanlin zhu gong)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "capital officials and Hanlin members returning home",
+     "emic_label": "Jingtang Hanlin zhu gong",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "ceremonial precedence when visiting local officials",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "entering the central gate and walking the raised path when visiting local inspectors",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 4774,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.0::16",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Personnel Minister exempt from avoiding Grand Secretaries",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "headship of the Ministry of Personnel"
+   ],
+   "verbatim": [
+    "故事內閣大學士肩輿出，則六卿以下皆避，而吏部尚書獨不避，遇則下輿揖。"
+   ],
+   "verbatim_english": [
+    "By precedent, when Grand Secretariat grand secretaries went out by sedan chair, all the six ministers and below avoided them, but the Minister of Personnel alone did not avoid them; on meeting, he descended from his sedan and bowed."
+   ],
+   "location_in_text": "Gu Bugu lu, section on Grand Secretariat and Minister of Personnel protocol (neige daxueshi yu li bu shangshu)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "Minister of Personnel",
+     "emic_label": "li bu shang shu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "exemption from avoiding grand secretaries",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "not avoiding Grand Secretariat grand secretaries and bowing from the sedan",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 4948,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.1.0::0",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Vice ministers yield to personnel minister",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1567,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "official rank and ministry"
+   ],
+   "verbatim": [
+    "而白楊襄毅在隆慶初，以少傅為吏部尚書，位望俱重，於是左右侍郎自本部外，皆遠避矣，迄於今不復改。"
+   ],
+   "verbatim_english": [
+    "When Yang Xiangyi in the early Longqing reign, as Junior Tutor, became Minister of Personnel, his position and reputation were both weighty; therefore the left and right vice ministers, except those of his own ministry, all avoided him from afar, and to this day this has not changed."
+   ],
+   "location_in_text": "Opening section, carriage avoidance among high officials (libu shangshu and zuoyou shilang)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "left and right vice ministers",
+     "emic_label": "zuoyou shilang",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "right of way",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right of way before the Minister of Personnel",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 5082,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.1.0::1",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Third-rank ministers yield to vice ministers",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "official rank"
+   ],
+   "verbatim": [
+    "太常應天光祿太仆皆三品卿，出乘輿，而皆避侍郎副都御史輿。"
+   ],
+   "verbatim_english": [
+    "The chief ministers of the Court of Imperial Sacrifices, Yingtian, Imperial Entertainments, and the Imperial Stud were all third-rank ministers; when they went out by carriage, they all avoided the carriages of vice ministers and vice censors."
+   ],
+   "location_in_text": "Opening section, carriage avoidance of sanpin qing before shilang and fu du yushi",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "third-rank chief ministers of court bureaus",
+     "emic_label": "sanpin qing",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "right of way",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right of way before vice ministers and vice censors",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 5157,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.1.0::2",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Provincial commissions kneel to ministries",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "provincial office"
+   ],
+   "verbatim": [
+    "二司自謁吏部都察院，庭參有跪。"
+   ],
+   "verbatim_english": [
+    "When the two commissions visit the Ministry of Personnel and the Censorate, they kneel in court audience."
+   ],
+   "location_in_text": "Section on kneeling before the Ministry of Personnel and Censorate (ersi and neige dachen)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "provincial administration and surveillance commissions",
+     "emic_label": "ersi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "ceremonial deference",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "duty to kneel in court audience",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 5687,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.1.0::3",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Grand Secretaries exempt from kneeling",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "office"
+   ],
+   "verbatim": [
+    "內閣大臣雖尊貴，無跪禮。"
+   ],
+   "verbatim_english": [
+    "Although Grand Secretaries are honored and noble, they have no kneeling ritual."
+   ],
+   "location_in_text": "Section on kneeling before the Ministry of Personnel and Censorate (ersi and neige dachen)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "Grand Secretaries",
+     "emic_label": "neige dachen",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "exemption from kneeling",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "exemption from kneeling ritual",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 5723,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.1.0::4",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Zhou magistrates kneel to judges",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "office and rank"
+   ],
+   "verbatim": [
+    "邇來查盤他郡推官至，州守入見，行跪禮。乃至以他事，或便道過州，亦必跪。雖宴會稠疊，謔浪歡呼，必侍坐，不敢講敵禮也。"
+   ],
+   "verbatim_english": [
+    "Recently, when a prefectural judge from another prefecture came to audit, the zhou magistrate went in to see him and performed the kneeling ritual. Even for other business, or when passing through the zhou by the way, he had to kneel. Although banquets were frequent and there was joking and cheering, he had to sit in attendance and did not dare to speak of equal ritual."
+   ],
+   "location_in_text": "Section on auditing prefectural judges and zhou magistrates (chapan tuiguan)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "zhou magistrates",
+     "emic_label": "zhoushou",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "ceremonial equality with prefectural judges",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "duty to kneel and sit in attendance",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 5850,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.1.0::5",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Great ministers kneel to eunuchs",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "office"
+   ],
+   "verbatim": [
+    "國朝文武大臣，見王振而跪者十之五，見汪直而跪者十之三，見劉瑾而跪者十之八。"
+   ],
+   "verbatim_english": [
+    "In our dynasty, of civil and military great ministers, five in ten knelt before Wang Zhen, three in ten before Wang Zhi, and eight in ten before Liu Jin."
+   ],
+   "location_in_text": "Section on great ministers kneeling to eunuchs (Wang Zhen, Wang Zhi, Liu Jin)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "civil and military great ministers",
+     "emic_label": "wenwu dachen",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "honor before eunuchs",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "duty to kneel before powerful eunuchs",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 6619,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.1.0::6",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Top officials called lao xiansheng",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "highest official rank"
+   ],
+   "verbatim": [
+    "京師稱謂極尊者曰老先生。自內閣以至大小九卿皆如之。"
+   ],
+   "verbatim_english": [
+    "In the capital, the most honored are called lao xiansheng. From the Grand Secretaries down to all the nine ministers, all are so addressed."
+   ],
+   "location_in_text": "Section on capital forms of address (jingshi chengwei)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "Grand Secretaries and all nine ministers",
+     "emic_label": "neige, daxiao jiujing",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "honorific address",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to the honorific lao xiansheng",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 6358,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.1.0::7",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Examination masters called laoshi",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "teacher-student relation"
+   ],
+   "verbatim": [
+    "此後門生稱座主俱曰老師。"
+   ],
+   "verbatim_english": [
+    "After this, disciples all called their examination masters laoshi."
+   ],
+   "location_in_text": "Section on capital forms of address (jingshi chengwei)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "examination masters",
+     "emic_label": "zuozhu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "honorific address",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to be addressed as laoshi by disciples",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 6421,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.1.0::8",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Exam passers get congratulatory flags",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "examination success"
+   ],
+   "verbatim": [
+    "諸生中鄉薦，與舉子中會試者，郡縣則必送捷報，以紅綾為旗，金書立竿以揚之。"
+   ],
+   "verbatim_english": [
+    "For students who pass the provincial examination and examinees who pass the metropolitan examination, the prefecture and county must send a success notice, using red silk as a flag and writing in gold on a pole to display it."
+   ],
+   "location_in_text": "Section on congratulatory flags for examination success (jiebao)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "successful provincial and metropolitan examination candidates",
+     "emic_label": "zhusheng zhong xiangjian, juzi zhong huishi zhe",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "public honor for examination success",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to a congratulatory notice and flag",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 7038,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.1.0::9",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Only camped commanders fire cannon",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "military command"
+   ],
+   "verbatim": [
+    "先朝之制，惟總兵官列營，始舉炮奏鼓吮。"
+   ],
+   "verbatim_english": [
+    "By the system of the former court, only when a regional military commissioner was encamped did he first fire cannon and beat drums."
+   ],
+   "location_in_text": "Section on cannon and drums for military commanders (zongbing guan)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "regional military commissioners",
+     "emic_label": "zongbing guan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "ceremonial cannon and drums",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to fire cannon and beat drums",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 7200,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.1.0::10",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Officials ride two-man sedan chairs",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": {
+    "iso": null,
+    "year": 1574,
+    "precision": "year"
+   },
+   "rule_contemporarity": null,
+   "criteria": [
+    "office"
+   ],
+   "verbatim": [
+    "余於嘉靖中，見在都一二翰林，有乘兩人肩輿出城飲宴者以為怪事。至萬歷甲戌，郎署往往有之，不復以為異矣。"
+   ],
+   "verbatim_english": [
+    "In the Jiajing period, I saw one or two Hanlin officials in the capital riding two-man sedan chairs out of the city to drink and feast, and I thought it strange. By the jiaxu year of Wanli, bureau officials often did this, and it was no longer thought strange."
+   ],
+   "location_in_text": "Final section on sedan chairs (jiao)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "Hanlin academicians and bureau officials",
+     "emic_label": "hanlin, langshu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "use of sedan chairs",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to ride a two-man sedan chair",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 7403,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.1.0::11",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Censors finish inspection before socializing",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "office"
+   ],
+   "verbatim": [
+    "故事巡按御史行部，必竣事而後與卿士大夫還往。"
+   ],
+   "verbatim_english": [
+    "By old rule, when a touring censor made an inspection tour, he had to finish the business before having social dealings with officials and gentry."
+   ],
+   "location_in_text": "Section on Xu Wenzhen and touring censors (xunan yushi)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "touring censors",
+     "emic_label": "xunan yushi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "social intercourse with local officials and gentry",
+    "canonical_resource": null,
+    "resource_types": [
+     "Political power"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "duty to complete inspection before social intercourse",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 5510,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.1.1::0",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Acting civil officials forbidden flowered belts",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "acting appointment"
+   ],
+   "verbatim": [
+    "主事署郎中員外郎，不得系花帶。"
+   ],
+   "verbatim_english": [
+    "Secretaries acting as directors or vice directors may not wear flowered belts."
+   ],
+   "location_in_text": "Gu Bugu lu, section on official belts and dress (guanfu)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "civil officials acting as bureau directors or vice directors",
+     "emic_label": "zhushi shu langzhong yuanwailang",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "flowered belts",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to wear flowered belts",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 7761,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.1.1::1",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Acting military officers may wear belts",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "military office and acting appointment"
+   ],
+   "verbatim": [
+    "而武臣自都督同知以至指揮僉事，凡署職者，皆得系其帶。"
+   ],
+   "verbatim_english": [
+    "But military officers from assistant commissioner-in-chief down to assistant commander, all who hold acting posts, may wear their belts."
+   ],
+   "location_in_text": "Gu Bugu lu, section on official belts and dress (guanfu)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "military officers in acting posts",
+     "emic_label": "wuchen",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "belts",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to wear their belts",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 7776,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.1.1::2",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Censors forbidden to eat goose",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "office"
+   ],
+   "verbatim": [
+    "曰御史毋食鵝例也。"
+   ],
+   "verbatim_english": [
+    "It was said, 'It is the rule that censors do not eat goose.'"
+   ],
+   "location_in_text": "Gu Bugu lu, section on censors' meals and hospitality",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "censors",
+     "emic_label": "yushi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "eating goose",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to eat goose",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 8351,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.1.1::3",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Officials limited to gold and silver belts",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "office"
+   ],
+   "verbatim": [
+    "今上頗註意朝儀，申明服式，於是一切不用，惟金銀花素二色而已"
+   ],
+   "verbatim_english": [
+    "The present emperor pays considerable attention to court ceremonies and clarified dress regulations; thus all other ornaments are not used, and only the two colors of gold and silver, flowered and plain, remain."
+   ],
+   "location_in_text": "Gu Bugu lu, section on official dress and belts",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "officials",
+     "emic_label": "qunchen",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "belt colors",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to wear varied belt colors",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact after ignoring punctuation",
+   "verbatim_offset": 7719,
+   "verbatim_as_answered": "今上頗註意朝儀，申明服式，於是一切不用，惟金銀花素二色而已。",
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.1.1::4",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Military officers use animal insignia",
+   "period": {
+    "name": "all Ming Ming (1368–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1368,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "military rank"
+   ],
+   "verbatim": [
+    "獨會典所載服色，武職三品以下，有虎豹熊羆彪海馬犀牛之制。"
+   ],
+   "verbatim_english": [
+    "Only the Collected Statutes' record of dress colors provides that military offices of the third rank and below have regulations for tiger, leopard, bear, brown bear, tiger-cat, sea-horse, and rhinoceros insignia."
+   ],
+   "location_in_text": "Gu Bugu lu, section on official dress and insignia",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "military officers of the third rank and below",
+     "emic_label": "wuzhi sanpin yixia",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "animal insignia on dress",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to wear animal insignia",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 7819,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.1.1::5",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Prefects and magistrates stand for tea",
+   "period": {
+    "name": "mid Ming (1435–1567)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1435,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "rank"
+   ],
+   "verbatim": [
+    "當時撫按不留郡守令坐，司理縣令行取亦只立待茶而已。"
+   ],
+   "verbatim_english": [
+    "At that time grand coordinators and censors did not keep prefects and county magistrates seated; judicial officials and county magistrates summoned for transfer merely stood waiting for tea."
+   ],
+   "location_in_text": "Gu Bugu lu, section on prefects and provincial officials",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "prefects and county magistrates",
+     "emic_label": "junshou xianling",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "seating before grand coordinators and censors",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to sit before superiors",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 9078,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.1.1::6",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Chief ministers' servants receive honors",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "service in a chief minister's household"
+   ],
+   "verbatim": [
+    "至江陵當國，而家人子遊七司其出納，署號曰楚濱，無不稱楚濱者。翰林一大僚，為記以贈之。而二給事皆與李姓之通婚媾，翰林諸公，贈詩及文。"
+   ],
+   "verbatim_english": [
+    "When Jiangling was in power, his household servant You Qi managed his receipts and expenditures, was styled Chubin, and everyone called him Chubin. A high official in the Hanlin wrote a record to present to him, and two supervising secretaries all intermarried with the Li surname; the Hanlin gentlemen gave him poems and prose."
+   ],
+   "location_in_text": "Gu Bugu lu, section on powerful ministers' servants",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "household servants of chief ministers",
+     "emic_label": "jiaren",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "social honor",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to social honor",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 8078,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.1.2::0",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Renowned craftsmen command double prices",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "exceptional reputation in a craft"
+   ],
+   "verbatim": [
+    "今吾吳中陸子剛之治玉，鮑天成之治犀，朱碧山之治銀，趙良璧之治錫，馬勛治扇，周治治商嵌，及歙呂愛山治金，王小溪治瑪瑙，蔣抱雲治銅，皆比常價再倍。"
+   ],
+   "verbatim_english": [
+    "Now in our Wu, Lu Zigang's working of jade, Bao Tiancheng's working of rhinoceros horn, Zhu Bishan's working of silver, Zhao Liangbi's working of tin, Ma Xun's making of fans, Zhou Zhi's making of inlaid goods, as well as She county's Lü Aishan's working of gold, Wang Xiaoxi's working of agate, and Jiang Baoyun's working of copper, all are twice the normal price."
+   ],
+   "location_in_text": "Gu Bugu lu, passage on paintings, ceramics, and famous artisans",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "named master craftsmen",
+     "emic_label": "Lu Zigang, Bao Tiancheng deng",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "price for craftwork",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "receiving double the normal price for their craftwork",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 9919,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.1.2::1",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Top craftsmen sat with gentry",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "exceptional reputation in a craft"
+   ],
+   "verbatim": [
+    "而其人至有與縉紳坐者，近聞此好流入宮掖，其勢尚未已也。"
+   ],
+   "verbatim_english": [
+    "And among these people there were even those who sat with the gentry-officials; recently I have heard that this taste has flowed into the palace chambers, and its momentum has not yet ceased."
+   ],
+   "location_in_text": "Gu Bugu lu, passage on paintings, ceramics, and famous artisans",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "named master craftsmen",
+     "emic_label": "qiren",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "social honor",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "sitting in company with gentry-officials",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 9990,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.2::0",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Junior kinsmen must defer in sitting",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "kinship generation"
+   ],
+   "verbatim": [
+    "是諸子者，行必隨行，坐必侍坐，不可逾也。"
+   ],
+   "verbatim_english": [
+    "These sons must follow when walking and sit in attendance when seated, and may not overstep."
+   ],
+   "location_in_text": "Gu Bugu lu, section on kinship hierarchy and same-year relations",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "junior kinsmen (brothers' sons and other relatives' sons)",
+     "emic_label": "zhuzi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "ritual precedence",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "duty to follow and sit in attendance",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 10084,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.2::1",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Sons of associates must not share banquet mats",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "kinship and age"
+   ],
+   "verbatim": [
+    "次中表兄弟之子，次同年之子，次寮宷會友之子年齒懸絕者，行必隨行，坐必侍坐，有宴會不並席也。"
+   ],
+   "verbatim_english": [
+    "Next, the sons of cousins, the sons of same-year associates, and the sons of colleagues and friends whose ages are far apart must follow when walking, sit in attendance when seated, and at banquets do not share the same mat."
+   ],
+   "location_in_text": "Gu Bugu lu, section on kinship hierarchy and same-year relations",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "sons of cousins, same-year associates, and colleagues/friends with a large age gap",
+     "emic_label": "zhongbiao xiongdi zhi zi, tongnian zhi zi, liaocai huiyou zhi zi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "banquet seating",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "banquet seating",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 10104,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "gu_bugu_lu_wang_shizhen_c_1580s::0000.2::2",
+   "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Lower officials may not equal high-ranking same-year associates",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "official rank"
+   ],
+   "verbatim": [
+    "同年至宰輔而身下寮，則不敢講敵禮也。"
+   ],
+   "verbatim_english": [
+    "When a same-year associate reaches the rank of minister and one is a lower official, one does not dare to speak of equal etiquette."
+   ],
+   "location_in_text": "Gu Bugu lu, section on same-year relations",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "lower officials",
+     "emic_label": "xialiao",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "equal etiquette",
+    "canonical_resource": null,
+    "resource_types": [
+     "Honor"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "equal etiquette",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 10223,
+   "verbatim_as_answered": null,
+   "version_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s) | zh.wikisource",
+   "also_serves": []
+  }
+ ]
+}

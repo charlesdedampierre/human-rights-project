@@ -1,0 +1,1009 @@
+{
+ "work_id": "Shizheng lu (Lü Kun) (1598)",
+ "version_id": "Shizheng lu (Lü Kun) (1598) | zh.wikisource",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt": "primary_source_prompt.md",
+ "retrieved_on": "2026-11-25",
+ "rules": [
+  {
+   "rule_id": "shizheng_lu_lu_kun_1598::0000::0",
+   "work_id": "Shizheng lu (Lü Kun) (1598)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Clerks get lifetime corvée exemption",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "clerical service status"
+   ],
+   "verbatim": [
+    "倘念上納之費所值幾何，終身優免，無一非百姓膏脂，所在光榮何者，非。"
+   ],
+   "verbatim_english": [
+    "If you think how much the fee for upward payment is worth, your lifetime exemption is entirely the people's fat and grease; wherever there is glory, what is it not?"
+   ],
+   "location_in_text": "juan 1, Clerks and runners' origins (Licheng chushen)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "clerks and runners",
+     "emic_label": "licheng",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "corvée exemption",
+    "canonical_resource": null,
+    "resource_types": [
+     "Legal standing"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "exemption from corvée for life",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 219,
+   "verbatim_as_answered": null,
+   "version_id": "Shizheng lu (Lü Kun) (1598) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "shizheng_lu_lu_kun_1598::0000::1",
+   "work_id": "Shizheng lu (Lü Kun) (1598)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Granary officials must store grain properly",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "official post"
+   ],
+   "verbatim": [
+    "爲倉官者，收時要極乾極淨，量時要極早極平。"
+   ],
+   "verbatim_english": [
+    "Those who serve as granary officials must, when collecting, make it extremely dry and clean; when measuring, be extremely early and fair."
+   ],
+   "location_in_text": "juan 1, Duties of granary officials (Cangguan zhi zhi)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "granary officials",
+     "emic_label": "cangguan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "grain collection duty",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "duty to collect grain dry and clean",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 389,
+   "verbatim_as_answered": null,
+   "version_id": "Shizheng lu (Lü Kun) (1598) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "shizheng_lu_lu_kun_1598::0000::2",
+   "work_id": "Shizheng lu (Lü Kun) (1598)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Granary officials extort grain taxpayers",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "official post"
+   ],
+   "verbatim": [
+    "而今做倉官的，地溼房漏全然不理，雀食鼠盜與我無干，只愁妻子貧窮，只恨錢財不得收時，刁難納戶，數日不收，及至常例滿足，濫收溼粃。"
+   ],
+   "verbatim_english": [
+    "Now granary officials pay no attention to damp floors and leaking roofs, and do not care about birds eating or rats stealing; they only worry about their wives and children being poor and hate that money cannot be collected. They make things difficult for grain taxpayers and do not collect for several days; only when the customary fees are satisfied do they indiscriminately accept wet and blighted grain."
+   ],
+   "location_in_text": "juan 1, Duties of granary officials (Cangguan zhi zhi)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "granary officials",
+     "emic_label": "cangguan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "customary fees from grain taxpayers",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "demand customary fees from grain taxpayers",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 563,
+   "verbatim_as_answered": null,
+   "version_id": "Shizheng lu (Lü Kun) (1598) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "shizheng_lu_lu_kun_1598::0000::3",
+   "work_id": "Shizheng lu (Lü Kun) (1598)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Soldiers, civilians, merchants may travel freely",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "travelers"
+   ],
+   "verbatim": [
+    "村落居民全無騷擾，使軍民商販得以自在通行，盜賊奸徒不敢公然來往。"
+   ],
+   "verbatim_english": [
+    "Villages and residents are not disturbed at all, so that soldiers, civilians, and merchants can travel freely, and thieves and villains dare not openly come and go."
+   ],
+   "location_in_text": "juan 1, Duties of patrol officials (Xunjian zhi zhi)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "soldiers, civilians, and merchants",
+     "emic_label": "junmin shangfan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "freedom of movement",
+    "canonical_resource": null,
+    "resource_types": [
+     "Bodily autonomy"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "free passage",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 802,
+   "verbatim_as_answered": null,
+   "version_id": "Shizheng lu (Lü Kun) (1598) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "shizheng_lu_lu_kun_1598::0000::4",
+   "work_id": "Shizheng lu (Lü Kun) (1598)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Patrol officials extort residents and travelers",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "official post"
+   ],
+   "verbatim": [
+    "甚者一半折乾，擾害居民，刁難過客。驢馱擔挑者不止十分抽一，作賈爲商者平白指稱爲盜，是增一巡檢添一夥強賊，一毫無益於地方，萬分有害於黎庶。"
+   ],
+   "verbatim_english": [
+    "Even worse, they take half as a discount and harass residents and make things difficult for travelers. Those carrying loads on donkeys or shoulder poles are taxed more than one in ten; merchants are falsely accused of being thieves. Thus one more patrol official adds one more gang of violent thieves, wholly useless to the locality and extremely harmful to the common people."
+   ],
+   "location_in_text": "juan 1, Duties of patrol officials (Xunjian zhi zhi)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "patrol officials",
+     "emic_label": "xunjian",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "illicit fees from residents and travelers",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "demand fees from residents and travelers",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 952,
+   "verbatim_as_answered": null,
+   "version_id": "Shizheng lu (Lü Kun) (1598) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "shizheng_lu_lu_kun_1598::0000::5",
+   "work_id": "Shizheng lu (Lü Kun) (1598)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Post officials extort horse-heads and convicts",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "official post"
+   ],
+   "verbatim": [
+    "做驛丞大使的重索馬頭常例，一不遂心便抓苦差逼取徒夫面銀，一不如意便加凌虐以官錢放債，領銀則加倍扣還，致貧夫常受飢寒。"
+   ],
+   "verbatim_english": [
+    "Post station officials and commissioners heavily demand customary fees from horse-heads; if their wishes are not met, they assign harsh corvée and extort face-silver from convict laborers; if displeased, they add abuse, lend official money at interest, and when wages are paid, deduct double, so poor laborers constantly suffer hunger and cold."
+   ],
+   "location_in_text": "juan 1, Duties of post station officials (Yidi zhi zhi)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "post station officials",
+     "emic_label": "yicheng dashi",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "customary fees from horse-heads and convict laborers",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "demand customary fees from horse-heads and convict laborers",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 1226,
+   "verbatim_as_answered": null,
+   "version_id": "Shizheng lu (Lü Kun) (1598) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "shizheng_lu_lu_kun_1598::0000::6",
+   "work_id": "Shizheng lu (Lü Kun) (1598)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Wealthy convicts buy release from labor",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "wealth or influence"
+   ],
+   "verbatim": [
+    "徒夫有錢者賣放，有力者保放，紀法蕩然。"
+   ],
+   "verbatim_english": [
+    "Among convict laborers, those with money are released by sale, and those with influence are released on bail; discipline and law are utterly ruined."
+   ],
+   "location_in_text": "juan 1, Duties of post station officials (Yidi zhi zhi)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "convict laborers",
+     "emic_label": "tufu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "freedom from penal labor",
+    "canonical_resource": null,
+    "resource_types": [
+     "Bodily autonomy"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "release or bail from penal labor",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 1306,
+   "verbatim_as_answered": null,
+   "version_id": "Shizheng lu (Lü Kun) (1598) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "shizheng_lu_lu_kun_1598::0000::7",
+   "work_id": "Shizheng lu (Lü Kun) (1598)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Merchants taxed to suppress commerce",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "merchant status"
+   ],
+   "verbatim": [
+    "今稅課設官，一則收餘利以充國家之用，一則征商賈以抑逐末之人，雖非正大公平，猶不苛刻織細。"
+   ],
+   "verbatim_english": [
+    "Now tax offices are established: one purpose is to collect surplus profit to fill the state's needs; another is to tax merchants in order to suppress those who pursue secondary occupations. Although this is not perfectly fair and just, it is still not harshly fine-grained."
+   ],
+   "location_in_text": "juan 1, Duties of tax office officials (Shuike si zhi zhi)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "merchants",
+     "emic_label": "shanggu",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "commercial profit",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "pay taxes on commerce",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 1522,
+   "verbatim_as_answered": null,
+   "version_id": "Shizheng lu (Lü Kun) (1598) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "shizheng_lu_lu_kun_1598::0000::8",
+   "work_id": "Shizheng lu (Lü Kun) (1598)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Poor petty traders taxed on all goods",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "poverty and petty trade"
+   ],
+   "verbatim": [
+    "近日巡攔及集頭，老人抽稅，將小民、窮漢、賣雞鴨、攜茹菷，疋布上街，擔篋入市，無不抽稅。"
+   ],
+   "verbatim_english": [
+    "Recently tax collectors and market heads and elders levy taxes; they take small commoners and poor men, sellers of chickens and ducks, those carrying vegetables and brooms, those bringing cloth to the street, those carrying baskets into the market—none are not taxed."
+   ],
+   "location_in_text": "juan 1, Duties of tax office officials (Shuike si zhi zhi)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "poor commoners and petty traders",
+     "emic_label": "xiaomin qionghan",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "money and goods",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "pay tax on petty goods",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 1566,
+   "verbatim_as_answered": null,
+   "version_id": "Shizheng lu (Lü Kun) (1598) | zh.wikisource",
+   "also_serves": []
+  },
+  {
+   "rule_id": "shizheng_lu_lu_kun_1598::0000::9",
+   "work_id": "Shizheng lu (Lü Kun) (1598)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "practice",
+   "rule_name": "Oil and butcher shops taxed repeatedly",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "trade type"
+   ],
+   "verbatim": [
+    "油行既店又稅油，屠行既稅生又稅死。"
+   ],
+   "verbatim_english": [
+    "Oil shops are taxed on the shop and also taxed on oil; butcher shops are taxed on the live animal and also taxed on the dead."
+   ],
+   "location_in_text": "juan 1, Duties of tax office officials (Shuike si zhi zhi)",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "oil shops and butcher shops",
+     "emic_label": "youhang tuhang",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "LESS",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "money",
+    "canonical_resource": null,
+    "resource_types": [
+     "Material wealth"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "pay multiple taxes",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 1609,
+   "verbatim_as_answered": null,
+   "version_id": "Shizheng lu (Lü Kun) (1598) | zh.wikisource",
+   "also_serves": []
+  }
+ ]
+}

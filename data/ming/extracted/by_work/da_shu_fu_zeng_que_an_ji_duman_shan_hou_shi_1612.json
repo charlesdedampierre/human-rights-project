@@ -1,0 +1,109 @@
+{
+ "work_id": "Da shu fu Zeng Que'an ji Duman shan hou shi (1612)",
+ "version_id": "Da shu fu Zeng Que'an ji Duman shan hou shi (1612) | zh.wikisource",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt": "primary_source_prompt.md",
+ "retrieved_on": "2026-11-25",
+ "rules": [
+  {
+   "rule_id": "da_shu_fu_zeng_que_an_ji_duman_shan_hou_shi_1612::0000::0",
+   "work_id": "Da shu fu Zeng Que'an ji Duman shan hou shi (1612)",
+   "article_id": null,
+   "cited_work_ids": [],
+   "cited_work_check": null,
+   "claim_type": "stated rule",
+   "rule_name": "Surrendered Duman remnants to be pacified, not relocated",
+   "period": {
+    "name": "late Ming (1567–1644)",
+    "cliopatria_id": null,
+    "inception_date": {
+     "iso": null,
+     "year": 1567,
+     "precision": "year"
+    },
+    "dissolution_date": {
+     "iso": null,
+     "year": 1644,
+     "precision": "year"
+    },
+    "field_provenance": {}
+   },
+   "rule_polity": {
+    "name": "Ming dynasty",
+    "cliopatria_id": null,
+    "inception_date": null,
+    "dissolution_date": null,
+    "field_provenance": {}
+   },
+   "rule_date": null,
+   "rule_contemporarity": null,
+   "criteria": [
+    "surrendered remnant status"
+   ],
+   "verbatim": [
+    "彼既戀其故土，又曾許以撫懷，乃一旦欲別處之，禍萌當自此生矣。仍宜懷之以恩義，久任劉顯以彈壓之，數年之後，人情定帖，畏威懷惠，皆吾赤子矣。"
+   ],
+   "verbatim_english": [
+    "Since they already cling to their old land, and were previously promised pacification, if you now suddenly wish to settle them elsewhere, disaster will sprout from this. You should still treat them with benevolence and righteousness, and keep Liu Xian in office long to overawe them; after several years, when people's feelings have settled and they fear your authority and cherish your grace, they will all be our common children."
+   ],
+   "location_in_text": "Da shu fu Zeng Que'an ji Duman shan hou shi, passage on the surrendered Duman remnants",
+   "verbatim_contemporary": null,
+   "verbatim_factuality": null,
+   "rule_confidence": null,
+   "targeted_group": {
+    "group": {
+     "name": "remnant Duman survivors",
+     "emic_label": "zhongman cannie",
+     "canonical_groups": [],
+     "criteria": [],
+     "immutability": null,
+     "polity": null,
+     "population_in_polity": [],
+     "requires_rights_definition": null,
+     "field_provenance": {}
+    },
+    "directionality": "MORE",
+    "field_provenance": {}
+   },
+   "resource": {
+    "name": "security of residence on ancestral land",
+    "canonical_resource": null,
+    "resource_types": [
+     "Bodily autonomy"
+    ],
+    "materiality": null,
+    "generality": null,
+    "persistence": null,
+    "field_provenance": {}
+   },
+   "right": {
+    "name": "right to remain on ancestral land and receive benevolent pacification",
+    "canonical_resource": null,
+    "is_new_right": null,
+    "category": null,
+    "field_provenance": {}
+   },
+   "verbatim_opinion_vs_fact": null,
+   "rule_tautology": null,
+   "field_provenance": {
+    "*": {
+     "raw": [],
+     "inputs": [],
+     "rule": null,
+     "ai_answer": {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_id": "primary_source_prompt.md",
+      "reasoning": null
+     },
+     "retrieved_on": null
+    }
+   },
+   "verified": true,
+   "verbatim_check": "exact",
+   "verbatim_offset": 82,
+   "verbatim_as_answered": null,
+   "version_id": "Da shu fu Zeng Que'an ji Duman shan hou shi (1612) | zh.wikisource",
+   "also_serves": []
+  }
+ ]
+}
