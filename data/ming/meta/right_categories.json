@@ -1,0 +1,207 @@
+{
+ "categories": [
+  {
+   "name": "Corvée and Labor Exemptions",
+   "definition": "Rights concerning the release from mandatory state labor, service obligations, or the ability to commute these duties into payments.",
+   "examples": [
+    "exemption from corvée",
+    "exemption from miscellaneous corvée",
+    "exemption from grain transport service",
+    "exemption from military training",
+    "right to relief from labor service"
+   ]
+  },
+  {
+   "name": "Taxation and Fiscal Privileges",
+   "definition": "Exemptions from land, grain, or commercial taxes, as well as rights to specific tax rates or the remission of arrears.",
+   "examples": [
+    "tax exemption",
+    "exemption from land tax",
+    "remission of tax arrears",
+    "exemption from commercial tax",
+    "reduced tax quota"
+   ]
+  },
+  {
+   "name": "Legal Immunity and Leniency",
+   "definition": "Protections from standard judicial processes, including exemptions from corporal punishment, torture, or the death penalty, and rights to sentence mitigation.",
+   "examples": [
+    "exemption from punishment",
+    "leniency in punishment",
+    "exemption from capital punishment",
+    "immunity from punishment",
+    "redemption of punishment by rice payment"
+   ]
+  },
+  {
+   "name": "Judicial Process and Standing",
+   "definition": "Rights related to the conduct of legal cases, including the right to appeal, requirements for judicial review, and legal standing to sue.",
+   "examples": [
+    "legal standing",
+    "right to appeal",
+    "right to sue master",
+    "judicial review before sentencing",
+    "right to a case investigated"
+   ]
+  },
+  {
+   "name": "Official Appointment and Promotion",
+   "definition": "Eligibility for civil or military office, rights to specific posts, and the rules governing career advancement and tenure.",
+   "examples": [
+    "appointment to office",
+    "eligibility for office",
+    "promotion",
+    "reappointment to office",
+    "access to high office"
+   ]
+  },
+  {
+   "name": "Hereditary Privilege and Succession",
+   "definition": "The right to pass down titles, offices, or social status to descendants, including the 'yin' privilege for education or employment.",
+   "examples": [
+    "hereditary office",
+    "inheritance of military office",
+    "right to inherit princely title",
+    "hereditary succession",
+    "yin privilege for descendants"
+   ]
+  },
+  {
+   "name": "Education and Examinations",
+   "definition": "Rights regarding admission to state schools, eligibility to sit for civil or military examinations, and quotas for degrees.",
+   "examples": [
+    "admission to national university",
+    "right to sit the civil examinations",
+    "metropolitan examination quota",
+    "access to education",
+    "student status"
+   ]
+  },
+  {
+   "name": "Stipends and Material Support",
+   "definition": "Entitlements to state-provided salaries, grain rations, clothing, housing, or welfare for the elderly and destitute.",
+   "examples": [
+    "annual stipend",
+    "monthly grain",
+    "salary",
+    "winter clothing",
+    "famine relief"
+   ]
+  },
+  {
+   "name": "Sumptuary and Lifestyle Rights",
+   "definition": "Regulations and permissions regarding visible markers of status, such as clothing materials, colors, housing size, and the use of sedan chairs.",
+   "examples": [
+    "riding sedan chairs",
+    "restriction on dress",
+    "right to wear python robes",
+    "house size",
+    "use of gold and silver ornaments"
+   ]
+  },
+  {
+   "name": "Ritual and Social Precedence",
+   "definition": "Rights concerning seating order at banquets, bowing protocols, and the degree of deference owed to or by others in social and court settings.",
+   "examples": [
+    "ritual deference",
+    "seating precedence",
+    "court precedence",
+    "banquet seating",
+    "right of way"
+   ]
+  },
+  {
+   "name": "Tribute and Foreign Trade",
+   "definition": "Rights to participate in the tribute system, conduct trade with foreigners, and the frequency or size of such missions.",
+   "examples": [
+    "tribute access",
+    "tribute frequency",
+    "right to tribute trade",
+    "right to trade overseas",
+    "right to trade weapons with envoys"
+   ]
+  },
+  {
+   "name": "Property and Economic Activity",
+   "definition": "Rights to own, acquire, or manage land, businesses, and resources like salt, tea, or minerals.",
+   "examples": [
+    "right to hold land",
+    "ownership of military colony land",
+    "right to trade salt",
+    "right to mine and smelt iron",
+    "security of property"
+   ]
+  },
+  {
+   "name": "Religious and Clerical Status",
+   "definition": "Rights pertaining to monks, priests, and nuns, including ordination certificates, temple residency, and exemption from secular duties.",
+   "examples": [
+    "ordination",
+    "ordination certificate",
+    "right to remain clergy",
+    "right to become a buddhist monk",
+    "membership in the temple community"
+   ]
+  },
+  {
+   "name": "Funeral and Posthumous Honors",
+   "definition": "Entitlements to specific burial rites, state-funded funerals, posthumous names, and sacrificial offerings for ancestors.",
+   "examples": [
+    "receiving a posthumous name",
+    "funeral sacrifices and burial",
+    "posthumous promotion",
+    "right to perform sacrifices",
+    "state funeral"
+   ]
+  },
+  {
+   "name": "Family and Domestic Rights",
+   "definition": "Rights regarding marriage, concubinage, the ownership of servants or slaves, and duties toward kin.",
+   "examples": [
+    "right to marry",
+    "number of concubines",
+    "ownership of eunuch servants",
+    "right to adopt",
+    "freedom to choose marriage partners"
+   ]
+  },
+  {
+   "name": "Political and Administrative Authority",
+   "definition": "The power to command troops, govern territories, memorialize the throne, or exercise jurisdiction over subordinates.",
+   "examples": [
+    "right to command troops",
+    "right to memorialize",
+    "judicial authority",
+    "exercise of political authority",
+    "right to impeach or recommend"
+   ]
+  },
+  {
+   "name": "Personal Freedom and Bodily Autonomy",
+   "definition": "Rights concerning freedom of movement, protection from physical abuse, and the right to life or personal liberty.",
+   "examples": [
+    "freedom of movement",
+    "right to life",
+    "bodily autonomy",
+    "freedom from arrest",
+    "release from slavery"
+   ]
+  },
+  {
+   "name": "Commendation and Public Honor",
+   "definition": "Rights to receive imperial praise, commemorative arches, or other public recognitions of virtue or merit.",
+   "examples": [
+    "public honor",
+    "official commendation",
+    "imperial grant of suicide",
+    "memorial archways",
+    "eligibility for filial honor"
+   ]
+  }
+ ],
+ "field": "right",
+ "model": "google/gemini-3-flash-preview",
+ "date": "2026-11-25",
+ "n_labels": 3257,
+ "n_rules": 3856
+}

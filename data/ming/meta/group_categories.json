@@ -1,0 +1,225 @@
+{
+ "categories": [
+  {
+   "name": "Imperial Clan and Relatives",
+   "definition": "Members of the ruling Zhu family, their immediate households, and relatives by marriage.",
+   "examples": [
+    "imperial princes",
+    "imperial clansmen",
+    "commandery princes",
+    "imperial relatives by marriage",
+    "princely households",
+    "imperial sons-in-law"
+   ]
+  },
+  {
+   "name": "Civil Bureaucracy",
+   "definition": "Ranked administrative officials serving in central, provincial, or local government offices.",
+   "examples": [
+    "civil officials",
+    "grand secretaries",
+    "prefects and magistrates",
+    "censors",
+    "local officials",
+    "hanlin officials"
+   ]
+  },
+  {
+   "name": "Military Officers and Nobles",
+   "definition": "Commanders of the military hierarchy and those holding hereditary noble titles of merit.",
+   "examples": [
+    "military officers",
+    "dukes and marquises",
+    "meritorious officials",
+    "regional military commissioners",
+    "hereditary nobles",
+    "garrison commanders"
+   ]
+  },
+  {
+   "name": "Soldiers and Guards",
+   "definition": "Active duty personnel, garrison troops, and specialized guards within the military system.",
+   "examples": [
+    "soldiers",
+    "frontier soldiers",
+    "palace guards",
+    "garrison soldiers",
+    "military conscripts",
+    "brave guards"
+   ]
+  },
+  {
+   "name": "Eunuchs and Palace Staff",
+   "definition": "Castrated men and other personnel serving the internal needs of the imperial palace or on special imperial missions.",
+   "examples": [
+    "eunuchs",
+    "palace eunuchs",
+    "garrison eunuchs",
+    "eunuch tax commissioners",
+    "palace women",
+    "attending eunuchs"
+   ]
+  },
+  {
+   "name": "Commoner Population",
+   "definition": "The general non-elite population, often defined by their lack of official rank or specific hereditary service status.",
+   "examples": [
+    "commoners",
+    "commoner households",
+    "common people",
+    "small commoners",
+    "commoner men and women",
+    "subjects"
+   ]
+  },
+  {
+   "name": "Scholars and Students",
+   "definition": "Individuals engaged in the state education system or preparing for civil service examinations.",
+   "examples": [
+    "national university students",
+    "government students",
+    "tribute students",
+    "examination candidates",
+    "jinshi degree holders",
+    "literati"
+   ]
+  },
+  {
+   "name": "Hereditary Service Households",
+   "definition": "Families registered for specific, inherited labor obligations to the state.",
+   "examples": [
+    "military households",
+    "artisan households",
+    "salt households",
+    "post station households",
+    "horse-raising households",
+    "music households"
+   ]
+  },
+  {
+   "name": "Clergy and Religious Practitioners",
+   "definition": "Ordained and unordained members of religious orders, primarily Buddhist and Daoist.",
+   "examples": [
+    "buddhist monks and daoist priests",
+    "tibetan monks",
+    "daoist clergy",
+    "buddhist nuns",
+    "zen practitioners",
+    "abbots"
+   ]
+  },
+  {
+   "name": "Foreigners and Tribute Envoys",
+   "definition": "Non-Chinese individuals, foreign diplomats, and traders visiting or residing in Ming territory.",
+   "examples": [
+    "foreign tribute envoys",
+    "japanese tribute envoys",
+    "korean envoys",
+    "foreign traders",
+    "surrendered foreigners",
+    "ryukyu tribute envoys"
+   ]
+  },
+  {
+   "name": "Native and Tribal Peoples",
+   "definition": "Indigenous groups and their hereditary leaders, primarily in frontier or autonomous regions.",
+   "examples": [
+    "native officials",
+    "native chieftains",
+    "miao people",
+    "raw li native officials",
+    "tibetan tribal people",
+    "indigenous people"
+   ]
+  },
+  {
+   "name": "Economic and Professional Groups",
+   "definition": "Individuals defined by their specific trade, wealth, or commercial activity.",
+   "examples": [
+    "merchants",
+    "farmers",
+    "artisans and craftsmen",
+    "physicians",
+    "salt merchants",
+    "moneylenders"
+   ]
+  },
+  {
+   "name": "Laborers and Servants",
+   "definition": "Unfree or low-status workers, including slaves, bondservants, and hired help.",
+   "examples": [
+    "slaves",
+    "bondservants",
+    "hired workers",
+    "yamen runners",
+    "tenant farmers",
+    "maidservants"
+   ]
+  },
+  {
+   "name": "Criminals and Outcasts",
+   "definition": "Individuals who have violated laws or occupy socially stigmatized positions.",
+   "examples": [
+    "prisoners",
+    "robbers",
+    "criminals",
+    "fugitive households",
+    "prostitutes",
+    "convicts"
+   ]
+  },
+  {
+   "name": "Vulnerable and Dependent Groups",
+   "definition": "People defined by age, disability, or lack of family support requiring social protection.",
+   "examples": [
+    "widowers, widows, orphans, and childless",
+    "disaster victims",
+    "famine victims",
+    "disabled persons",
+    "aged and weak",
+    "refugees"
+   ]
+  },
+  {
+   "name": "Family and Gender Roles",
+   "definition": "Individuals defined by their domestic status or specific familial relationships.",
+   "examples": [
+    "women",
+    "chaste widows",
+    "wives and concubines",
+    "filial sons",
+    "children and grandchildren",
+    "husbands"
+   ]
+  },
+  {
+   "name": "Local Elites and Power Holders",
+   "definition": "Wealthy or influential individuals who hold local sway but may not have formal government rank.",
+   "examples": [
+    "wealthy households",
+    "powerful families",
+    "village elders",
+    "local notables",
+    "powerful and wealthy families",
+    "gentry"
+   ]
+  },
+  {
+   "name": "Subordinate Staff and Clerks",
+   "definition": "Unranked functionaries and petty employees within government offices.",
+   "examples": [
+    "clerks",
+    "office clerks",
+    "interpreters",
+    "jailers",
+    "tax captains",
+    "runners"
+   ]
+  }
+ ],
+ "field": "group",
+ "model": "google/gemini-3-flash-preview",
+ "date": "2026-11-25",
+ "n_labels": 2664,
+ "n_rules": 3856
+}

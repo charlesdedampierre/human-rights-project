@@ -8,6 +8,7 @@ Tables
   article           Article: the modern articles the article rules were read from
   meta_category     the meta-categories of group / right / rule labels (data/ming/meta/<field>_categories.json)
   meta_assignment   each label's meta-category (data/ming/meta/<field>_assignments.csv)
+  rule_meta         (view) each rule with the meta-category of its group, right and rule labels
   extraction_usage  tokens and cost of every DeepSeek request (extracted/by_work/usage.csv)
 
 Usage: python scripts/ming/build_database.py
@@ -164,6 +165,16 @@ def main() -> None:
         con.register("assign_df", pd.concat(assigns))
         con.execute("CREATE TABLE meta_assignment AS SELECT field, label, count, category, reason FROM assign_df")
         con.unregister("assign_df")
+        # each rule with the meta-category of its group, right and rule labels (labels are matched lower-cased)
+        con.execute("""CREATE VIEW rule_meta AS
+            SELECT r.rule_id, r.read_from, r.work_id, r.article_id, r.verified,
+                   r.targeted_group.group.name AS group_label, g.category AS group_category,
+                   r.right.name AS right_label, rt.category AS right_category,
+                   r.rule_name AS rule_label, ru.category AS rule_category
+            FROM rule r
+            LEFT JOIN meta_assignment g ON g.field = 'group' AND g.label = lower(trim(r.targeted_group.group.name))
+            LEFT JOIN meta_assignment rt ON rt.field = 'right' AND rt.label = lower(trim(r.right.name))
+            LEFT JOIN meta_assignment ru ON ru.field = 'rule' AND ru.label = lower(trim(r.rule_name))""")
     usage = [json.loads(f.read_text())["usage_row"] for f in sorted((DATA / "extracted" / "by_work" / "raw").glob("*/*.json"))]
     if usage:  # one row per passage kept (usage.csv also holds the rows of reruns and of discarded answers)
         con.register("usage_df", pd.DataFrame(usage))

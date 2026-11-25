@@ -1,0 +1,262 @@
+{
+ "categories": [
+  {
+   "name": "Imperial Clan and Princes",
+   "definition": "Rules governing the titles, stipends, marriage, movement, and legal privileges of the Ming imperial family and their descendants.",
+   "examples": [
+    "imperial clan descendants receive hereditary ranks",
+    "princes forbidden to leave city; only remote congratulations",
+    "clansmen exempt from corporal punishment",
+    "concubine sons barred from heir title",
+    "imperial clan stipends strictly regulated"
+   ]
+  },
+  {
+   "name": "Official Selection and Degrees",
+   "definition": "Regulations concerning the civil service examination system, degree-holder privileges, and the criteria for entering the bureaucracy.",
+   "examples": [
+    "high offices reserved for jinshi",
+    "only school graduates may rise to office",
+    "failed tribute students are made clerks",
+    "jinshi degree holders favored",
+    "southern scholars get sixty percent"
+   ]
+  },
+  {
+   "name": "Bureaucratic Hierarchy and Protocol",
+   "definition": "Rules defining the relative status, seating, bowing, and administrative precedence between different ranks and types of officials.",
+   "examples": [
+    "lower officials yield to higher ranks",
+    "provincial commissions kneel to ministries",
+    "hanlin seating follows entry order",
+    "nanjing office heads addressed as qing",
+    "grand secretaries rank above six ministries"
+   ]
+  },
+  {
+   "name": "Official Conduct and Discipline",
+   "definition": "Rules regarding the evaluation, recusal, retirement, and punishment of government officials for corruption or incompetence.",
+   "examples": [
+    "officials barred from home province",
+    "bribe-taking officials lose office",
+    "officials cannot retire before age",
+    "recommenders liable for corrupt appointees",
+    "officials punished for extorting commoners"
+   ]
+  },
+  {
+   "name": "Military Status and Service",
+   "definition": "Regulations for military households, officers, and soldiers, including hereditary service, rewards for merit, and exemptions.",
+   "examples": [
+    "military households hereditary and subject to replacement",
+    "soldiers rewarded for enemy heads",
+    "military officers barred from civil affairs",
+    "fallen soldiers' families supported",
+    "military exempt from penal servitude"
+   ]
+  },
+  {
+   "name": "Eunuch Power and Restrictions",
+   "definition": "Rules governing the education, administrative roles, and limitations placed on palace eunuchs.",
+   "examples": [
+    "eunuchs barred from government on pain of death",
+    "eunuchs forbidden to read and write",
+    "eunuchs garrison provinces",
+    "eunuchs must yield on road",
+    "eunuch tax commissioners taxed all occupations"
+   ]
+  },
+  {
+   "name": "Sumptuary Laws and Dress",
+   "definition": "Regulations restricting clothing, jewelry, housing, and transport based on social rank and occupation.",
+   "examples": [
+    "dress colors fixed by rank",
+    "commoners forbidden to wear brocade",
+    "prostitutes forbidden gold jewelry",
+    "commoners' houses limited to three bays",
+    "nobles must ride horses, not sedans"
+   ]
+  },
+  {
+   "name": "Taxation and Corvée Labor",
+   "definition": "Rules defining who must pay taxes or provide labor, and the specific exemptions granted to privileged groups.",
+   "examples": [
+    "students exempt from corvée",
+    "horse-raising households exempt from grain tax",
+    "upper households pay high corvée silver",
+    "tomb guards exempt from corvée",
+    "refugees get five-year tax exemption"
+   ]
+  },
+  {
+   "name": "Legal Status and Punishment",
+   "definition": "Rules regarding judicial procedures, the right to redeem punishments with money/grain, and status-based sentencing.",
+   "examples": [
+    "convicts redeem punishment with grain",
+    "aged, minors, disabled may redeem",
+    "death sentences reviewed every five years",
+    "slaves who kill masters denied amnesty",
+    "exempt from judicial torture"
+   ]
+  },
+  {
+   "name": "Family and Lineage Relations",
+   "definition": "Rules governing inheritance, mourning obligations, and the legal hierarchy between seniors, juniors, and spouses.",
+   "examples": [
+    "noble inheritance goes to principal line",
+    "children striking parents or grandparents decapitated",
+    "officials must observe mourning for parents",
+    "concubines cannot be made wives",
+    "eldest son privileged in inheritance"
+   ]
+  },
+  {
+   "name": "Slavery and Servitude",
+   "definition": "Regulations defining the status of slaves, hired laborers, and bondservants in relation to their masters.",
+   "examples": [
+    "commoners forbidden to keep slaves",
+    "slaves forbidden to marry freewomen",
+    "masters lightly punished for killing slaves",
+    "slaves punished for suing master",
+    "bondservants bow four times to masters"
+   ]
+  },
+  {
+   "name": "Religious and Clerical Regulation",
+   "definition": "Rules governing the ordination, conduct, and social restrictions of Buddhist and Daoist monks and priests.",
+   "examples": [
+    "monks and priests forbidden to marry",
+    "unauthorized ordination forbidden",
+    "clergy limited to five mu of land",
+    "monks must return to support parents",
+    "religious persons punished more for adultery"
+   ]
+  },
+  {
+   "name": "Monastic Internal Governance",
+   "definition": "Rules specifically managing the internal hierarchy, seating, and duties within Buddhist temples.",
+   "examples": [
+    "monks ranked by ordination age",
+    "senior dharma guests get main seat",
+    "abbot personally serves west hall guests",
+    "novices excluded from special tea",
+    "monastic offenses handled internally"
+   ]
+  },
+  {
+   "name": "Foreign Relations and Tribute",
+   "definition": "Regulations for foreign envoys, trade limits, and the treatment of non-Han peoples entering China.",
+   "examples": [
+    "foreign envoys forbidden to trade",
+    "japan tribute limited to ten years",
+    "tribute envoys gifted by rank",
+    "foreign envoys receive reception and rewards",
+    "locals cannot buy for foreigners"
+   ]
+  },
+  {
+   "name": "Native and Chieftain Offices",
+   "definition": "Rules for the 'Tusi' system governing indigenous peoples and their hereditary leaders on the frontiers.",
+   "examples": [
+    "native officials hold hereditary posts",
+    "native chiefs replaced by regular officials",
+    "native officials exempt from capital visit",
+    "native officials may redeem death with livestock",
+    "native inheritance claims barred after ten years"
+   ]
+  },
+  {
+   "name": "Social Honors and Commendations",
+   "definition": "Rules for state recognition of moral virtue, such as filial piety, chastity, and longevity.",
+   "examples": [
+    "chaste widows honored with gate plaque",
+    "filial and chaste persons honored",
+    "joint households honored as righteous gates",
+    "widows aged one hundred honored",
+    "extreme filial self-harm not honored"
+   ]
+  },
+  {
+   "name": "Commerce and Market Control",
+   "definition": "Regulations on merchants, trade licenses, interest rates, and the sale of prohibited goods.",
+   "examples": [
+    "merchant households restricted to plain cloth",
+    "moneylenders limited to 3% monthly interest",
+    "brokers must be licensed by government",
+    "salt merchants must keep license with salt",
+    "market manipulators and brokers fixing prices punished"
+   ]
+  },
+  {
+   "name": "Vulnerable Groups and Welfare",
+   "definition": "Rules regarding the state's obligation to provide relief for the elderly, disabled, orphans, and disaster victims.",
+   "examples": [
+    "state must relieve destitute disabled",
+    "poor and sick get medicine and shelter",
+    "elderly commoners get attendant and corvée exemption",
+    "orphaned officers paid from nanjing treasury",
+    "famine victims get immediate relief"
+   ]
+  },
+  {
+   "name": "Education and Students",
+   "definition": "Regulations for students in government schools, including their stipends, discipline, and exemptions.",
+   "examples": [
+    "students receive stipends and corvée exemption",
+    "school precedence follows age, not class",
+    "disruptive students expelled to commoner status",
+    "noble youths must study at university",
+    "students forbidden to petition on policy"
+   ]
+  },
+  {
+   "name": "Occupational and Base Groups",
+   "definition": "Rules for specific hereditary labor groups like artisans, musicians, physicians, and 'base' people like prostitutes.",
+   "examples": [
+    "occupational households fixed by register",
+    "physicians inherit posts",
+    "entertainer households barred from examinations",
+    "artisans and musicians not exiled",
+    "maidservants' hairstyles and dress fixed"
+   ]
+  },
+  {
+   "name": "Ritual and Sacrificial Duties",
+   "definition": "Rules defining who may perform or attend state, local, and ancestral sacrifices.",
+   "examples": [
+    "commoners limited to household and village sacrifices",
+    "high officials accompany great sacrifices",
+    "impure persons excluded from sacrifices",
+    "only emperor may sacrifice to three sovereigns",
+    "officials must fast before great sacrifices"
+   ]
+  },
+  {
+   "name": "Posthumous Honors and Burials",
+   "definition": "Regulations for state-funded burials, posthumous titles, and the scale of graves based on rank.",
+   "examples": [
+    "high officials' parents get state burial",
+    "third-rank officials eligible for posthumous name",
+    "commoners' coffins may not use vermilion red",
+    "meritorious officials granted posthumous titles",
+    "fifth rank and above may use stele"
+   ]
+  },
+  {
+   "name": "Prohibited Beliefs and Practices",
+   "definition": "Rules banning heterodox sects, shamans, and the possession of restricted books or instruments.",
+   "examples": [
+    "white lotus and wuwei sects banned",
+    "shamans and mediums practicing heterodox arts punished",
+    "private households forbidden to keep astronomical instruments",
+    "banned books are burned",
+    "grave robbers and evil shamans face execution"
+   ]
+  }
+ ],
+ "field": "rule",
+ "model": "google/gemini-3-flash-preview",
+ "date": "2026-11-25",
+ "n_labels": 3819,
+ "n_rules": 3856
+}
