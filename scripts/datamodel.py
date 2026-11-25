@@ -204,7 +204,6 @@ class Work(BaseModel):
 
 
     wikidata_id: str | None = Field(None, description="The work's Wikidata item, 'Q1037282' for the Great Ming Code.")
-    wikidata_check: Literal["Verified", "Verified (date differs)", "Parent work only", "Author only", "Not found"] | None = Field(None, description="How the Wikidata match was checked: 'Verified' the item is this work, 'Verified (date differs)' it is but its date disagrees with ours, 'Parent work only' only the larger work it belongs to has an item, 'Author only' only its author has one, 'Not found' neither.")
 
     cited_in: tuple[str, ...] = Field((), description="The articles that cite the work for a rule, by Article.article_id, 'Chevaleyre 2023', 'Ha 2024'. The inverse of Rule.cited_work_ids.")
     cited_as: tuple[str, ...] = Field((), description="Every form under which those articles cite it, as they write it, 'Great Ming Code (1397)', 'Da Ming lü (1397)'. Several forms name one work.")
