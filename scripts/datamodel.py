@@ -124,9 +124,10 @@ class Rule(BaseModel):
     """A rule linking a group to a resource, extracted from a text, e.g. Slave dismissal at season end, Female exclusion from courts."""
 
     rule_id: str = Field(..., description="The rule's id, unique within its use case.")
-    work_id: str = Field(..., description="The work the rule was read from, Work.work_id: the primary text for a Greek rule, the modern article for a Ming rule, 'Zurndorfer 2023'.")
-    cited_work_ids: tuple[str, ...] = Field((), description="The primary works the reading work names as the source of the rule, by Work.work_id, 'Great Ming Code (1397)'. Empty when the rule is the reading work's own statement, or when it was read from the primary work itself.")
-    cited_work_check: Literal["Named in the quote", "Named near the quote: check", "Not tied to this passage: unverified", "Checked by hand"] | None = Field(None, description="How firmly the reading work ties the verbatim to the cited work: named inside the quoted passage, named within 1,500 characters of it, named only elsewhere in the work, or checked by hand.")
+    work_id: str | None = Field(None, description="The primary work the rule was read from directly, Work.work_id — the Perseus text of a Greek rule. Empty for a rule read from an article.")
+    article_id: str | None = Field(None, description="The article the rule was read from, Article.article_id, 'Zurndorfer 2023' — every Ming rule. Empty for a rule read from a primary work directly.")
+    cited_work_ids: tuple[str, ...] = Field((), description="The primary works the article names as the source of the rule, by Work.work_id, 'Great Ming Code (1397)'. Empty when the rule is the reading work's own statement, or when it was read from the primary work itself.")
+    cited_work_check: Literal["Named in the quote", "Named near the quote: check", "Not tied to this passage: unverified", "Checked by hand"] | None = Field(None, description="How firmly the article ties the verbatim to the cited work: named inside the quoted passage, named within 1,500 characters of it, named only elsewhere in the work, or checked by hand.")
     claim_type: Literal["stated rule", "practice", "interpretation"] | None = Field(None, description="What the verbatim reports: a rule the sources state, 'stated rule'; what people did whatever the rule, 'practice'; the modern author's own reading, 'interpretation'.")
 
     rule_name: str = Field(..., description="A 3-6 word label a lay reader understands, 'Slave dismissal at season end'.")
@@ -159,11 +160,33 @@ class Author(BaseModel):
     field_provenance: dict[str, Provenance] = Field({}, description=PROVENANCE)
 
 
-class Work(BaseModel):
-    """A work rules are extracted from or cited from: a primary source — tlg0003.tlg001 History of the Peloponnesian War, the Great Ming Code (1397) — or the modern article or book that reads it, Zurndorfer 2023."""
+class Article(BaseModel):
+    """A modern scholarly publication rules are read from, e.g. Zurndorfer 2023, Human Trafficking and Piracy in Early Modern East Asia (Comparative Studies in Society and History)."""
 
-    work_id: str = Field(..., description="The work's id, unique within its use case, 'tlg0003.tlg001', 'Great Ming Code (1397)', 'Zurndorfer 2023'.")
-    role: Literal["primary", "secondary"] | None = Field(None, description="'primary' for a source written in the period it documents or close to it — a law code, a chronicle, a play; 'secondary' for a modern study that reads such sources — an article, a book, a dissertation. A Greek work is primary; a Ming rule is read from a secondary work and may cite a primary one.")
+    article_id: str = Field(..., description="The article's id, first author's surname and year as the rules cite it, 'Zurndorfer 2023'; a letter after the year tells two apart.")
+    kind: Literal["journal article", "book chapter", "book", "dissertation", "working paper"] | None = Field(None, description="What sort of publication it is.")
+    title: str = Field(..., description="The title as published, 'Human Trafficking and Piracy in Early Modern East Asia: Maritime Challenges to the Ming Dynasty Economy, 1370–1565'.")
+    authors: tuple[Author, ...] = Field((), description="The authors, in the order the article gives them.")
+    year: int | None = Field(None, description="The year of the issue it appeared in, which can follow its online date, 2023.")
+    journal: str | None = Field(None, description="The journal, or for a chapter the book, or for a dissertation the university, 'Comparative Studies in Society and History'.")
+    volume: str | None = Field(None, description="The volume, '65'.")
+    issue: str | None = Field(None, description="The issue, '4'.")
+    pages: str | None = Field(None, description="The page range, '1-30'.")
+    publisher: str | None = Field(None, description="The publisher, 'Cambridge University Press'.")
+    language: str | None = Field(None, description="The language it is written in, ISO 639-1, 'en'.")
+    doi: str | None = Field(None, description="The DOI, lower case and without the resolver, '10.1017/s0010417523000270'.")
+    url: str | None = Field(None, description="Where the full text was read, the open-access PDF or landing page.")
+    licence: str | None = Field(None, description="The licence of that full text, 'cc-by', or empty when unknown.")
+    openalex_id: str | None = Field(None, description="The article's OpenAlex work id, 'W4386418316'.")
+    openalex_cited_by_count: int | None = Field(None, description="Citations of the article as OpenAlex counts them, read on `field_provenance['openalex_cited_by_count'].retrieved_on`. An undercount for the humanities.")
+    rules: tuple[Rule, ...] = Field((), description="Every rule read from the article, in extraction order — the same rows as the rule table.")
+    field_provenance: dict[str, Provenance] = Field({}, description=PROVENANCE)
+
+
+class Work(BaseModel):
+    """A primary source: a text written in the period it documents or close to it, from which rules are read or which an article cites for them, e.g. tlg0003.tlg001 History of the Peloponnesian War, the Great Ming Code (1397)."""
+
+    work_id: str = Field(..., description="The work's id, unique within its use case, 'tlg0003.tlg001', 'Great Ming Code (1397)'.")
 
     title: str | None = Field(None, description="The work's English title, 'History of the Peloponnesian War', 'Great Ming Code'.")
     original_title: str | None = Field(None, description="The title in the work's own language, romanised and in its script where known, 'Da Ming lü 大明律', 'Historiai'.")
@@ -179,17 +202,12 @@ class Work(BaseModel):
     period_covered: str | None = Field(None, description="The span the work documents and the rules it gives hold for, in words, '1368–1644: Ming law, in force from its final version (1397) to the end of the dynasty'. The years themselves are in polity_mentioned.")
     polity_mentioned: MentionedPolityTime | None = Field(None, description="The polities and the time the work documents.")
 
-    venue: str | None = Field(None, description="For a secondary work, where it was published, 'Journal of Chinese History', 'PhD dissertation, University of California, Los Angeles'.")
-    doi: str | None = Field(None, description="The DOI, lower case and without the resolver, '10.1017/jch.2024.51'.")
-    url: str | None = Field(None, description="Where the full text was read, the open-access PDF or landing page.")
-    licence: str | None = Field(None, description="The licence of that full text, 'cc-by', or empty when unknown.")
-    openalex_cited_by_count: int | None = Field(None, description="Citations of the work in the academic literature as OpenAlex counts them, read on `field_provenance['openalex_cited_by_count'].retrieved_on`. An undercount for the humanities.")
 
     wikidata_id: str | None = Field(None, description="The work's Wikidata item, 'Q1037282' for the Great Ming Code.")
     wikidata_check: Literal["Verified", "Verified (date differs)", "Parent work only", "Author only", "Not found"] | None = Field(None, description="How the Wikidata match was checked: 'Verified' the item is this work, 'Verified (date differs)' it is but its date disagrees with ours, 'Parent work only' only the larger work it belongs to has an item, 'Author only' only its author has one, 'Not found' neither.")
 
-    cited_in: tuple[str, ...] = Field((), description="For a primary work, the secondary works that cite it in a rule, by work_id, 'Chevaleyre 2023', 'Ha 2024'. The inverse of Rule.cited_work_ids.")
-    cited_as: tuple[str, ...] = Field((), description="Every form under which those works cite it, as they write it, 'Great Ming Code (1397)', 'Da Ming lü (1397)'. Several forms name one work.")
+    cited_in: tuple[str, ...] = Field((), description="The articles that cite the work for a rule, by Article.article_id, 'Chevaleyre 2023', 'Ha 2024'. The inverse of Rule.cited_work_ids.")
+    cited_as: tuple[str, ...] = Field((), description="Every form under which those articles cite it, as they write it, 'Great Ming Code (1397)', 'Da Ming lü (1397)'. Several forms name one work.")
 
     source_type: str | None = Field(None, description="Kind of evidence the work is — legal_constitutional, oration, historical, contemporary_treatise, entertainment, religious_scriptural.")
     source_type_description: str | None = Field(None, description="What that source type captures.")
