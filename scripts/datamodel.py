@@ -183,6 +183,30 @@ class Article(BaseModel):
     field_provenance: dict[str, Provenance] = Field({}, description=PROVENANCE)
 
 
+class WorkVersion(BaseModel):
+    """One concrete text of a work that can be downloaded and read: the original edition or a translation, e.g. the Great Ming Code in the Chinese Wikisource transcription, Thucydides in Richard Crawley's 1874 English translation."""
+
+    version_id: str = Field(..., description="The version's id, the work's id and where the text comes from, 'Great Ming Code (1397) | zh.wikisource'.")
+    work_id: str = Field(..., description="The work this is a version of, Work.work_id.")
+    title: str | None = Field(None, description="The title as the version gives it, '大明律', 'The Great Ming Code'.")
+    language: str | None = Field(None, description="The language of the downloaded text, ISO 639-3: 'lzh' Classical Chinese, 'zho' modern Chinese, 'eng' English.")
+    script: Literal["traditional", "simplified", "latin"] | None = Field(None, description="The script of the downloaded text.")
+    is_translation: bool | None = Field(None, description="True for a translation, False for the text in the language the work was written in.")
+    translators: tuple[Author, ...] = Field((), description="Who made the translation. Empty for an original-language text.")
+    edition: str | None = Field(None, description="The printed edition the digital text was keyed or scanned from, as the source states it, '萬曆刊本', 'University of Washington Press'. Empty when the source does not say.")
+    publication_date: Date | None = Field(None, description="When this version was published — the translation, or the printed edition the text was taken from.")
+    publisher: str | None = Field(None, description="Who published that edition or translation.")
+    source: Literal["zh.wikisource", "en.wikisource", "ctext", "archive.org", "gutenberg", "other"] | None = Field(None, description="Where the text was downloaded from.")
+    url: str | None = Field(None, description="The page the text was downloaded from, 'https://zh.wikisource.org/wiki/大明律'.")
+    licence: str | None = Field(None, description="The licence or copyright status the source states, 'public domain'.")
+    file_path: str | None = Field(None, description="Path from the repository root to the downloaded plain text, 'data/ming/works/texts/great_ming_code_1397__zh.wikisource.txt'. Empty when the version is known but could not be downloaded.")
+    coverage: Literal["complete", "partial", "excerpt"] | None = Field(None, description="How much of the work the downloaded text holds: all of it, part of it (some juan only), or only the passage the articles cite.")
+    text_length: int | None = Field(None, description="Characters in the downloaded text, whitespace excluded — the measure that suits Chinese, which has no spaces between words.")
+    word_count: int | None = Field(None, description="Whitespace-separated words, for a text in a language that separates them; empty for Chinese.")
+    retrieved_on: date | None = Field(None, description="The day the text was downloaded.")
+    field_provenance: dict[str, Provenance] = Field({}, description=PROVENANCE)
+
+
 class Work(BaseModel):
     """A primary source: a text written in the period it documents or close to it, from which rules are read or which an article cites for them, e.g. tlg0003.tlg001 History of the Peloponnesian War, the Great Ming Code (1397)."""
 
@@ -191,6 +215,8 @@ class Work(BaseModel):
     title: str | None = Field(None, description="The work's English title, 'History of the Peloponnesian War', 'Great Ming Code'.")
     original_title: str | None = Field(None, description="The title in the work's own language, romanised and in its script where known, 'Da Ming lü 大明律', 'Historiai'.")
     english_translation: str | None = Field(None, description="A published English translation of the work, as a short reference, 'Jiang Yonglin, The Great Ming Code (2005)'. Empty for a work written in English or with no translation known.")
+    version: WorkVersion | None = Field(None, description="The version of the work the project reads: an English translation when one can be downloaded, otherwise the text in its original language. Empty when no version could be downloaded.")
+    versions: tuple[WorkVersion, ...] = Field((), description="Every downloadable version found, the one in `version` among them.")
     kind: str | None = Field(None, description="What sort of text the work is, in a few words, 'Law code', 'Veritable records', 'Lineage instructions', 'Journal article', 'PhD dissertation'.")
     description: str | None = Field(None, description="What the work is and why it matters for the rules, in one to three sentences.")
     authors: tuple[Author, ...] = Field((), description="The authors, compilers or issuing authority, in the order the work gives them. Empty for an anonymous or collective work.")

@@ -1,0 +1,474 @@
+[
+ {
+  "row": 2,
+  "work_id": "Great Ming Code (1397)",
+  "key": "great_ming_code_1397",
+  "title": "Great Ming Code (Da Ming lü)",
+  "chinese_title": "大明律",
+  "date": "1397"
+ },
+ {
+  "row": 3,
+  "work_id": "Gao Ju, Ming lü jijie fuli (1610)",
+  "key": "gao_ju_ming_lu_jijie_fuli_1610",
+  "title": "Collected Commentaries on the Ming Code, with Sub-statutes (Ming lü jijie fuli), by Gao Ju",
+  "chinese_title": "明律集解附例",
+  "date": "1610"
+ },
+ {
+  "row": 4,
+  "work_id": "sub-statute of 1588",
+  "key": "sub_statute_of_1588",
+  "title": "Sub-statute of 1588 (to the Ming Code)",
+  "chinese_title": "萬曆十六年新題例",
+  "date": "1588"
+ },
+ {
+  "row": 5,
+  "work_id": "revised penal regulations (wenxing tiaoli) (1500; rev. 1550, 1585)",
+  "key": "revised_penal_regulations_wenxing_tiaoli_1500_rev_1550_1585",
+  "title": "Regulations for Trying Punishments (Wenxing tiaoli)",
+  "chinese_title": "問刑條例",
+  "date": "1500; rev. 1550, 1585"
+ },
+ {
+  "row": 6,
+  "work_id": "Dagao wuchen (1388)",
+  "key": "dagao_wuchen_1388",
+  "title": "Grand Pronouncements to Military Officials (Dagao wuchen)",
+  "chinese_title": "大誥武臣",
+  "date": "1388"
+ },
+ {
+  "row": 7,
+  "work_id": "Da Ming huidian (1509; rev. 1587)",
+  "key": "da_ming_huidian_1509_rev_1587",
+  "title": "Collected Statutes of the Ming (Da Ming huidian)",
+  "chinese_title": "大明會典",
+  "date": "1509; rev. 1587"
+ },
+ {
+  "row": 8,
+  "work_id": "Ming shi (1739)",
+  "key": "ming_shi_1739",
+  "title": "History of Ming (Ming shi)",
+  "chinese_title": "明史",
+  "date": "1739"
+ },
+ {
+  "row": 9,
+  "work_id": "Ming shilu (compiled reign by reign, 1418–1630s)",
+  "key": "ming_shilu_compiled_reign_by_reign_14181630s",
+  "title": "Veritable Records of the Ming (Ming shilu), incl. Taizu shilu, Xuanzong shilu, Shenzong shilu",
+  "chinese_title": "明實錄",
+  "date": "1418–1630s"
+ },
+ {
+  "row": 10,
+  "work_id": "Huo Tao lineage instructions (1529)",
+  "key": "huo_tao_lineage_instructions_1529",
+  "title": "Family Instructions of Huo Tao (Huo Tao jiaxun / Huo Weiya jiaxun)",
+  "chinese_title": "霍渭厓家訓",
+  "date": "1529"
+ },
+ {
+  "row": 11,
+  "work_id": "Huo lineage regulations (Nanhai) (16th c.)",
+  "key": "huo_lineage_regulations_nanhai_16th_c",
+  "title": "Regulations of the Huo lineage of Nanhai",
+  "chinese_title": "南海霍氏族規",
+  "date": "16th c."
+ },
+ {
+  "row": 12,
+  "work_id": "lineage regulations",
+  "key": "lineage_regulations",
+  "title": "Lineage regulations (unspecified)",
+  "chinese_title": "族規",
+  "date": "Ming"
+ },
+ {
+  "row": 13,
+  "work_id": "nubi sale contracts",
+  "key": "nubi_sale_contracts",
+  "title": "Bondservant sale contracts (nubi contracts)",
+  "chinese_title": "奴婢賣身契",
+  "date": "Ming"
+ },
+ {
+  "row": 14,
+  "work_id": "Shizheng lu (Lü Kun) (1598)",
+  "key": "shizheng_lu_lu_kun_1598",
+  "title": "Record of Practical Governance (Shizheng lu), by Lü Kun",
+  "chinese_title": "實政錄",
+  "date": "1598"
+ },
+ {
+  "row": 15,
+  "work_id": "Gu Bugu lu (Wang Shizhen) (c. 1580s)",
+  "key": "gu_bugu_lu_wang_shizhen_c_1580s",
+  "title": "A Goblet That Is No Goblet (Gu bu gu lu), by Wang Shizhen",
+  "chinese_title": "觚不觚錄",
+  "date": "c. 1580s"
+ },
+ {
+  "row": 16,
+  "work_id": "Wang Shizhen (1590), Yanshantang Bieji",
+  "key": "wang_shizhen_1590_yanshantang_bieji",
+  "title": "Separate Collection from Yanshan Hall (Yanshantang bieji), by Wang Shizhen",
+  "chinese_title": "弇山堂別集",
+  "date": "1590"
+ },
+ {
+  "row": 17,
+  "work_id": "Songchuang mengyu (Zhang Han) (1593)",
+  "key": "songchuang_mengyu_zhang_han_1593",
+  "title": "Dream Talks by the Pine Window (Songchuang mengyu), by Zhang Han",
+  "chinese_title": "松窗夢語",
+  "date": "1593"
+ },
+ {
+  "row": 18,
+  "work_id": "Xiyuan zaji (Xu Xian) (16th c.)",
+  "key": "xiyuan_zaji_xu_xian_16th_c",
+  "title": "Miscellaneous Notes from the Western Garden (Xiyuan zaji), by Xu Xian",
+  "chinese_title": "西園雜記",
+  "date": "16th c."
+ },
+ {
+  "row": 19,
+  "work_id": "Ming huiyao (1887)",
+  "key": "ming_huiyao_1887",
+  "title": "Essential Institutions of the Ming (Ming huiyao), by Long Wenbin",
+  "chinese_title": "明會要",
+  "date": "1887"
+ },
+ {
+  "row": 20,
+  "work_id": "Qingbai leichao (1917)",
+  "key": "qingbai_leichao_1917",
+  "title": "Classified Anthology of Petty Matters from the Qing (Qingbai leichao), by Xu Ke",
+  "chinese_title": "清稗類鈔",
+  "date": "1917"
+ },
+ {
+  "row": 21,
+  "work_id": "Wanbao quanshu (1596)",
+  "key": "wanbao_quanshu_1596",
+  "title": "Encyclopedia of Myriad Treasures (Wanbao quanshu)",
+  "chinese_title": "萬寶全書",
+  "date": "1596"
+ },
+ {
+  "row": 22,
+  "work_id": "Huang Ming tiao fa shi lei zuan (Jiajing era, 1522–1566)",
+  "key": "huang_ming_tiao_fa_shi_lei_zuan_jiajing_era_15221566",
+  "title": "Classified Compendium of Imperial Ming Statutes and Regulations, compiled by Dai Jin",
+  "chinese_title": "皇明條法事類纂",
+  "date": "Jiajing era"
+ },
+ {
+  "row": 23,
+  "work_id": "Taiping xianzhi (mid-sixteenth century)",
+  "key": "taiping_xianzhi_mid_sixteenth_century",
+  "title": "Gazetteer of Taiping County",
+  "chinese_title": "太平縣志",
+  "date": "mid-16th c."
+ },
+ {
+  "row": 24,
+  "work_id": "Chixiu Baizhang qinggui (1335; repr. 1424)",
+  "key": "chixiu_baizhang_qinggui_1335_repr_1424",
+  "title": "Imperially Commissioned Clear Rules by Baizhang",
+  "chinese_title": "敕修百丈清規",
+  "date": "1335"
+ },
+ {
+  "row": 25,
+  "work_id": "Lushu (c.1611)",
+  "key": "lushu_c_1611",
+  "title": "Disclosed Writings (Lushu), by Yao Lü",
+  "chinese_title": "露書",
+  "date": "c. 1611"
+ },
+ {
+  "row": 26,
+  "work_id": "Huo clan family precepts (1481)",
+  "key": "huo_clan_family_precepts_1481",
+  "title": "Family precepts of the Huo clan of Foshan",
+  "chinese_title": "佛山霍氏家訓",
+  "date": "1481"
+ },
+ {
+  "row": 27,
+  "work_id": "Shenshi nongshu (1640s; additions 1658, 1662)",
+  "key": "shenshi_nongshu_1640s_additions_1658_1662",
+  "title": "Mr Shen's Book on Agriculture (Shenshi nongshu), with Zhang Lüxiang's Bu nong shu",
+  "chinese_title": "沈氏農書 / 補農書",
+  "date": "1640s"
+ },
+ {
+  "row": 28,
+  "work_id": "Huizhou fuzhi (1502)",
+  "key": "huizhou_fuzhi_1502",
+  "title": "Gazetteer of Hui prefecture (Hongzhi edition)",
+  "chinese_title": "弘治徽州府志",
+  "date": "1502"
+ },
+ {
+  "row": 29,
+  "work_id": "Libu zhigao (1602)",
+  "key": "libu_zhigao_1602",
+  "title": "Draft Monograph of the Ministry of Rites, by Yu Ruji",
+  "chinese_title": "禮部志稿",
+  "date": "1602"
+ },
+ {
+  "row": 30,
+  "work_id": "He zhouzhi (1571)",
+  "key": "he_zhouzhi_1571",
+  "title": "Gazetteer of He prefecture",
+  "chinese_title": "合州志",
+  "date": "1571"
+ },
+ {
+  "row": 31,
+  "work_id": "She zhi (1609)",
+  "key": "she_zhi_1609",
+  "title": "Gazetteer of She county (Wanli edition)",
+  "chinese_title": "歙志",
+  "date": "1609"
+ },
+ {
+  "row": 32,
+  "work_id": "Biaojie tang ji (Wen Zhengming, before 1559)",
+  "key": "biaojie_tang_ji_wen_zhengming_before_1559",
+  "title": "Record of Biaojie Hall, by Wen Zhengming (in his collected works, Futian ji 甫田集)",
+  "chinese_title": "褒節堂記",
+  "date": "before 1559"
+ },
+ {
+  "row": 33,
+  "work_id": "Lüli jianshi (1612)",
+  "key": "luli_jianshi_1612",
+  "title": "An Explication of the Great Ming Code with Attached Sub-statutes, by Wang Kentang",
+  "chinese_title": "律例箋釋",
+  "date": "1612"
+ },
+ {
+  "row": 34,
+  "work_id": "Da Ming lü jijie fuli (16th century)",
+  "key": "da_ming_lu_jijie_fuli_16th_century",
+  "title": "Collected Commentaries of the Great Ming Code with Regulations",
+  "chinese_title": "大明律集解附例",
+  "date": "16th c."
+ },
+ {
+  "row": 35,
+  "work_id": "Dulü suoyan (1544)",
+  "key": "dulu_suoyan_1544",
+  "title": "Trivial Words about Reading the Code, by Lei Menglin",
+  "chinese_title": "讀律瑣言",
+  "date": "1544"
+ },
+ {
+  "row": 36,
+  "work_id": "Guo Xiangjinggong yiji (late 16th century)",
+  "key": "guo_xiangjinggong_yiji_late_16th_century",
+  "title": "Posthumously Collected Works of Guo Yingpin",
+  "chinese_title": "郭襄靖公遺集",
+  "date": "late 16th c."
+ },
+ {
+  "row": 37,
+  "work_id": "Mengshuizhai cundu (1631)",
+  "key": "mengshuizhai_cundu_1631",
+  "title": "Court Opinions Drafted at Mengshui Studio, by Yan Junyan",
+  "chinese_title": "盟水齋存牘",
+  "date": "1631"
+ },
+ {
+  "row": 38,
+  "work_id": "Fuhui quanshu (1694)",
+  "key": "fuhui_quanshu_1694",
+  "title": "A Complete Book Concerning Happiness and Benevolence, by Huang Liuhong (English translation by Djang Chu, 1984)",
+  "chinese_title": "福惠全書",
+  "date": "1694"
+ },
+ {
+  "row": 39,
+  "work_id": "Kanchu Bozhou shiqing shu (1487)",
+  "key": "kanchu_bozhou_shiqing_shu_1487",
+  "title": "Memorial of the Investigation and Resolution of Bozhou Affairs, by He Qiaoxin",
+  "chinese_title": "勘處播州事情疏",
+  "date": "1487"
+ },
+ {
+  "row": 40,
+  "work_id": "Pingbo quanshu (c. 1600)",
+  "key": "pingbo_quanshu_c_1600",
+  "title": "Complete Records of the Pacification of Bozhou, by Li Hualong",
+  "chinese_title": "平播全書",
+  "date": "c. 1600"
+ },
+ {
+  "row": 41,
+  "work_id": "Que'an Zeng xiansheng Xishu ping Man quan lu (1580)",
+  "key": "que_an_zeng_xiansheng_xishu_ping_man_quan_lu_1580",
+  "title": "Complete Record of Zeng Que'an Pacifying the Barbarians in Western Sichuan",
+  "chinese_title": "確庵曾先生西蜀平蠻全錄",
+  "date": "1580"
+ },
+ {
+  "row": 42,
+  "work_id": "Liangchao pingrang lu (1606)",
+  "key": "liangchao_pingrang_lu_1606",
+  "title": "Records of Pacifying the Realm over Two Reigns, by Zhuge Yuansheng",
+  "chinese_title": "兩朝平攘錄",
+  "date": "1606"
+ },
+ {
+  "row": 43,
+  "work_id": "Sichuan zongzhi (1545)",
+  "key": "sichuan_zongzhi_1545",
+  "title": "General Gazetteer of Sichuan (Jiajing edition)",
+  "chinese_title": "四川總志",
+  "date": "1545"
+ },
+ {
+  "row": 44,
+  "work_id": "Sichuan zongzhi (1617)",
+  "key": "sichuan_zongzhi_1617",
+  "title": "General Gazetteer of Sichuan (Wanli edition)",
+  "chinese_title": "四川總志",
+  "date": "1617"
+ },
+ {
+  "row": 45,
+  "work_id": "Zheng Bo zoujie zhuan (1603)",
+  "key": "zheng_bo_zoujie_zhuan_1603",
+  "title": "The Story of the Triumphant War Conquering Bozhou (novel)",
+  "chinese_title": "征播奏捷傳",
+  "date": "1603"
+ },
+ {
+  "row": 46,
+  "work_id": "Wanli wugong lu (1612)",
+  "key": "wanli_wugong_lu_1612",
+  "title": "Record of Martial Achievements in the Wanli Reign, by Qu Jiusi",
+  "chinese_title": "萬曆武功錄",
+  "date": "1612"
+ },
+ {
+  "row": 47,
+  "work_id": "Da shu fu Zeng Que'an ji Duman shan hou shi (1612)",
+  "key": "da_shu_fu_zeng_que_an_ji_duman_shan_hou_shi_1612",
+  "title": "Letter by Zhang Juzheng to Sichuan governor Zeng Que'an on Duzhang (in Zhang Taiyue ji 張太岳集)",
+  "chinese_title": "答蜀撫曾確庵計都蠻善後事",
+  "date": "1612"
+ },
+ {
+  "row": 48,
+  "work_id": "Zhengtong Daming fuzhi (1436–1449)",
+  "key": "zhengtong_daming_fuzhi_14361449",
+  "title": "Gazetteer of Daming Prefecture, Zhengtong reign",
+  "chinese_title": "正統大名府志",
+  "date": "1436–1449"
+ },
+ {
+  "row": 49,
+  "work_id": "Zhu family tombstone inscriptions (c. 1323–early 15th c.)",
+  "key": "zhu_family_tombstone_inscriptions_c_1323early_15th_c",
+  "title": "Epitaphs of the Zhu family of Suzhou (excavated 2010)",
+  "chinese_title": "朱氏墓誌",
+  "date": "1323–15th c."
+ },
+ {
+  "row": 50,
+  "work_id": "Haining xian zhi (Jiajing era, 1522–1566)",
+  "key": "haining_xian_zhi_jiajing_era_15221566",
+  "title": "Gazetteer of Haining County (Jiajing edition)",
+  "chinese_title": "嘉靖海寧縣志",
+  "date": "Jiajing era"
+ },
+ {
+  "row": 51,
+  "work_id": "Xicun ji (before 1496)",
+  "key": "xicun_ji_before_1496",
+  "title": "Collected Works of Xicun, by Shi Jian",
+  "chinese_title": "西村集",
+  "date": "before 1496"
+ },
+ {
+  "row": 52,
+  "work_id": "Huo Wenmin gong quanji (16th century)",
+  "key": "huo_wenmin_gong_quanji_16th_century",
+  "title": "Complete Works of Huo Wenmin (Huo Tao)",
+  "chinese_title": "霍文敏公全集",
+  "date": "16th c."
+ },
+ {
+  "row": 53,
+  "work_id": "Hu Duanmin zouyi (early 16th century)",
+  "key": "hu_duanmin_zouyi_early_16th_century",
+  "title": "Memorials of Hu Duanmin (Hu Shining)",
+  "chinese_title": "胡端敏奏議",
+  "date": "early 16th c."
+ },
+ {
+  "row": 54,
+  "work_id": "Xinning xian zhi (Wanli era, 1573–1620)",
+  "key": "xinning_xian_zhi_wanli_era_15731620",
+  "title": "Gazetteer of Xinning County (Wanli edition)",
+  "chinese_title": "萬曆新寧縣志",
+  "date": "Wanli era"
+ },
+ {
+  "row": 55,
+  "work_id": "Daye xian zhi (1540)",
+  "key": "daye_xian_zhi_1540",
+  "title": "Gazetteer of Daye County (Jiajing edition)",
+  "chinese_title": "嘉靖大冶縣志",
+  "date": "1540"
+ },
+ {
+  "row": 56,
+  "work_id": "Chaoyi xian zhi (Zhengde era, 1506–1521)",
+  "key": "chaoyi_xian_zhi_zhengde_era_15061521",
+  "title": "Gazetteer of Chaoyi County, by Han Bangjing",
+  "chinese_title": "朝邑縣志",
+  "date": "Zhengde era"
+ },
+ {
+  "row": 57,
+  "work_id": "Wang Wenke gong ji (early 16th century)",
+  "key": "wang_wenke_gong_ji_early_16th_century",
+  "title": "Collected Works of Wang Wenke (Wang Ao), also Zhenze ji 震澤集",
+  "chinese_title": "王文恪公集",
+  "date": "early 16th c."
+ },
+ {
+  "row": 58,
+  "work_id": "Xiuning Xianshi Wushi benzong pu (1528)",
+  "key": "xiuning_xianshi_wushi_benzong_pu_1528",
+  "title": "Genealogy of the County-Market Wus of Xiuning",
+  "chinese_title": "休寧縣市吳氏本宗譜",
+  "date": "1528"
+ },
+ {
+  "row": 59,
+  "work_id": "Xin'an Sushi zupu (1736)",
+  "key": "xin_an_sushi_zupu_1736",
+  "title": "Genealogy of the Su Lineage of Xin'an",
+  "chinese_title": "新安蘇氏族譜",
+  "date": "1736"
+ },
+ {
+  "row": 60,
+  "work_id": "Xiuning Mining Liushi benzhi pu (1541)",
+  "key": "xiuning_mining_liushi_benzhi_pu_1541",
+  "title": "Genealogy of the Main Branch of the Mining Lius of Xiuning",
+  "chinese_title": "休寧敉寧劉氏本支譜",
+  "date": "1541"
+ }
+]

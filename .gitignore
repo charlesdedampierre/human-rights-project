@@ -57,3 +57,6 @@ data/greeks/books/
 
 # Ming: copyrighted books of the historians, kept local
 data/ming/books/
+
+# Ming: downloaded full texts of primary works (large; reproducible with download_work_versions.py)
+data/ming/works/texts/
