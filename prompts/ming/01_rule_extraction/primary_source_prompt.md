@@ -21,7 +21,7 @@ privilege, a duty, a punishment) **because of who they are**. Examples: "Commone
 
 | field | what |
 |---|---|
-| `group_as_in_text` | the group exactly as the text names it, in the text's language, "奴婢", "雇工人", "軍戶" |
+| `group_as_in_text` | the group's name in the text, romanised in pinyin, "nubi", "gugong ren", "junhu" |
 | `group` | the group in plain English, as specific as the text makes it: "bondservants", "hired labourers on contract", "military households". Free text: no fixed list, do not merge the group into a broader category |
 | `criterion` | in a few words, the boundary that sets this group apart from the others in the rule: "legal servitude", "household registration", "gender". Free text: no fixed list |
 | `rule` | 3–8 word label a lay reader understands, "Commoners forbidden to own slaves" |
@@ -32,9 +32,15 @@ privilege, a duty, a punishment) **because of who they are**. Examples: "Commone
 | `rule_year` | the year (common era, integer) the text gives for the rule — the reign year of a statute or edict converted, e.g. 洪武三十年 → 1397 — or null |
 | `period` | early (1368–1435), mid (1435–1567), late (1567–1644), all Ming. From `rule_year` when there is one, else from the date of the work |
 | `claim_type` | "stated rule" (the text lays it down) or "practice" (the text reports what people did as a pattern) |
-| `location_in_text` | where the rule is in the work, as the text divides it: juan and section heading, "卷二十 刑律 鬥毆 奴婢毆家長" |
+| `location_in_text` | where the rule is in the work, in English with pinyin names: juan and section heading, "juan 20, Penal laws, Affrays, Slaves striking the household head (nubi ou jiazhang)" |
 | `verbatim` | **one to three consecutive sentences copied exactly from the passage** that state the rule, in the text's language. Copy character for character; do not join pieces from different places, do not fix characters, do not add or remove punctuation, do not paraphrase. A script checks that the verbatim occurs in the text: a rule whose verbatim is not found is dropped |
 | `verbatim_english` | an English translation of the verbatim |
+
+## Language
+
+Write every field in English — pinyin for Chinese names — except `verbatim`, which stays in the language of the
+passage, copied exactly, so that it can be found in the text. Never write Chinese characters in any other field:
+`group_as_in_text` is pinyin ("sengdao", not "僧道").
 
 ## Answer format
 

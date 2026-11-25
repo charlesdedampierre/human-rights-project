@@ -1,10 +1,12 @@
 """Extract rules from the Ming primary sources themselves with DeepSeek V4.1 Flash (1017) through OpenRouter.
 
 Each downloaded work text (data/ming/works/versions/*.json -> file_path) is cut into passages small enough that a
-request never exceeds MAX_TOKENS_PER_QUERY tokens (prompt + passage + answer). Every passage is sent once with the
+request's input never exceeds MAX_TOKENS_PER_QUERY tokens (prompt + passage); the answer is not capped. Every passage is sent once with the
 prompt prompts/ming/01_rule_extraction/primary_source_prompt.md; the answer is cached per passage, so a stopped run
-resumes where it left off. A passage whose answer is cut off is split in two and sent again. Each rule's verbatim
-is checked against the work text, and the rules are written as data-model Rule records.
+resumes where it left off. A passage whose answer is cut off (the model's own output limit) is split in two and sent
+again. Each rule's verbatim is located in the work text deterministically (align_verbatim): an exact match is kept,
+a match found only after ignoring whitespace / Unicode variants or punctuation is replaced by the exact source span,
+no match leaves the rule unverified — so a verified verbatim is always an exact substring of the text — and the rules are written as data-model Rule records.
 
   python scripts/ming/extract_rules_primary.py --dry-run            # passages, tokens and expected cost, no API call
   python scripts/ming/extract_rules_primary.py --works great_ming_code_1397 --max-passages 2   # pilot
@@ -38,8 +40,7 @@ from datamodel import Date, Group, Polity, Provenance, Resource, Right, Rule, Ta
 load_dotenv(ROOT / ".env")
 MODEL = "deepseek/deepseek-v4.1-flash-1017"
 PRICE_IN, PRICE_OUT = 0.15 / 1e6, 0.60 / 1e6  # USD per token, OpenRouter, read 2026-11-25
-MAX_TOKENS_PER_QUERY = 50_000
-MAX_ANSWER_TOKENS = 10_000
+MAX_TOKENS_PER_QUERY = 50_000  # input: prompt + passage; the answer is not capped
 PROMPT_FILE = ROOT / "prompts" / "ming" / "01_rule_extraction" / "primary_source_prompt.md"
 PROMPT = PROMPT_FILE.read_text()
 VERSIONS = ROOT / "data" / "ming" / "works" / "versions"
@@ -51,12 +52,13 @@ PERIODS = {"early": (1368, 1435), "mid": (1435, 1567), "late": (1567, 1644), "al
 
 
 def tokens(text: str) -> int:
-    """DeepSeek's documented ratio: a Chinese character is ~0.6 token, any other character ~0.3."""
+    """Measured on the pilot (2026-11-25): ~0.95 token per Chinese character, not DeepSeek's documented 0.6; 1.0 is
+    used to stay safely under the per-query limit. Other characters ~0.35."""
     zh = len(re.findall(r"[一-鿿]", text))
-    return int(zh * 0.6 + (len(text) - zh) * 0.3)
+    return int(zh * 1.0 + (len(text) - zh) * 0.35)
 
 
-PASSAGE_TOKENS = MAX_TOKENS_PER_QUERY - tokens(PROMPT) - MAX_ANSWER_TOKENS - 500  # margin for the wrapper
+PASSAGE_TOKENS = MAX_TOKENS_PER_QUERY - tokens(PROMPT) - 1_000  # margin for the wrapper and the token estimate
 
 
 def passages(text: str, limit: int = PASSAGE_TOKENS) -> list[str]:
@@ -109,7 +111,7 @@ def ask(passage: str, work: dict) -> dict:
     response = requests.post(
         "https://openrouter.ai/api/v1/chat/completions",
         headers={"Authorization": f"Bearer {os.environ['OPEN_ROUTER_API']}"},
-        json={"model": MODEL, "temperature": 0, "max_tokens": MAX_ANSWER_TOKENS, "response_format": {"type": "json_object"},
+        json={"model": MODEL, "temperature": 0, "response_format": {"type": "json_object"},
               "usage": {"include": True},
               "messages": [{"role": "system", "content": PROMPT},
                            {"role": "user", "content": f"Work: {work['work_id']}\n\nPassage:\n\n{passage}"}]},
@@ -141,38 +143,69 @@ def run_passage(job: tuple) -> list[dict]:
     return [row]
 
 
-def norm(s: str) -> str:
-    s = unicodedata.normalize("NFKC", s).replace("­", "")
-    return re.sub(r"\s+", "", s).lower()
+PUNCT = set("，。、；：？！「」『』（）《》〈〉【】…—·,.;:?!()[]\"'“”‘’-")
 
 
-def to_rule(r: dict, rule_id: str, work: dict, source_text: str) -> dict:
+def projected(text: str, drop_punct: bool) -> tuple[str, list[int]]:
+    """The text with whitespace (and punctuation) removed and NFKC-folded, plus the index in `text` of each kept char."""
+    chars, index = [], []
+    for i, c in enumerate(text):
+        c = unicodedata.normalize("NFKC", c).lower()
+        if not c.strip() or c == "­" or (drop_punct and c in PUNCT):
+            continue
+        chars.append(c)
+        index.append(i)
+    return "".join(chars), index
+
+
+def align_verbatim(verbatim: str, source: str, views: dict) -> tuple[str, str, int | None]:
+    """Locate the verbatim in the source, deterministically. Returns (the exact source span, or the verbatim when not
+    found; how it matched; its start offset in the source)."""
+    if not verbatim:
+        return verbatim, "empty", None
+    start = source.find(verbatim)
+    if start >= 0:
+        return verbatim, "exact", start
+    for label, drop in (("exact after ignoring whitespace and Unicode variants", False), ("exact after ignoring punctuation", True)):
+        text, index = views[drop]
+        needle, _ = projected(verbatim, drop)
+        at = text.find(needle) if needle else -1
+        if at >= 0:
+            a, b = index[at], index[at + len(needle) - 1] + 1
+            return source[a:b], label, a
+    return verbatim, "not found", None
+
+
+def to_rule(r: dict, rule_id: str, work: dict, source: str, views: dict) -> dict:
     run = Provenance(ai_answer={"model_name": MODEL, "prompt_id": PROMPT_FILE.name})
     lo, hi = PERIODS.get(r.get("period"), (None, None))
     period = Polity(name=f"{r['period']} Ming ({lo}–{hi})", inception_date=Date(year=lo, precision="year"), dissolution_date=Date(year=hi, precision="year")) if lo else None
     year = r.get("rule_year") if isinstance(r.get("rule_year"), int) else None
+    verbatim, check, offset = align_verbatim(r.get("verbatim") or "", source, views)
     rule = Rule(
         rule_id=rule_id, work_id=work["work_id"], rule_name=r.get("rule") or "", period=period, rule_polity=Polity(name="Ming dynasty"),
         rule_date=Date(year=year, precision="year") if year else None, criteria=tuple(filter(None, [r.get("criterion")])),
-        verbatim=(r.get("verbatim") or "",), verbatim_english=tuple(filter(None, [r.get("verbatim_english")])),
+        verbatim=(verbatim,), verbatim_english=tuple(filter(None, [r.get("verbatim_english")])),
         location_in_text=r.get("location_in_text"), claim_type=r.get("claim_type") if r.get("claim_type") in ("stated rule", "practice") else None,
         targeted_group=TargetedGroup(group=Group(name=r.get("group") or "", emic_label=r.get("group_as_in_text")),
                                      directionality="LESS" if str(r.get("direction")).upper() in ("LESS", "-", "−") else "MORE"),
         resource=Resource(name=r.get("resource") or "", resource_types=tuple(filter(None, [r.get("resource_type")]))),
         right=Right(name=r.get("right")),
         field_provenance={"*": run})
-    return dict(rule.model_dump(mode="json"), verified=bool(r.get("verbatim")) and norm(r["verbatim"]) in source_text,
+    return dict(rule.model_dump(mode="json"), verified=check not in ("not found", "empty"), verbatim_check=check, verbatim_offset=offset,
+                verbatim_as_answered=r.get("verbatim") if verbatim != r.get("verbatim") else None,
                 version_id=work["version_id"], also_serves=work["also_serves"])
 
 
 def collect(work: dict) -> tuple[int, int]:
     """Turn a work's cached answers into Rule records and check every verbatim against the text."""
-    source = norm((ROOT / work["file_path"]).read_text(errors="ignore"))
+    source = (ROOT / work["file_path"]).read_text(errors="ignore")
+    views = {drop: projected(source, drop) for drop in (False, True)}
     records = []
     for path in sorted((OUT / "raw" / work["key"]).glob("*.json")):
         for i, r in enumerate(json.loads(path.read_text())["rules"]):
             try:
-                records.append(to_rule(r, f"{work['key']}::{path.stem}::{i}", work, source))
+                records.append(to_rule(r, f"{work['key']}::{path.stem}::{i}", work, source, views))
             except Exception as error:  # an answer that does not fit the model is reported, not dropped silently
                 records.append({"rule_id": f"{work['key']}::{path.stem}::{i}", "invalid": str(error)[:300], "raw": r})
     (OUT / f"{work['key']}.json").write_text(json.dumps({"work_id": work["work_id"], "version_id": work["version_id"], "model": MODEL,
@@ -196,8 +229,8 @@ def main() -> None:
         jobs += [(w, f"{i:04d}", p) for i, p in enumerate(ps)]
     text_tokens = sum(tokens(p) for _, _, p in jobs)
     in_tokens = text_tokens + len(jobs) * (tokens(PROMPT) + 50)
-    print(f"{len(todo)} texts, {len(jobs)} requests, ~{in_tokens:,} input tokens (passages <= {PASSAGE_TOKENS:,} tokens, answers <= {MAX_ANSWER_TOKENS:,})")
-    for out_per_request in (3_000, 6_000, 10_000):
+    print(f"{len(todo)} texts, {len(jobs)} requests, ~{in_tokens:,} input tokens (prompt + passage <= {MAX_TOKENS_PER_QUERY:,} tokens, answers not capped)")
+    for out_per_request in (5_000, 10_000, 20_000):
         cost = in_tokens * PRICE_IN + len(jobs) * out_per_request * PRICE_OUT
         print(f"  if answers average {out_per_request:,} tokens: ${cost:.2f}")
     if args.dry_run:
