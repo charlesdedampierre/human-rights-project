@@ -150,6 +150,15 @@ class Rule(BaseModel):
     field_provenance: dict[str, Provenance] = Field({}, description=PROVENANCE)
 
 
+class Author(BaseModel):
+    """A person or body that wrote, compiled or issued a work, e.g. Huo Tao, Zhu Yuanzhang (Hongwu emperor), Harriet Zurndorfer."""
+
+    name: str = Field(..., description="The name as the project writes it, 'Huo Tao', 'Zhu Yuanzhang (Hongwu emperor)', 'Harriet T. Zurndorfer'.")
+    role: Literal["author", "compiler", "editor", "translator", "issuing authority"] | None = Field(None, description="What the person or body did for the work: wrote it, compiled it from other texts, edited it, translated it, or issued it in its name — an emperor for a code.")
+    wikidata_id: str | None = Field(None, description="The person's Wikidata item, 'Q15903781' for Huo Tao. Empty when there is none or it was not looked up.")
+    field_provenance: dict[str, Provenance] = Field({}, description=PROVENANCE)
+
+
 class Work(BaseModel):
     """A work rules are extracted from or cited from: a primary source — tlg0003.tlg001 History of the Peloponnesian War, the Great Ming Code (1397) — or the modern article or book that reads it, Zurndorfer 2023."""
 
@@ -161,8 +170,7 @@ class Work(BaseModel):
     english_translation: str | None = Field(None, description="A published English translation of the work, as a short reference, 'Jiang Yonglin, The Great Ming Code (2005)'. Empty for a work written in English or with no translation known.")
     kind: str | None = Field(None, description="What sort of text the work is, in a few words, 'Law code', 'Veritable records', 'Lineage instructions', 'Journal article', 'PhD dissertation'.")
     description: str | None = Field(None, description="What the work is and why it matters for the rules, in one to three sentences.")
-    authors: tuple[str, ...] = Field((), description="The authors, compilers or issuing authority, in the order the work gives them, 'Huo Tao', 'Zhu Yuanzhang (Hongwu emperor)'. Empty for an anonymous or collective work.")
-    author_wikidata_ids: tuple[str | None, ...] = Field((), description="The Wikidata qid of each author, in the same order, 'Q15903781'; None for an author with no item.")
+    authors: tuple[Author, ...] = Field((), description="The authors, compilers or issuing authority, in the order the work gives them. Empty for an anonymous or collective work.")
 
     date: Date | None = Field(None, description="When the work came into being — composed, promulgated, compiled or published, as `date_type` says — 1397 for the Great Ming Code.")
     date_as_written: str | None = Field(None, description="The date as the source states it when one year does not say it all, '1509; rev. 1587', '1418–1630s', 'c. 1580s'.")
@@ -183,7 +191,6 @@ class Work(BaseModel):
     cited_in: tuple[str, ...] = Field((), description="For a primary work, the secondary works that cite it in a rule, by work_id, 'Chevaleyre 2023', 'Ha 2024'. The inverse of Rule.cited_work_ids.")
     cited_as: tuple[str, ...] = Field((), description="Every form under which those works cite it, as they write it, 'Great Ming Code (1397)', 'Da Ming lü (1397)'. Several forms name one work.")
 
-    in_final_dataset: bool = Field(False, description="True for the works kept in the use case's final corpus.")
     source_type: str | None = Field(None, description="Kind of evidence the work is — legal_constitutional, oration, historical, contemporary_treatise, entertainment, religious_scriptural.")
     source_type_description: str | None = Field(None, description="What that source type captures.")
     factuality: int | None = Field(None, description="How directly the work documents the social rules of its author's era: 5 legal text, 4 legal oration, 3 contemporary treatise, 2 indirect inference, 1 mythic or speculative.")
