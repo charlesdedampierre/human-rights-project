@@ -16,7 +16,8 @@ Every top-level folder is split into the two use cases, `greeks/` and `ming/`.
 ```
 data/        greeks/  Perseus tables, classifications, annotation batches, DuckDB (data/greeks/database, gitignored)
              ming/    sources.csv, expected priors, extracted rules; books/ gitignored
-scripts/     greeks/  data_extraction, classification (+ prompts), database, analysis, sample_building
+scripts/     datamodel.py, schema.py, dates.py   the data model shared by both use cases, and its DuckDB helpers
+             greeks/  data_extraction, classification (+ prompts), database, analysis, sample_building
              ming/    extraction checks, aggregation, Hasse diagram, figures, setup_venv.sh
 notebooks/   greeks/  analysis notebooks and the Athens figures
              ming/    rights tables, studies 1-4

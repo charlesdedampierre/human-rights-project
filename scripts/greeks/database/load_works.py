@@ -11,9 +11,9 @@ sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "scripts" / "greeks")]
 from database.load_cultura import read_authors
 from database.load_rules import read_rules
 from database.load_wikidata_works import read_wikidata_works
-from shared.schema import create_table, insert_rows
+from schema import create_table, insert_rows
 from database.datamodel import GreekWork
-from shared.dates import date_from_year
+from dates import date_from_year
 from database.polities import polity_named
 from classification.classify_source_type import CATEGORIES as SOURCE_TYPES, classify as classify_source_type
 

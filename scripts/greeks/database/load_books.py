@@ -9,7 +9,7 @@ import duckdb
 ROOT = Path(__file__).resolve().parents[3]
 sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "scripts" / "greeks")]
 
-from shared.schema import create_table, insert_rows
+from schema import create_table, insert_rows
 from database.datamodel_raw import Book
 
 BOOKS_JSON = ROOT / "data" / "greeks" / "clean" / "books" / "books.json"

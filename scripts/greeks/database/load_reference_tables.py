@@ -9,10 +9,10 @@ sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "scripts" / "greeks")]
 
 from database import definitions
 from database.datamodel import GreekGroup, GreekRight, GreekRule
-from shared.datamodel import Criterion, Polity
+from datamodel import Criterion, Polity
 from database.load_rules import read_rules
 from database.polities import period_polity
-from shared.schema import create_table, insert_rows
+from schema import create_table, insert_rows
 
 DB_PATH = ROOT / "data" / "greeks" / "database" / "human_rights.duckdb"
 

@@ -1,4 +1,4 @@
-"""The Greek extension of the shared data model (scripts/shared/datamodel.py).
+"""The Greek extension of the shared data model (scripts/datamodel.py).
 
 Each Greek model adds the fields only the Perseus corpus has, and restates the description of a shared
 field where the Greek corpus gives it a precise source or caveat.
@@ -12,7 +12,7 @@ from pydantic import Field
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
-from shared.datamodel import Criterion, Date, FieldSource, Group, MentionedPolityTime, Polity, Resource, Right, Rule, TargetedGroup, Work
+from datamodel import Criterion, Date, FieldSource, Group, MentionedPolityTime, Polity, Resource, Right, Rule, TargetedGroup, Work
 from database.datamodel_raw import CulturaIndividual, WikidataWork
 
 

@@ -7,7 +7,7 @@ from pydantic import BaseModel, Field
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
-from shared.datamodel import AIAnswer, Provenance  # noqa: F401  (re-exported for the loaders)
+from datamodel import AIAnswer, Provenance  # noqa: F401  (re-exported for the loaders)
 
 
 class PrintedSource(BaseModel):

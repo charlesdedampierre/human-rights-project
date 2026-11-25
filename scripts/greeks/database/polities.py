@@ -2,7 +2,7 @@ from pathlib import Path
 
 import duckdb
 
-from shared.dates import date_from_year
+from dates import date_from_year
 
 CULTURA_DB = Path(__file__).resolve().parents[4] / "cultura" / "cultura_database" / "data" / "humans_clean.duckdb"
 CLIOPATRIA_QUERY = """

@@ -11,7 +11,7 @@ from tqdm import tqdm
 ROOT = Path(__file__).resolve().parents[3]
 sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "scripts" / "greeks")]
 
-from shared.schema import create_table, insert_rows
+from schema import create_table, insert_rows
 from database.datamodel_raw import Perseus, PrintedSource, Revision
 
 PERSEUS_DIR = ROOT / "data" / "greeks" / "canonical-greekLit" / "data"

@@ -13,7 +13,7 @@ from database.datamodel_raw import CulturaIndividual, Perseus, WikidataWork
 from database.load_reference_tables import read_criteria, read_groups, read_periods, read_rights
 from database.load_rules import read_rules
 from database.load_works import read_works
-from shared.schema import create_table, insert_rows
+from schema import create_table, insert_rows
 
 DB_PATH = ROOT / "data" / "greeks" / "database" / "human_rights.duckdb"
 EXPORT_TSV = ROOT / "docs" / "greeks" / "field_sources.tsv"

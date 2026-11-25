@@ -11,10 +11,10 @@ ROOT = Path(__file__).resolve().parents[3]
 sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "scripts" / "greeks")]
 
 from database.datamodel import GreekRule
-from shared.dates import date_from_year
+from dates import date_from_year
 from database.load_cultura import read_authors
 from database.polities import period_of_year, polity_named
-from shared.schema import create_table, insert_rows
+from schema import create_table, insert_rows
 
 CLEAN = ROOT / "data" / "greeks" / "clean"
 ANSWERS = CLEAN / "classifications"
