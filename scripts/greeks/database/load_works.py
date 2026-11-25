@@ -6,14 +6,14 @@ import duckdb
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[3]
-sys.path.insert(0, str(ROOT / "scripts" / "greeks"))
+sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "scripts" / "greeks")]
 
 from database.load_cultura import read_authors
 from database.load_rules import read_rules
 from database.load_wikidata_works import read_wikidata_works
-from database.schema import create_table, insert_rows
-from database.datamodel import Work
-from database.dates import date_from_year
+from shared.schema import create_table, insert_rows
+from database.datamodel import GreekWork
+from shared.dates import date_from_year
 from database.polities import polity_named
 from classification.classify_source_type import CATEGORIES as SOURCE_TYPES, classify as classify_source_type
 
@@ -26,7 +26,7 @@ POLITY_TIME_RUN = {"model_name": "google/gemini-3-flash-preview", "prompt_id": "
 WORKS_TSV = "perseus/perseus_works_wikidata.tsv"
 AUTHORS = "perseus/perseus_authors_cleaned.tsv"
 CURATED_PROVENANCE = {
-    "perseus_id": {"raw": ("canonical-greekLit/data: __cts__.xml",), "rule": "One row per work of the perseus table."},
+    "work_id": {"raw": ("canonical-greekLit/data: __cts__.xml",), "rule": "One row per work of the perseus table."},
     "title": {"raw": (f"{WORKS_TSV}: perseus_title",), "rule": "The row of the selected English translation, else the work's first file."},
     "period": {"inputs": ("CulturaIndividual.impact_date",), "rule": "The window of notebook 05 the year falls in."},
     "is_scientific": {"raw": (f"{WORKS_TSV}: is_scientific",)},
@@ -38,7 +38,7 @@ CURATED_PROVENANCE = {
     "source_type_description": {"inputs": ("Work.source_type",), "rule": "classify_source_type.CATEGORIES."},
     "creator": {"raw": (f"{AUTHORS}: author_code, wikidata_id",), "inputs": ("CulturaIndividual.perseus_author_code",), "rule": "The author of the work's text group: Cultura's record for the qid the project matched, with the project's author fields; only the latter for an author Cultura has no person for."},
     "wikidata_work": {"raw": (f"{WORKS_TSV}: wikidata_work_id, confidence",), "inputs": ("WikidataWork.qid",), "rule": "The item matched with the highest confidence among the work's files, then the one most files share."},
-    "rules": {"inputs": ("Rule.perseus_id", "Rule.rule_id"), "rule": "Every rule of the work, in extraction order."},
+    "rules": {"inputs": ("Rule.work_id", "Rule.rule_id"), "rule": "Every rule of the work, in extraction order."},
 }
 FINAL_DATASET_TSV = ROOT / "data" / "greeks" / "clean" / "final" / "final_dataset_for_criteria.tsv"
 FINAL_RULES_TSV = ROOT / "data" / "greeks" / "rules_dataset_april_2026.tsv"
@@ -92,15 +92,15 @@ def curated_fields(authors: dict) -> dict[str, dict]:
     return fields
 
 
-def compare_with_notebook_inputs(works: list[Work]) -> dict[str, int]:
+def compare_with_notebook_inputs(works: list[GreekWork]) -> dict[str, int]:
     final = pd.read_csv(FINAL_DATASET_TSV, sep="\t").set_index("perseus_id")
     rules = pd.read_csv(FINAL_RULES_TSV, sep="\t")
     rules["perseus_id"] = rules.rule_id.str.split("::").str[0].str.rsplit(".", n=1).str[0]
     by_work = rules.groupby("perseus_id")[["source_type", "period", "perseus_author"]].first()
     mismatches = {}
     for w in works:
-        if w.perseus_id in final.index:
-            row = final.loc[w.perseus_id]
+        if w.work_id in final.index:
+            row = final.loc[w.work_id]
             checks = {
                 "period": w.period,
                 "perseus_author": w.creator.perseus_name if w.creator else None,
@@ -111,7 +111,7 @@ def compare_with_notebook_inputs(works: list[Work]) -> dict[str, int]:
             for column, value in checks.items():
                 if str(value) != str(row[column]):
                     mismatches[column] = mismatches.get(column, 0) + 1
-        if w.perseus_id in by_work.index and w.source_type != by_work.at[w.perseus_id, "source_type"]:
+        if w.work_id in by_work.index and w.source_type != by_work.at[w.work_id, "source_type"]:
             mismatches["source_type"] = mismatches.get("source_type", 0) + 1
     return mismatches
 
@@ -119,7 +119,7 @@ def compare_with_notebook_inputs(works: list[Work]) -> dict[str, int]:
 def rules_by_work(all_rules: list) -> dict[str, list]:
     rules: dict[str, list] = {}
     for rule in sorted(all_rules, key=lambda r: (r.file_id, int(r.rule_id.split("::")[1]))):
-        rules.setdefault(rule.perseus_id, []).append(rule)
+        rules.setdefault(rule.work_id, []).append(rule)
     return rules
 
 
@@ -157,7 +157,7 @@ def work_answers() -> dict[str, dict]:
     return answers
 
 
-def read_works(all_rules: list | None = None) -> list[Work]:
+def read_works(all_rules: list | None = None) -> list[GreekWork]:
     authors = read_authors()
     wikidata_works = {w.qid: w for w in read_wikidata_works()}
     work_qids = wikidata_qid_by_work()
@@ -169,8 +169,8 @@ def read_works(all_rules: list | None = None) -> list[Work]:
     for perseus_id, author_code in perseus_works():
         work_answer = dict(answers.get(perseus_id, {}))
         field_provenance = {**CURATED_PROVENANCE, **work_answer.pop("field_provenance", {})}
-        works.append(Work(
-            perseus_id=perseus_id,
+        works.append(GreekWork(
+            work_id=perseus_id,
             **curated.get(perseus_id, {}),
             creator=authors.get(author_code),
             wikidata_work=wikidata_works.get(work_qids.get(perseus_id)),
@@ -185,11 +185,11 @@ def main() -> None:
     works = read_works()
     answers = work_answers()
     con = duckdb.connect(str(DB_PATH))
-    create_table(con, "work", Work)
+    create_table(con, "work", GreekWork)
     insert_rows(con, "work", works)
     con.close()
 
-    orphan_answers = sorted(set(answers) - {w.perseus_id for w in works})
+    orphan_answers = sorted(set(answers) - {w.work_id for w in works})
     creator_in_p50 = sum(1 for w in works if w.creator and w.creator.wikidata_id and w.wikidata_work and w.creator.wikidata_id in w.wikidata_work.authors)
     both = sum(1 for w in works if w.creator and w.creator.wikidata_id and w.wikidata_work and w.wikidata_work.authors)
     print(f"work: {len(works)} works | creator {sum(w.creator is not None for w in works)} | wikidata_work {sum(w.wikidata_work is not None for w in works)} | with rules {sum(bool(w.rules) for w in works)}, {sum(len(w.rules) for w in works)} rules")

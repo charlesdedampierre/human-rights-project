@@ -8,13 +8,13 @@ import duckdb
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[3]
-sys.path.insert(0, str(ROOT / "scripts" / "greeks"))
+sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "scripts" / "greeks")]
 
-from database.datamodel import Rule
-from database.dates import date_from_year
+from database.datamodel import GreekRule
+from shared.dates import date_from_year
 from database.load_cultura import read_authors
 from database.polities import period_of_year, polity_named
-from database.schema import create_table, insert_rows
+from shared.schema import create_table, insert_rows
 
 CLEAN = ROOT / "data" / "greeks" / "clean"
 ANSWERS = CLEAN / "classifications"
@@ -156,16 +156,16 @@ def criteria_list(answer: dict, run: dict, where: str) -> list[dict]:
     ]
 
 
-def build_rule(rule_id: str, sources: dict) -> Rule:
+def build_rule(rule_id: str, sources: dict) -> GreekRule:
     extracted, file_id, run, where = sources["extractions"][rule_id]
     reasoning = extracted.get("reasoning")
-    rule = {"rule_id": rule_id, "perseus_id": file_id.rsplit(".", 1)[0], "file_id": file_id}
+    rule = {"rule_id": rule_id, "work_id": file_id.rsplit(".", 1)[0], "file_id": file_id}
     author = sources["authors"].get(file_id.split(".")[0])
     rule["period"] = period_of_year(author.impact_date if author else None)
     rule["field_provenance"] = {
         "rule_id": {"raw": (where,), "rule": "'<file_id>::<index>', the rule's position in the extraction answer."},
         "file_id": {"raw": (f"{where.split(':')[0]}: _file_id",)},
-        "perseus_id": {"inputs": ("Rule.file_id",), "rule": "file_id less its version."},
+        "work_id": {"inputs": ("Rule.file_id",), "rule": "file_id less its version: the Perseus work id."},
         "period": {"inputs": ("CulturaIndividual.impact_date",), "raw": ("database/definitions.py: PERIODS",), "rule": "The window the author's impact date falls in. The windows are arbitrary, set by Charles de Dampierre."},
     }
     for key, field in EXTRACTION_FIELDS.items():
@@ -224,7 +224,7 @@ def build_rule(rule_id: str, sources: dict) -> Rule:
             put(group, field, answer.get(key), provenance(f"{answer_where}.{key}", answer_run, answer.get("criterion_reasoning")))
 
     targeted_group["group"] = group
-    return Rule(**rule, targeted_group=targeted_group, resource=resource)
+    return GreekRule(**rule, targeted_group=targeted_group, resource=resource)
 
 
 def as_text(value) -> str:
@@ -243,7 +243,7 @@ def criterion_value(criteria, name: str):
     return next((c.value for c in criteria if c.name == name), None)
 
 
-def compare_with_final(rules: list[Rule]) -> Counter:
+def compare_with_final(rules: list[GreekRule]) -> Counter:
     final = pd.read_csv(FINAL_WITH_CRITERIA_TSV, sep="\t").set_index("rule_id")
     granular = pd.read_csv(FINAL_GRANULAR_TSV, sep="\t").set_index("rule_id")
     checks = {
@@ -276,7 +276,7 @@ def compare_with_final(rules: list[Rule]) -> Counter:
 
 
 @lru_cache(maxsize=1)
-def read_rules() -> tuple[Rule, ...]:
+def read_rules() -> tuple[GreekRule, ...]:
     sources = {
         "extractions": extractions(),
         "dimensions": answers_by_rule("core_v1*_dimensions", "rule_uids"),
@@ -297,7 +297,7 @@ def read_rules() -> tuple[Rule, ...]:
 def main() -> None:
     rules = read_rules()
     con = duckdb.connect(str(DB_PATH))
-    create_table(con, "rule", Rule)
+    create_table(con, "rule", GreekRule)
     insert_rows(con, "rule", rules)
     con.close()
     print(f"rule: {len(rules)} final rules loaded from the raw answers")

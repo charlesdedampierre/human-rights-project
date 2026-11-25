@@ -2,7 +2,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
-sys.path.insert(0, str(ROOT / "scripts" / "greeks"))
+sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "scripts" / "greeks")]
 
 from database import load_books, load_cultura, load_field_sources, load_perseus, load_reference_tables, load_rules, load_wikidata_works, load_works
 

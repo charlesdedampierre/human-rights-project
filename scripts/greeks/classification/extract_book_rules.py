@@ -12,7 +12,7 @@ from pypdf import PdfReader
 from tqdm import tqdm
 
 ROOT = Path(__file__).resolve().parents[3]
-sys.path.insert(0, str(ROOT / "scripts" / "greeks"))
+sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "scripts" / "greeks")]
 
 from database.load_books import read_books, file_stem
 

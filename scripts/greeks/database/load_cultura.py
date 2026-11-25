@@ -5,9 +5,9 @@ import duckdb
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[3]
-sys.path.insert(0, str(ROOT / "scripts" / "greeks"))
+sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "scripts" / "greeks")]
 
-from database.schema import create_table, insert_rows
+from shared.schema import create_table, insert_rows
 from database.datamodel_raw import CulturaIndividual
 
 CULTURA_DB = ROOT.parent / "cultura" / "cultura_database" / "data" / "humans_clean.duckdb"

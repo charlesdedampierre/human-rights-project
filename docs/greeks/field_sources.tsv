@@ -50,7 +50,7 @@ step	source	table_name	field	method	origin	inputs	rule	model_names	prompt_ids
 1	Perseus canonical-greekLit	perseus	work_lang	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
 1	Perseus canonical-greekLit	perseus	work_title	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
 1	Perseus canonical-greekLit	perseus	work_urn	read	canonical-greekLit/data: __cts__.xml and TEI files	""		""	""
-1	Perseus	work	perseus_id	computed	canonical-greekLit/data: __cts__.xml	""	One row per work of the perseus table.	""	""
+1	Perseus	work	work_id	computed	canonical-greekLit/data: __cts__.xml	""	One row per work of the perseus table.	""	""
 2	Cultura (Wikidata, Cliopatria)	cultura_individual	birthdate	read	cultura/cultura_database/data/humans_clean.duckdb	""		""	""
 2	Cultura (Wikidata, Cliopatria)	cultura_individual	birthdate_precision	read	cultura/cultura_database/data/humans_clean.duckdb	""		""	""
 2	Cultura (Wikidata, Cliopatria)	cultura_individual	deathdate	read	cultura/cultura_database/data/humans_clean.duckdb	""		""	""
@@ -120,7 +120,7 @@ step	source	table_name	field	method	origin	inputs	rule	model_names	prompt_ids
 4	AI	right	name	computed	""	Rule.right.name	Every distinct right a model assigned to a rule.	""	""
 4	Gemini classifier	rule	criteria	AI	classifications/core_v1*/<file_id>.json: extracted_rules[].criteria	""		google/gemini-3-flash-preview	core_prompt_V1.md
 4	AI	rule	file_id	read	classifications/core_v1*/<file_id>.json: _file_id	""		""	""
-4	AI	rule	perseus_id	computed	""	Rule.file_id	file_id less its version.	""	""
+4	AI	rule	work_id	computed	""	Rule.file_id	file_id less its version.	""	""
 4	Gemini classifier	rule	resource.canonical_resource	AI	classifications/resource_meta_v3/_batch_*.json: parsed[].resource_meta	""		google/gemini-3-flash-preview	prompt_resource_meta_V3.md
 4	Gemini classifier	rule	resource.generality	AI	classifications/core_v1*/_batch_*.json: scores[].resource_generality	""		google/gemini-3-flash-preview	dimension_prompt_V1.md
 4	Gemini classifier	rule	resource.materiality	AI	classifications/core_v1*/_batch_*.json: scores[].resource_materiality	""		google/gemini-3-flash-preview	dimension_prompt_V1.md
@@ -160,7 +160,7 @@ step	source	table_name	field	method	origin	inputs	rule	model_names	prompt_ids
 4	Gemini classifier	work	polity_mentioned.time_end	AI	classifications/works_polity_time_mapping_v2.json: <id>.mentioned_time_end_in_work	""	Read as an integer.	google/gemini-3-flash-preview	prompt_work_polity_time.md
 4	Gemini classifier	work	polity_mentioned.time_reference	AI	classifications/works_polity_time_mapping_v2.json: <id>.mentioned_time_reference	""		google/gemini-3-flash-preview	prompt_work_polity_time.md
 4	Gemini classifier	work	polity_mentioned.time_start	AI	classifications/works_polity_time_mapping_v2.json: <id>.mentioned_time_start_in_work	""	Read as an integer.	google/gemini-3-flash-preview	prompt_work_polity_time.md
-4	The rule table	work	rules	read	""	Rule.perseus_id | Rule.rule_id	Every rule of the work, in extraction order.	""	""
+4	The rule table	work	rules	read	""	Rule.work_id | Rule.rule_id	Every rule of the work, in extraction order.	""	""
 5	Hand-written definitions	polity	dissolution_date	computed	database/definitions.py: PERIODS	""	Arbitrary, set by Charles de Dampierre.	""	""
 5	Hand-written definitions	polity	inception_date	computed	database/definitions.py: PERIODS	""	Arbitrary, set by Charles de Dampierre.	""	""
 5	Hand-written definitions	polity	name	computed	database/definitions.py: PERIODS	""	Arbitrary, set by Charles de Dampierre.	""	""

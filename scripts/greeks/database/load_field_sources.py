@@ -6,14 +6,14 @@ import duckdb
 from pydantic import BaseModel
 
 ROOT = Path(__file__).resolve().parents[3]
-sys.path.insert(0, str(ROOT / "scripts" / "greeks"))
+sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "scripts" / "greeks")]
 
-from database.datamodel import FieldSource
+from database.datamodel import GreekFieldSource as FieldSource
 from database.datamodel_raw import CulturaIndividual, Perseus, WikidataWork
 from database.load_reference_tables import read_criteria, read_groups, read_periods, read_rights
 from database.load_rules import read_rules
 from database.load_works import read_works
-from database.schema import create_table, insert_rows
+from shared.schema import create_table, insert_rows
 
 DB_PATH = ROOT / "data" / "greeks" / "database" / "human_rights.duckdb"
 EXPORT_TSV = ROOT / "docs" / "greeks" / "field_sources.tsv"

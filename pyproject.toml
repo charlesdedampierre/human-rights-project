@@ -1,2 +1,2 @@
 [tool.black]
-force-exclude = "scripts/greeks/database/datamodel(_raw)?\\.py"
+force-exclude = "scripts/(greeks/database|shared)/datamodel(_raw)?\\.py"
