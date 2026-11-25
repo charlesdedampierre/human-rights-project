@@ -138,6 +138,8 @@ class Rule(BaseModel):
 
     criteria: tuple[str, ...] = Field((), description="The boundaries the rule draws, from a fixed set: Gender, Citizenship, Occupation, Age, Lineage, Nobility, Wealth / Properties, Ethnicity, Education, Freedom, Religion, Health.")
     verbatim: tuple[str, ...] = Field((), description="The quotations that prove the rule, copied from the text.")
+    verbatim_english: tuple[str, ...] = Field((), description="An English translation of each verbatim, in the same order, for a verbatim in another language.")
+    location_in_text: str | None = Field(None, description="Where the verbatim is in the work, as the text divides it: juan and section heading, '卷二十 刑律 鬥毆 奴婢毆家長'.")
     verbatim_contemporary: int | None = Field(None, description="1 if the quotation is about the author's own time, 0 if about a distant past, empty if it cannot be told.")
     verbatim_factuality: int | None = Field(None, description="1 if the quotation states a fact, 0 an opinion, empty if it cannot be told.")
     rule_confidence: int | None = Field(None, description="1 to 10: how certain the model is of the whole extracted rule — criteria, group, resource, directionality and verbatim taken together, not any one of them.")
