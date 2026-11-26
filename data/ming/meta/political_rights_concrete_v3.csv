@@ -1,0 +1,543 @@
+id,right_concrete,held_concrete,reason_concrete
+biaojie_tang_ji_wen_zhengming_before_1559::0001::0,Right to hold office,1.0,Confirms good local officials are eligible for appointment as censors.
+biaojie_tang_ji_wen_zhengming_before_1559::0001::1,Right to hold high office,1.0,Confirms jinshi degree holders have exclusive access to high posts.
+biaojie_tang_ji_wen_zhengming_before_1559::0001::2,Right to judge and punish,1.0,Grants regional inspecting censors comprehensive authority to judge all subordinate officials.
+biaojie_tang_ji_wen_zhengming_before_1559::0001::3,Right to hold high office,0.0,"Bars yibang graduates from high office, confining them to school posts."
+biaojie_tang_ji_wen_zhengming_before_1559::0001::4,None,1.0,Describes lower rank and smaller counties; does not deny the right.
+biaojie_tang_ji_wen_zhengming_before_1559::0001::5,Right to hold office,1.0,Confirms school graduates as the only group eligible for orthodox office.
+biaojie_tang_ji_wen_zhengming_before_1559::0002.0.0::3,Right to inherit office or rank,0.0,"Replaces hereditary native chiefs with regular officials, ending their right."
+biaojie_tang_ji_wen_zhengming_before_1559::0002.0.1::1,Right to hold office,1.0,Confirms tribute students are eligible for school official posts.
+biaojie_tang_ji_wen_zhengming_before_1559::0002.0.1::6,Right to hold office,1.0,Confirms scholars who pass examinations are eligible for official posts.
+biaojie_tang_ji_wen_zhengming_before_1559::0002.1::2,Right to hold office,0.0,Bars descendants of Huang Yi from entering the official register.
+biaojie_tang_ji_wen_zhengming_before_1559::0002.2::0,Right to inherit office or rank,1.0,Confirms native officials hold hereditary local posts.
+biaojie_tang_ji_wen_zhengming_before_1559::0002.2::2,None,1.0,"Describes a behavioral precedent of avoiding power, not a legal bar."
+biaojie_tang_ji_wen_zhengming_before_1559::0003::2,None,1.0,"Describes a behavioral precedent of lacking power, not a legal bar."
+biaojie_tang_ji_wen_zhengming_before_1559::0003::4,None,0.0,Condition on where officials serve; does not deny the right itself.
+biaojie_tang_ji_wen_zhengming_before_1559::0003::5,None,0.0,Condition on transfer between specific posts; does not deny the right.
+da_ming_huidian_1509_rev_1587::0000::0,Right to hold office,1.0,Grants talented imperial clansmen eligibility for civil or military office.
+da_ming_huidian_1509_rev_1587::0000::6,Right to hold high office,0.0,Bars officials with royal affinal kin from promotion to capital offices.
+da_ming_huidian_1509_rev_1587::0000::7,None,0.0,Condition limiting employment in one specific ministry for certain natives.
+da_ming_huidian_1509_rev_1587::0000::10,Right to address the throne,1.0,Grants censors the right to speak frankly on state policy.
+da_ming_huidian_1509_rev_1587::0001::0,None,0.0,Condition on selection for distant posts; does not deny office right.
+da_ming_huidian_1509_rev_1587::0001::1,None,0.0,Condition barring appointment to one specific rank/post level.
+da_ming_huidian_1509_rev_1587::0001::2,None,0.0,Condition barring appointment to one specific rank/post level.
+da_ming_huidian_1509_rev_1587::0001::3,None,0.0,Condition barring appointment to specific assistant or judicial posts.
+da_ming_huidian_1509_rev_1587::0001::4,None,1.0,Condition on where northerners serve; does not grant a new right.
+da_ming_huidian_1509_rev_1587::0001::5,None,1.0,Condition allowing local service; does not grant a new right.
+da_ming_huidian_1509_rev_1587::0001::6,None,1.0,Condition allowing service in own province; does not grant new right.
+da_ming_huidian_1509_rev_1587::0001::7,None,1.0,Condition allowing service in same province; does not grant new right.
+da_ming_huidian_1509_rev_1587::0001::8,Right to hold clerical office,1.0,Grants commoner farmers eligibility to serve as clerks.
+da_ming_huidian_1509_rev_1587::0001::9,Right to hold clerical office,0.0,"Bars runners, soldiers, and urban residents from clerk service."
+da_ming_huidian_1509_rev_1587::0001::10,Right to hold clerical office,1.0,Grants military households with five males eligibility for clerk service.
+da_ming_huidian_1509_rev_1587::0001::11,Right to hold clerical office,1.0,Grants station households with four males eligibility for clerk service.
+da_ming_huidian_1509_rev_1587::0001::12,Right to hold clerical office,1.0,Grants civilian households with two literate males eligibility for clerk service.
+da_ming_huidian_1509_rev_1587::0001::13,Right to hold clerical office,0.0,Bars laicized Buddhist and Daoist clergy from clerk service.
+da_ming_huidian_1509_rev_1587::0001::14,Right to hold clerical office,0.0,Bars Jiangnan natives from clerkships in the Ministry of Revenue.
+da_ming_huidian_1509_rev_1587::0001::16,Right to hold office,0.0,Denies native clerks regular official status and promotion.
+da_ming_huidian_1509_rev_1587::0001::19,Right to hold high office,0.0,Bars non-jinshi officials from promotion to chief minister posts.
+da_ming_huidian_1509_rev_1587::0001::26,None,0.0,Procedural rule for avoiding relatives in the same office.
+da_ming_huidian_1509_rev_1587::0001::27,None,0.0,Condition requiring transfer to outer posts; does not deny office right.
+da_ming_huidian_1509_rev_1587::0001::30,None,1.0,Ordinary promotion procedure for border officials; not a new right.
+da_ming_huidian_1509_rev_1587::0001::35,Right to hold office,1.0,Confirms salt administration posts are reserved for degree holders.
+great_ming_code_1397::0000::20,None,0.0,Prohibitions on specific criminal acts and tyrannical behavior are not rights.
+great_ming_code_1397::0000::21,None,0.0,Procedural requirement for review is a condition on an existing right.
+great_ming_code_1397::0001::7,Right to hold office,0.0,Bars relatives of ministers from office without a special imperial edict.
+great_ming_code_1397::0001::8,None,0.0,Geographic restriction on a specific ministry is a condition on office.
+great_ming_code_1397::0001::9,None,0.0,Recusal rule for kin in the same office is a condition.
+great_ming_code_1397::0001::10,None,0.0,Rule limiting where officials serve is a condition on the right.
+great_ming_code_1397::0001::11,Right to hold high office,0.0,Bars promotion to capital offices for relatives of princely affines.
+great_ming_code_1397::0001::13,None,0.0,Rule triggered by a passing state (dismissal) or criminal act.
+great_ming_code_1397::0002::61,None,0.0,Rule triggered by a passing state (mourning) is not a denial.
+great_ming_code_1397::0004.0::37,None,0.0,"Recusal from specific cases is a procedure, not a denial."
+gu_bugu_lu_wang_shizhen_c_1580s::0000.0::2,None,0.0,Exclusion from amnesty restoration is triggered by a prior dismissal.
+gu_bugu_lu_wang_shizhen_c_1580s::0000.1.0::11,None,0.0,Timing of social interaction is a procedural detail.
+hu_duanmin_zouyi_early_16th_century::0000::4,Right to hold office,0.0,Bars imperial affinal kin from military command and political office.
+hu_duanmin_zouyi_early_16th_century::0000::5,None,0.0,Requirement for imperial approval is a procedural condition on authority.
+hu_duanmin_zouyi_early_16th_century::0001::6,Right to hold high office,0.0,Bars non-Hanlin ministers from appointment to the Grand Secretariat.
+hu_duanmin_zouyi_early_16th_century::0001::7,Right to hold high office,1.0,Reserves Hanlin posts for first-class jinshi and Hanlin bachelors.
+hu_duanmin_zouyi_early_16th_century::0001::9,None,1.0,"Duty to recommend candidates is an obligation, not a right."
+hu_duanmin_zouyi_early_16th_century::0002::0,Right to inherit office or rank,1.0,Confirms hereditary succession for native official offices.
+kanchu_bozhou_shiqing_shu_1487::0000::0,Right to address the throne,0.0,Bars native official offices from memorializing the throne directly.
+kanchu_bozhou_shiqing_shu_1487::0000::2,Right to inherit office or rank,1.0,Confirms succession to native office for the legitimate son.
+libu_zhigao_1602::0000::18,Right to office for one's son (yin),0.0,Ends the automatic grant of office to sons of civil officials.
+libu_zhigao_1602::0001::2,Right to hold office,1.0,Confirms eligibility of juren and jiansheng for appointment and promotion.
+libu_zhigao_1602::0001::5,None,0.0,Requirement to petition through a prince is a procedural condition.
+libu_zhigao_1602::0002::0,Right to a noble title,1.0,Grants the title of prince's heir to the principal eldest son.
+libu_zhigao_1602::0002::2,Right to a noble title,1.0,Grants commandery prince titles to secondary sons of princes.
+libu_zhigao_1602::0002::3,Right to inherit office or rank,1.0,Allows the principal eldest son to inherit the commandery prince title.
+libu_zhigao_1602::0002::4,Right to a noble title,1.0,Grants hereditary imperial clan ranks to descendants of commandery princes.
+libu_zhigao_1602::0002::9,None,0.0,Waiting for mourning period to end is a procedural condition.
+libu_zhigao_1602::0002::10,Right to a noble title,1.0,Allows close agnates to succeed to a princely title.
+libu_zhigao_1602::0002::12,Right to inherit office or rank,1.0,Allows the eldest concubine son to inherit if no principal son.
+libu_zhigao_1602::0002::23,Right to address the throne,0.0,Restricts imperial clansmen from memorializing directly without reporting to princes.
+libu_zhigao_1602::0002::28,None,0.0,Exemption from court attendance is not a political right.
+libu_zhigao_1602::0002::42,Right to honorary titles for one's family,1.0,Grants honorary military office titles to fathers of princely consorts.
+libu_zhigao_1602::0002::44,Right to honorary titles for one's family,1.0,Grants office and honorary ranks to husbands of imperial women.
+libu_zhigao_1602::0002::45,None,1.0,Ceremonial placement and specific rank grades are ceremonial details.
+libu_zhigao_1602::0002::66,None,0.0,Tribute presentation details are excluded from the list of rights.
+libu_zhigao_1602::0003::2,None,1.0,"Allocation of staff (eunuchs) is a household detail, not a right."
+libu_zhigao_1602::0003::3,None,0.0,Prohibition on unauthorized staff is a duty/regulation.
+libu_zhigao_1602::0003::4,None,0.0,Staff quotas for households are not political rights.
+libu_zhigao_1602::0003::39,Right to serve in the palace,1.0,Allows literate women to be appointed to palace offices.
+libu_zhigao_1602::0004::23,None,0.0,Condition on where students may serve; not a denial of office.
+libu_zhigao_1602::0004::27,None,1.0,"Concerns procedural independence and courtesy, not a general right."
+libu_zhigao_1602::0005::6,Right to address the throne,0.0,Explicitly bars government students from petitioning on public affairs.
+libu_zhigao_1602::0005::7,Right to address the throne,1.0,Grants commoners and artisans the right to petition on public affairs.
+libu_zhigao_1602::0005::26,Right to address the throne,1.0,Grants officials and artisans the right to petition the emperor directly.
+libu_zhigao_1602::0005::27,Right to address the throne,1.0,Confirms soldiers' right to submit proposals via postal system.
+libu_zhigao_1602::0005::43,Right to take part in state deliberation,1.0,Grants supervising secretaries the right to join policy conferences and debates.
+libu_zhigao_1602::0007::35,None,1.0,"Concerns tribute frequency and timing, which is excluded."
+libu_zhigao_1602::0007::36,Right of audience at court,1.0,Grants native envoys the right to be received at court.
+libu_zhigao_1602::0008::15,Right to hold office,0.0,Bars grain-purchase degree holders from being appointed to teaching posts.
+libu_zhigao_1602::0008::16,None,0.0,Condition limiting where officials serve based on marriage; not a denial.
+libu_zhigao_1602::0009::13,None,0.0,"Concerns a specific title (Empress), not a general category of office."
+libu_zhigao_1602::0010::12,Right to serve in the palace,1.0,Grants commoner sons access to selection for palace eunuch service.
+libu_zhigao_1602::0011::25,None,0.0,Concerns administrative quotas for specific palace posts.
+libu_zhigao_1602::0012::0,None,0.0,Concerns ceremonial equipment (ivory tablets) for palace entry.
+libu_zhigao_1602::0012::1,None,1.0,Concerns ceremonial equipment (ivory tablets) for palace entry.
+libu_zhigao_1602::0013::10,Right to a degree or examination quota,1.0,Grants southern scholars a specific share of the examination quota.
+libu_zhigao_1602::0013::11,Right to a degree or examination quota,1.0,Grants northern scholars a specific share of the examination quota.
+libu_zhigao_1602::0013::14,None,0.0,Concerns selection for a specific temporary task (examiner).
+libu_zhigao_1602::0013::15,None,0.0,Concerns selection for a specific temporary task (examiner).
+libu_zhigao_1602::0013::16,None,1.0,Concerns selection for a specific temporary task (examiner).
+libu_zhigao_1602::0013::17,None,0.0,Concerns selection for a specific temporary task (examiner).
+libu_zhigao_1602::0013::22,Right to a degree or examination quota,1.0,Grants southern papers a specific share of the examination quota.
+libu_zhigao_1602::0013::23,Right to a degree or examination quota,1.0,Grants northern papers a specific share of the examination quota.
+libu_zhigao_1602::0013::26,Right to hold office,1.0,Grants supplementary juren the right to be appointed to office.
+libu_zhigao_1602::0014::0,Right to a noble title,1.0,Grants secondary sons of princes the right to noble titles.
+libu_zhigao_1602::0014::1,Right to inherit office or rank,0.0,Bars concubine sons from inheriting the primary prince heir title.
+libu_zhigao_1602::0014::11,None,0.0,Condition limiting where officials serve based on marriage; not a denial.
+libu_zhigao_1602::0014::17,Right to a noble title,0.0,Bars children of degraded nobles from requesting noble titles.
+libu_zhigao_1602::0014::23,Right to honorary titles for one's family,0.0,Bars collateral branches from requesting titles for their parents and siblings.
+libu_zhigao_1602::0014::24,Right to inherit office or rank,0.0,Limits the rank sons can inherit from posthumously enfeoffed fathers.
+libu_zhigao_1602::0014::25,None,0.0,Concerns specific favors and promotions for household staff.
+libu_zhigao_1602::0015::9,Right to inherit office or rank,0.0,Bars adopted heirs from inheriting clan ranks and names.
+libu_zhigao_1602::0015::12,None,0.0,Concerns ceremonial address and ritual status.
+libu_zhigao_1602::0015::14,Right to address the throne,1.0,Grants consorts the right to memorialize via the prince.
+libu_zhigao_1602::0015::21,None,0.0,"Concerns tribute missions, which are excluded."
+libu_zhigao_1602::0015::37,Right to judge and punish,0.0,Bars princes from exercising judicial authority over officials.
+libu_zhigao_1602::0015::39,Right to hold high office,0.0,Bars sons of allied families from holding capital (high) offices.
+libu_zhigao_1602::0015::41,Right to inherit office or rank,1.0,Allows commoner-born sons to inherit the heir title under specific conditions.
+libu_zhigao_1602::0016::0,Right to inherit office or rank,0.0,Bars adopted sons from inheriting princely titles.
+libu_zhigao_1602::0016::1,Right to a noble title,0.0,Nephews of imperial princes are barred from inheriting the princely title.
+libu_zhigao_1602::0016::15,Right to hold office,0.0,Uncles and brothers of consorts are prohibited from seeking official posts.
+libu_zhigao_1602::0017::16,Right to inherit office or rank,1.0,Eldest legitimate descendants of Zhu Xi receive hereditary sacrificial office.
+libu_zhigao_1602::0018::21,None,0.0,"Rule concerns frequency and size of tribute missions, which is excluded."
+libu_zhigao_1602::0018::22,None,0.0,"Rule concerns frequency and size of tribute missions, which is excluded."
+libu_zhigao_1602::0018::23,None,0.0,"Rule concerns frequency and size of tribute missions, which is excluded."
+libu_zhigao_1602::0018::24,None,0.0,"Rule concerns frequency and size of tribute missions, which is excluded."
+libu_zhigao_1602::0018::25,None,0.0,"Rule concerns procedural requirements for tribute missions, which is excluded."
+libu_zhigao_1602::0019::1,None,0.0,"Rule concerns frequency and size of tribute missions, which is excluded."
+libu_zhigao_1602::0019::2,None,0.0,"Rule concerns frequency and size of tribute missions, which is excluded."
+libu_zhigao_1602::0019::3,None,0.0,"Rule concerns procedural routes for tribute missions, which is excluded."
+libu_zhigao_1602::0019::4,None,0.0,"Rule concerns size and location of tribute missions, which is excluded."
+libu_zhigao_1602::0019::5,None,0.0,"Rule concerns procedural verification for tribute missions, which is excluded."
+libu_zhigao_1602::0019::7,None,0.0,"Rule concerns procedural verification for tribute missions, which is excluded."
+libu_zhigao_1602::0019::12,None,0.0,"Rule concerns size and location of tribute missions, which is excluded."
+libu_zhigao_1602::0019::25,Right to inherit office or rank,1.0,Yan and Mencius descendants granted hereditary Hanlin Five Classics doctorates.
+libu_zhigao_1602::0019::27,Right to inherit office or rank,1.0,Quzhou Confucius descendants granted hereditary doctorates and tax reductions.
+libu_zhigao_1602::0019::50,Right to inherit office or rank,1.0,Zengzi descendants granted hereditary Hanlin Academy doctorates.
+libu_zhigao_1602::0020::16,Right to address the throne,1.0,All people are allowed to speak directly to the court without concealment.
+ming_huiyao_1887::0000::0,Right to take part in state deliberation,0.0,Empresses are barred from participating in affairs outside the palace.
+ming_huiyao_1887::0000::1,Right of audience at court,0.0,Wives of officials are barred from seeing the empress except for congratulations.
+ming_huiyao_1887::0000::10,Right to a noble title,1.0,Eldest sons of princes are established as heirs at age ten.
+ming_huiyao_1887::0000::14,Right to a noble title,0.0,Concubine sons are barred from usurping the legitimate princely heir line.
+ming_huiyao_1887::0000::17,Right to recommend others for office,0.0,Princely households are barred from appointing their own officials.
+ming_huiyao_1887::0000::30,Right to take part in state deliberation,1.0,Crown prince is granted right to review and decide all state affairs.
+ming_huiyao_1887::0000::31,Right to govern,1.0,Crown prince is granted authority to supervise state and decide government affairs.
+ming_huiyao_1887::0001::6,Right of audience at court,0.0,Officials of fifth rank and below are barred from ascending the hall.
+ming_huiyao_1887::0001::10,Right to a noble title,1.0,Imperial sons are enfeoffed as princes with land and territory.
+ming_huiyao_1887::0001::23,None,0.0,"Rule concerns diplomatic recognition and edict procedures, which is excluded."
+ming_huiyao_1887::0002::6,None,0.0,"Rule concerns a condition (mourning) on holding office, which is excluded."
+ming_huiyao_1887::0002::8,None,0.0,"Rule concerns a condition (mourning) on holding office, which is excluded."
+ming_huiyao_1887::0002::28,None,0.0,"Rule concerns a condition (mourning) on court attendance, which is excluded."
+ming_huiyao_1887::0002::34,None,0.0,"Rule concerns ceremonial timing of court attendance, which is excluded."
+ming_huiyao_1887::0003::5,Right to sit the examinations,1.0,Imperial clansmen are permitted to sit the provincial examinations.
+ming_huiyao_1887::0003::12,Right to hold office,0.0,Natives of specific regions are barred from serving in the Revenue Ministry.
+ming_huiyao_1887::0003::15,Right to inherit office or rank,1.0,Calendrical officials are granted the right to hold office hereditarily.
+ming_huiyao_1887::0004::1,Right to govern,0.0,Military officers are forbidden from meddling in civil administration affairs.
+ming_huiyao_1887::0004::2,Right to impeach and investigate officials,0.0,Clerks are barred from being employed as investigating censors.
+ming_huiyao_1887::0004::3,None,0.0,"Rule concerns a procedure for reviewing transmitted orders, which is excluded."
+ming_huiyao_1887::0004::5,Right to hold high office,0.0,Officials without a jinshi degree are barred from the Hanlin Academy.
+ming_huiyao_1887::0004::8,Right to hold high office,0.0,Bars non-Hanlin officials from the high post of Rites Minister.
+ming_huiyao_1887::0004::9,None,1.0,"Historiography is a specific task, not a general right to office."
+ming_huiyao_1887::0004::11,None,1.0,Bearing arms in the palace is a ceremonial or security detail.
+ming_huiyao_1887::0004::12,Right to hold office,0.0,Bars new entrants from being appointed to the Censorate.
+ming_huiyao_1887::0005::1,Right to govern,0.0,Explicitly bars eunuchs from interfering in government affairs.
+ming_huiyao_1887::0005::6,Right to hold office,0.0,Bars Daoist clergy from holding specific civil posts.
+ming_huiyao_1887::0005::9,Right to inherit office or rank,1.0,Grants medical practitioners the right to succeed to their father's post.
+ming_huiyao_1887::0005::11,Right to hold high office,0.0,Caps promotion for non-degree scribes below high ministerial levels.
+ming_huiyao_1887::0005::12,Right to hold office,1.0,Confirms jinshi degree holders' right to fill the Messenger Office.
+ming_huiyao_1887::0005::13,Right to hold office,1.0,Grants degree holders the right to fill city command posts.
+ming_huiyao_1887::0005::21,Right to hold high office,0.0,Bars alternative-path officials from promotion to chief minister.
+ming_huiyao_1887::0005::24,Right to command troops,1.0,Grants eunuchs the right to garrison provinces and command forces.
+ming_shi_1739::0001::5,Right to a noble title,1.0,Grants imperial sons by concubines the right to be enfeoffed.
+ming_shi_1739::0002::1,Right to a noble title,1.0,Confirms empress's fathers can advance to marquis or earl titles.
+ming_shi_1739::0002::3,Right to take part in state deliberation,1.0,Allows Hanlin officials to participate in state affairs via Grand Secretariat.
+ming_shi_1739::0002::4,Right to take part in state deliberation,1.0,Grants Grand Secretaries power to draft rescripts and decide state affairs.
+ming_shi_1739::0002::5,None,1.0,Internal hierarchy within a post is not a general right.
+ming_shi_1739::0002::11,Right to hold office,1.0,Grants descendants of sages the right to be appointed to office.
+ming_shi_1739::0003::0,Right to govern,0.0,Bars empresses and consorts from participating in government affairs.
+ming_shi_1739::0003::6,Right to an estate or stipend,1.0,Grants imperial sons the right to an annual stipend.
+ming_shi_1739::0003::7,Right to command troops,1.0,Grants imperial princes the right to maintain military guards.
+ming_shi_1739::0003::9,Right to a noble title,1.0,Grants eldest sons of princes the right to heir titles.
+ming_shi_1739::0003::10,Right to a noble title,1.0,Grants other sons of princes the right to commandery titles.
+ming_shi_1739::0003::11,Right to a noble title,1.0,Grants eldest sons of commandery princes the right to heir titles.
+ming_shi_1739::0004::0,Right to govern,0.0,Bars enfeoffed princes from governing people or administering affairs.
+ming_shi_1739::0004::3,Right to hold military office,0.0,Bars imperial clansmen from participating in military affairs.
+ming_shi_1739::0004::13,Right to recommend others for office,0.0,Bars princes from appointing or selecting their own household officials.
+ming_shi_1739::0005::12,Right to hold office,0.0,"Abolishes specific garrison eunuch posts, barring them from office."
+ming_shi_1739::0006::0,Right to command troops,1.0,Grants adopted sons the right to guard circuits and lead troops.
+ming_shi_1739::0006::1,Right to take part in state deliberation,0.0,Bars meritorious officials from participating in government affairs.
+ming_shi_1739::0007::3,None,0.0,"Rotation and transfer timing are procedures, not a denial of right."
+ming_shi_1739::0007::4,Right to govern,0.0,Bars military officials from interfering in civil administration.
+ming_shi_1739::0008::13,None,0.0,"Evaluation frequency is a procedure, not a denial of right."
+ming_shi_1739::0008::14,Right to inherit office or rank,1.0,Grants descendants of meritorious officials hereditary military command posts.
+ming_shi_1739::0009::0,Right to hold office,0.0,Bars commoners without degrees from entering the Hanlin Academy.
+ming_shi_1739::0009::6,None,1.0,Granting a specific title to an existing post is a procedure.
+ming_shi_1739::0009::7,Right to command troops,1.0,Confirms eunuchs' authority to monopolize border military affairs.
+ming_shi_1739::0010::1,Right to impeach and investigate officials,0.0,Bars general offices from the right to dispatch censors.
+ming_shi_1739::0010::8,Right to judge and punish,1.0,Grants garrison eunuchs the right to participate in judicial affairs.
+ming_shi_1739::0010::11,None,0.0,Requirement to carry a tally is a procedural condition.
+ming_shi_1739::0010::14,Right to hold office,0.0,Clerks are barred from serving as prefects.
+ming_shi_1739::0010::17,Right to hold office,0.0,Eunuch garrison and defense officials are recalled from their posts.
+ming_shi_1739::0010::23,None,1.0,Ordinary promotion within a career is not a named right.
+ming_shi_1739::0010::32,Right to govern,0.0,Subordinate offices cannot execute documents without grand coordinator approval.
+ming_shi_1739::0011::0,None,0.0,Travel permissions and post horse use are not political rights.
+ming_shi_1739::0011::1,None,1.0,Political influence is too vague to name a resource.
+ming_shi_1739::0011::13,Right to address the throne,1.0,Commoners are allowed to submit memorials to the throne.
+ming_shi_1739::0011::30,Right to a noble title,0.0,Hereditary enfeoffment for imperial relatives by marriage is abolished.
+ming_shi_1739::0011::31,None,1.0,Tenure length is a condition on a right already held.
+ming_shi_1739::0011::32,Right to recommend others for office,1.0,Nine chief ministers are ordered to jointly recommend provincial governors.
+ming_shi_1739::0011::33,Right to recommend others for office,1.0,High officials and governors may recommend prefects and magistrates.
+ming_shi_1739::0011::36,Right to inherit office or rank,1.0,Zengzi's descendant is granted a hereditary Hanlin post.
+ming_shi_1739::0011::37,Right to a noble title,1.0,Descendants of founding generals are enfeoffed as marquises.
+ming_shi_1739::0011::38,Right to a noble title,1.0,The descendant of Liu Ji is enfeoffed as an earl.
+ming_shi_1739::0012::9,Right to hold office,1.0,Yunnan clerks become eligible for official appointment through examination.
+ming_shi_1739::0012::10,Right to inherit office or rank,1.0,Male kin are permitted to succeed to native offices.
+ming_shi_1739::0015::0,None,0.0,A limit on which post is held is a condition.
+ming_shi_1739::0015::1,Right to hold high office,0.0,Eunuch rank is capped at the fourth grade.
+ming_shi_1739::0015::2,None,0.0,Staffing quotas for offices are not a political right.
+ming_shi_1739::0016::5,Right to impeach and investigate officials,1.0,Secret police are authorized to investigate ministries and courts.
+ming_shi_1739::0016::7,None,0.0,Exemption from evaluation is not a political right.
+ming_shi_1739::0016::11,Right to inherit office or rank,1.0,Zengzi descendants are granted a hereditary academic post.
+ming_shi_1739::0016::15,Right to govern,0.0,Eunuchs are barred from interfering in local administration.
+ming_shi_1739::0018::1,Right to take part in state deliberation,0.0,Empresses and consorts are barred from interfering in government.
+ming_shi_1739::0018::5,Right to a noble title,1.0,Confucius's descendant keeps his hereditary title and magistracy.
+ming_shi_1739::0018::6,None,0.0,Eligibility for merit is not a political right.
+ming_shi_1739::0018::14,Right to inherit office or rank,1.0,Heirs of native officials are registered for hereditary succession.
+ming_shi_1739::0018::17,Right to command troops,0.0,Eunuchs are removed from military command positions.
+ming_shi_1739::0018::21,Right to govern,1.0,Eunuchs are given authority to manage mining operations.
+ming_shi_1739::0020::4,Right to sit the examinations,1.0,Imperial clan members are allowed to take civil examinations.
+ming_shi_1739::0020::6,Right to govern,1.0,Grand Secretariat is granted the right to draft imperial replies.
+ming_shi_1739::0020::7,Right to govern,1.0,Six Offices must process and proclaim all imperial edicts.
+ming_shi_1739::0022::0,Right to take part in state deliberation,0.0,Eunuchs are barred from involvement in government affairs.
+ming_shi_1739::0022::3,Right of audience at court,1.0,Officials have the right to a personal audience before starting.
+ming_shi_1739::0023.0.1::6,Right to command troops,0.0,Censors are excluded from participating in military affairs.
+ming_shi_1739::0024.0::0,None,1.0,Priority in promotion is not a named right.
+ming_shi_1739::0024.0::1,None,0.0,Disadvantage in promotion is not a denial of a right.
+ming_shi_1739::0024.0::16,Right to govern,0.0,Grand Secretariat is barred from encroaching on ministry affairs.
+ming_shi_1739::0024.0::17,Right to govern,1.0,Six Ministries are granted exclusive control over administrative affairs.
+ming_shi_1739::0024.0::22,Right to a noble title,0.0,Concubine-born sons of certain princes are barred from titles.
+ming_shi_1739::0024.0::24,Right to hold office,0.0,Emperor's settled intention was not to reappoint or use old officials.
+ming_shi_1739::0024.1::4,Right to impeach and investigate officials,0.0,Grand Secretaries were historically barred from impeaching or recommending officials.
+ming_shi_1739::0024.1::5,Right to govern,0.0,Grand Secretaries serve only as consultants and lack executive governing power.
+ming_shi_1739::0024.1::7,None,0.0,"Rule concerns a social norm/condition regarding specific patrons, not a general right."
+ming_shi_1739::0025::2,Right to address the throne,1.0,Ancestral Instructions permit all officials to speak directly to the emperor.
+ming_shi_1739::0025::3,None,1.0,"Confidentiality of memorials is a procedural detail, not a right to access."
+ming_shi_1739::0025::6,Right to address the throne,0.0,Probationary jinshi were restrained from speaking on current politics.
+ming_shi_1739::0025::7,Right to impeach and investigate officials,0.0,Offices forbidden from overstepping duties by impeaching or recommending.
+ming_shi_1739::0026.0.0::1,None,0.0,Requirement to copy superiors is a procedural condition on an existing right.
+ming_shi_1739::0026.0.0::3,None,1.0,"Protection from dismissal is a condition of tenure, not a new right."
+ming_shi_1739::0026.0.0::4,Right to recommend others for office,1.0,Remonstrance officials gained consultation power over Ministry of Personnel appointments.
+ming_shi_1739::0026.0.0::6,Right to impeach and investigate officials,1.0,Remonstrance officials are empowered to correct offices and impeach illegal acts.
+ming_shi_1739::0026.0.1::0,Right to command troops,0.0,Ancestral rule forbids regular officials from wielding or commanding troops.
+ming_shi_1739::0026.0.1::1,Right to govern,1.0,Eunuch tax commissioners were granted control and authority over regular officials.
+ming_shi_1739::0026.0.1::2,Right to judge and punish,1.0,Eunuch envoys were empowered to issue arrest warrants for local officials.
+ming_shi_1739::0026.0.1::4,Right to govern,1.0,Eunuch commissioners were granted power to levy taxes on all occupations.
+ming_shi_1739::0026.1::0,Right to hold military office,1.0,Military officials became eligible for the post of supreme commander.
+ming_shi_1739::0026.1::1,None,0.0,"Subordination to a governor is a condition on command, not a denial."
+ming_shi_1739::0026.1::3,Right to command troops,1.0,Relatives and servants of military families wielded military authority.
+ming_shi_1739::0026.1::4,Right to inherit office or rank,1.0,Sons of meritorious officials received hereditary officer posts.
+ming_shi_1739::0026.1::9,Right to hold military office,0.0,Eunuchs were dismissed from military supervisory posts in garrisons.
+ming_shi_1739::0027::0,Right to hold office,0.0,Eunuchs are barred from interfering in outer government affairs.
+ming_shi_1739::0027::1,Right to command troops,0.0,The ancestral system prohibited eunuchs from keeping or commanding troops.
+ming_shi_1739::0027::4,Right to hold office,0.0,Imperial relatives by marriage are barred from participating in government affairs.
+ming_shi_1739::0027::8,None,1.0,"Rotation between posts is a procedure, not a right to a resource."
+ming_shi_1739::0027::9,None,0.0,"Timing of transfers is a procedural rule, not a denial of right."
+ming_shi_1739::0027::18,Right to command troops,0.0,Eunuchs are forbidden from commanding troops or participating in government.
+ming_shi_1739::0028::3,Right to serve in the palace,0.0,Eunuchs barred from the Grand Secretariat without an imperial edict.
+ming_shi_1739::0028::6,Right to inherit office or rank,1.0,The She clan held the office of pacification commissioner hereditarily.
+ming_shi_1739::0028::8,Right to judge and punish,1.0,Eastern Depot officers were granted the power to arrest people.
+ming_shi_1739::0029.0.1::0,None,0.0,Limits on which specific troops a commander leads is a condition.
+ming_shi_1739::0029.0.1::3,Right to hold office,1.0,Education posts were reserved for annual tribute students.
+ming_shi_1739::0029.0.1::4,None,0.0,Geographic restriction on deployment is a condition on an existing right.
+ming_shi_1739::0029.1.0::3,Right to hold high office,0.0,Outer officials were generally barred from appointment to the Grand Secretariat.
+ming_shi_1739::0029.1.0::4,None,0.0,"Access to gazettes/memorials is a procedural detail, not a political right."
+ming_shi_1739::0029.1.1::0,None,0.0,"The effectiveness of impeachment is a political outcome, not a right."
+ming_shi_1739::0029.1.1::1,None,1.0,"Consultation on reappointment is a procedure, not a right to office."
+ming_shi_1739::0029.1.1::2,None,1.0,"Joint deliberation on transfers is a procedure, not a right."
+ming_shi_1739::0029.1.1::7,None,1.0,"Inspecting memorials is a procedural task, not a political right."
+ming_shi_1739::0030.0::3,Right to command troops,1.0,Hereditary noble ministers were granted administration of the capital garrison.
+ming_shi_1739::0030.0::5,None,1.0,Exemption from mourning leave is not a persistent political right.
+ming_shi_1739::0030.0::6,None,0.0,Denial of mourning exemption is not a denial of a political right.
+ming_shi_1739::0030.1::2,Right to command troops,0.0,Ancestral institutions explicitly bar eunuchs from commanding troops.
+ming_shi_1739::0030.1::3,None,0.0,Authority over specific ministry appointments is a procedural limitation.
+ming_shi_1739::0030.1::4,Right to hold high office,1.0,Jinshi graduates are granted exclusive access to Censorate posts.
+ming_shi_1739::0030.1::5,Right to hold high office,0.0,Juren and gongsheng are barred from reaching prominent high office.
+ming_shi_1739::0031::0,Right to hold military office,0.0,Civil officials are barred from transferring to military posts.
+ming_shi_1739::0031::2,None,0.0,Requirement for civil supervision is a procedural condition on command.
+ming_shi_1739::0031::3,Right to command troops,0.0,Subjects are strictly forbidden from maintaining private armed forces.
+ming_shi_1739::0031::4,Right to judge and punish,1.0,Commissioners granted imperial authority to execute lower-ranking officers.
+ming_shi_1739::0032.0::2,Right to hold high office,1.0,Provincial graduates were occasionally allowed to serve as grand coordinators.
+ming_shi_1739::0032.0::3,None,1.0,"Priority in appointments is a condition, not a distinct right."
+ming_shi_1739::0032.0::6,None,0.0,Limiting tactical decisions is a procedural constraint on existing authority.
+ming_shi_1739::0032.1.0.0.1::0,Right to hold office,0.0,Zhejiang natives are barred from serving in the Ministry of Revenue.
+ming_shi_1739::0033.0::0,,,
+ming_shi_1739::0033.1::1,Right to command troops,1.0,Confirms the commander's exclusive authority over troops during alerts.
+ming_shi_1739::0034::0,Right to hold high office,0.0,Hereditary nobles are barred from entering the Grand Secretariat.
+ming_shi_1739::0034::2,None,0.0,Possession of an imperial edict is a one-off procedural detail.
+ming_shi_1739::0034::4,Right to take part in state deliberation,1.0,Military commands were permitted to hear and discuss state affairs.
+ming_shi_1739::0034::9,Right to impeach and investigate officials,0.0,Jinyiwei were originally barred from investigative duties.
+ming_shi_1739::0035::3,Right to hold high office,1.0,Jinshi graduates are favored for promotion to central ministries.
+ming_shi_1739::0035::4,Right to govern,0.0,Eunuchs are prohibited from interfering in outer court government affairs.
+ming_shi_1739::0035::5,Right to hold office,1.0,Failed juren are granted the right to be appointed to office.
+ming_shi_1739::0036::1,None,1.0,Petitions to retain specific officials are one-off local favors.
+ming_shi_1739::0036::5,Right to inherit office or rank,1.0,Grants hereditary right to the magistracy of Qufu to Kong kinsmen.
+ming_shi_1739::0036::6,Right to hold office,1.0,Descendants of Yan and Mencius are granted access to office.
+ming_shi_1739::0037.0::0,None,0.0,Subordination within a hierarchy is a procedural detail of office.
+ming_shi_1739::0037.0::2,Right to hold office,0.0,Outer officials who resign for illness are barred from reappointment.
+ming_shi_1739::0037.0::3,Right to hold office,1.0,Officials on leave are eligible for reappointment to office.
+ming_shi_1739::0037.1::1,Right to hold high office,0.0,Jinshi magistrates are suppressed and denied promotion to higher office.
+ming_shi_1739::0038.1::3,Right of audience at court,0.0,Local officials are obligated to attend ritual audiences with princes.
+ming_shi_1739::0039.1::2,Right to govern,0.0,Eunuchs are barred from external affairs and official communications.
+ming_shi_1739::0039.1::12,Right to govern,0.0,Military officials are forbidden from interfering in civil administration.
+ming_shi_1739::0039.1::13,Right to hold office,0.0,Clerks and soldiers are barred from being selected for office.
+ming_shi_1739::0039.1::14,None,0.0,"Abolishing a specific post is a structural change, not a right."
+ming_shi_1739::0039.1::16,Right to judge and punish,0.0,Judicial officials are barred from making arrests on their own authority.
+ming_shi_1739::0039.1::18,None,1.0,"One-off rank increases and gifts are favors, not persistent rights."
+ming_shi_1739::0039.1::20,Right to address the throne,1.0,Commoners and officials are granted the right to criticize government.
+ming_shi_1739::0039.1::25,Right to inherit office or rank,1.0,Physicians and astronomers are granted hereditary rights to their offices.
+ming_shi_1739::0040::0,Right to govern,0.0,Eunuchs are prohibited from interfering in government administration.
+ming_shi_1739::0040::1,Right to take part in state deliberation,0.0,Empresses and consorts were strictly barred from participating in any policy decisions.
+ming_shi_1739::0040::4,Right to command troops,0.0,Imperial relatives by marriage were forbidden from administering military government.
+ming_shi_1739::0040::17,Right to inherit office or rank,0.0,Hereditary military posts for imperial relatives were abolished by Emperor Shizong.
+ming_shi_1739::0041::0,Right to take part in state deliberation,0.0,Eunuchs were forbidden from interfering in government affairs under penalty of death.
+ming_shi_1739::0041::1,Right to hold high office,0.0,Eunuchs were barred from external titles and ranks exceeding the fourth rank.
+ming_shi_1739::0041::5,Right to command troops,1.0,Eunuchs gained powers to command expeditions and supervise armies during Yongle period.
+ming_shi_1739::0043::0,Right to inherit office or rank,1.0,Calendar officials held their occupations as hereditary positions by Ming system.
+ming_shi_1739::0043::1,None,1.0,This is a procedural requirement for court confirmation of a right held.
+ming_shi_1739::0043::4,Right to hold high office,0.0,Native officials were barred from being granted provincial-level ranks.
+ming_shi_1739::0043::5,Right to impeach and investigate officials,0.0,Native officials were never authorized to conduct official inspection tours.
+ming_shi_1739::0043::10,None,1.0,Tribute frequency and obligations are excluded from the list of rights.
+ming_shi_1739::0044::1,Right to hold office,1.0,Native officials were eligible for appointment to local offices below prefecture level.
+ming_shi_1739::0045::3,None,1.0,Tribute frequency is excluded from the list of rights.
+ming_shi_1739::0045::6,Right to inherit office or rank,1.0,Native officials of Taiping were granted hereditary posts in early Ming.
+ming_shi_1739::0046::6,Right to a noble title,0.0,Second sons were barred from royal succession to maintain seniority order.
+ming_shi_1739::0047::4,Right to hold high office,0.0,People of Jiangxi were barred from serving in capital posts as punishment.
+ming_shi_1739::0047::5,None,0.0,Tribute mission details and envoy quotas are excluded from rights.
+ming_shi_1739::0047::6,None,1.0,Tribute mission frequency and procedures are excluded from rights.
+ming_shi_1739::0047::10,None,0.0,Tribute mission frequency and envoy quotas are excluded from rights.
+ming_shi_1739::0047::13,None,1.0,Tribute mission frequency is excluded from rights.
+ming_shi_1739::0048::0,Right to inherit office or rank,1.0,Tibetan chiefs were granted hereditary military offices and succession.
+ming_shi_1739::0048::1,Right to inherit office or rank,1.0,Native officials in western guards were ordered to hold posts hereditarily.
+ming_shi_1739::0048::2,Right to inherit office or rank,1.0,Regional commanders and below in Tibet were granted hereditary office.
+ming_shi_1739::0048::6,None,1.0,Tribute access and ceremonial rewards are excluded from rights.
+ming_shi_1739::0048::9,None,1.0,Tribute frequency and clan quotas are excluded from rights.
+ming_shi_1739::0048::11,None,0.0,Limits on tribute mission personnel are excluded from rights.
+ming_shi_1739::0048::12,None,1.0,Tribute frequency and envoy quotas are excluded from rights.
+ming_shi_1739::0048::15,Right to hold office,0.0,Semu people were restricted from being the exclusive group for interpreter posts.
+ming_shi_1739::0048::19,None,1.0,Tribute frequency and one-off grants of seals are excluded from rights.
+ming_shi_1739::0049::3,Right to govern,0.0,Imperial princes were barred from exercising command over civil and military officials.
+ming_shi_1739::0053::5,Right to a noble title,1.0,The eldest legitimate son of a prince has a right to heirship.
+ming_shi_1739::0053::6,Right to a noble title,1.0,Other sons of princes are entitled to be enfeoffed as commandery princes.
+ming_shi_1739::0054::16,Right to take part in state deliberation,1.0,The crown prince was granted authority to decide on urgent military matters.
+ming_shi_1739::0054::17,Right to judge and punish,1.0,The imperial grandson was authorized to handle minor judicial cases.
+ming_shi_1739::0056::15,Right to hold high office,0.0,Non-jinshi degree holders were barred from Hanlin and the Grand Secretariat.
+ming_shi_1739::0056::16,Right to impeach and investigate officials,0.0,Non-jinshi capital officials were ineligible for selection as censors.
+ming_shi_1739::0056::17,None,0.0,A condition limiting where an official serves is not a denial.
+ming_shi_1739::0056::18,Right to hold office,0.0,People of Yuyao were barred from being selected as capital officials.
+ming_shi_1739::0056::24,Right to inherit office or rank,0.0,Collateral branches without merit were barred from inheriting military office.
+ming_shi_1739::0056::25,Right to inherit office or rank,1.0,Jinyiwei officers held a unique right to hereditary succession of their posts.
+ming_shi_1739::0056::29,Right to office for one's son (yin),1.0,Grants hereditary official privilege to sons of high-ranking capital officials.
+ming_shi_1739::0057::0,Right to impeach and investigate officials,0.0,Bars clan members of senior ministers from serving as censors.
+ming_shi_1739::0057::1,None,0.0,Restriction on transfer location is a condition on an existing right.
+ming_shi_1739::0057::2,Right to serve in the palace,0.0,Bars royal in-laws from being appointed to inner court posts.
+ming_shi_1739::0057::11,None,0.0,Restriction on serving in a specific ministry is a condition.
+ming_shi_1739::0057::17,Right to inherit office or rank,1.0,Confirms inheritance and replacement rights for nine grades of military office.
+ming_shi_1739::0057::18,Right to inherit office or rank,0.0,Bars promoted or exam-entry officers from transmitting office hereditarily.
+ming_shi_1739::0057::20,Right to inherit office or rank,1.0,Confirms right of native chieftain kin to succeed to office.
+ming_shi_1739::0057::25,Right to take part in state deliberation,1.0,Grants censors the right to participate in great policy deliberations.
+ming_shi_1739::0057::37,Right to govern,0.0,Explicitly forbids palace eunuchs from interfering in government affairs.
+ming_shi_1739::0058::21,Right to judge and punish,1.0,Grants village elders authority to settle local disputes.
+ming_shi_1739::0058::24,None,0.0,Retirement age is a condition on the right to hold office.
+ming_shi_1739::0059::42,None,0.0,"Duty to follow tax quotas is an obligation, not a right."
+ming_shi_1739::0060::10,Right to command troops,1.0,Powerful nobles exercise persistent control over hidden military personnel.
+ming_shi_1739::0060::17,None,1.0,Duty to undertake water works is an administrative obligation.
+ming_shi_1739::0061::10,Right to hold military office,1.0,Maintains eligibility for office and promotion despite criminal exile.
+ming_shi_1739::0062::25,Right to hold office,0.0,Bars eunuchs from participating in government or holding civil office.
+ming_shilu_compiled_reign_by_reign_14181630s::0000::5,Right to hold office,1.0,"Exempts imperial kin from purges, confirming their right to office."
+ming_shilu_compiled_reign_by_reign_14181630s::0000::6,Right to impeach and investigate officials,1.0,Confirms the right of censors to impeach corrupt officials.
+ming_shilu_compiled_reign_by_reign_14181630s::0000::8,Right to hold office,0.0,Abolishes and recalls eunuchs from various warehouse and estate posts.
+ming_shilu_compiled_reign_by_reign_14181630s::0000::9,Right to hold military office,0.0,Abolishes eunuch garrison and defense posts in frontiers and passes.
+ming_shilu_compiled_reign_by_reign_14181630s::0000::26,Right to address the throne,1.0,Permits all subjects to speak frankly about government successes and failures.
+ming_shilu_compiled_reign_by_reign_14181630s::0000::28,Right to hold high office,0.0,Bars civil officials with royal consort relatives from capital office.
+ming_shilu_compiled_reign_by_reign_14181630s::0000::29,Right to command troops,0.0,"Places eunuch guards under military control, denying independent authority."
+ming_shilu_compiled_reign_by_reign_14181630s::0000::31,Right to inherit office or rank,1.0,Allows descendants of military officers to petition for inheritance.
+ming_shilu_compiled_reign_by_reign_14181630s::0000::32,None,1.0,Right to request a transfer is a procedural detail.
+ming_shilu_compiled_reign_by_reign_14181630s::0000::37,Right to hold clerical office,0.0,Dismisses extra clerks and interpreters from their posts.
+ming_shilu_compiled_reign_by_reign_14181630s::0000::39,Right to hold office,0.0,Recalls eunuch tax commissioners and bars their future appointment.
+ming_shilu_compiled_reign_by_reign_14181630s::0001::0,Right to govern,0.0,Bars eunuchs guarding pearl pools from managing local affairs.
+ming_shilu_compiled_reign_by_reign_14181630s::0001::5,Right to hold office,0.0,Abolishes the post of tax-collecting eunuch entirely.
+ming_shilu_compiled_reign_by_reign_14181630s::0001::8,None,0.0,A quota on the number of staff is a procedural limit.
+ming_shilu_compiled_reign_by_reign_14181630s::0001::13,Right to hold office,0.0,Revokes offices obtained through irregular transmission or request.
+ming_shilu_compiled_reign_by_reign_14181630s::0001::21,Right to govern,0.0,Removes eunuch authority over military and civil administration in Yunnan.
+ming_shilu_compiled_reign_by_reign_14181630s::0002::13,Right to a noble title,0.0,Bars collateral agnates from inheriting princely titles.
+ming_shilu_compiled_reign_by_reign_14181630s::0002::14,None,1.0,Ordinary promotion within a career is not a specific right.
+ming_shilu_compiled_reign_by_reign_14181630s::0002::15,None,0.0,Timing of transfers and evaluations are procedural conditions.
+ming_shilu_compiled_reign_by_reign_14181630s::0002::20,Right to inherit office or rank,1.0,Allows sons to replace sick or old fathers in office.
+ming_shilu_compiled_reign_by_reign_14181630s::0002::21,Right to inherit office or rank,1.0,Confirms inheritance rights for heirs of demoted officers in original guards.
+ming_shilu_compiled_reign_by_reign_14181630s::0003::0,Right to address the throne,0.0,Bars imperial clansmen from submitting private memorials to the capital.
+ming_shilu_compiled_reign_by_reign_14181630s::0003::10,Right to hold office,1.0,Grants astronomy students the right to fill official observatory vacancies.
+ming_shilu_compiled_reign_by_reign_14181630s::0003::11,None,0.0,Rule triggered by an act (investigation of specific past promotions).
+ming_shilu_compiled_reign_by_reign_14181630s::0004::21,Right to hold high office,1.0,Confirms jinshi degree holders are preferred for high court posts.
+ming_shilu_compiled_reign_by_reign_14181630s::0004::22,Right to hold high office,0.0,Bars non-jinshi officials from rising above vice-chief rank.
+ming_shilu_compiled_reign_by_reign_14181630s::0004::24,Right to inherit office or rank,1.0,Grants hereditary privileges to the descendants of deceased tutors.
+ming_shilu_compiled_reign_by_reign_14181630s::0005::5,Right to impeach and investigate officials,1.0,Confirms censors' right to speak frankly and impeach officials.
+ming_shilu_compiled_reign_by_reign_14181630s::0005::6,None,0.0,Condition on a right: limits where mourning occurs and bars lobbying.
+ming_shilu_compiled_reign_by_reign_14181630s::0005::9,None,0.0,Condition on a right: retirement age and dismissal for illness/merit.
+ming_shilu_compiled_reign_by_reign_14181630s::0006::13,Right to inherit office or rank,1.0,Allows descendants to inherit military office in their original guard.
+ming_shilu_compiled_reign_by_reign_14181630s::0006::16,None,0.0,Procedure for merging or abolishing redundant posts.
+ming_shilu_compiled_reign_by_reign_14181630s::0006::24,Right to hold office,1.0,Makes education officials eligible for promotion to surveillance posts.
+ming_shilu_compiled_reign_by_reign_14181630s::0006::29,Right to address the throne,1.0,Permits soldiers and commoners to speak directly about grievances.
+ming_shilu_compiled_reign_by_reign_14181630s::0007::7,Right to address the throne,1.0,Allows all groups to petition the throne without fear of punishment.
+ming_shilu_compiled_reign_by_reign_14181630s::0009::10,None,0.0,Condition on a right: limits where officials may go during service.
+ming_shilu_compiled_reign_by_reign_14181630s::0010::1,Right to command troops,0.0,Explicitly bars eunuchs from interfering in troop deployment or command.
+ming_shilu_compiled_reign_by_reign_14181630s::0010::2,None,0.0,Condition on a right: limits travel to court for specific ceremonies.
+ming_shilu_compiled_reign_by_reign_14181630s::0010::3,None,0.0,Condition on a right: sets retirement age at seventy.
+ming_shilu_compiled_reign_by_reign_14181630s::0010::6,None,0.0,Condition on a right: retirement for age or infirmity.
+ming_shilu_compiled_reign_by_reign_14181630s::0010::15,Right to hold office,1.0,Confirms eligibility of virtuous elders for the post of village elder.
+ming_shilu_compiled_reign_by_reign_14181630s::0010::19,Right to address the throne,1.0,Reaffirms right of soldiers and commoners to submit policy proposals.
+ming_shilu_compiled_reign_by_reign_14181630s::0010::27,Right to office for one's son (yin),1.0,Allows a son to take over the post of an ill father.
+ming_shilu_compiled_reign_by_reign_14181630s::0010::29,None,0.0,One-off favor or temporary suspension of labor for mausoleum construction.
+ming_shilu_compiled_reign_by_reign_14181630s::0010::33,None,0.0,Procedure/restriction on how tax collection duties are performed.
+ming_shilu_compiled_reign_by_reign_14181630s::0010::34,Right to hold office,1.0,Establishes recruitment of bowmen by local government.
+ming_shilu_compiled_reign_by_reign_14181630s::0010::37,None,0.0,Restriction on tribute missions and offerings.
+ming_shilu_compiled_reign_by_reign_14181630s::0011::10,None,0.0,Exemption from private labor; bars eunuchs from using guards privately.
+ming_shilu_compiled_reign_by_reign_14181630s::0011::26,None,0.0,Condition on a right: limits attendance at specific court ceremonies.
+ming_shilu_compiled_reign_by_reign_14181630s::0011::32,None,0.0,"Condition on a right: retirement for age, illness, or weakness."
+ming_shilu_compiled_reign_by_reign_14181630s::0011::42,None,0.0,Exemption from private labor; bars officers from using soldiers privately.
+ming_shilu_compiled_reign_by_reign_14181630s::0011::51,Right to inherit office or rank,0.0,Denies hereditary status to the office held by native officials.
+ming_shilu_compiled_reign_by_reign_14181630s::0011::54,None,0.0,Vague instruction on the quality of personnel selection.
+ming_shilu_compiled_reign_by_reign_14181630s::0012::14,Right to inherit office or rank,1.0,Grants hereditary titles and stipends to descendants of merit officials.
+ming_shilu_compiled_reign_by_reign_14181630s::0012::18,Right to hold clerical office,1.0,Defines eligibility for military households to supply a clerk.
+ming_shilu_compiled_reign_by_reign_14181630s::0013.1.0::3,Right to hold military office,1.0,Allows military officers to keep posts after redeeming crimes.
+ming_shilu_compiled_reign_by_reign_14181630s::0013.1.0::4,None,0.0,Rule triggered by an act (crime).
+ming_shilu_compiled_reign_by_reign_14181630s::0013.1.1::3,Right to inherit office or rank,1.0,Grants hereditary ranks to Mongol officials in Ming service.
+ming_shilu_compiled_reign_by_reign_14181630s::0013.1.1::20,None,0.0,Condition on a right: dismissal for age or illness.
+ming_shilu_compiled_reign_by_reign_14181630s::0013::6,None,0.0,Procedure: requires review of orders transmitted by eunuchs.
+ming_shilu_compiled_reign_by_reign_14181630s::0013::19,Right to inherit office or rank,1.0,Confirms hereditary ranks for Tatar officials as a frontier buffer.
+ming_shilu_compiled_reign_by_reign_14181630s::0014::36,Right to hold office,1.0,Defines eligibility for the post of grain captain based on property.
+ming_shilu_compiled_reign_by_reign_14181630s::0014::48,Right to inherit office or rank,1.0,Confirms the right of a legitimate son to inherit military office.
+ming_shilu_compiled_reign_by_reign_14181630s::0016::17,None,1.0,Training is a duty/condition for those already due to inherit.
+ming_shilu_compiled_reign_by_reign_14181630s::0016::29,None,1.0,Military training is a duty/obligation for nobles.
+ming_shilu_compiled_reign_by_reign_14181630s::0016::31,None,0.0,Dismissal for unfitness or age is a passing state or act.
+ming_shilu_compiled_reign_by_reign_14181630s::0016::44,None,0.0,Retirement age is a condition on a right already held.
+ming_shilu_compiled_reign_by_reign_14181630s::0017::3,None,0.0,Bar on specific task (granary supervision) is not a right denial.
+ming_shilu_compiled_reign_by_reign_14181630s::0017::5,Right to judge and punish,1.0,Village elders are granted authority to decide small lawsuits.
+ming_shilu_compiled_reign_by_reign_14181630s::0017::9,Right to self-rule,1.0,Descendants of native officials are granted hereditary native offices.
+ming_shilu_compiled_reign_by_reign_14181630s::0017::11,Right to inherit office or rank,1.0,Sons and brothers are ordered to inherit military posts.
+ming_shilu_compiled_reign_by_reign_14181630s::0018::21,None,0.0,Restriction on leaving post is a condition of service.
+ming_shilu_compiled_reign_by_reign_14181630s::0018::35,None,1.0,"Probation is a procedure for appointment, not a right denial."
+ming_shilu_compiled_reign_by_reign_14181630s::0018::51,None,0.0,Maintaining dikes is a duty/obligation of office.
+ming_shilu_compiled_reign_by_reign_14181630s::0019::12,None,1.0,Exemption from extra assignments is not a listed right.
+ming_shilu_compiled_reign_by_reign_14181630s::0019::13,None,1.0,Exemption from extra assignments is not a listed right.
+ming_shilu_compiled_reign_by_reign_14181630s::0020::2,None,0.0,Dismissal for illness or incompetence is a passing state/act.
+ming_shilu_compiled_reign_by_reign_14181630s::0020::9,None,0.0,Bar on personal military retainers is not a listed right.
+ming_shilu_compiled_reign_by_reign_14181630s::0020::12,None,0.0,Requirement to report back is a procedure for judicial influence.
+ming_shilu_compiled_reign_by_reign_14181630s::0021::29,Right to an estate or stipend,1.0,Young heirs are granted the right to receive a salary.
+ming_shilu_compiled_reign_by_reign_14181630s::0021::30,Right to inherit office or rank,1.0,Sons and grandsons replace old or ill military officers.
+ming_shilu_compiled_reign_by_reign_14181630s::0022::4,Right to sit the examinations,1.0,Military conscripts are permitted to be examined for office.
+ming_shilu_compiled_reign_by_reign_14181630s::0023::3,Right to inherit office or rank,0.0,Non-hereditary commandants are barred from passing posts to heirs.
+ming_shilu_compiled_reign_by_reign_14181630s::0023::6,Right of audience at court,1.0,Uriangkhai guards are permitted to come to court.
+ming_shilu_compiled_reign_by_reign_14181630s::0024.0::8,None,0.0,Age limit on command is a condition on a right.
+ming_shilu_compiled_reign_by_reign_14181630s::0024.0::11,Right to hold office,1.0,Talented sons of criminals are permitted appointment to office.
+ming_shilu_compiled_reign_by_reign_14181630s::0024.0::17,Right to an estate or stipend,1.0,Sons of commanders are granted the right to receive salary.
+ming_shilu_compiled_reign_by_reign_14181630s::0024.0::21,None,1.0,Military training is a duty/obligation for hereditary nobles.
+ming_shilu_compiled_reign_by_reign_14181630s::0024.1::7,Right to hold office,1.0,Submitted native officials are granted residence and office in capital.
+ming_shilu_compiled_reign_by_reign_14181630s::0024.1::18,None,0.0,Referral of lawsuits is a procedure for judicial authority.
+ming_shilu_compiled_reign_by_reign_14181630s::0024.1::19,None,0.0,Requirement to memorialize is a procedure for judicial authority.
+ming_shilu_compiled_reign_by_reign_14181630s::0024::8,None,0.0,Age limit on command is a condition on a right.
+ming_shilu_compiled_reign_by_reign_14181630s::0024::11,Right to hold office,1.0,Descendants of pardoned criminals are eligible for appointment.
+ming_shilu_compiled_reign_by_reign_14181630s::0024::12,Right to hold office,0.0,Descendants of rebels are barred from selection and appointment.
+ming_shilu_compiled_reign_by_reign_14181630s::0024::26,Right to hold office,1.0,Submitted Annamite officials are granted residence and office.
+ming_shilu_compiled_reign_by_reign_14181630s::0024::35,Right to command troops,0.0,Eunuchs are barred from frontier command and using soldiers.
+ming_shilu_compiled_reign_by_reign_14181630s::0026::14,None,0.0,Dismissal of redundant officials is not a right denial.
+ming_shilu_compiled_reign_by_reign_14181630s::0028.0.0::12,Right to inherit office or rank,1.0,Sons of deceased commanders are ordered to inherit posts.
+ming_shilu_compiled_reign_by_reign_14181630s::0028.0.1::2,Right to inherit office or rank,1.0,Sons of deceased assistant commanders inherit their posts.
+ming_shilu_compiled_reign_by_reign_14181630s::0028.1::7,None,0.0,Requirement to await orders for audience is a procedure.
+ming_shilu_compiled_reign_by_reign_14181630s::0028::9,Right to inherit office or rank,1.0,Sons and nephews are ordered to inherit military offices.
+ming_shilu_compiled_reign_by_reign_14181630s::0028::10,Right to inherit office or rank,1.0,Son of surrendered Mongol officer inherits office and salary.
+ming_shilu_compiled_reign_by_reign_14181630s::0030::0,Right to impeach and investigate officials,0.0,Clerks are barred from being appointed to censorial offices.
+ming_shilu_compiled_reign_by_reign_14181630s::0031::5,Right to inherit office or rank,1.0,Heirs of campaign martyrs may inherit military office and full salary.
+ming_shilu_compiled_reign_by_reign_14181630s::0031::8,Right to govern,0.0,Eunuchs are strictly prohibited from interfering in administrative office affairs.
+ming_shilu_compiled_reign_by_reign_14181630s::0031::9,Right to hold office,1.0,Idle Mongol officials are employed to teach horse husbandry to people.
+ming_shilu_compiled_reign_by_reign_14181630s::0031::11,Right to inherit office or rank,1.0,Sons of military officers with merit are entitled to inherit office.
+ming_shilu_compiled_reign_by_reign_14181630s::0032::5,Right to hold office,1.0,Native officials are permitted to hold posts below the prefectural level.
+ming_shilu_compiled_reign_by_reign_14181630s::0032::8,Right to inherit office or rank,1.0,Heirs failing tests may still inherit office at half salary.
+ming_shilu_compiled_reign_by_reign_14181630s::0035.0.1::0,None,1.0,"Rule concerns troop quotas and unit transfers, not a general right."
+ming_shilu_compiled_reign_by_reign_14181630s::0035.0::5,None,1.0,"Triennial court attendance is a duty, not a right."
+ming_shilu_compiled_reign_by_reign_14181630s::0035.1::9,Right to inherit office or rank,1.0,Physical defects do not bar military heirs from inheriting office and salary.
+ming_shilu_compiled_reign_by_reign_14181630s::0035::0,None,1.0,"Triennial court attendance is a duty, not a right."
+ming_shilu_compiled_reign_by_reign_14181630s::0038::4,Right to inherit office or rank,0.0,Adopted sons and sons-in-law are barred from inheriting military office.
+ming_shilu_compiled_reign_by_reign_14181630s::0039::4,Right to govern,1.0,Frontier generals are granted discretionary authority to act before reporting.
+ming_shilu_compiled_reign_by_reign_14181630s::0039::8,Right to command troops,0.0,Young officers must share management with an experienced co-manager.
+ming_shilu_compiled_reign_by_reign_14181630s::0039::13,None,1.0,"Provision of clerical staff is an administrative procedure, not a right."
+ming_shilu_compiled_reign_by_reign_14181630s::0040::3,None,0.0,Exemption from court audience is a procedural relief from duty.
+ming_shilu_compiled_reign_by_reign_14181630s::0040::15,Right to govern,0.0,Princely staff are barred from issuing orders outside their fief.
+ming_shilu_compiled_reign_by_reign_14181630s::0040::17,Right to govern,0.0,Princely households are denied control over city gate security.
+ming_shilu_compiled_reign_by_reign_14181630s::0040::23,Right to judge and punish,1.0,Village elders are authorized to adjudicate minor civil and land disputes.
+ming_shilu_compiled_reign_by_reign_14181630s::0041::5,None,1.0,"Tribute frequency is a procedural detail, not a right."
+ming_shilu_compiled_reign_by_reign_14181630s::0042.0::4,None,0.0,Condition on court attendance is not a denial of a right.
+ming_shilu_compiled_reign_by_reign_14181630s::0043.0::4,Right to hold office,1.0,Annam officials are confirmed in their existing posts and service.
+ming_shilu_compiled_reign_by_reign_14181630s::0043.0::7,None,1.0,"Exemption from evaluation is a procedural detail, not a right."
+ming_shilu_compiled_reign_by_reign_14181630s::0044::8,None,0.0,"Rule concerns administrative hierarchy and obedience, not a specific right."
+ming_shilu_compiled_reign_by_reign_14181630s::0045::15,Right to hold office,1.0,Officials rejected by the previous reign are restored to their posts.
+ming_shilu_compiled_reign_by_reign_14181630s::0046::0,None,0.0,"Geographic restriction on a specific ministry is a condition, not denial."
+ming_shilu_compiled_reign_by_reign_14181630s::0046::1,Right to impeach and investigate officials,0.0,Clerks are barred from appointment to the censorate.
+ming_shilu_compiled_reign_by_reign_14181630s::0046::4,Right to an estate or stipend,1.0,Former Yuan officials receive salary and rank without active duties.
+ming_shilu_compiled_reign_by_reign_14181630s::0049.1::7,Right to inherit office or rank,1.0,Sons of deceased military officers inherit their father's original posts.
+qingbai_leichao_1917::0012.1::0,Right to hold office,1.0,Confucius's descendants are eligible for appointment as Qufu county magistrate.
+qingbai_leichao_1917::0012.1::1,Right to command troops,1.0,High nobles and commissioners are appointed as seal-holding regional commanders.
+qingbai_leichao_1917::0013::0,Right to inherit office or rank,1.0,Native chieftain offices are established as hereditary positions.
+qingbai_leichao_1917::0013::1,Right to impeach and investigate officials,1.0,Touring censors are permitted to impeach high-ranking provincial governors.
+qingbai_leichao_1917::0013::2,Right to impeach and investigate officials,1.0,Provincial governors are permitted to impeach incompetent touring censors.
+qingbai_leichao_1917::0017::0,None,0.0,Restriction on serving in home province is a condition on office.
+qingbai_leichao_1917::0017::1,Right to self-rule,1.0,Miao chieftains are granted hereditary office and autonomous power.
+qingbai_leichao_1917::0017::3,Right to self-rule,0.0,Tibetan tribes are kept divided to prevent unified political authority.
+qingbai_leichao_1917::0017::4,Right to serve in the palace,1.0,Taoist priests are appointed as music officials in the imperial court.
+qingbai_leichao_1917::0047::1,Right to take part in state deliberation,1.0,Grand secretaries and eunuchs share in the exercise of imperial power.
+songchuang_mengyu_zhang_han_1593::0001::2,Right to hold high office,0.0,Purchased clerks are barred from promotion to principal official posts.
+songchuang_mengyu_zhang_han_1593::0001::6,None,1.0,"Rule specifies where education officials serve; a condition, not a right."
+songchuang_mengyu_zhang_han_1593::0001::7,None,1.0,Rule is a condition on where officials may serve.
+wang_wenke_gong_ji_early_16th_century::0001::1,Right to hold high office,1.0,Jinshi degree holders are the primary group selected for high offices.
+wang_wenke_gong_ji_early_16th_century::0001::2,Right to hold high office,0.0,Non-jinshi are barred from the regular path to high office.
+wang_wenke_gong_ji_early_16th_century::0003.0.0::4,Right to inherit office or rank,1.0,Direct descendants of merit founders are permitted to inherit military titles.
+wang_wenke_gong_ji_early_16th_century::0003.0.0::5,Right to inherit office or rank,0.0,Relatives outside the direct merit line are barred from inheritance.
+wang_wenke_gong_ji_early_16th_century::0003.0.1::4,None,0.0,"Rule describes a specific individual's lack of support, not general right."
+wang_wenke_gong_ji_early_16th_century::0003.1::1,Right to address the throne,1.0,Remonstrance officials were granted the right to speak their minds fully.
+wang_wenke_gong_ji_early_16th_century::0003.1::2,Right to address the throne,0.0,Probationary censors were barred from speaking on affairs immediately.
+wang_wenke_gong_ji_early_16th_century::0003.1::3,Right to impeach and investigate officials,1.0,Censors are allowed to report and impeach based on hearsay.
+wang_wenke_gong_ji_early_16th_century::0003.1::5,Right to inherit office or rank,0.0,Collateral branches are barred from inheriting military noble titles.
+wang_wenke_gong_ji_early_16th_century::0004::0,Right to hold high office,0.0,Rule cites a saying barring Southerners from the chancellorship.
+wang_wenke_gong_ji_early_16th_century::0004::5,Right to govern,1.0,Wealthy households were appointed to govern and collect taxes.
+wang_wenke_gong_ji_early_16th_century::0004::11,Right of audience at court,0.0,Historians are barred from the emperor's presence and current deliberations.
+wanli_wugong_lu_1612::0000::0,None,1.0,Tribute mission frequency and certificate counts are excluded.
+wanli_wugong_lu_1612::0000::1,None,1.0,Tribute mission frequency and certificate counts are excluded.
+xicun_ji_before_1496::0000.1::8,Right to inherit office or rank,1.0,Tax captain posts are filled hereditarily by fathers and sons.
+xicun_ji_before_1496::0002::4,None,0.0,Mandatory retirement age is a condition on an existing right.
+xiyuan_zaji_xu_xian_16th_c::0000::0,Right to hold military office,1.0,Descendants of founding officials are appointed to guard commander posts.
+xiyuan_zaji_xu_xian_16th_c::0000::3,Right to govern,0.0,Provincial garrison eunuch posts and their authority were abolished.
+xiyuan_zaji_xu_xian_16th_c::0000::4,Right to address the throne,0.0,Eunuchs in the Directorate of Ceremonial are barred from memorials.
+xiyuan_zaji_xu_xian_16th_c::0000::7,Right to hold high office,1.0,Hanlin officials are the exclusive group eligible for the Grand Secretariat.
+xiyuan_zaji_xu_xian_16th_c::0000::11,Right to hold office,1.0,Daoist priests were granted high official ranks.

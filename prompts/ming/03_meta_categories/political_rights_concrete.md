@@ -20,22 +20,39 @@ persistent (once gained or lost, it holds for a long part of a person's life). F
 
 ## Rights
 
+Office and careers
 - **Right to hold office**: be appointed to or keep a civil post, at any level.
 - **Right to hold high office**: be appointed or promoted to high posts (capital ministries, Hanlin, censorate,
   grand secretariat, rank 4 and above). A rule that bars promotion beyond a level denies this right; ordinary
   promotion within a career with no named level is "None".
 - **Right to hold clerical office**: be eligible to serve as a clerk or functionary.
-- **Right to pass office or rank to heirs**: inherit a post or rank, or have a son or kin given office or rank
-  through one's own rank (yin).
-- **Right to a noble title**: be enfeoffed, hold or inherit a noble, princely or heir title with its seal, estate
-  or stipend.
-- **Right to military office and command**: be appointed to a military post, command or keep troops.
-- **Right to govern**: govern people, issue orders, levy taxes or labour, take part in state affairs or policy
-  deliberation, act as regent.
-- **Right to judge and discipline**: hear cases, arrest, judge or punish others, impeach or investigate officials.
-- **Right to address the throne**: submit memorials or petitions, attend court audiences, speak before the emperor.
-- **Right to sit the examinations**: sit the civil or military examinations, or receive an examination quota.
+- **Right to recommend others for office**: sponsor, recommend or nominate candidates for posts.
+- **Right to serve in the palace**: hold a post or service inside the palace or the imperial household.
+
+Education and examinations
+- **Right to enter a government school**: be admitted to a county or prefectural school or the National University.
+- **Right to sit the examinations**: sit the civil or military examinations.
+- **Right to a degree or examination quota**: receive a degree, a pass, or a reserved share of the examination quota.
+
+Inheritance and titles
+- **Right to inherit office or rank**: succeed to a father's or relative's post or rank.
+- **Right to office for one's son (yin)**: a son or kin gets office, rank or a school place through one's own rank.
+- **Right to a noble title**: be enfeoffed, hold or inherit a noble, princely or heir title and its seal.
+- **Right to an estate or stipend**: receive the fief, land grant, annual stipend or salary attached to a title or status.
+- **Right to honorary titles for one's family**: patents and honorary ranks conferred on one's parents, wife or ancestors.
+
+Command and authority
+- **Right to hold military office**: be appointed to a military post.
+- **Right to command troops**: lead, command or keep armed forces.
+- **Right to govern**: govern people, issue orders, levy taxes or labour, administer a territory or an agency.
+- **Right to take part in state deliberation**: join court debates, policy deliberation, or act as regent.
+- **Right to judge and punish**: hear cases, arrest, judge or punish others.
+- **Right to impeach and investigate officials**: impeach, investigate, inspect or evaluate officials.
 - **Right to self-rule**: rule one's own people or territory (native chieftains, tribes).
+
+Voice before the throne
+- **Right to address the throne**: submit memorials or petitions, speak on state affairs.
+- **Right of audience at court**: attend court, be received by the emperor or empress.
 
 ## Answer
 
