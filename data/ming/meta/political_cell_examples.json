@@ -1,0 +1,938 @@
+[
+ {
+  "meta_group":"Artisan-household man",
+  "right":"Memorialize",
+  "label":"✓ (2\/0)",
+  "example":"Commoners and artisans may petition on policy: “Item: government students are absolutely not permitted to submit proposals on any military or civilian benefits and harms. If there are any matters of military or civilian benefit or harm, the responsible officials, worthy men in the countryside, ambitious strong men, plain farmers, merchants, and artisans may all speak of them; others must not obstruct them, but government students alone are not permitted.” (Libu zhigao (1602))"
+ },
+ {
+  "meta_group":"Artisan-household man",
+  "right":"Office",
+  "label":"X (0\/1)",
+  "example":"Irregular promotions since 1506 revoked: “Recently, in obedience to the clear edict, all craftsmen and service personnel and all officials promoted by transmission or request since the first year of Zhengde have been abolished.” (Ming shilu (compiled reign by reign, 1418–1630s))"
+ },
+ {
+  "meta_group":"Artisan-household man",
+  "right":"Promotion",
+  "label":"X (0\/1)",
+  "example":"Craft-background officials wait nine years for promotion: “The rest, who enter by precedent or by craft and artisan backgrounds, must wait until they have passed the nine-year general evaluation and are judged competent before they may be considered for promotion.” (Ming shilu (compiled reign by reign, 1418–1630s))"
+ },
+ {
+  "meta_group":"Buddhist or Daoist clergy",
+  "right":"Clerical post",
+  "label":"X (0\/1)",
+  "example":"Laicized clergy barred from clerk service: “Laicized Buddhist and Daoist clergy who seek to fill clerk service are to be dismissed and returned to commoner status.” (Da Ming huidian (1509; rev. 1587))"
+ },
+ {
+  "meta_group":"Buddhist or Daoist clergy",
+  "right":"Office",
+  "label":"✓ (1\/1)",
+  "example":"Taoist priests allowed as court musicians: “At the beginning of the dynasty, following the Ming precedent, Taoist priests were used to fill the post of music officials in the Court of Imperial Sacrifices.” (Qingbai leichao (1917))"
+ },
+ {
+  "meta_group":"Buddhist or Daoist clergy",
+  "right":"Promotion",
+  "label":"✓ (1\/0)",
+  "example":"Daoist priests given top official rank: “At first Shao Zhenren was employed, then Tao Zhenren; both were given the highest official rank. Empress and concubines and below followed in Daoist ritual dress.” (Xiyuan zaji (Xu Xian) (16th c.))"
+ },
+ {
+  "meta_group":"Buddhist or Daoist clergy",
+  "right":"Tribute access",
+  "label":"X (0\/5)",
+  "example":"Only 150 Jinchuan monks enter capital: “Only Laka and one hundred fifty others are ordered to enter the capital; the remaining four hundred are to stay at the border awaiting orders.” (Libu zhigao (1602))"
+ },
+ {
+  "meta_group":"Censor",
+  "right":"Administrative authority",
+  "label":"✓ (4\/0)",
+  "example":"Censor transfers need joint deliberation: “By precedent, annual transfers of censors were deliberated jointly by the Ministry of Personnel and the Censorate.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Censor",
+  "right":"Censorial authority",
+  "label":"✓ (7\/2)",
+  "example":"Censors may report on hearsay: “If censors were to speak on affairs only after the matter had been exposed, then what use are censors?” (Wang Wenke gong ji (early 16th century))"
+ },
+ {
+  "meta_group":"Censor",
+  "right":"Court deliberation",
+  "label":"✓ (2\/0)",
+  "example":"Censors may speak frankly and deliberate great policy: “On any gain or loss in government affairs, or any benefit or harm to soldiers and commoners, they could all speak frankly without evasion. In great affairs they gathered at the palace court to participate in deliberation.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Censor",
+  "right":"Judicial authority",
+  "label":"X (0\/1)",
+  "example":"Censors must memorialize high-ranking cases: “If a case involves military officers, civil officials of the fifth rank or above, or matters that ought to be memorialized, then memorialize for decision, and still report to the Censorate according to precedent.” (Ming shilu (compiled reign by reign, 1418–1630s))"
+ },
+ {
+  "meta_group":"Censor",
+  "right":"Memorialize",
+  "label":"✓ (3\/2)",
+  "example":"Remonstrance officials allowed free speech: “Emperor Xiaozong, ruling the realm, pitied the common people and treated great ministers with respect, and was especially indulgent toward the censors and remonstrance officials; thus the remonstrance officials often could speak their minds fully.” (Wang Wenke gong ji (early 16th century))"
+ },
+ {
+  "meta_group":"Censor",
+  "right":"Military command",
+  "label":"X (0\/1)",
+  "example":"Censors excluded from military affairs: “Now it is fitting to charge us, Lun and Jiguang, to be allowed to act decisively, and not to let the regional inspecting censors and border-gate censors participate in these matters.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Censor",
+  "right":"Office",
+  "label":"✓ (1\/1)",
+  "example":"Remonstrance officials protected from Personnel dismissal: “For over two hundred years since the ancestors, there has been no case of a remonstrance official being impeached and dismissed by the Ministry of Personnel for discussing affairs; this is the beginning of obstruction, and must not be allowed to grow.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Censor",
+  "right":"Promotion",
+  "label":"✓ (2\/1)",
+  "example":"Senior supervising secretaries rotate inner and outer posts: “According to precedent, senior supervising secretaries of the Six Offices rotated between inner and outer posts.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Clerk or runner",
+  "right":"Censorial authority",
+  "label":"X (0\/2)",
+  "example":"Clerks barred from censorial posts: “Those formerly made censors from clerks have all been dismissed; from now on, censorial offices shall not employ clerks. This is made a statute.” (Ming shilu (compiled reign by reign, 1418–1630s))"
+ },
+ {
+  "meta_group":"Clerk or runner",
+  "right":"Clerical post",
+  "label":"X (0\/3)",
+  "example":"Extra clerks and interpreters dismissed: “Extra clerks in the camps and long-serving unnecessary interpreters who were irregularly appointed are to be dismissed.” (Ming shilu (compiled reign by reign, 1418–1630s))"
+ },
+ {
+  "meta_group":"Clerk or runner",
+  "right":"Judicial authority",
+  "label":"X (0\/1)",
+  "example":"Officials must recuse from related cases: “If an official or clerk has a relative in mourning, a marriage relation, a teacher, or an old enemy among the litigants, he is allowed to send a document to withdraw; if he violates this, he gets forty strokes; if the punishment is increased or decreased, he is punished for intentionally entering or reversing a crime.” (Great Ming Code (1397))"
+ },
+ {
+  "meta_group":"Clerk or runner",
+  "right":"Office",
+  "label":"✓ (2\/5)",
+  "example":"Guangxi students and clerks may serve locally: “Under the old regulations, monitor students and clerks who are Guangxi natives, except for principal prefectural and county posts, are all permitted to be selected locally without restriction.” (Da Ming huidian (1509; rev. 1587))"
+ },
+ {
+  "meta_group":"Clerk or runner",
+  "right":"Promotion",
+  "label":"X (0\/3)",
+  "example":"Non-degree scribes capped at temple post: “The rules for their promotion were also fixed: those from jinshi or juren backgrounds were to rise to vice director or secretary; others were to rise to director of the Guanglu Temple. This was made a regulation.” (Ming huiyao (1887))"
+ },
+ {
+  "meta_group":"Commoner man",
+  "right":"Clerical post",
+  "label":"✓ (3\/2)",
+  "example":"Civilian households with two literate males may serve: “Civilian households with two literate adult males are also permitted to be conscripted to fill clerk service.” (Da Ming huidian (1509; rev. 1587))"
+ },
+ {
+  "meta_group":"Commoner man",
+  "right":"Hereditary office",
+  "label":"✓ (7\/0)",
+  "example":"Kong kinsman hereditary Qufu magistrate: “He also ordered that his clansman Xida be hereditary magistrate of Qufu.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Commoner man",
+  "right":"Memorialize",
+  "label":"✓ (9\/1)",
+  "example":"Soldiers and commoners may speak: “All soldiers and commoners are permitted to speak directly and without concealment about what benefits or harms them.” (Ming shilu (compiled reign by reign, 1418–1630s))"
+ },
+ {
+  "meta_group":"Commoner man",
+  "right":"Military command",
+  "label":"X (0\/2)",
+  "example":"Officials forbidden private armies: “A subject must not have a private army; if he does, he must be executed.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Commoner man",
+  "right":"Office",
+  "label":"✓ (8\/11)",
+  "example":"Border posts reserved for northerners: “Officials for border prefectures and counties are exclusively to be northerners.” (Da Ming huidian (1509; rev. 1587))"
+ },
+ {
+  "meta_group":"Commoner man",
+  "right":"Palace power",
+  "label":"✓ (1\/0)",
+  "example":"Large commoner families may report one son for castration: “From five years from now, when commoner families have four or five or more sons and wish to report one son to the authorities for castration, they may do so; the authorities are to register him and send the register to the ministry, to be selected when recruitment is needed.” (Libu zhigao (1602))"
+ },
+ {
+  "meta_group":"Commoner woman",
+  "right":"Office",
+  "label":"✓ (1\/0)",
+  "example":"Literate women may serve as palace officials: “In the thirty-fifth year, in order to fill the Six Shang offices, the Ministry of Rites was ordered to post notices: regardless of military or common household, any literate woman aged thirty to forty who wishes to come is to be sent by the authorities. If a girl is literate, even if ugly, aged seventeen or eighteen and above, and wishes to come, she is to be allowed; the same transport is to be provided to the capital for selection. Their parents are to bring them in person; they are to be given rewards and salary according to the rank conferred, to enrich their families, and their families are to be exempted from miscellaneous corvée.” (Libu zhigao (1602))"
+ },
+ {
+  "meta_group":"Convict",
+  "right":"Office",
+  "label":"✓ (2\/2)",
+  "example":"Punished men's descendants eligible for office: “For those who committed capital offenses before the fifth month of Hongxi 1 and have already been repeatedly pardoned, if their sons or younger brothers truly have ability and literary learning, they may be recommended for selection and appointment.” (Ming shilu (compiled reign by reign, 1418–1630s))"
+ },
+ {
+  "meta_group":"Convict",
+  "right":"Tribute access",
+  "label":"X (0\/1)",
+  "example":"Degraded clan commoners may not present tribute: “It is ordered that degraded commoners of the princely houses are not to present tribute.” (Libu zhigao (1602))"
+ },
+ {
+  "meta_group":"Educational official",
+  "right":"Administrative authority",
+  "label":"✓ (1\/1)",
+  "example":"Teaching officials chosen as assistant examiners: “Henceforth, for the assistant examiners in the two capitals' provincial examinations, teaching officials with excellent writing and conduct and vigorous years are still to be selected to fill the posts; ministry officials are to be dismissed and not sent.” (Libu zhigao (1602))"
+ },
+ {
+  "meta_group":"Educational official",
+  "right":"Censorial authority",
+  "label":"✓ (1\/0)",
+  "example":"Education officials eligible for censors: “Among the officials of the National University in the two capitals and the education officials outside, those with talent and knowledge fit for surveillance posts, as well as prefectural assistants and county and prefectural chief officials, shall be recommended by the Ministry of Personnel according to precedent; no one may be promoted or demoted unfairly through personal likes and dislikes.” (Ming shilu (compiled reign by reign, 1418–1630s))"
+ },
+ {
+  "meta_group":"Educational official",
+  "right":"Hereditary office",
+  "label":"✓ (1\/0)",
+  "example":"Calendar offices are hereditary: “According to the Ming system, calendar officials all held hereditary occupations; in the Chenghua and Hongzhi periods they could still propose reforms, but after Wanli they merely clung to their own narrow views and preserved outdated methods.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Educational official",
+  "right":"Judicial authority",
+  "label":"✓ (1\/0)",
+  "example":"Examiners are protected from outside interference: “In the fourth year of Hongzhi it was ordered that in provincial examinations everywhere, inner-compound matters are not to be interfered with by the outer compound; examiners must be treated with courtesy and are not to be bullied or insulted by the provincial authorities and censors; whether writings are pure or mixed is entirely for them to decide; no one outside the compound may set up a cleverly named Five Classics officer to seize their authority; if examiners are incompetent and select improperly or publish writings with errors, the recommending officials are to be punished together.” (Libu zhigao (1602))"
+ },
+ {
+  "meta_group":"Educational official",
+  "right":"Memorialize",
+  "label":"✓ (1\/0)",
+  "example":"Officials and artisans may petition emperor: “According to the ancestral instruction, officials great and small and all artisans and craftsmen who have matters that should be spoken are permitted to go directly before the emperor and report. If their words are reasonable, they are immediately handed to the responsible office for implementation; no office may obstruct them. Violators are treated as wicked. This is to broaden eyes and ears, prevent blockage, and open the feelings of those below.” (Libu zhigao (1602))"
+ },
+ {
+  "meta_group":"Educational official",
+  "right":"Office",
+  "label":"✓ (3\/0)",
+  "example":"Yunnan instructors may serve in province: “Instructors who are Yunnan natives are permitted to be selected in their own province.” (Da Ming huidian (1509; rev. 1587))"
+ },
+ {
+  "meta_group":"Educational official",
+  "right":"Promotion",
+  "label":"✓ (1\/0)",
+  "example":"Academy instructors may be promoted: “Instructors in the National Academies of the two capitals were by precedent not allowed promotion; Rang and others spoke of it, and those from the examination degrees could be evaluated for office after completing their term.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Educational official",
+  "right":"Yin privilege",
+  "label":"✓ (1\/0)",
+  "example":"Tutors promoted and given hereditary privilege: “The emperor said: officials still in office or at home shall be promoted and summoned; those already deceased shall receive generous pensions and hereditary privileges, to show my remembrance of old lectern officials.” (Ming shilu (compiled reign by reign, 1418–1630s))"
+ },
+ {
+  "meta_group":"Elderly",
+  "right":"Court audience",
+  "label":"X (0\/1)",
+  "example":"Princes over fifty or sixty need not attend court: “Whenever a prince is of the sort who is the emperor's uncle or elder, once he is over fifty he does not attend court; if he is of the sort who is the emperor's nephew, once he is over sixty he does not attend court; in both cases the heir does so in his place.” (Libu zhigao (1602))"
+ },
+ {
+  "meta_group":"Elderly",
+  "right":"Judicial authority",
+  "label":"✓ (3\/0)",
+  "example":"Village elders guide morals and mediate disputes: “In each li an elder was established; one advanced in years and respected by the community was chosen to guide the people toward goodness and settle disputes in the village.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Elderly",
+  "right":"Office",
+  "label":"✓ (1\/2)",
+  "example":"Village elders must be virtuous: “The emperor told the ministers of the Ministry of Revenue at the temporary capital: 'The old Hongwu system must be reaffirmed: choose those of advanced age and virtue to fill the post. Those who violate this, together with the responsible officials, will all be punished by law.'” (Ming shilu (compiled reign by reign, 1418–1630s))"
+ },
+ {
+  "meta_group":"Elite woman",
+  "right":"Court audience",
+  "label":"X (0\/1)",
+  "example":"Official wives barred from empress: “The empress shall only manage the palace women's affairs; outside the palace gates she may not participate in anything. The wives of officials may not see the empress except on occasions of congratulation. The ruler has no ritual of seeing officials' wives.” (Ming huiyao (1887))"
+ },
+ {
+  "meta_group":"Foreign envoy",
+  "right":"Tribute access",
+  "label":"X (0\/17)",
+  "example":"Oirat envoys limited to fifty: “According to precedent, Oirat envoys did not exceed fifty people.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Government student",
+  "right":"Memorialize",
+  "label":"X (0\/1)",
+  "example":"Students forbidden to petition on policy: “Item: government students are absolutely not permitted to submit proposals on any military or civilian benefits and harms. If there are any matters of military or civilian benefit or harm, the responsible officials, worthy men in the countryside, ambitious strong men, plain farmers, merchants, and artisans may all speak of them; others must not obstruct them, but government students alone are not permitted.” (Libu zhigao (1602))"
+ },
+ {
+  "meta_group":"Government student",
+  "right":"Office",
+  "label":"✓ (6\/8)",
+  "example":"Senior astronomy students fill observatory posts: “Vacancies in the eighth and ninth ranks of the Imperial Observatory are to be filled by examination from astronomy students who have received grain rations for ten years or more.” (Ming shilu (compiled reign by reign, 1418–1630s))"
+ },
+ {
+  "meta_group":"Government student",
+  "right":"Promotion",
+  "label":"X (0\/1)",
+  "example":"Jujian disadvantaged in official promotion: “Now in recommendations, jinshi are put first and jujian are not included unless they have backing. In impeachment, jujian are put first and jinshi, even if there are criticisms, are rarely touched.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"High official",
+  "right":"Administrative authority",
+  "label":"✓ (7\/8)",
+  "example":"Chief Grand Secretary preeminent: “Among the Grand Secretaries, the chief grand secretary was especially important.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"High official",
+  "right":"Censorial authority",
+  "label":"✓ (1\/6)",
+  "example":"Regional governors granted censor titles: “He was therefore transferred to be right vice censor-in-chief. The practice of granting the title of censor-in-chief to grand ministers serving as regional defense commanders and grand coordinators began with Geng Jiuchou.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"High official",
+  "right":"Court audience",
+  "label":"✓ (2\/5)",
+  "example":"Officials may address emperor directly: “The Ancestral Instructions permit officials great and small to come before the emperor and speak of affairs.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"High official",
+  "right":"Court deliberation",
+  "label":"✓ (1\/0)",
+  "example":"Hanlin officials enter Grand Secretariat: “Emperor Chengzu selected Hanlin officials to serve in the Wenyuan Pavilion and participate in state affairs; some rose successively to Grand Secretary.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"High official",
+  "right":"Hereditary office",
+  "label":"✓ (1\/0)",
+  "example":"Calendrical offices held hereditarily: “Under the Ming system, calendrical officials all held their offices hereditarily.” (Ming huiyao (1887))"
+ },
+ {
+  "meta_group":"High official",
+  "right":"Judicial authority",
+  "label":"X (0\/3)",
+  "example":"Judicial officials cannot arrest on own authority: “Judicial authorities are only permitted to report and memorialize; they may not arrest on their own authority.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"High official",
+  "right":"Memorialize",
+  "label":"✓ (4\/0)",
+  "example":"Grand secretary secret memorials kept from Six Offices: “By precedent, secret memorials from grand secretaries were never sent to the Six Offices.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"High official",
+  "right":"Military appointment",
+  "label":"X (0\/1)",
+  "example":"Civil officials barred from military posts: “The officials, because civil officials have no precedent of changing to military posts, requested that he remain as supervising censor concurrently in charge of the general's duties.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"High official",
+  "right":"Military command",
+  "label":"X (0\/2)",
+  "example":"Officials forbidden private armies: “A subject must not have a private army; if he does, he must be executed.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"High official",
+  "right":"Office",
+  "label":"✓ (5\/25)",
+  "example":"Leave grantees eligible for reappointment: “Those granted leave, by regulation, could be reappointed.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"High official",
+  "right":"Palace power",
+  "label":"✓ (1\/0)",
+  "example":"Chancellors and eunuchs share power: “The Ming shared the realm with grand secretaries and eunuchs; the present dynasty shares it with clerks.” (Qingbai leichao (1917))"
+ },
+ {
+  "meta_group":"High official",
+  "right":"Promotion",
+  "label":"✓ (1\/7)",
+  "example":"Senior Zhanshifu officials exempt from review: “The Ministry of Personnel said that principal and assistant officials of the Zhanshifu of the sixth rank and above, after completing three years, should, like officials of the Taichang Temple and other offices, not be evaluated but wait until nine years before memorializing for dismissal or promotion.” (Ming shilu (compiled reign by reign, 1418–1630s))"
+ },
+ {
+  "meta_group":"High official",
+  "right":"Yin privilege",
+  "label":"✓ (1\/0)",
+  "example":"Capital third-rank and above may get one son hereditary privilege: “Later restrictions gradually increased: only capital officials of the third rank and above could request hereditary privilege, and these were called official students.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Higher degree holder",
+  "right":"Censorial authority",
+  "label":"X (0\/1)",
+  "example":"Protégés do not impeach patrons: “Moreover, Tai was a scholar I selected; in two hundred years there has been no case of a protégé impeaching his teacher or patron, so I intend only to resign and apologize.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Higher degree holder",
+  "right":"Degree and quota",
+  "label":"✓ (2\/2)",
+  "example":"Southern scholars get sixty percent: “Southern scholars take six tenths, northern scholars four tenths.” (Libu zhigao (1602))"
+ },
+ {
+  "meta_group":"Higher degree holder",
+  "right":"Memorialize",
+  "label":"X (0\/1)",
+  "example":"Probationary jinshi barred from political speech: “Moreover, the Nine Ministers were ordered to restrain the probationary jinshi, so that they would not recklessly speak on current politics.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Higher degree holder",
+  "right":"Office",
+  "label":"✓ (13\/6)",
+  "example":"Officials selected by examination: “In recent times, officials are selected by the examination system; all outstanding and extraordinary men come from this.” (Biaojie tang ji (Wen Zhengming, before 1559))"
+ },
+ {
+  "meta_group":"Higher degree holder",
+  "right":"Promotion",
+  "label":"✓ (4\/1)",
+  "example":"Degree-holding officials promoted like capital officials: “From now on, those who come from the examination degrees and can devote themselves to their duties are to be promoted on the same footing as capital officials.” (Ming shilu (compiled reign by reign, 1418–1630s))"
+ },
+ {
+  "meta_group":"Higher degree holder",
+  "right":"Yin privilege",
+  "label":"X (0\/1)",
+  "example":"Civil officials' sons lose automatic office: “The yin privilege for sons of civil officials comes from the special grace of the court. Recently people have repeatedly begged for it without end, which greatly contradicts the intention of selecting the worthy and employing the capable. From now on, descendants of civil officials who die in office or retire and who beg for grace appointment are all not to be granted it; let this be made a regulation.” (Libu zhigao (1602))"
+ },
+ {
+  "meta_group":"Imperial affine",
+  "right":"Administrative authority",
+  "label":"X (0\/2)",
+  "example":"Imperial affinal relatives barred from government: “In this dynasty, imperial relatives by marriage may not participate in government affairs.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Imperial affine",
+  "right":"Hereditary office",
+  "label":"X (0\/1)",
+  "example":"Affine hereditary military posts abolished: “The Zhengde precedent was entirely abolished by Shizong; please grant Dong the post of Jinyiwei assistant commander and Jun a chiliarch, as previously proposed.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Imperial affine",
+  "right":"Memorialize",
+  "label":"X (0\/2)",
+  "example":"Consorts report through the prince: “In the sixteenth year of Hongzhi it was approved that matters consorts should memorialize follow the precedent for commandery princes, generals, and middle lieutenants: the long history office is to report to the prince for detailed forwarding.” (Libu zhigao (1602))"
+ },
+ {
+  "meta_group":"Imperial affine",
+  "right":"Military command",
+  "label":"X (0\/1)",
+  "example":"Imperial affines barred from military: “Li Xian bowed and praised the empress dowager's virtue, then calmly said that since the ancestors, imperial affines had not administered military government.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Imperial affine",
+  "right":"Noble title",
+  "label":"X (0\/1)",
+  "example":"No hereditary enfeoffment for imperial in-laws: “On the jisi day, hereditary enfeoffment of imperial relatives by marriage was abolished and made law.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Imperial affine",
+  "right":"Office",
+  "label":"✓ (4\/6)",
+  "example":"Imperial kin exempt from office purge: “Imperial relatives and descendants of princesses who received office by imperial grace without regular examination are not included in this purge.” (Ming shilu (compiled reign by reign, 1418–1630s))"
+ },
+ {
+  "meta_group":"Imperial affine",
+  "right":"Promotion",
+  "label":"X (0\/2)",
+  "example":"Empress's father starts at commander rank: “The father of an empress initially held no rank higher than commander, and only gradually advanced to marquis, earl, guardian, or tutor.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Imperial clansman",
+  "right":"Administrative authority",
+  "label":"X (0\/4)",
+  "example":"Princely orders need imperial approval: “Whenever a princely household issues a matter, it must be memorialized and approved before it may be carried out; violators are to be severely punished.” (Hu Duanmin zouyi (early 16th century))"
+ },
+ {
+  "meta_group":"Imperial clansman",
+  "right":"Court audience",
+  "label":"X (0\/1)",
+  "example":"Clan relatives must call themselves subjects: “Imperial clan relatives, even if they are uncles or of senior generation, must reverently bow and call themselves subjects, maintaining ritual with care.” (Libu zhigao (1602))"
+ },
+ {
+  "meta_group":"Imperial clansman",
+  "right":"Exams",
+  "label":"✓ (2\/0)",
+  "example":"Imperial clan allowed to take exams: “The precedent was opened for imperial clansmen to take the civil examinations and enter office.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Imperial clansman",
+  "right":"Hereditary office",
+  "label":"✓ (1\/2)",
+  "example":"Young heirs receive salary and train three years: “Those who inherit office while young are ordered to receive salary, and the heirs in their own guard are ordered to practice for three years; after that they may be used and ordered to manage affairs.” (Ming shilu (compiled reign by reign, 1418–1630s))"
+ },
+ {
+  "meta_group":"Imperial clansman",
+  "right":"Memorialize",
+  "label":"X (0\/4)",
+  "example":"Royal princes must memorialize through prince: “For all princes, generals, and commandants, whenever they have a memorial to submit, they must have the long-history office prepare it and request the prince's review and approval.” (Great Ming Code (1397))"
+ },
+ {
+  "meta_group":"Imperial clansman",
+  "right":"Military command",
+  "label":"✓ (1\/1)",
+  "example":"Adopted sons given garrison commands: “When Taizu first rose, he adopted many sons. When they grew up, he ordered them to guard the various circuits together with the generals.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Imperial clansman",
+  "right":"Noble title",
+  "label":"✓ (9\/7)",
+  "example":"Commandery prince's principal eldest son inherits: “The principal eldest son of a commandery prince inherits the enfeoffment as commandery prince.” (Libu zhigao (1602))"
+ },
+ {
+  "meta_group":"Imperial clansman",
+  "right":"Office",
+  "label":"✓ (1\/0)",
+  "example":"Imperial clansmen eligible for office: “For sons and grandsons of commandery princes who have civil or military talent fit for appointment, the Clan Court reports their names; the court tests them and confers office, and their promotions follow the normal selection law.” (Da Ming huidian (1509; rev. 1587))"
+ },
+ {
+  "meta_group":"Imperial clansman",
+  "right":"Promotion",
+  "label":"X (0\/1)",
+  "example":"Princely relatives barred from inner transfer: “In recent years, officials have been restricted by being relatives of princely establishments and may not be transferred inward.” (Biaojie tang ji (Wen Zhengming, before 1559))"
+ },
+ {
+  "meta_group":"Imperial clansman",
+  "right":"Tribute access",
+  "label":"X (0\/1)",
+  "example":"Commoner clansmen may not overstep rank to present tribute: “It was approved that commoner-ranked clansmen of each princely house are not permitted to overstep their rank and present tribute.” (Libu zhigao (1602))"
+ },
+ {
+  "meta_group":"Imperial prince",
+  "right":"Administrative authority",
+  "label":"✓ (4\/7)",
+  "example":"Crown prince governs during campaigns: “Emperor Chengzu repeatedly campaigned north and ordered the crown prince to supervise the state and decide ordinary government affairs.” (Ming huiyao (1887))"
+ },
+ {
+  "meta_group":"Imperial prince",
+  "right":"Court audience",
+  "label":"X (0\/4)",
+  "example":"Princes barred from New Year court: “Afterwards, all princes who requested to attend the New Year court were treated in the same way.” (Ming shilu (compiled reign by reign, 1418–1630s))"
+ },
+ {
+  "meta_group":"Imperial prince",
+  "right":"Hereditary office",
+  "label":"X (0\/1)",
+  "example":"No adopted heirs for clan ranks: “Rule: when commandery princes and generals and below die without heirs, only a person of proper generation may carry on the sacrifices; they may not petition for the name of an adopted heir.” (Libu zhigao (1602))"
+ },
+ {
+  "meta_group":"Imperial prince",
+  "right":"Judicial authority",
+  "label":"✓ (1\/1)",
+  "example":"Imperial grandson handles minor cases: “In military selection and offenses by officials or commoners, major matters were reported to the crown prince; minor ones were handled by the imperial eldest grandson.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Imperial prince",
+  "right":"Memorialize",
+  "label":"X (0\/1)",
+  "example":"Royal princes must memorialize through prince: “For all princes, generals, and commandants, whenever they have a memorial to submit, they must have the long-history office prepare it and request the prince's review and approval.” (Great Ming Code (1397))"
+ },
+ {
+  "meta_group":"Imperial prince",
+  "right":"Military command",
+  "label":"✓ (1\/0)",
+  "example":"Princes allowed thousands of guards: “Their guard soldiers number at least three thousand and at most nineteen thousand, registered under the Ministry of War.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Imperial prince",
+  "right":"Noble title",
+  "label":"✓ (8\/3)",
+  "example":"Other prince's sons made commandery princes: “The next legitimate sons and the sons by concubines are all enfeoffed as commandery princes.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Local official",
+  "right":"Administrative authority",
+  "label":"✓ (2\/10)",
+  "example":"Authorities must undertake water works: “He also issued an edict to the realm: 'Whenever water conservancy works ought to be undertaken, the authorities shall immediately carry them out; do not delay.'” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Local official",
+  "right":"Censorial authority",
+  "label":"✓ (2\/3)",
+  "example":"Governors may impeach touring censors: “In Ming times there were indeed touring censors, but the censors' rank was low; although they were permitted to impeach provincial governors, if a touring censor was incompetent, the governors could also impeach him, so that each checked the other and no great harm resulted.” (Qingbai leichao (1917))"
+ },
+ {
+  "meta_group":"Local official",
+  "right":"Court audience",
+  "label":"✓ (1\/7)",
+  "example":"Officials may address emperor directly: “The Ancestral Instructions permit officials great and small to come before the emperor and speak of affairs.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Local official",
+  "right":"Hereditary office",
+  "label":"✓ (1\/0)",
+  "example":"Calendrical offices held hereditarily: “Under the Ming system, calendrical officials all held their offices hereditarily.” (Ming huiyao (1887))"
+ },
+ {
+  "meta_group":"Local official",
+  "right":"Judicial authority",
+  "label":"X (0\/1)",
+  "example":"Judicial officials cannot arrest on own authority: “Judicial authorities are only permitted to report and memorialize; they may not arrest on their own authority.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Local official",
+  "right":"Memorialize",
+  "label":"✓ (3\/0)",
+  "example":"Subjects may criticize government: “In the second month, on the jiachen day, because of prolonged cloudy rain and hail, officials and commoners were decreed to speak out fully on the gains and losses of government.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Local official",
+  "right":"Military appointment",
+  "label":"X (0\/1)",
+  "example":"Civil officials barred from military posts: “The officials, because civil officials have no precedent of changing to military posts, requested that he remain as supervising censor concurrently in charge of the general's duties.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Local official",
+  "right":"Office",
+  "label":"✓ (9\/23)",
+  "example":"Leave grantees eligible for reappointment: “Those granted leave, by regulation, could be reappointed.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Local official",
+  "right":"Promotion",
+  "label":"✓ (2\/5)",
+  "example":"Jinshi graduates favored for promotion: “After the Jiajing and Longqing reigns, qualifications came to value metropolitan examination graduates highly; county magistrates were often summoned for their integrity and excellence and promoted step by step to the central ministries, while the governance of Gong and Huang was sometimes no longer seen.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Merchant",
+  "right":"Memorialize",
+  "label":"✓ (1\/0)",
+  "example":"Commoners and artisans may petition on policy: “Item: government students are absolutely not permitted to submit proposals on any military or civilian benefits and harms. If there are any matters of military or civilian benefit or harm, the responsible officials, worthy men in the countryside, ambitious strong men, plain farmers, merchants, and artisans may all speak of them; others must not obstruct them, but government students alone are not permitted.” (Libu zhigao (1602))"
+ },
+ {
+  "meta_group":"Meritorious noble",
+  "right":"Administrative authority",
+  "label":"X (0\/1)",
+  "example":"Meritorious officials excluded from government: “Since the rise of the Ming, meritorious officials have not participated in government affairs.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Meritorious noble",
+  "right":"Hereditary office",
+  "label":"✓ (2\/1)",
+  "example":"Meritorious officials' descendants given hereditary command: “The descendants of Chang Yuchun, Li Wenzhong, Deng Yu, and Tang He were registered and given hereditary command posts.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Meritorious noble",
+  "right":"Military appointment",
+  "label":"✓ (2\/0)",
+  "example":"Noble and eunuch sons hold capital posts: “Most officers of the capital garrison were sons of meritorious nobles and eunuchs; seeing that Yuji was rustic, they slighted him.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Meritorious noble",
+  "right":"Military command",
+  "label":"✓ (4\/1)",
+  "example":"Nobles control capital garrison: “Since the ancestral founding, the capital garrison has always been administered by hereditary noble ministers, with the vice minister assisting.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Meritorious noble",
+  "right":"Noble title",
+  "label":"✓ (3\/1)",
+  "example":"Descendant of Liu Ji enfeoffed as Chengyi Earl: “On the jiashen day, the descendant of Liu Ji was successively enfeoffed as the Chengyi Earl.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Meritorious noble",
+  "right":"Office",
+  "label":"X (0\/2)",
+  "example":"Hereditary nobles barred from Grand Secretariat: “The assembly, citing the precedent that in this dynasty no hereditary noble may enter the Grand Secretariat, blocked him.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Meritorious noble",
+  "right":"Yin privilege",
+  "label":"✓ (1\/0)",
+  "example":"Sons of officials get hereditary office: “Li Rubo, courtesy name Zizhen, was Chengliang's second son. By his father's hereditary privilege he became a Jinyi [Guard] thousand-household officer.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Military officer",
+  "right":"Administrative authority",
+  "label":"✓ (1\/7)",
+  "example":"Frontier generals may act then report: “If there is a matter of expediency, act on it and report afterward.” (Ming shilu (compiled reign by reign, 1418–1630s))"
+ },
+ {
+  "meta_group":"Military officer",
+  "right":"Censorial authority",
+  "label":"✓ (1\/1)",
+  "example":"Secret police may investigate ministries: “Ordered the secret police to secretly investigate the affairs of the ministries and courts.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Military officer",
+  "right":"Court audience",
+  "label":"✓ (1\/3)",
+  "example":"Bodyguard officers allowed ivory tablets: “Military officials who serve in the imperial presence, carrying swords and holding gold censers, are to be given them.” (Libu zhigao (1602))"
+ },
+ {
+  "meta_group":"Military officer",
+  "right":"Court deliberation",
+  "label":"✓ (1\/0)",
+  "example":"Military commands allowed to discuss state affairs: “At first the court allowed the various military commands to hear state affairs, so Gao Jie repeatedly submitted memorials to save surrendered rebels and to request the release of Wu Su from prison, but was not permitted.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Military officer",
+  "right":"Hereditary office",
+  "label":"✓ (21\/7)",
+  "example":"Jinyiwei posts hereditary, other guards not: “Officers of the other guards were not hereditary; only the Jinyiwei was hereditary.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Military officer",
+  "right":"Judicial authority",
+  "label":"✓ (2\/0)",
+  "example":"Eastern Depot officers may arrest people: “The banner officer shouted angrily: 'The Eastern Depot is arresting people—how dare you little rats act like this!'” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Military officer",
+  "right":"Military appointment",
+  "label":"✓ (1\/1)",
+  "example":"Capital officers may request transfer: “Capital military officers, apart from those recently selected for military administration, may request transfer to outer guards; the ministry investigates and recommends, and they remain subject to provincial examination.” (Ming shilu (compiled reign by reign, 1418–1630s))"
+ },
+ {
+  "meta_group":"Military officer",
+  "right":"Military command",
+  "label":"✓ (4\/9)",
+  "example":"Military officials may hold supreme command: “Among military officials there was the post of supreme commander (tidu), beginning with Rusong.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Military officer",
+  "right":"Office",
+  "label":"✓ (2\/4)",
+  "example":"Frontier officials may be retained in mourning: “Retention in office during mourning is permissible on the frontier but not at court.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Military officer",
+  "right":"Promotion",
+  "label":"✓ (2\/1)",
+  "example":"Military officers remain promotable after exile: “Military officers, even when sentenced to penal servitude or exile, could still be promoted because of hereditary merit.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Military officer",
+  "right":"Tribute access",
+  "label":"X (0\/1)",
+  "example":"Pass commanders must not send tribute: “Order Shen Qing to guard the pass city carefully and not to present any offerings.” (Ming shilu (compiled reign by reign, 1418–1630s))"
+ },
+ {
+  "meta_group":"Military-household man",
+  "right":"Administrative authority",
+  "label":"X (0\/1)",
+  "example":"Hami officials and soldiers obey only the Loyal and Obedient Prince: “I once decreed that the officials and soldiers of Hami are to obey only the Loyal and Obedient Prince; if a commander-in-chief is again appointed, that would be adding another prince, and political orders would not come from one source.” (Ming shilu (compiled reign by reign, 1418–1630s))"
+ },
+ {
+  "meta_group":"Military-household man",
+  "right":"Clerical post",
+  "label":"✓ (2\/0)",
+  "example":"Military households with five males may serve: “Regular military households with five adult males may fill clerk service; those with four are not permitted.” (Da Ming huidian (1509; rev. 1587))"
+ },
+ {
+  "meta_group":"Military-household man",
+  "right":"Exams",
+  "label":"✓ (1\/0)",
+  "example":"Military conscripts may sit exams: “The ancients established worthies without fixed categories; among those who ploughed and fished there were talents fit to assist a king. How can one reject them because they are military conscripts? Order them to be examined according to precedent.” (Ming shilu (compiled reign by reign, 1418–1630s))"
+ },
+ {
+  "meta_group":"Military-household man",
+  "right":"Memorialize",
+  "label":"✓ (6\/0)",
+  "example":"Soldiers and commoners may speak: “All soldiers and commoners are permitted to speak directly and without concealment about what benefits or harms them.” (Ming shilu (compiled reign by reign, 1418–1630s))"
+ },
+ {
+  "meta_group":"Military-household man",
+  "right":"Military appointment",
+  "label":"X (0\/1)",
+  "example":"Princely guards limited to fixed quota: “The guard officers and soldiers of imperial princes have a fixed quota; all those selected from the various guards to attend Han Wang are ordered to return to their original units and are not permitted to delay.” (Ming shilu (compiled reign by reign, 1418–1630s))"
+ },
+ {
+  "meta_group":"Military-household man",
+  "right":"Office",
+  "label":"X (0\/1)",
+  "example":"Clerks and soldiers barred from selection: “In the eighth month, on the renshen day, it was decreed that clerks and soldiers were not to be used to fill selection for office.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Native chieftain",
+  "right":"Administrative authority",
+  "label":"✓ (2\/0)",
+  "example":"Native officials appointed below prefecture: “Below the prefecture, native officials were used alongside regular officials.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Native chieftain",
+  "right":"Censorial authority",
+  "label":"X (0\/1)",
+  "example":"Native officials barred from inspection tours: “The Ministry of War deliberated: native officials have never been given edicts to go on inspection tours.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Native chieftain",
+  "right":"Court audience",
+  "label":"✓ (3\/0)",
+  "example":"Raw Li chiefs attend court every three years: “From now on, raw Li native officials and cave chiefs shall all come to court once every three years; this is made a regulation.” (Ming shilu (compiled reign by reign, 1418–1630s))"
+ },
+ {
+  "meta_group":"Native chieftain",
+  "right":"Hereditary office",
+  "label":"✓ (13\/2)",
+  "example":"Native offices may be hereditary: “Our ancestors established each native official office and originally permitted hereditary succession.” (Hu Duanmin zouyi (early 16th century))"
+ },
+ {
+  "meta_group":"Native chieftain",
+  "right":"Local autonomy",
+  "label":"✓ (1\/0)",
+  "example":"Miao chieftains hereditary and autonomous: “The method of governing them, from Yuan and Ming times, was generally to use a loose-rein policy: appointing their chieftains as officials, following their old customs, establishing offices such as Xuanwei, Xuanfu, Zhaotao, and Anfu commissioners, as well as native prefectures and counties, and allowing them to inherit the office and hold autonomous power.” (Qingbai leichao (1917))"
+ },
+ {
+  "meta_group":"Native chieftain",
+  "right":"Memorialize",
+  "label":"X (0\/1)",
+  "example":"Native offices barred from direct memorials: “Native official offices are not permitted to fabricate local matters and memorialize directly.” (Kanchu Bozhou shiqing shu (1487))"
+ },
+ {
+  "meta_group":"Native chieftain",
+  "right":"Office",
+  "label":"✓ (4\/0)",
+  "example":"Native officials conditional inheritance: “What they request may be approved, but it is not to be hereditary; if he does not observe the law, dismiss him and appoint a regular official instead.” (Ming shilu (compiled reign by reign, 1418–1630s))"
+ },
+ {
+  "meta_group":"Native chieftain",
+  "right":"Promotion",
+  "label":"X (0\/1)",
+  "example":"Native officials barred from provincial posts: “Under the old system, when native officials had merit they were given clothes and belts, or their troops were rewarded, but none were given provincial-level rank.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Native chieftain",
+  "right":"Tribute access",
+  "label":"✓ (3\/3)",
+  "example":"Raw Li chiefs tribute triennially: “From now on, raw Li native officials and cave chiefs shall all pay tribute once every three years; this is made a statute.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Non-Han subject",
+  "right":"Court audience",
+  "label":"✓ (1\/0)",
+  "example":"Uriangkhai allowed court and trade: “They are permitted to come to court and to trade back and forth, but their subordinates are strictly ordered to obey the law and not to invade the border.” (Ming shilu (compiled reign by reign, 1418–1630s))"
+ },
+ {
+  "meta_group":"Non-Han subject",
+  "right":"Hereditary office",
+  "label":"✓ (3\/0)",
+  "example":"Tatar officials kept as frontier buffer: “The emperor said: Tatar officials are people from afar; we bind them with official ranks and titles to serve as a fence for China. Let him remain assistant commissioner-in-chief.” (Ming shilu (compiled reign by reign, 1418–1630s))"
+ },
+ {
+  "meta_group":"Non-Han subject",
+  "right":"Local autonomy",
+  "label":"X (0\/1)",
+  "example":"Fan tribes kept separate: “Because they were strong and prone to disorder, [the Ming] made their divisions not subordinate to one another.” (Qingbai leichao (1917))"
+ },
+ {
+  "meta_group":"Non-Han subject",
+  "right":"Office",
+  "label":"✓ (1\/1)",
+  "example":"Idle Mongol officials teach horse husbandry: “Idle Mongol officials were selected to teach the people to raise horses.” (Ming shilu (compiled reign by reign, 1418–1630s))"
+ },
+ {
+  "meta_group":"Non-Han subject",
+  "right":"Tribute access",
+  "label":"✓ (5\/0)",
+  "example":"South Pass allotted 699 tribute certificates: “The South Pass is allotted 699 certificates.” (Wanli wugong lu (1612))"
+ },
+ {
+  "meta_group":"Palace eunuch",
+  "right":"Administrative authority",
+  "label":"✓ (3\/18)",
+  "example":"Tax eunuchs given control over officials: “Shortly afterward, Dao and Bao were ordered to exercise control over the regular officials. Jianjie again set out several inconveniences; all were ignored.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Palace eunuch",
+  "right":"Judicial authority",
+  "label":"✓ (2\/1)",
+  "example":"Garrison eunuchs may handle governance: “In this month, garrison eunuchs were ordered to participate in judicial and administrative affairs.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Palace eunuch",
+  "right":"Memorialize",
+  "label":"X (0\/1)",
+  "example":"Directorate barred from memorials: “The Directorate of Ceremonial may not interfere in memorials.” (Xiyuan zaji (Xu Xian) (16th c.))"
+ },
+ {
+  "meta_group":"Palace eunuch",
+  "right":"Military appointment",
+  "label":"✓ (1\/1)",
+  "example":"Noble and eunuch sons hold capital posts: “Most officers of the capital garrison were sons of meritorious nobles and eunuchs; seeing that Yuji was rustic, they slighted him.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Palace eunuch",
+  "right":"Military command",
+  "label":"✓ (3\/6)",
+  "example":"Eunuchs garrison provinces: “Eunuch garrisons began in the late Yongle period. After Zhengtong, every province and every garrison had a garrison eunuch.” (Ming huiyao (1887))"
+ },
+ {
+  "meta_group":"Palace eunuch",
+  "right":"Office",
+  "label":"X (0\/7)",
+  "example":"Eunuchs barred from politics: “According to Taizu's regulations, eunuchs were not allowed to be literate or to participate in government, but only to serve as sweepers.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Palace eunuch",
+  "right":"Palace power",
+  "label":"✓ (4\/3)",
+  "example":"Chancellors and eunuchs share power: “The Ming shared the realm with grand secretaries and eunuchs; the present dynasty shares it with clerks.” (Qingbai leichao (1917))"
+ },
+ {
+  "meta_group":"Palace eunuch",
+  "right":"Promotion",
+  "label":"X (0\/3)",
+  "example":"Eunuchs capped at fourth rank: “Moreover, at the beginning of the dynasty eunuchs were all subordinate to the Ministry of Rites; their rank did not exceed the fourth grade, and their duties did not go beyond sweeping.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Palace woman",
+  "right":"Administrative authority",
+  "label":"X (0\/3)",
+  "example":"Empresses and consorts barred from government: “Although empresses and consorts are mothers to the realm, they may not be allowed to participate in government affairs.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Palace woman",
+  "right":"Noble title",
+  "label":"X (0\/1)",
+  "example":"Consort cannot be made empress: “According to precedent, one who is made empress as a primary consort follows the classic principle of equal status; one who is made empress from the rank of consort follows the principle of subordination to the son. Thus through the dynasties, though there was surely affection for the bedfellow, in the end they avoided the suspicion of overstepping because precedent did not provide for it.” (Libu zhigao (1602))"
+ },
+ {
+  "meta_group":"Palace woman",
+  "right":"Office",
+  "label":"✓ (1\/1)",
+  "example":"Literate women may serve as palace officials: “In the thirty-fifth year, in order to fill the Six Shang offices, the Ministry of Rites was ordered to post notices: regardless of military or common household, any literate woman aged thirty to forty who wishes to come is to be sent by the authorities. If a girl is literate, even if ugly, aged seventeen or eighteen and above, and wishes to come, she is to be allowed; the same transport is to be provided to the capital for selection. Their parents are to bring them in person; they are to be given rewards and salary according to the rank conferred, to enrich their families, and their families are to be exempted from miscellaneous corvée.” (Libu zhigao (1602))"
+ },
+ {
+  "meta_group":"Palace woman",
+  "right":"Palace power",
+  "label":"X (0\/1)",
+  "example":"Consorts barred from state affairs: “An edict ordered Confucian officials to compile a Women's Admonitions and warned empresses and consorts not to interfere in government.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Retired official",
+  "right":"Administrative authority",
+  "label":"X (0\/1)",
+  "example":"Dismissed officials forbidden to meddle: “Dismissed officials who intervene in government affairs, draft documents, dominate offices, and harm the people are punished with eighty strokes.” (Great Ming Code (1397))"
+ },
+ {
+  "meta_group":"Retired official",
+  "right":"Court audience",
+  "label":"X (0\/1)",
+  "example":"Retired officials barred from court lobbying: “Officials in the capital and provinces who were previously impeached for faults, or who have retired or been dismissed with caps and sashes to reside idle, shall on the day they hear of a death mourn only at the local office; they are not permitted to go to the palace on the pretext of offering incense to seek reappointment. Violators shall be punished.” (Ming shilu (compiled reign by reign, 1418–1630s))"
+ },
+ {
+  "meta_group":"Retired official",
+  "right":"Office",
+  "label":"X (0\/2)",
+  "example":"Old officials not reappointed: “The emperor's settled intention was not to use old officials, so all such recommendations were shelved and not answered.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Retired official",
+  "right":"Promotion",
+  "label":"✓ (1\/0)",
+  "example":"Retired military officials get rank increase: “In the ninth month, on the yihai day, more than two thousand five hundred retired military officials were summoned to court, generously rewarded, and each promoted by one rank.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Service household",
+  "right":"Clerical post",
+  "label":"✓ (2\/0)",
+  "example":"Station households with four males may serve: “Households attached to water and horse stations, military support, miscellaneous corvée, and horse-raising, with four or more adult males, may fill clerk service; those with three are not permitted.” (Da Ming huidian (1509; rev. 1587))"
+ },
+ {
+  "meta_group":"Slave or bondservant",
+  "right":"Military command",
+  "label":"✓ (1\/0)",
+  "example":"General's kin and retainers hold commands: “The Li family's military power was too great. Their relatives and household servants each wielded military authority; around the capital for thousands of li they were entrenched and could not be shaken.” (Ming shi (1739))"
+ },
+ {
+  "meta_group":"Wealthy commoner",
+  "right":"Administrative authority",
+  "label":"✓ (2\/1)",
+  "example":"Grain captains chosen from propertied households: “Whenever grain captains are established, they must be selected from households with fixed property and from persons with a sense of shame.” (Ming shilu (compiled reign by reign, 1418–1630s))"
+ },
+ {
+  "meta_group":"Wealthy commoner",
+  "right":"Hereditary office",
+  "label":"✓ (1\/0)",
+  "example":"Grain heads hold posts hereditarily: “In the collection of this district, the grain heads are all permanently filled by father and son, with brothers succeeding one another; the people are overawed by their accumulated power, and their demands reach far.” (Xicun ji (before 1496))"
+ }
+]
