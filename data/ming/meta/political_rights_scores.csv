@@ -1,28 +1,28 @@
 right,materiality,generality,persistence,kept,note,impact_on_others,power_rank
-Right to hold office,2,4,4,yes,any civil post,4.0,23
-Right to hold high office,2,3,4,yes,capital ministries Hanlin censorate rank 4 and above; replaces Promotion,4.0,25
-Right to hold clerical office,2,3,3,yes,eligibility for clerk service,3.0,17
-Right to recommend others for office,1,3,3,yes,sponsorship and nomination of candidates,3.0,22
-Right to serve in the palace,2,3,3,yes,posts and service inside the palace or imperial household,3.0,19
+Right to hold office,2,4,4,yes,any civil post,4.0,24
+Right to hold high office,2,3,4,yes,capital ministries Hanlin censorate rank 4 and above; replaces Promotion,4.0,26
+Right to hold clerical office,2,3,3,yes,eligibility for clerk service,3.0,19
+Right to recommend others for office,1,3,3,yes,sponsorship and nomination of candidates,3.0,23
+Right to serve in the palace,2,3,3,yes,posts and service inside the palace or imperial household,3.0,20
 Right to enter a government school,2,3,3,yes,county or prefectural school or National University,1.0,7
 Right to sit the examinations,1,4,4,yes,civil or military examinations,1.0,8
 Right to a degree or examination quota,2,3,5,yes,degree pass or reserved quota; a degree is kept for life,1.0,9
-Right to inherit office or rank,2,3,5,yes,hereditary office and rank,3.0,21
-Right to office for one's son (yin),2,3,4,yes,yin privilege; split from inheritance,2.0,20
+Right to inherit office or rank,2,3,5,yes,hereditary office and rank,3.0,22
+Right to office for one's son (yin),2,3,4,yes,yin privilege; split from inheritance,2.0,21
 Right to a noble title,2,3,5,yes,title and seal,2.0,15
 Right to an estate or stipend,4,3,4,yes,fief land grant stipend or salary; split from noble title,2.0,14
 Right to honorary titles for one's family,1,3,5,yes,patents for parents wife and ancestors,1.0,10
-Right to hold military office,2,3,4,yes,military appointment,4.0,24
-Right to command troops,2,3,3,yes,command or keep armed forces; split from military office,5.0,30
-Right to govern,1,4,3,yes,administer people territory or an agency,5.0,29
-Right to take part in state deliberation,1,3,3,yes,court debate policy deliberation regency; split from govern,4.0,27
-Right to judge and punish,1,3,3,yes,judicial authority,5.0,28
-Right to impeach and investigate officials,1,3,3,yes,censorial authority; split from judge,4.0,26
-Right to self-rule,2,3,5,yes,native chieftains and tribes,5.0,31
+Right to hold military office,2,3,4,yes,military appointment,4.0,25
+Right to command troops,2,3,3,yes,command or keep armed forces; split from military office,5.0,29
+Right to govern,1,4,3,yes,administer people territory or an agency,5.0,31
+Right to take part in state deliberation,1,3,3,yes,court debate policy deliberation regency; split from govern,4.0,30
+Right to judge and punish,1,3,3,yes,judicial authority,5.0,27
+Right to impeach and investigate officials,1,3,3,yes,censorial authority; split from judge,4.0,28
+Right to self-rule,2,3,5,yes,native chieftains and tribes,5.0,16
 Right to address the throne,1,3,3,yes,memorials and petitions,2.0,12
 Right of audience at court,1,3,3,yes,court attendance; split from address the throne,2.0,11
 Right to local leadership,1,3,3,yes,village elder li head tithing head tax captain,3.0,18
-"Right to staff, guards and servants",3,3,3,yes,state-assigned staff guards escorts servants,3.0,16
+"Right to staff, guards and servants",3,3,3,yes,state-assigned staff guards escorts servants,3.0,17
 Right to official seals and insignia,2,3,4,yes,seal tablet regalia of an office or title,2.0,13
 "Right to court rank, dress and precedence",2,3,4,yes,robes of rank and place in court order,1.0,2
 Right to state honours and posthumous titles,1,3,5,yes,honours posthumous titles state sacrifices for oneself,1.0,3
