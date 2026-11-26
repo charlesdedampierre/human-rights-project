@@ -9,8 +9,13 @@ persistent (once gained or lost, it holds for a long part of a person's life). F
    candidates), exemptions (from evaluation, mourning leave, labour), procedures (who reviews an appointment,
    timing of transfers), one-off favours, tribute missions and their frequency, ceremonial details, and anything
    too vague to name a resource.
-2. **held**: 1 if the rule grants, allows or confirms the right for the group; 0 if it denies, restricts or
-   removes it. A cap or bar (promotion barred above a rank, no office in the home province) is 0.
+   Also "None" for a CONDITION on a right the group already holds: a rule that only limits where, in which post,
+   when or until what age the group exercises it (officials may not serve in their home province, may not take
+   office during mourning, retire at seventy, may not be transferred out) is not a denial of the right.
+   Also "None" for a rule triggered by a passing state (mourning, leave, illness) or by an act (a crime, a merit).
+2. **held**: 1 if the rule grants, allows or confirms the right for the group; 0 if it bars the group from the
+   right as such ("eunuchs may not hold civil office", "clerks may not be promoted to high office"). A bar on high
+   posts above a rank is a denial of the right to hold high office.
 3. **reason**: at most 12 words.
 
 ## Rights

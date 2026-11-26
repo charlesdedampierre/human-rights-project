@@ -4,8 +4,8 @@
 
 Reads data/ming/meta/political_classification_political_power.csv (status rules on a political right).
 Prompt: prompts/ming/03_meta_categories/political_rights_concrete.md.
-Writes data/ming/meta/political_rights_concrete.csv (id, right_concrete, held_concrete, reason_concrete).
-Each batch answer is cached in data/ming/meta/political_rights_concrete_raw/.
+Writes data/ming/meta/political_rights_concrete_v2.csv (id, right_concrete, held_concrete, reason_concrete).
+Each batch answer is cached in data/ming/meta/political_rights_concrete_v2_raw/.
 """
 
 import json
@@ -23,8 +23,8 @@ ROOT = Path(__file__).resolve().parents[2]
 META = ROOT / "data/ming/meta"
 PROMPT = ROOT / "prompts/ming/03_meta_categories/political_rights_concrete.md"
 RULES = META / "political_classification_political_power.csv"
-RAW = META / "political_rights_concrete_raw"
-OUT = META / "political_rights_concrete.csv"
+RAW = META / "political_rights_concrete_v2_raw"   # v2: conditions on a held right coded None
+OUT = META / "political_rights_concrete_v2.csv"
 MODEL = "google/gemini-3-flash-preview"  # project model, see MODEL.md
 BATCH = 40
 WORKERS = 8
