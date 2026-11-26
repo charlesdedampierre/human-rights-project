@@ -1,34 +1,34 @@
-right,materiality,generality,persistence,kept,note,impact_on_others,power_rank
-Right to hold office,2,4,4,yes,any civil post,4.0,24
-Right to hold high office,2,3,4,yes,capital ministries Hanlin censorate rank 4 and above; replaces Promotion,4.0,26
-Right to hold clerical office,2,3,3,yes,eligibility for clerk service,3.0,19
-Right to recommend others for office,1,3,3,yes,sponsorship and nomination of candidates,3.0,23
-Right to serve in the palace,2,3,3,yes,posts and service inside the palace or imperial household,3.0,20
-Right to enter a government school,2,3,3,yes,county or prefectural school or National University,1.0,7
-Right to sit the examinations,1,4,4,yes,civil or military examinations,1.0,8
-Right to a degree or examination quota,2,3,5,yes,degree pass or reserved quota; a degree is kept for life,1.0,9
-Right to inherit office or rank,2,3,5,yes,hereditary office and rank,3.0,22
-Right to office for one's son (yin),2,3,4,yes,yin privilege; split from inheritance,2.0,21
-Right to a noble title,2,3,5,yes,title and seal,2.0,15
-Right to an estate or stipend,4,3,4,yes,fief land grant stipend or salary; split from noble title,2.0,14
-Right to honorary titles for one's family,1,3,5,yes,patents for parents wife and ancestors,1.0,10
-Right to hold military office,2,3,4,yes,military appointment,4.0,25
-Right to command troops,2,3,3,yes,command or keep armed forces; split from military office,5.0,29
-Right to govern,1,4,3,yes,administer people territory or an agency,5.0,31
-Right to take part in state deliberation,1,3,3,yes,court debate policy deliberation regency; split from govern,4.0,30
-Right to judge and punish,1,3,3,yes,judicial authority,5.0,27
-Right to impeach and investigate officials,1,3,3,yes,censorial authority; split from judge,4.0,28
-Right to self-rule,2,3,5,yes,native chieftains and tribes,5.0,16
-Right to address the throne,1,3,3,yes,memorials and petitions,2.0,12
-Right of audience at court,1,3,3,yes,court attendance; split from address the throne,2.0,11
-Right to local leadership,1,3,3,yes,village elder li head tithing head tax captain,3.0,18
-"Right to staff, guards and servants",3,3,3,yes,state-assigned staff guards escorts servants,3.0,17
-Right to official seals and insignia,2,3,4,yes,seal tablet regalia of an office or title,2.0,13
-"Right to court rank, dress and precedence",2,3,4,yes,robes of rank and place in court order,1.0,2
-Right to state honours and posthumous titles,1,3,5,yes,honours posthumous titles state sacrifices for oneself,1.0,3
-Right to protection from dismissal,1,3,4,yes,no removal or impeachment without due procedure,1.0,5
-Right to judicial privilege,1,3,4,yes,special trial deliberation before punishment commuted penalties,1.0,6
-Right to move freely,1,3,3,yes,leave one's fief post or residence; travel to the capital,1.0,1
-Right to retire with rank and pension,3,3,4,yes,retire keeping rank salary or pension,1.0,4
-Right to send tribute missions,3,2,2,no,foreigners only and periodic,,
-Right to promotion,2,3,2,no,follows from holding office,,
+right,materiality,generality,persistence,kept,note,impact_on_others,power_rank,holders_approx,exclusivity_rank
+Right to hold office,2,4,4,yes,any civil post,4.0,24.0,20000.0,15
+Right to hold high office,2,3,4,yes,capital ministries Hanlin censorate rank 4 and above; replaces Promotion,4.0,26.0,500.0,27
+Right to hold clerical office,2,3,3,yes,eligibility for clerk service,3.0,19.0,100000.0,8
+Right to recommend others for office,1,3,3,yes,sponsorship and nomination of candidates,3.0,23.0,2000.0,22
+Right to serve in the palace,2,3,3,yes,posts and service inside the palace or imperial household,3.0,20.0,30000.0,11
+Right to enter a government school,2,3,3,yes,county or prefectural school or National University,1.0,7.0,500000.0,4
+Right to sit the examinations,1,4,4,yes,civil or military examinations,1.0,8.0,1000000.0,3
+Right to a degree or examination quota,2,3,5,yes,degree pass or reserved quota; a degree is kept for life,1.0,9.0,10000.0,16
+Right to inherit office or rank,2,3,5,yes,hereditary office and rank,3.0,22.0,100000.0,9
+Right to office for one's son (yin),2,3,4,yes,yin privilege; split from inheritance,2.0,21.0,1000.0,24
+Right to a noble title,2,3,5,yes,title and seal,2.0,15.0,300.0,28
+Right to an estate or stipend,4,3,4,yes,fief land grant stipend or salary; split from noble title,2.0,14.0,100000.0,6
+Right to honorary titles for one's family,1,3,5,yes,patents for parents wife and ancestors,1.0,10.0,10000.0,17
+Right to hold military office,2,3,4,yes,military appointment,4.0,25.0,100000.0,10
+Right to command troops,2,3,3,yes,command or keep armed forces; split from military office,5.0,29.0,1000.0,25
+Right to govern,1,4,3,yes,administer people territory or an agency,5.0,31.0,10.0,31
+Right to take part in state deliberation,1,3,3,yes,court debate policy deliberation regency; split from govern,4.0,30.0,100.0,30
+Right to judge and punish,1,3,3,yes,judicial authority,5.0,27.0,3000.0,21
+Right to impeach and investigate officials,1,3,3,yes,censorial authority; split from judge,4.0,28.0,200.0,29
+Right to self-rule,2,3,5,yes,native chieftains and tribes,5.0,16.0,500.0,26
+Right to address the throne,1,3,3,yes,memorials and petitions,2.0,12.0,10000000.0,2
+Right of audience at court,1,3,3,yes,court attendance; split from address the throne,2.0,11.0,10000.0,18
+Right to local leadership,1,3,3,yes,village elder li head tithing head tax captain,3.0,18.0,100000.0,7
+"Right to staff, guards and servants",3,3,3,yes,state-assigned staff guards escorts servants,3.0,17.0,10000.0,20
+Right to official seals and insignia,2,3,4,yes,seal tablet regalia of an office or title,2.0,13.0,10000.0,19
+"Right to court rank, dress and precedence",2,3,4,yes,robes of rank and place in court order,1.0,2.0,100000.0,5
+Right to state honours and posthumous titles,1,3,5,yes,honours posthumous titles state sacrifices for oneself,1.0,3.0,1000.0,23
+Right to protection from dismissal,1,3,4,yes,no removal or impeachment without due procedure,1.0,5.0,20000.0,13
+Right to judicial privilege,1,3,4,yes,special trial deliberation before punishment commuted penalties,1.0,6.0,20000.0,14
+Right to move freely,1,3,3,yes,leave one's fief post or residence; travel to the capital,1.0,1.0,10000000.0,1
+Right to retire with rank and pension,3,3,4,yes,retire keeping rank salary or pension,1.0,4.0,20000.0,12
+Right to send tribute missions,3,2,2,no,foreigners only and periodic,,,,
+Right to promotion,2,3,2,no,follows from holding office,,,,
