@@ -1,0 +1,509 @@
+label,keep,drop_reason,core,relation,attribute,group,member
+adopted sons and sons-in-law of military officers,True,,Military officer,son or descendant of,,Son or descendant of military officer,no
+adopted sons of imperial princes,True,,Imperial prince,son or descendant of,,Son or descendant of imperial prince,yes
+adult worthy descendants of yan hui and mencius,True,,Sage descendant,,,Sage descendant,yes
+all people,False,vague,,,,,
+alternative-path officials,True,,"Official, rank unspecified",,non-jinshi,Official (rank not stated) (non-jinshi),yes
+annam prefectural and county officials,True,,Local official,,from Annam,Local official (from Annam),yes
+annamite officials who submitted to the ming,True,,"Official, rank unspecified",,from Annam,Official (rank not stated) (from Annam),yes
+annual tribute students,True,,National University student,,,National University student,yes
+astronomy students,True,,Government student,,,Government student,yes
+boni,True,,Foreign ruler or envoy,,from Boni,Foreign ruler or envoy (from Boni),yes
+border generals,True,,Military officer,,,Military officer,yes
+border provincial and circuit officials,True,,Provincial official,,,Provincial official,yes
+calendar officials,True,,Capital official,,hereditary,Capital official (hereditary),yes
+calendrical officials,True,,Capital official,,hereditary,Capital official (hereditary),yes
+capital and provincial civil officials of the third rank and above,True,,"Official, rank unspecified",,rank 1-3,Official (rank not stated) (rank 1-3),yes
+capital national academy instructors,True,,Educational official,,,Educational official,yes
+capital officials,True,,Capital official,,,Capital official,yes
+capital officials below the fifth rank,True,,Capital official,,rank 4-7,Capital official (rank 4-7),yes
+capital officials below the fifth rank,True,,Capital official,,rank 8-9,Capital official (rank 8-9),yes
+capital officials married into princely houses,True,,Capital official,,with imperial affinal kin,Capital official (with imperial affinal kin),yes
+capital officials of the third rank and above,True,,Capital official,,rank 1-3,Capital official (rank 1-3),yes
+censor candidates,False,temporary,,,,,
+censorial officials,True,,Censor,,,Censor,yes
+censors,True,,Censor,,,Censor,yes
+censors and remonstrance officials,True,,Censor,,,Censor,no
+censors and supervising secretaries,True,,Censor,,,Censor,no
+censors and surveillance officials,True,,Censor,,,Censor,no
+chancellors and eunuchs,True,,Grand secretary,,,Grand secretary,no
+chancellors and eunuchs,True,,Palace eunuch,,,Palace eunuch,no
+chief grand secretary,True,,Grand secretary,,,Grand secretary,yes
+circuit intendants,True,,Provincial official,,,Provincial official,yes
+civil and military officials of the fifth rank and below,True,,"Official, rank unspecified",,rank 4-7,Official (rank not stated) (rank 4-7),no
+civil and military officials of the fifth rank and below,True,,"Official, rank unspecified",,rank 8-9,Official (rank not stated) (rank 8-9),no
+civil and military officials of the fifth rank and below,True,,Military officer,,rank 4-7,Military officer (rank 4-7),no
+civil and military officials of the fifth rank and below,True,,Military officer,,rank 8-9,Military officer (rank 8-9),no
+civil officials,True,,"Official, rank unspecified",,,Official (rank not stated),yes
+civil officials who do not attend court audiences,False,temporary,,,,,
+civil officials with princely affinal relatives,True,,"Official, rank unspecified",,with imperial affinal kin,Official (rank not stated) (with imperial affinal kin),yes
+civil officials with royal affinal kin,True,,"Official, rank unspecified",,with imperial affinal kin,Official (rank not stated) (with imperial affinal kin),yes
+civil officials with royal consort relatives,True,,"Official, rank unspecified",,with imperial affinal kin,Official (rank not stated) (with imperial affinal kin),yes
+civilian households,True,,Commoner,,,Commoner,yes
+clan members of senior ministers,True,,Minister,kin of,,Kin of minister,yes
+clerks,True,,Clerk,,,Clerk,yes
+clerks (petty administrative functionaries),True,,Clerk,,,Clerk,yes
+clerks (yuanli),True,,Clerk,,,Clerk,yes
+clerks and interpreters,True,,Clerk,,,Clerk,no
+clerks and interpreters,True,,Clerk,,interpreters,Clerk (interpreters),no
+clerks and soldiers,True,,Clerk,,,Clerk,no
+clerks and soldiers,True,,Military household,,,Military household,no
+close agnates of princes,True,,Imperial prince,kin of,,Kin of imperial prince,yes
+collateral branches promoted to princely title,True,,Imperial prince,,,Imperial prince,yes
+collateral branches without merit,True,,Military officer,kin of,,Kin of military officer,yes
+collateral relatives of military title holders,True,,Military officer,kin of,,Kin of military officer,yes
+commandery prince households,False,vague,,,,,
+commandery princes,True,,Commandery prince,,,Commandery prince,yes
+commandery princes and generals and below,True,,Commandery prince,,,Commandery prince,no
+commandery princes and generals and below,True,,Imperial clansman,,,Imperial clansman,yes
+commoner families with four or more sons,True,,Commoner,son or descendant of,,Son or descendant of commoner,yes
+commoner farmers,True,,Commoner,,,Commoner,yes
+commoner-ranked imperial clansmen,True,,Imperial clansman,,,Imperial clansman,yes
+commoners without examination degrees,True,,Commoner,,non-jinshi,Commoner (non-jinshi),yes
+concubine sons of imperial princes,True,,Imperial prince,son or descendant of,,Son or descendant of imperial prince,yes
+concubine-born sons of princes,True,,Imperial prince,son or descendant of,,Son or descendant of imperial prince,yes
+confucius descendants in quzhou,True,,Sage descendant,,from Quzhou,Sage descendant (from Quzhou),yes
+consorts of princesses,True,,Imperial son-in-law,,,Imperial son-in-law,yes
+court officials,True,,Capital official,,,Capital official,yes
+craftsmen and irregularly promoted officials,True,,Artisan household,,,Artisan household,no
+craftsmen and irregularly promoted officials,True,,"Official, rank unspecified",,appointed,Official (rank not stated) (appointed),no
+crown prince,True,,Crown prince,,,Crown prince,yes
+daoist clergy,True,,Daoist clergy,,,Daoist clergy,yes
+daoist priests holding the title zhenren,True,,Daoist clergy,,rank 1-3,Daoist clergy (rank 1-3),yes
+"degraded commandery princes, generals, and middle lieutenants",True,,Commandery prince,son or descendant of,,Son or descendant of commandery prince,no
+"degraded commandery princes, generals, and middle lieutenants",True,,Imperial clansman,son or descendant of,,Son or descendant of imperial clansman,yes
+degraded commoners of princely houses,True,,Imperial clansman,,,Imperial clansman,yes
+descendants of civil officials,True,,"Official, rank unspecified",son or descendant of,,Son or descendant of official (rank not stated),yes
+descendants of confucius,True,,Sage descendant,,,Sage descendant,yes
+descendants of founding generals,True,,Military officer,son or descendant of,,Son or descendant of military officer,yes
+descendants of founding meritorious officials,True,,Military officer,son or descendant of,,Son or descendant of military officer,yes
+descendants of huang yi,True,,"Official, rank unspecified",son or descendant of,,Son or descendant of official (rank not stated),yes
+descendants of liu ji,True,,Meritorious noble,son or descendant of,,Son or descendant of meritorious noble,yes
+descendants of meritorious officials,True,,Meritorious noble,son or descendant of,,Son or descendant of meritorious noble,yes
+descendants of military officers,True,,Military officer,son or descendant of,,Son or descendant of military officer,yes
+descendants of military officers demoted to distant regions,True,,Military officer,son or descendant of,,Son or descendant of military officer,yes
+descendants of persons punished before hongxi 1,True,,Commoner,son or descendant of,,Son or descendant of commoner,unsure
+descendants of rebels and traitors,True,,Commoner,son or descendant of,,Son or descendant of commoner,no
+descendants of yan hui and mencius,True,,Sage descendant,,,Sage descendant,yes
+descendants of zengzi,True,,Sage descendant,,,Sage descendant,yes
+descendants of zhu xi,True,,Sage descendant,,,Sage descendant,yes
+directorate of ceremonial eunuchs,True,,Palace eunuch,,,Palace eunuch,yes
+dismissed officials,False,temporary,,,,,
+do-kham and u-tsang native officials,True,,Native chieftain,,from Do-kham and U-tsang,Native chieftain (from Do-kham and U-tsang),yes
+dongbu hanhu,False,vague,,,,,
+duke yansheng (confucius descendant),True,,Sage descendant,,,Sage descendant,yes
+"dukes, marquises, and earls in the capital",True,,Meritorious noble,,,Meritorious noble,yes
+"dukes, marquises, earls, and chief military commissioners",True,,Meritorious noble,,,Meritorious noble,no
+"dukes, marquises, earls, and chief military commissioners",True,,Military officer,,,Military officer,no
+eastern depot banner officers,True,,Military officer,,,Military officer,yes
+education officials,True,,Educational official,,,Educational official,yes
+"education, granary, post-station, and sluice-gate officials",True,,Educational official,,,Educational official,no
+"education, granary, post-station, and sluice-gate officials",True,,"Official, rank unspecified",,,Official (rank not stated),yes
+elderly princes who are emperor's uncles or nephews,True,,Imperial prince,,over 50,Imperial prince (over 50),no
+elderly princes who are emperor's uncles or nephews,True,,Commandery prince,,over 50,Commandery prince (over 50),no
+eldest concubine-born son of a prince or commandery prince,True,,Imperial prince,son or descendant of,,Son or descendant of imperial prince,no
+eldest concubine-born son of a prince or commandery prince,True,,Commandery prince,son or descendant of,,Son or descendant of commandery prince,no
+eldest legitimate son of a prince,True,,Imperial prince,son or descendant of,,Son or descendant of imperial prince,yes
+empresses,True,,Palace woman,,,Palace woman,yes
+empresses and imperial consorts,True,,Palace woman,,,Palace woman,yes
+en gong students,True,,National University student,,,National University student,yes
+enfeoffed imperial princes,True,,Imperial prince,,,Imperial prince,yes
+envoys of the chief military commission,True,,"Official, rank unspecified",,,Official (rank not stated),yes
+eunuch defense officials,True,,Palace eunuch,,,Palace eunuch,yes
+eunuch garrison and defense officials,True,,Palace eunuch,,,Palace eunuch,yes
+eunuch officials,True,,Palace eunuch,,,Palace eunuch,yes
+eunuch officials in palace directorates and warehouses,True,,Palace eunuch,,,Palace eunuch,yes
+eunuch tax commissioners,True,,Palace eunuch,,,Palace eunuch,yes
+eunuchs,True,,Palace eunuch,,,Palace eunuch,yes
+eunuchs in princely households,True,,Palace eunuch,,,Palace eunuch,yes
+eunuchs of the directorate of ceremonial,True,,Palace eunuch,,,Palace eunuch,yes
+eunuchs supervising pearl pools,True,,Palace eunuch,,,Palace eunuch,yes
+examination officials,True,,Educational official,,,Educational official,yes
+"farmers, merchants, and artisans",True,,Commoner,,,Commoner,no
+"farmers, merchants, and artisans",True,,Merchant,,,Merchant,no
+"farmers, merchants, and artisans",True,,Artisan household,,,Artisan household,no
+fathers of empresses,True,,Consort kin,,,Consort kin,yes
+fathers of princely consorts,True,,Consort kin,,,Consort kin,yes
+"fathers, sons, brothers, and uncles/nephews",False,vague,,,,,
+first-class jinshi and hanlin bachelors,True,,Jinshi,,,Jinshi,yes
+first-class jinshi and hanlin bachelors,True,,Capital official,,Hanlin origin,Capital official (Hanlin origin),yes
+foreign countries,False,vague,,,,,
+foreign tribute envoys,True,,Foreign ruler or envoy,,,Foreign ruler or envoy,yes
+former eastern palace tutors and lectors,True,,Capital official,,,Capital official,yes
+former yuan officials,True,,"Official, rank unspecified",,,Official (rank not stated),yes
+frontier generals,True,,Military officer,,,Military officer,yes
+future rulers,False,vague,,,,,
+garrison commanders,True,,Military officer,,,Military officer,yes
+garrison eunuchs,True,,Palace eunuch,,,Palace eunuch,yes
+gate eunuchs,True,,Palace eunuch,,,Palace eunuch,yes
+good local officials,True,,Local official,,,Local official,yes
+government offices and their officials,True,,"Official, rank unspecified",,,Official (rank not stated),no
+government students,True,,Government student,,,Government student,yes
+grain captains,True,,Wealthy household,,,Wealthy household,yes
+grain heads (tax captains),True,,Wealthy household,,,Wealthy household,yes
+grain tax captains,True,,Wealthy household,,,Wealthy household,yes
+grain-purchasing clerks,True,,Clerk,,,Clerk,yes
+grand coordinators (vice ministers on tour),True,,Provincial official,,,Provincial official,yes
+grand ministers serving as regional commanders and grand coordinators,True,,Military officer,,,Military officer,no
+grand ministers serving as regional commanders and grand coordinators,True,,Provincial official,,,Provincial official,no
+grand secretariat,False,vague,,,,,
+grand secretaries,True,,Grand secretary,,,Grand secretary,yes
+great generals,True,,Military officer,,,Military officer,yes
+guangxi monitor students and clerks,True,,National University student,,from Guangxi,National University student (from Guangxi),no
+guangxi monitor students and clerks,True,,Clerk,,from Guangxi,Clerk (from Guangxi),no
+hami,False,vague,,,,,
+hami tribute envoys,True,,Foreign ruler or envoy,,from Hami,Foreign ruler or envoy (from Hami),yes
+hanlin officials,True,,Capital official,,Hanlin origin,Capital official (Hanlin origin),yes
+head of the hanlin academy,True,,Capital official,,Hanlin origin,Capital official (Hanlin origin),yes
+heirs of deceased princes,True,,Imperial prince,son or descendant of,,Son or descendant of imperial prince,yes
+"hereditary duke yansheng, descendant of confucius",True,,Sage descendant,,,Sage descendant,yes
+hereditary marquises and earls,True,,Meritorious noble,,hereditary,Meritorious noble (hereditary),yes
+hereditary military officials,True,,Military officer,,hereditary,Military officer (hereditary),yes
+hereditary noble ministers,True,,Meritorious noble,,hereditary,Meritorious noble (hereditary),yes
+hereditary nobles,True,,Meritorious noble,,hereditary,Meritorious noble (hereditary),yes
+high officials and provincial governors and censors,True,,"Official, rank unspecified",,rank 1-3,Official (rank not stated) (rank 1-3),no
+high officials and provincial governors and censors,True,,Provincial official,,,Provincial official,no
+high officials and provincial governors and censors,True,,Censor,,,Censor,no
+holders of grain-purchase degrees,True,,National University student,,non-jinshi,National University student (non-jinshi),yes
+humble commoners,True,,Commoner,,,Commoner,yes
+husbands of commandery and county princesses,True,,Imperial son-in-law,,,Imperial son-in-law,yes
+idle mongol officials,True,,Non-Han subject,,,Non-Han subject,yes
+imperial adopted sons,True,,Imperial clansman,son or descendant of,,Son or descendant of imperial clansman,yes
+imperial affinal kin,True,,Consort kin,,,Consort kin,yes
+imperial clan members,True,,Imperial clansman,,,Imperial clansman,yes
+imperial clan relatives,True,,Imperial clansman,,,Imperial clansman,no
+imperial clansmen,True,,Imperial clansman,,,Imperial clansman,yes
+imperial clansmen in princely establishments,True,,Imperial clansman,,,Imperial clansman,yes
+imperial eldest grandson,True,,Crown prince,son or descendant of,,Son or descendant of crown prince,yes
+imperial flag guards,True,,Military officer,,,Military officer,no
+imperial noble consort,True,,Palace woman,,,Palace woman,yes
+imperial princes,True,,Imperial prince,,,Imperial prince,yes
+imperial princes' guard officers and soldiers,True,,Military officer,,,Military officer,no
+imperial princes' guard officers and soldiers,True,,Military household,,,Military household,no
+imperial relatives,True,,Consort kin,,,Consort kin,yes
+imperial relatives and descendants of princesses,True,,Consort kin,,,Consort kin,no
+imperial relatives and descendants of princesses,True,,Princess,son or descendant of,,Son or descendant of princess,no
+imperial relatives by marriage,True,,Consort kin,,,Consort kin,yes
+imperial sons,True,,Imperial prince,,,Imperial prince,yes
+imperial sons by concubines,True,,Imperial prince,,,Imperial prince,yes
+inner and outer government offices,False,vague,,,,,
+inner drafting officials,True,,Capital official,,,Capital official,yes
+irregularly selected students,True,,National University student,,,National University student,yes
+japanese tribute envoys,True,,Foreign ruler or envoy,,from Japan,Foreign ruler or envoy (from Japan),yes
+jiaozhi native officials who submitted to the ming,True,,Native chieftain,,from Jiaozhi,Native chieftain (from Jiaozhi),yes
+jinchuan temple tibetan monks,True,,Buddhist clergy,,from Jinchuan,Buddhist clergy (from Jinchuan),yes
+jinshi degree holders,True,,Jinshi,,,Jinshi,yes
+jinshi degree holders serving as county magistrates,True,,Local official,,jinshi,Local official (jinshi),yes
+jinyiwei guards,True,,Military officer,,hereditary,Military officer (hereditary),yes
+jinyiwei officers,True,,Military officer,,hereditary,Military officer (hereditary),yes
+judicial officials,True,,"Official, rank unspecified",,,Official (rank not stated),yes
+juren and gongsheng degree holders,True,,Juren,,,Juren,no
+juren and gongsheng degree holders,True,,National University student,,,National University student,no
+juren and jiansheng degree holders,True,,Juren,,,Juren,no
+juren and jiansheng degree holders,True,,National University student,,,National University student,no
+kong clan kinsmen,True,,Sage descendant,kin of,,Kin of sage descendant,yes
+laicized buddhist and daoist clergy,True,,Commoner,,,Commoner,yes
+legitimate sons,True,,Military officer,son or descendant of,,Son or descendant of military officer,yes
+literate women,True,,Palace woman,,,Palace woman,yes
+local authorities,False,vague,,,,,
+local chief officials,True,,Provincial official,,,Provincial official,no
+local chief officials,True,,Military officer,,,Military officer,no
+local chief officials,True,,Local official,,,Local official,no
+local officials,True,,Local official,,,Local official,yes
+local subjects under a magistrate,True,,Commoner,,,Commoner,yes
+long-serving eunuch attendants (chang sui),True,,Palace eunuch,,,Palace eunuch,yes
+medical practitioners,True,,Service household,,,Service household,yes
+meritorious officials,True,,Meritorious noble,,,Meritorious noble,yes
+metropolitan examination degree holders,True,,Jinshi,,,Jinshi,yes
+metropolitan examination graduates (jinshi),True,,Jinshi,,,Jinshi,yes
+metropolitan examination officials,True,,Capital official,,jinshi,Capital official (jinshi),no
+metropolitan graduates (jinshi),True,,Jinshi,,,Jinshi,yes
+miao chieftains,True,,Native chieftain,,,Native chieftain,yes
+military commanders,True,,Military officer,,,Military officer,yes
+military commands,False,vague,,,,,
+military commissioners,True,,Military officer,,,Military officer,yes
+military conscripts,True,,Military household,,,Military household,no
+military defense officials,True,,Military officer,,,Military officer,yes
+military office holders,True,,Military officer,,,Military officer,yes
+military officers,True,,Military officer,,,Military officer,yes
+military officers in the capital,True,,Military officer,,from the capital,Military officer (from the capital),yes
+military officers' heirs with physical defects,True,,Military officer,son or descendant of,,Son or descendant of military officer,yes
+military officers' sons and brothers,True,,Military officer,son or descendant of,,Son or descendant of military officer,yes
+military officers' sons and brothers,True,,Military officer,kin of,,Kin of military officer,yes
+military officials,True,,Military officer,,,Military officer,yes
+military officials on imperial bodyguard duty carrying swords and gold censers,True,,Military officer,,,Military officer,yes
+military supervisors,True,,"Official, rank unspecified",,,Official (rank not stated),yes
+ministers not of hanlin origin,True,,Minister,,non-jinshi,Minister (non-jinshi),no
+ministers' relatives,True,,Minister,kin of,,Kin of minister,yes
+ministry officials,True,,Capital official,,,Capital official,yes
+mobile officials (liuguan),True,,"Official, rank unspecified",,appointed,Official (rank not stated) (appointed),yes
+mongol officials in ming service,True,,Non-Han subject,,,Non-Han subject,yes
+mongol officials in ming service,True,,"Official, rank unspecified",,,Official (rank not stated),yes
+mongol/tatar officials,True,,Non-Han subject,,,Non-Han subject,yes
+mongol/tatar officials,True,,"Official, rank unspecified",,,Official (rank not stated),yes
+monitor students,True,,National University student,,,National University student,yes
+native chiefs,True,,Native chieftain,,,Native chieftain,yes
+native chieftains,True,,Native chieftain,,,Native chieftain,yes
+"native clerks of yunnan, guizhou, and sichuan",True,,Clerk,,from Yunnan,Clerk (from Yunnan),yes
+"native clerks of yunnan, guizhou, and sichuan",True,,Clerk,,from Guizhou,Clerk (from Guizhou),yes
+"native clerks of yunnan, guizhou, and sichuan",True,,Clerk,,from Sichuan,Clerk (from Sichuan),yes
+native li officials and village chiefs,True,,Native chieftain,,,Native chieftain,yes
+native official descendants,True,,Native chieftain,son or descendant of,,Son or descendant of native chieftain,yes
+native official envoys,True,,Foreign ruler or envoy,,,Foreign ruler or envoy,yes
+native official offices,False,vague,,,,,
+"native official offices in yunnan (cheli, mengding, wandian and others)",False,vague,,,,,
+native officials,True,,Native chieftain,,,Native chieftain,yes
+native officials (hereditary local chieftains),True,,Native chieftain,,hereditary,Native chieftain (hereditary),yes
+native officials (tuguan),True,,Native chieftain,,,Native chieftain,yes
+native officials of taiping,True,,Native chieftain,,from Taiping,Native chieftain (from Taiping),yes
+native officials of the she clan,True,,Native chieftain,,hereditary,Native chieftain (hereditary),yes
+native officials without heirs,True,,Native chieftain,,without heir,Native chieftain (without heir),yes
+native prefects,True,,Native chieftain,,,Native chieftain,yes
+"natives of jiang, zhe, suzhou, and songjiang",True,,Commoner,,from Jiangnan,Commoner (from Jiangnan),no
+"natives of jiangxi, zhejiang, suzhou, and songjiang",True,,Commoner,,from Jiangxi,Commoner (from Jiangxi),no
+"natives of jiangxi, zhejiang, suzhou, and songjiang",True,,Commoner,,from Zhejiang,Commoner (from Zhejiang),no
+"natives of jiangxi, zhejiang, suzhou, and songjiang",True,,Commoner,,from Suzhou,Commoner (from Suzhou),no
+"natives of jiangxi, zhejiang, suzhou, and songjiang",True,,Commoner,,from Songjiang,Commoner (from Songjiang),no
+"natives of zhejiang, jiangxi, suzhou and songjiang",True,,"Official, rank unspecified",,from Zhejiang,Official (rank not stated) (from Zhejiang),yes
+"natives of zhejiang, jiangxi, suzhou and songjiang",True,,"Official, rank unspecified",,from Jiangxi,Official (rank not stated) (from Jiangxi),yes
+"natives of zhejiang, jiangxi, suzhou and songjiang",True,,"Official, rank unspecified",,from Suzhou,Official (rank not stated) (from Suzhou),yes
+"natives of zhejiang, jiangxi, suzhou and songjiang",True,,"Official, rank unspecified",,from Songjiang,Official (rank not stated) (from Songjiang),yes
+nephews of imperial princes,True,,Imperial prince,kin of,,Kin of imperial prince,yes
+new entrants to office,False,temporary,,,,,
+newly inherited nobles,True,,Meritorious noble,,,Meritorious noble,yes
+nine chief ministers,True,,Minister,,,Minister,yes
+non-hereditary military commandants,True,,Military officer,,appointed,Military officer (appointed),yes
+non-jinshi capital officials,True,,Capital official,,non-jinshi,Capital official (non-jinshi),yes
+non-jinshi degree holders,True,,Juren,,,Juren,no
+non-jinshi degree holders,True,,National University student,,,National University student,no
+north pass haxi,True,,Foreign ruler or envoy,,,Foreign ruler or envoy,yes
+northern papers,True,,Examination candidate,,from North,Examination candidate (from North),yes
+northern scholars,True,,Examination candidate,,from northern scholars,Examination candidate (from northern scholars),yes
+northerners,True,,"Official, rank unspecified",,from northerners,Official (rank not stated) (from northerners),yes
+officers promoted from hereditary office or military examination,True,,Military officer,,hereditary,Military officer (hereditary),no
+officers promoted from hereditary office or military examination,True,,Military officer,,appointed,Military officer (appointed),no
+official historians,True,,Capital official,,,Capital official,yes
+officials,True,,"Official, rank unspecified",,,Official (rank not stated),yes
+officials allied by marriage to princely houses,True,,"Official, rank unspecified",,with imperial affinal kin,Official (rank not stated) (with imperial affinal kin),yes
+officials and artisans,True,,"Official, rank unspecified",,,Official (rank not stated),no
+officials and artisans,True,,Artisan household,,,Artisan household,no
+officials and commoners,True,,"Official, rank unspecified",,,Official (rank not stated),no
+officials and commoners,True,,Commoner,,,Commoner,no
+officials and soldiers of hami,True,,Military officer,,from Hami,Military officer (from Hami),no
+officials and soldiers of hami,True,,Military household,,from Hami,Military household (from Hami),no
+officials and subjects,True,,"Official, rank unspecified",,,Official (rank not stated),no
+officials from craft or precedent backgrounds,True,,"Official, rank unspecified",,non-jinshi,Official (rank not stated) (non-jinshi),yes
+officials from examination degrees,True,,"Official, rank unspecified",,jinshi,Official (rank not stated) (jinshi),no
+officials from examination degrees,True,,"Official, rank unspecified",,juren,Official (rank not stated) (juren),no
+officials from non-jinshi backgrounds,True,,"Official, rank unspecified",,non-jinshi,Official (rank not stated) (non-jinshi),yes
+officials from non-jinshi channels,True,,"Official, rank unspecified",,non-jinshi,Official (rank not stated) (non-jinshi),yes
+officials granted leave,False,temporary,,,,,
+officials great and small,True,,"Official, rank unspecified",,,Official (rank not stated),yes
+officials married into princely houses,True,,"Official, rank unspecified",,with imperial affinal kin,Official (rank not stated) (with imperial affinal kin),yes
+officials of related kin in the same office,True,,"Official, rank unspecified",,,Official (rank not stated),yes
+officials outside the hanlin academy,True,,"Official, rank unspecified",,non-jinshi,Official (rank not stated) (non-jinshi),no
+officials over sixty whose energy is exhausted,True,,"Official, rank unspecified",,over 60,Official (rank not stated) (over 60),yes
+officials restored to cap and belt after retirement or dismissal as commoners,False,temporary,,,,,
+officials serving at court,True,,Capital official,,,Capital official,yes
+officials serving on the frontier,True,,Provincial official,,,Provincial official,yes
+officials serving on the frontier,True,,Military officer,,,Military officer,no
+officials with examination degrees,True,,"Official, rank unspecified",,jinshi,Official (rank not stated) (jinshi),no
+officials with examination degrees,True,,"Official, rank unspecified",,juren,Official (rank not stated) (juren),no
+officials without a jinshi degree,True,,"Official, rank unspecified",,non-jinshi,Official (rank not stated) (non-jinshi),yes
+"officials, soldiers, and commoners",True,,"Official, rank unspecified",,,Official (rank not stated),no
+"officials, soldiers, and commoners",True,,Military household,,,Military household,no
+"officials, soldiers, and commoners",True,,Commoner,,,Commoner,no
+oirat envoys,True,,Foreign ruler or envoy,,from Oirat,Foreign ruler or envoy (from Oirat),yes
+old and sick military officers,True,,Military officer,,over 70,Military officer (over 70),no
+old and sick officials unable to handle affairs,True,,"Official, rank unspecified",,,Official (rank not stated),yes
+old officials,True,,"Official, rank unspecified",,over 70,Official (rank not stated) (over 70),no
+old or ill military officers,True,,Military officer,,,Military officer,yes
+old or sick military officers,True,,Military officer,,,Military officer,yes
+"old, ill, or unfit local officials",True,,Local official,,,Local official,yes
+other central secretariat scribes,True,,Clerk,,,Clerk,yes
+other legitimate and concubine sons of a prince,True,,Commandery prince,,,Commandery prince,yes
+other relatives of military title holders,True,,Military officer,kin of,,Kin of military officer,yes
+other sons of imperial princes,True,,Commandery prince,,,Commandery prince,yes
+outer officials,True,,Provincial official,,,Provincial official,yes
+outer officials,True,,Local official,,,Local official,yes
+outer officials aged sixty,True,,Provincial official,,over 60,Provincial official (over 60),yes
+outer officials aged sixty,True,,Local official,,over 60,Local official (over 60),yes
+outsiders,False,vague,,,,,
+palace envoys (eunuch tax commissioners),True,,Palace eunuch,,,Palace eunuch,yes
+palace eunuchs,True,,Palace eunuch,,,Palace eunuch,yes
+palace eunuchs (tax commissioners),True,,Palace eunuch,,,Palace eunuch,yes
+palace eunuchs in military garrisons,True,,Palace eunuch,,,Palace eunuch,yes
+palace female officials and female scribes,True,,Palace woman,,,Palace woman,yes
+pass commanders,True,,Military officer,,,Military officer,yes
+patrol station bowmen,True,,Yamen runner,,,Yamen runner,yes
+people from zhejiang,True,,"Official, rank unspecified",,from Zhejiang,Official (rank not stated) (from Zhejiang),yes
+"people from zhejiang, jiangxi, suzhou, and songjiang",True,,"Official, rank unspecified",,from Zhejiang,Official (rank not stated) (from Zhejiang),yes
+"people from zhejiang, jiangxi, suzhou, and songjiang",True,,"Official, rank unspecified",,from Jiangxi,Official (rank not stated) (from Jiangxi),yes
+"people from zhejiang, jiangxi, suzhou, and songjiang",True,,"Official, rank unspecified",,from Suzhou,Official (rank not stated) (from Suzhou),no
+"people from zhejiang, jiangxi, suzhou, and songjiang",True,,"Official, rank unspecified",,from Songjiang,Official (rank not stated) (from Songjiang),no
+people of jiangxi,True,,Commoner,,from Jiangxi,Commoner (from Jiangxi),no
+people of jiangxi,True,,"Official, rank unspecified",,from Jiangxi,Official (rank not stated) (from Jiangxi),no
+people of yuyao,True,,"Official, rank unspecified",,from Yuyao,Official (rank not stated) (from Yuyao),no
+people of zhejiang and jiangxi,True,,"Official, rank unspecified",,from Zhejiang,Official (rank not stated) (from Zhejiang),no
+people of zhejiang and jiangxi,True,,"Official, rank unspecified",,from Jiangxi,Official (rank not stated) (from Jiangxi),no
+"people of zhejiang, jiangxi, and susong",True,,"Official, rank unspecified",,from Zhejiang,Official (rank not stated) (from Zhejiang),no
+"people of zhejiang, jiangxi, and susong",True,,"Official, rank unspecified",,from Jiangxi,Official (rank not stated) (from Jiangxi),no
+"people of zhejiang, jiangxi, and susong",True,,"Official, rank unspecified",,from Susong,Official (rank not stated) (from Susong),no
+persons employed under hongwu who were rejected by jianwen,False,temporary,,,,,
+physicians,True,,Commoner,,,Commoner,no
+physicians and astronomers,True,,"Official, rank unspecified",,hereditary,Official (rank not stated) (hereditary),yes
+powerful nobles,True,,Meritorious noble,,,Meritorious noble,no
+prefectural and county education officials,True,,Educational official,,,Educational official,yes
+prefectural and county officials,True,,Local official,,,Local official,yes
+prefectural assistants and county vice-magistrates,True,,Local official,,,Local official,yes
+princely affines (yibin),True,,Imperial son-in-law,,,Imperial son-in-law,no
+princely establishment officials,True,,"Official, rank unspecified",,,Official (rank not stated),yes
+princely establishments,False,vague,,,,,
+princely generals and middle lieutenants,True,,Imperial clansman,,,Imperial clansman,yes
+princely household administration office,False,vague,,,,,
+princely households,False,vague,,,,,
+princes,True,,Imperial prince,,,Imperial prince,yes
+princes and commandery princes,True,,Imperial prince,,,Imperial prince,no
+princes and commandery princes,True,,Commandery prince,,,Commandery prince,no
+princes outside the capital and civil and military officials,True,,Imperial prince,,,Imperial prince,yes
+princes outside the capital and civil and military officials,True,,"Official, rank unspecified",,,Official (rank not stated),no
+princes outside the capital and civil and military officials,True,,Military officer,,,Military officer,no
+princes' eldest sons by principal wives,True,,Crown prince,son or descendant of,,Son or descendant of crown prince,no
+princes' sons by concubines,True,,Imperial prince,son or descendant of,,Son or descendant of imperial prince,yes
+"princes, generals, and commandants",True,,Imperial prince,,,Imperial prince,no
+"princes, generals, and commandants",True,,Imperial clansman,,,Imperial clansman,yes
+principal eldest sons of commandery princes,True,,Commandery prince,son or descendant of,,Son or descendant of commandery prince,yes
+principal eldest sons of imperial princes,True,,Imperial prince,son or descendant of,,Son or descendant of imperial prince,yes
+principal eldest sons of princes,True,,Imperial prince,son or descendant of,,Son or descendant of imperial prince,yes
+probationary censors,True,,Censor,,,Censor,yes
+probationary jinshi,True,,Jinshi,,,Jinshi,yes
+protégés,False,vague,,,,,
+provincial and frontier garrison eunuchs,True,,Palace eunuch,,,Palace eunuch,yes
+provincial and frontier garrison eunuchs,True,,"Official, rank unspecified",,,Official (rank not stated),no
+provincial and tribute students (jujian),True,,Juren,,,Juren,no
+provincial and tribute students (jujian),True,,National University student,,,National University student,no
+provincial examination graduates,True,,Juren,,,Juren,yes
+provincial examination graduates (juren),True,,Juren,,,Juren,yes
+provincial examination graduates (xianggong),True,,Juren,,,Juren,yes
+provincial examination officials,True,,Educational official,,,Educational official,yes
+provincial garrison eunuchs,True,,Palace eunuch,,from <provinces>,Palace eunuch (from <provinces>),yes
+provincial governors,True,,Provincial official,,,Provincial official,yes
+provincial graduates,True,,Juren,,,Juren,yes
+raw li native officials and cave chiefs,True,,Native chieftain,,,Native chieftain,yes
+raw tibetans,True,,Non-Han subject,,from Tibet,Non-Han subject (from Tibet),yes
+redundant officials,False,temporary,,,,,
+regional commanders,True,,Military officer,,,Military officer,yes
+"regional defense, garrison, military preparation, and grain-supply officials",True,,"Official, rank unspecified",,,Official (rank not stated),yes
+regional inspecting censors,True,,Censor,,,Censor,yes
+regular military households,True,,Military household,,,Military household,yes
+relatives and household servants of a great military family,True,,Military officer,kin of,,Kin of military officer,no
+relatives and household servants of a great military family,True,,Slave or bondservant,,,Slave or bondservant,no
+relatives of princely establishments serving as officials,True,,"Official, rank unspecified",kin of,with imperial affinal kin,Kin of official (rank not stated) (with imperial affinal kin),yes
+remonstrance officials,True,,Censor,,,Censor,yes
+remonstrance officials (censors and supervising secretaries),True,,Censor,,,Censor,yes
+remonstrance officials from the same native place,True,,Censor,,,Censor,yes
+responsible officials,False,vague,,,,,
+retired military officials,True,,Military officer,,,Military officer,yes
+retired or dismissed officials residing idle,True,,"Official, rank unspecified",,,Official (rank not stated),yes
+right provincial administration commissioners,True,,Provincial official,,,Provincial official,yes
+right vice commissioners,True,,Provincial official,,,Provincial official,yes
+royal in-laws,True,,Consort kin,,,Consort kin,yes
+ryukyu tribute envoys,True,,Foreign ruler or envoy,,from Ryukyu,Foreign ruler or envoy (from Ryukyu),yes
+salt administration officials,True,,"Official, rank unspecified",,,Official (rank not stated),yes
+samarkand tribute envoys,True,,Foreign ruler or envoy,,from Samarkand,Foreign ruler or envoy (from Samarkand),yes
+same-clan descendants of the merit founder,True,,Meritorious noble,son or descendant of,,Son or descendant of meritorious noble,yes
+scholars,True,,"Official, rank unspecified",,,Official (rank not stated),yes
+school students,True,,Government student,,,Government student,yes
+second sons of kings,True,,Imperial prince,son or descendant of,,Son or descendant of imperial prince,yes
+second-class examination graduates (yibang),True,,Juren,,,Juren,yes
+secondary legitimate and concubine sons of imperial princes,True,,Imperial prince,son or descendant of,,Son or descendant of imperial prince,yes
+secondary principal and concubine sons of princes,True,,Imperial prince,son or descendant of,,Son or descendant of imperial prince,yes
+secondary sons and descendants of commandery princes,True,,Commandery prince,son or descendant of,,Son or descendant of commandery prince,yes
+secret police (eastern depot and imperial guards),True,,Palace eunuch,,,Palace eunuch,no
+secret police (eastern depot and imperial guards),True,,Military officer,,,Military officer,no
+semu people,True,,Non-Han subject,,,Non-Han subject,yes
+senior supervising secretaries of the six offices,True,,Censor,,,Censor,yes
+senior zhanshifu officials of the sixth rank and above,True,,Capital official,,rank 4-7,Capital official (rank 4-7),yes
+six ministries,True,,Minister,,,Minister,no
+six offices,True,,Censor,,,Censor,yes
+soldiers,True,,Military household,,,Military household,yes
+soldiers and commoners,True,,Military household,,,Military household,no
+soldiers and commoners,True,,Commoner,,,Commoner,no
+sons and grandsons of commandery princes,True,,Commandery prince,son or descendant of,,Son or descendant of commandery prince,yes
+sons and nephews of military officers,True,,Military officer,son or descendant of,,Son or descendant of military officer,yes
+sons and nephews of military officers,True,,Military officer,kin of,,Kin of military officer,yes
+sons and younger brothers of executed criminals,True,,Commoner,son or descendant of,,Son or descendant of commoner,no
+sons and younger brothers of executed criminals,True,,Commoner,kin of,,Kin of commoner,no
+sons of commanders eligible to inherit,True,,Military officer,son or descendant of,hereditary,Son or descendant of military officer (hereditary),yes
+sons of deceased military officers,True,,Military officer,son or descendant of,,Son or descendant of military officer,yes
+sons of families allied to princely houses,True,,Imperial prince,son or descendant of,with imperial affinal kin,Son or descendant of imperial prince (with imperial affinal kin),no
+sons of families allied to princely houses,True,,Commandery prince,son or descendant of,with imperial affinal kin,Son or descendant of commandery prince (with imperial affinal kin),no
+sons of high officials,True,,"Official, rank unspecified",son or descendant of,rank 1-3,Son or descendant of official (rank not stated) (rank 1-3),yes
+sons of meritorious military officers,True,,Military officer,son or descendant of,hereditary,Son or descendant of military officer (hereditary),yes
+sons of meritorious nobles and eunuchs,True,,Meritorious noble,son or descendant of,,Son or descendant of meritorious noble,no
+sons of meritorious nobles and eunuchs,True,,Palace eunuch,son or descendant of,,Son or descendant of palace eunuch,no
+sons of meritorious officials,True,,"Official, rank unspecified",son or descendant of,hereditary,Son or descendant of official (rank not stated) (hereditary),yes
+sons of military officers due to inherit,True,,Military officer,son or descendant of,hereditary,Son or descendant of military officer (hereditary),yes
+sons of military officers eligible to inherit,True,,Military officer,son or descendant of,hereditary,Son or descendant of military officer (hereditary),yes
+sons of posthumously enfeoffed prince heirs,True,,Crown prince,son or descendant of,,Son or descendant of crown prince,no
+"sons, brothers, clansmen, wives, daughters, sons-in-law, and nephews of native chieftains",True,,Native chieftain,son or descendant of,,Son or descendant of native chieftain,no
+"sons, brothers, clansmen, wives, daughters, sons-in-law, and nephews of native chieftains",True,,Native chieftain,kin of,,Kin of native chieftain,yes
+"sons, brothers, clansmen, wives, daughters, sons-in-law, and nephews of native chieftains",True,,Native chieftain,wife of,,Wife of native chieftain,no
+"sons, brothers, clansmen, wives, daughters, sons-in-law, and nephews of native chieftains",True,,Native chieftain,daughter of,,Daughter of native chieftain,no
+south pass haxi,False,vague,,,,,
+southern papers,False,vague,,,,,
+southern scholars,True,,Examination candidate,,from South,Examination candidate (from South),yes
+southerners,True,,Commoner,,from South,Commoner (from South),no
+"station, military-support, and horse-raising households",True,,Service household,,,Service household,yes
+"station, military-support, and horse-raising households",True,,Military household,,,Military household,no
+subordinate offices,False,vague,,,,,
+supervising secretaries and censors,True,,Censor,,,Censor,no
+supervising secretaries of the six offices,True,,Censor,,,Censor,no
+supervisors of the capital garrison,True,,Military officer,,,Military officer,yes
+supplementary list juren,True,,Juren,,,Juren,yes
+surrendered mongol officers,True,,Military officer,,non-Han subject,Military officer (non-Han subject),yes
+taoist priests,True,,Daoist clergy,,,Daoist clergy,yes
+tax officials,True,,"Official, rank unspecified",,,Official (rank not stated),yes
+tax-collecting eunuchs,True,,Palace eunuch,,,Palace eunuch,yes
+teaching officials,True,,Educational official,,,Educational official,yes
+territorial princes and civil and military officials,True,,Imperial prince,,,Imperial prince,no
+territorial princes and civil and military officials,True,,"Official, rank unspecified",,,Official (rank not stated),no
+territorial princes and civil and military officials,True,,Military officer,,,Military officer,no
+the three uriangkhai guards,True,,Non-Han subject,,,Non-Han subject,yes
+"three guards (doyan, fuyu, taining)",True,,Foreign ruler or envoy,,,Foreign ruler or envoy,yes
+"three tibetan princes (chanhwa, chanjiao, fujiao)",True,,Foreign ruler or envoy,,,Foreign ruler or envoy,yes
+tibetan chiefs,True,,Native chieftain,,,Native chieftain,yes
+"tibetan clans of xining, minzhou, and taozhou",True,,Non-Han subject,,,Non-Han subject,yes
+tibetan dharma king's tribute monks,True,,Buddhist clergy,,,Buddhist clergy,yes
+tibetan monks,True,,Buddhist clergy,,from Tibet,Buddhist clergy (from Tibet),yes
+tibetan monks on tribute missions,False,temporary,,,,,
+tibetan tribal people (fan),True,,Non-Han subject,,from Tibet,Non-Han subject (from Tibet),yes
+tibetan tribute monks,False,temporary,,,,,
+touring censors,True,,Censor,,,Censor,yes
+touring censors and provincial surveillance commissions,True,,Censor,,,Censor,no
+touring censors and provincial surveillance commissions,True,,Provincial official,,,Provincial official,no
+tribute students,True,,National University student,,,National University student,yes
+uncles and brothers of consorts,True,,Consort kin,,,Consort kin,yes
+vice commissioners,True,,Provincial official,,,Provincial official,yes
+village elders,True,,Elderly,,,Elderly,yes
+village elders and li heads,True,,Elderly,,,Elderly,no
+village elders and li heads,True,,Commoner,,,Commoner,no
+wealthy and righteous households,True,,Wealthy household,,,Wealthy household,yes
+western regions tribute envoys,True,,Foreign ruler or envoy,,,Foreign ruler or envoy,yes
+wives of officials,True,,"Official, rank unspecified",wife of,,Wife of official (rank not stated),yes
+"yamen runners, soldiers, and urban residents",True,,Yamen runner,,,Yamen runner,no
+"yamen runners, soldiers, and urban residents",True,,Military household,,,Military household,no
+"yamen runners, soldiers, and urban residents",True,,Commoner,,,Commoner,no
+yan and mencius descendants,True,,Sage descendant,,,Sage descendant,yes
+yang lineage,False,individual,,,,,
+young heirs of officials who died in the jingnan campaign,True,,"Official, rank unspecified",son or descendant of,,Son or descendant of official (rank not stated),yes
+young hereditary military heirs,True,,Military officer,son or descendant of,hereditary,Son or descendant of military officer (hereditary),yes
+young hereditary military officers,True,,Military officer,,hereditary,Military officer (hereditary),yes
+young hereditary military officers under twenty,True,,Military officer,,hereditary,Military officer (hereditary),yes
+young hereditary military officers under twenty in capital guards,True,,Military officer,,hereditary,Military officer (hereditary),yes
+yunnan government clerks,True,,Clerk,,from Yunnan,Clerk (from Yunnan),yes
+yunnan instructors,True,,Educational official,,from Yunnan,Educational official (from Yunnan),yes
+yunnan native officials,True,,Native chieftain,,from Yunnan,Native chieftain (from Yunnan),yes
+yunnan provincial and prefectural officials,True,,Provincial official,,from Yunnan,Provincial official (from Yunnan),no
+yunnan provincial and prefectural officials,True,,Local official,,from Yunnan,Local official (from Yunnan),no
+zengzi descendants,True,,Sage descendant,,,Sage descendant,yes
