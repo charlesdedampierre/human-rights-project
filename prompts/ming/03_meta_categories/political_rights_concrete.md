@@ -49,10 +49,21 @@ Command and authority
 - **Right to judge and punish**: hear cases, arrest, judge or punish others.
 - **Right to impeach and investigate officials**: impeach, investigate, inspect or evaluate officials.
 - **Right to self-rule**: rule one's own people or territory (native chieftains, tribes).
+- **Right to local leadership**: serve as village elder, li head, tithing head or tax captain over one's neighbours.
+- **Right to staff, guards and servants**: keep official staff, guards, escorts or servants assigned by the state.
 
 Voice before the throne
 - **Right to address the throne**: submit memorials or petitions, speak on state affairs.
 - **Right of audience at court**: attend court, be received by the emperor or empress.
+
+Status and protection
+- **Right to official seals and insignia**: hold the seal, tablet, regalia or insignia of an office or title.
+- **Right to court rank, dress and precedence**: wear the robes of a rank, take a place in court order and ceremony.
+- **Right to state honours and posthumous titles**: receive honours, posthumous titles or state sacrifices for oneself.
+- **Right to protection from dismissal**: not to be removed, impeached or demoted without due procedure.
+- **Right to judicial privilege**: special trial, deliberation before punishment, or commuted penalties because of one's status.
+- **Right to move freely**: leave one's fief, post or place of residence, travel to the capital.
+- **Right to retire with rank and pension**: retire keeping one's rank, salary or a pension.
 
 ## Answer
 
