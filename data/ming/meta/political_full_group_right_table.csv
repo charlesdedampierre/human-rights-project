@@ -1,0 +1,775 @@
+grp,rl,granted,rules,denied,net
+able calligraphers,appointment to hanlin and stipend,1,1,0,1
+adopted sons and sons-in-law of military officers,right to inherit a hereditary military office,0,1,1,-1
+adopted sons of imperial princes,right to inherit a princely title,0,1,1,-1
+adult worthy descendants of yan hui and mencius,appointment to office,1,1,0,1
+all people,right to frank remonstrance,1,1,0,1
+all people,right to report grievances,1,1,0,1
+all people,to speak frankly,1,1,0,1
+alternative-path officials,promotion,0,1,1,-1
+alutai's subordinate leaders and followers,"amnesty, rewards, official posts, and land",1,1,0,1
+annam prefectural and county officials,right to retain office,1,1,0,1
+annamite officials who submitted to the ming,residence and appointment in the capital,1,1,0,1
+annual tribute students,appointment as education officials,1,1,0,1
+artisan officials,office and rank,0,1,1,-1
+artisans and craftsmen,right to petition,1,1,0,1
+astronomy and related section personnel,eligibility for eighth or ninth rank office,1,1,0,1
+astronomy students,official appointment,1,1,0,1
+boni,tribute once every three years,0,1,1,-1
+border generals,right to come to court,0,1,1,-1
+border provincial and circuit officials,accelerated promotion,1,1,0,1
+buddhist and daoist clergy,access to palace and ritual,0,1,1,-1
+calendar officials,hereditary claim to calendar office,1,1,0,1
+calendrical officials,hereditary appointment as calendrical official,1,1,0,1
+capital and provincial civil officials of the third rank and above,duty to recommend candidates for prefect,1,1,0,1
+capital national academy instructors,promotion after full term,1,1,0,1
+capital nobles,military retinue,0,1,1,-1
+capital officials,continuous tenure in a single capital office,0,1,1,-1
+capital officials,holding official post,0,1,1,-1
+capital officials,leave of absence,0,1,1,-1
+capital officials,right to remain in office,0,1,1,-1
+capital officials and commoners,eligibility to have a son selected as princess consort,1,1,0,1
+capital officials below the fifth rank,exemption from six-year evaluation,0,1,1,-1
+capital officials married into princely houses,holding capital office,0,1,1,-1
+capital officials of rank three and above,right to grant one son official-student status (guansheng),1,1,0,1
+capital officials of the third rank and above,request hereditary privilege for one son,1,1,0,1
+censor candidates,appointment as censor,0,1,1,-1
+censorial officials,frank remonstrance and participation in policy deliberation,1,1,0,1
+censorial officials,right to remain in office and keep honorary patent,0,1,1,-1
+censors,assessment on return,0,1,1,-1
+censors,censorate consultation before reappointment,1,1,0,1
+censors,joint deliberation over annual transfers,1,1,0,1
+censors,right to report on hearsay,1,1,0,1
+censors,right to submit sealed memorials,0,1,1,-1
+censors and remonstrance officials,restoration or promotion of office,1,1,0,1
+censors and remonstrance officials,right and duty to criticize court policy and officials,1,1,0,1
+censors and supervising secretaries,right to frank remonstrance and impeachment,1,1,0,1
+censors and surveillance officials,restoration to office,0,1,1,-1
+censors and surveillance officials,right to hold censorial office,0,1,1,-1
+censors and surveillance officials,right to speak frankly on state affairs,1,1,0,1
+chancellors and eunuchs,share imperial power,1,1,0,1
+chief grand secretary,preeminence in the grand secretariat,1,1,0,1
+circuit intendants,imperial edict,0,1,1,-1
+"civil and military grand ministers, supervising secretaries, censors, and jinyiwei officers",associate and communicate with other officials,0,1,1,-1
+civil and military officials,restoration to office and posthumous honors,1,1,0,1
+civil and military officials of the fifth rank and below,access to palace hall,0,1,1,-1
+civil officials,appointment to military office,0,1,1,-1
+civil officials,eligibility for reappointment after corporal punishment,0,1,1,-1
+civil officials,exemption from compulsory retirement,0,1,1,-1
+civil officials,retention of civil office after redemption,0,1,1,-1
+civil officials,seeking recall to office during mourning,0,1,1,-1
+civil officials and clerks,retention of office,0,1,1,-1
+civil officials and functionaries,dismissal from office and loss of official status,0,1,1,-1
+civil officials convicted of non-corruption crimes,re-appointment to office,1,1,0,1
+civil officials of the fifth rank and above and prefectural and county officials,"duty to recommend suitable persons, with punishment for unsuitable recommendations",1,1,0,1
+civil officials promoted irregularly,office and rank,0,1,1,-1
+civil officials who do not attend court audiences,right to carry an ivory tablet for palace entry,0,1,1,-1
+civil officials with princely affinal relatives,promotion to a capital office,0,1,1,-1
+civil officials with royal affinal kin,eligibility for capital office,0,1,1,-1
+civil officials with royal consort relatives,promotion to capital office,0,1,1,-1
+civilian households,eligibility for clerk service,1,1,0,1
+clan members of senior ministers,appointment to censorate posts,0,1,1,-1
+clerks,eligibility for censor posts,0,1,1,-1
+clerks,eligibility for censorial office,0,1,1,-1
+clerks,eligibility for official rank and salary,1,1,0,1
+clerks,employment as clerk,0,1,1,-1
+clerks,holding clerical office,0,1,1,-1
+clerks,liability to dismissal,0,1,1,-1
+clerks (petty administrative functionaries),appointment as investigating censor,0,1,1,-1
+clerks (yuanli),eligibility for prefect,0,1,1,-1
+clerks and interpreters,office,0,1,1,-1
+clerks and soldiers,ineligibility for selection to office,0,1,1,-1
+clerks and wealthy commoners who donate grain,eligibility for selection or honorary office,1,1,0,1
+close agnates of princes,succession,1,1,0,1
+collateral branches promoted to princely title,requesting titles for parents and siblings,0,1,1,-1
+collateral branches without merit,eligibility to inherit military office,0,1,1,-1
+collateral relatives of military title holders,right to inherit military noble title,0,1,1,-1
+commandery prince households,right to eunuch staff,1,1,0,1
+commandery princes,right to inherit princely title,0,1,1,-1
+commandery princes and generals and below,inheritance and sacrifice succession,0,1,1,-1
+commoner families with four or more sons,right to report one son for castration and selection,1,1,0,1
+commoner farmers,eligibility for clerk service,1,1,0,1
+commoner-ranked imperial clansmen,tribute presentation,0,1,1,-1
+commoners of talent and virtue,right to be recommended for office,1,1,0,1
+commoners without examination degrees,appointment to the hanlin academy,0,1,1,-1
+commoners without office who perform military merit,appointment to office beyond ordinary reward,1,1,0,1
+concubine sons of imperial princes,succession as prince heir,0,1,1,-1
+concubine-born sons of princes,princely succession,0,1,1,-1
+confucian school instructors,right to salary and office,0,1,1,-1
+confucius descendants in quzhou,office and tax reduction,1,1,0,1
+consorts of princesses,right to memorialize,0,1,1,-1
+convicted persons in the capital,right to serve as capital guard,0,1,1,-1
+corrupt and cruel officials,holding official office,0,1,1,-1
+corrupt censors,retention of office,0,1,1,-1
+corrupt officials,return to office,0,1,1,-1
+corrupt or incompetent censors,demotion from office,0,1,1,-1
+county magistrates,promotion without financial audit,0,1,1,-1
+county magistrates and prefectural judges,eligibility for appointment to the hanlin academy,1,1,0,1
+court officials,associate with eunuchs,0,1,1,-1
+court officials,forming political factions,0,1,1,-1
+court officials,right to solicit for public matters,0,1,1,-1
+court officials,right to take up office after a personal audience,1,1,0,1
+craftsmen and irregularly promoted officials,right to hold office obtained by request,0,1,1,-1
+craftsmen-scholars of the seal office,appointment,1,1,0,1
+crown prince,political authority,1,1,0,1
+crown prince,right to govern the realm as regent,1,1,0,1
+crown prince,right to review all affairs before the emperor,1,1,0,1
+crown prince,right to summon and feast eastern palace officials,0,1,1,-1
+daoist clergy,political office,0,1,1,-1
+daoist priests holding the title zhenren,highest official rank,1,1,0,1
+"degraded commandery princes, generals, and middle lieutenants",requesting enfeoffment,0,1,1,-1
+degraded commoners of princely houses,presenting tribute,0,1,1,-1
+descendants of civil officials,hereditary appointment (yin),0,1,1,-1
+descendants of confucius,eligibility for appointment as qufu county magistrate,1,1,0,1
+descendants of founding generals,noble title,1,1,0,1
+descendants of founding meritorious officials,appointment as guard commanders to perform ancestral sacrifices,1,1,0,1
+descendants of huang yi,eligibility for official office,0,1,1,-1
+descendants of liu ji,noble title,1,1,0,1
+descendants of meritorious officials,"hereditary rank, full stipend in youth, military education, and appointment",1,1,0,1
+descendants of meritorious officials,right to hereditary military office,1,1,0,1
+descendants of military officers,inheritance of military office,2,2,0,2
+descendants of military officers demoted to distant regions,inheritance of military office,1,1,0,1
+descendants of officers who failed defense,hereditary office,0,1,1,-1
+descendants of persons punished before hongxi 1,eligibility for recommendation and appointment,1,1,0,1
+descendants of rebels and traitors,eligibility for recommendation and appointment,0,1,1,-1
+descendants of yan hui and mencius,appointment to office,1,1,0,1
+descendants of zengzi,hereditary academic office,1,1,0,1
+descendants of zengzi,right to the hereditary five classics erudite post,1,1,0,1
+descendants of zhu xi,hereditary official post for sacrifice,1,1,0,1
+diligent and capable officials,promotion,1,1,0,1
+directorate of ceremonial eunuchs,influence over memorials,0,1,1,-1
+directors of the bureau of selection,access to visitors,0,1,1,-1
+dismissed officials,intervening in government affairs,0,1,1,-1
+dismissed remonstrance officials,reinstatement and pension,1,1,0,1
+do-kham and u-tsang native officials,hereditary office,1,1,0,1
+dongbu hanhu,annual tribute and gold seal/belt,1,1,0,1
+duke yansheng (confucius descendant),immediate inheritance and office during mourning,0,1,1,-1
+"dukes, marquises, and earls in the capital",right to have official soldiers as personal followers,0,1,1,-1
+"dukes, marquises, earls, and chief military commissioners",appointment as regional commander with seal,1,1,0,1
+eastern depot banner officers,power to arrest,1,1,0,1
+education commissioners,punishment for failed tribute students,0,1,1,-1
+education officials,eligibility for censorial posts,1,1,0,1
+education officials,promotion,1,1,0,1
+"education, granary, post-station, and sluice-gate officials",appointment in another prefecture of same province,1,1,0,1
+elderly princes who are emperor's uncles or nephews,court attendance,0,1,1,-1
+eldest concubine-born son of a prince or commandery prince,succession,1,1,0,1
+eldest legitimate son of a prince,right to be established as prince heir,1,1,0,1
+empresses,right to intervene in affairs outside the palace,0,1,1,-1
+empresses and imperial consorts,duty not to participate in government,0,1,1,-1
+empresses and imperial consorts,participation in government,0,1,1,-1
+empresses and imperial consorts,right to participate in government,0,1,1,-1
+en gong students,duty to study at the directorate,0,1,1,-1
+enfeoffed imperial princes,territorial land and governance,0,1,1,-1
+envoys of the chief military commission,authority to issue orders to guards,0,1,1,-1
+eunuch defense officials,independent military authority,0,1,1,-1
+eunuch garrison and defense officials,garrison office,0,1,1,-1
+eunuch garrison and defense officials,right to hold eunuch garrison office,0,1,1,-1
+eunuch officials,military command,0,1,1,-1
+eunuch officials in palace directorates and warehouses,staffing quota in palace directorates and warehouses,0,1,1,-1
+eunuch tax commissioners,authority over regular officials,1,1,0,1
+eunuch tax commissioners,tax commission office,0,1,1,-1
+eunuch xiao yu,military authority,0,1,1,-1
+eunuchs,access to education and political influence,1,1,0,1
+eunuchs,access to political office,0,1,1,-1
+eunuchs,authority over border military affairs,1,1,0,1
+eunuchs,command of troops and participation in government,0,1,1,-1
+eunuchs,duty not to interfere in government affairs,0,1,1,-1
+eunuchs,exemption from private labour,0,1,1,-1
+eunuchs,"exercise of diplomatic, military, and intelligence powers",1,1,0,1
+eunuchs,holding external civil and military titles and rank above the fourth,0,1,1,-1
+eunuchs,maintaining armed forces,0,1,1,-1
+eunuchs,military authority,0,1,1,-1
+eunuchs,military command,1,1,0,1
+eunuchs,no contact with outer court officials,0,1,1,-1
+eunuchs,official rank and duties,0,1,1,-1
+eunuchs,opening and inspecting memorials before presentation,1,1,0,1
+eunuchs,participation in government affairs,0,1,1,-1
+eunuchs,participation in government and military command,0,1,1,-1
+eunuchs,political power,0,1,1,-1
+eunuchs,prohibition on handling external affairs and official communications,0,1,1,-1
+eunuchs,right to command troops,0,2,2,-2
+eunuchs,right to interfere in administrative affairs,0,1,1,-1
+eunuchs,right to manage local affairs,0,1,1,-1
+eunuchs,right to participate in government,0,1,1,-1
+eunuchs in princely households,promotion and honor,0,1,1,-1
+eunuchs of the directorate of ceremonial,access to the grand secretariat,0,1,1,-1
+eunuchs supervising pearl pools,right to interfere in local administration,0,1,1,-1
+eunuchs with old merit,hereditary office for relatives,1,1,0,1
+examination candidates,selection in examinations,0,1,1,-1
+examination officials,right to independent authority over examination results,1,1,0,1
+exceptionally talented men and retired officials,appointment and promotion,1,1,0,1
+"farmers, merchants, and artisans",right to submit policy proposals,1,1,0,1
+fathers of empresses,initial official rank above commander,0,1,1,-1
+fathers of princely consorts,office,1,1,0,1
+"fathers, sons, brothers, and uncles/nephews",holding office in same jurisdiction,0,1,1,-1
+filial and fraternal men diligent in agriculture,recommendation for office,1,1,0,1
+filial and incorruptible scholars,ceremonial escort to the capital,1,1,0,1
+first-class jinshi and hanlin bachelors,eligibility for appointment to the hanlin academy,1,1,0,1
+foreign countries,right to separate edicts for each self-styled king,0,1,1,-1
+foreign defectors who submit,"official post, stipend, and settlement in good land",1,1,0,1
+foreign states,tribute only with written document,0,1,1,-1
+foreign tribute envoys,reception of tribute,0,1,1,-1
+foreign-language interpreters,appointment,0,1,1,-1
+foreign-language interpreters,appointment and exemption,1,1,0,1
+former eastern palace tutors and lectors,"promotion, pension, and hereditary privilege",1,1,0,1
+former yuan officials,salary without duties,1,1,0,1
+founding generals and strategists,hereditary noble title and stipend,1,1,0,1
+four native chief offices,right to retain territory,0,1,1,-1
+"frivolous, shallow, and malicious men",appointment to crown prince's staff,0,1,1,-1
+frontier generals,discretionary authority,1,1,0,1
+future rulers,prohibition on appointing a chancellor,0,1,1,-1
+garrison commanders,freedom to leave post,0,1,1,-1
+garrison eunuchs,participation in judicial and administrative affairs,1,1,0,1
+garrison eunuchs,right to hold garrison office,0,1,1,-1
+garrison eunuchs,right to levy arbitrary tax at shops,0,1,1,-1
+garrison eunuchs,right to manage military and civil affairs,0,1,1,-1
+gate eunuchs,right to hold gate office,0,1,1,-1
+good local officials,appointment as censor,1,1,0,1
+government offices and their officials,right to impeach or recommend beyond one's office,0,1,1,-1
+government students,direct appointment after interview,1,1,0,1
+government students,right to submit policy proposals,0,1,1,-1
+grain captains,eligibility for grain captain post,1,1,0,1
+grain heads (tax captains),grain-head office,1,1,0,1
+grain tax captains,interference in local government and extortion,0,1,1,-1
+grain tax captains,right to collect tax and use measures,0,1,1,-1
+grain-contributing office holders,actual office and hereditary succession,0,1,1,-1
+grain-purchasing clerks,eligibility for principal official posts,0,1,1,-1
+grand coordinators (vice ministers on tour),judicial authority,0,1,1,-1
+grand ministers serving as regional commanders and grand coordinators,right to hold the title of censor-in-chief,1,1,0,1
+grand secretariat,control over administrative affairs,0,1,1,-1
+grand secretariat,drafting imperial replies,1,1,0,1
+grand secretaries,authority over personnel appointments,0,1,1,-1
+grand secretaries,confidentiality of secret memorials,1,1,0,1
+grand secretaries,drafting imperial rescripts,1,1,0,1
+grand secretaries,exercise executive power,0,1,1,-1
+grand secretaries,impeach or recommend officials,0,1,1,-1
+grand secretaries,"ministerial and guardian rank, and power to draft rescripts",1,1,0,1
+great generals,independent command,0,1,1,-1
+great han guards,substantive appointment as hundred-household officer,1,1,0,1
+guanglu temple kitchen workers,selection as princely kitchen officer (dianshan),1,1,0,1
+guangxi monitor students and clerks,appointment to local posts except principal county and prefectural posts,1,1,0,1
+"guard commanders, chiliarchs, centurions, police chiefs, and flag officers",right to receive gifts from nobles,0,1,1,-1
+hami,tribute once a year with at most 200 envoys,0,1,1,-1
+hami tribute envoys,frequency and size of tribute mission,0,1,1,-1
+hanlin officials,eligibility for grand secretariat,1,1,0,1
+hanlin officials,participation in state affairs,1,1,0,1
+head of the hanlin academy,transfer before a full year,0,1,1,-1
+heirs of deceased princes,enfeoffment,0,1,1,-1
+"hereditary duke yansheng, descendant of confucius",hereditary title and qufu magistracy,1,1,0,1
+hereditary heirs,right to retain hereditary status after adultery,0,1,1,-1
+hereditary marquises and earls,exemption from military training,0,1,1,-1
+hereditary marquises and earls,military training,1,1,0,1
+hereditary military officers imprisoned for grain-tax arrears,hereditary succession,1,1,0,1
+hereditary military officials,right to inherit or replace military office,1,1,0,1
+hereditary noble ministers,command of the capital garrison,1,1,0,1
+hereditary nobles,entry into the grand secretariat,0,1,1,-1
+high officials and provincial governors and censors,recommendation,1,1,0,1
+historians (hanlin historians),appointment as day lecturer,0,1,1,-1
+holders of grain-purchase degrees,teaching posts,0,1,1,-1
+humble commoners,right to memorialize,1,1,0,1
+husbands of commandery and county princesses,office and patent,1,1,0,1
+idle mongol officials,right to official employment,1,1,0,1
+impeached provincial and local officials dismissed as commoners,eligibility for reappointment,0,1,1,-1
+imperial adopted sons,command of garrison circuits,1,1,0,1
+imperial affinal kin,military command and political office,0,1,1,-1
+imperial clan members,eligibility for civil examinations and office,1,1,0,1
+imperial clan members of rank general and below,eligibility for civil office,1,1,0,1
+imperial clan relatives,address to the emperor,0,1,1,-1
+imperial clansmen,direct memorializing,0,1,1,-1
+imperial clansmen,participate in military command,0,1,1,-1
+imperial clansmen,right to sit provincial examinations,1,1,0,1
+imperial clansmen,right to submit memorials and travel to the capital,0,1,1,-1
+imperial clansmen in princely establishments,right to petition the throne directly,0,1,1,-1
+imperial eldest grandson,judicial authority,1,1,0,1
+imperial flag guards,deployment outside the capital,0,1,1,-1
+imperial noble consort,eligibility for empress title,0,1,1,-1
+imperial observatory officials,exemption from reporting celestial signs,0,1,1,-1
+imperial princes,appoint officials in the princely household,0,1,1,-1
+imperial princes,banquet with officials at will,0,1,1,-1
+imperial princes,control over civil and military officials,0,1,1,-1
+imperial princes,military escort,1,1,0,1
+imperial princes,prohibition on entering the capital,0,1,1,-1
+imperial princes,right to leave the fief and attend the imperial funeral,0,1,1,-1
+imperial princes,right to military guard,1,1,0,1
+imperial princes,right to travel to court,0,1,1,-1
+imperial princes and commandery princes,freedom of movement,0,1,1,-1
+imperial princes' guard officers and soldiers,fixed quota of guard troops,0,1,1,-1
+imperial relatives,right to hereditary military posts,0,1,1,-1
+imperial relatives and descendants of princesses,retention of irregularly granted office,1,1,0,1
+imperial relatives by marriage,hereditary noble title,0,1,1,-1
+imperial relatives by marriage,participation in government affairs,0,1,1,-1
+imperial relatives by marriage,right to command military affairs,0,1,1,-1
+imperial sons,right to princely title and territory,1,1,0,1
+imperial sons,"right to princely title, gold seal, and annual stipend",1,1,0,1
+imperial sons by concubines,princely title and fief,1,1,0,1
+inner and outer government offices,right to dispatch censors,0,1,1,-1
+inner and outer military officers and small flag leaders,restoration of office and duty,1,1,0,1
+inner court attendants,duty not to have contact with outer officials,0,1,1,-1
+inner drafting officials,appointment to ministry posts,0,1,1,-1
+interpreters (tongshi),appointment as interpreter,0,1,1,-1
+irregularly selected students,appointment as assistant prefect or judicial official,0,1,1,-1
+japanese tribute envoys,entry to capital,0,1,1,-1
+japanese tribute envoys,frequency and size of tribute mission,0,1,1,-1
+japanese tribute envoys,tribute access,0,1,1,-1
+jiaozhi native officials who submitted to the ming,residence and office in the capital,1,1,0,1
+jinchuan temple tibetan monks,entry to capital,0,1,1,-1
+jinshi degree holders,access to high office,2,2,0,2
+jinshi degree holders,appointment to high court office,1,1,0,1
+jinshi degree holders,office and missions,1,1,0,1
+jinshi degree holders and promoted local officials,eligibility for censor office,1,1,0,1
+jinshi degree holders serving as county magistrates,promotion to higher office,0,1,1,-1
+jinshi not in yan song's private faction,appointment to zhongshu or xingren,0,1,1,-1
+jinyiwei guards,right to investigate,0,1,1,-1
+jinyiwei officers,hereditary succession,1,1,0,1
+judicial officials,prohibition on unauthorized arrest,0,1,1,-1
+juren and gongsheng degree holders,eligibility for high office,0,1,1,-1
+juren and jiansheng degree holders,appointment and promotion,1,1,0,1
+kong clan kinsmen,hereditary magistracy of qufu,1,1,0,1
+laicized buddhist and daoist clergy,eligibility for clerk service,0,1,1,-1
+legitimate sons,inheritance,1,1,0,1
+li cave chiefs,official appointment based on number of people recruited,1,1,0,1
+li cave leaders,official appointment according to number of people recruited,1,1,0,1
+literate palace women,right to promotion to palace office,1,1,0,1
+literate women,right to palace office and salary,1,1,0,1
+local authorities,duty to carry out water works,1,1,0,1
+local chief officials,exemption from extra assignment by central offices,1,1,0,1
+local officials,duty to repair irrigation,0,1,1,-1
+local officials,exemption from ritual audience,0,1,1,-1
+local officials,long tenure,1,1,0,1
+local officials,punishment for corruption and incompetence,0,1,1,-1
+local officials,retention of official post,0,1,1,-1
+local officials,right to welcome superiors outside city,0,1,1,-1
+local officials who fail to report floods,punishment,0,1,1,-1
+local prefecture and county officials,demotion from office,0,1,1,-1
+local subjects under a magistrate,right to petition for retaining an official,1,1,0,1
+long-serving eunuch attendants (chang sui),bearing bows and arrows within the palace,1,1,0,1
+low-ranking officials,recommendation and honor,1,1,0,1
+medical practitioners,medical office,1,1,0,1
+men of outstanding literary talent and conduct aged twenty-five and above,recommendation to the capital,1,1,0,1
+men of talent and virtue,right to official employment,1,1,0,1
+meritorious officials,participation in government affairs,0,1,1,-1
+metropolitan examination candidates,eligibility for metropolitan examination,0,1,1,-1
+metropolitan examination degree holders,priority in official appointments and evaluations,1,1,0,1
+metropolitan examination degree holders (jinshi),receiving official recommendations,1,1,0,1
+metropolitan examination graduates (jinshi),priority in recommendation and appointment,1,1,0,1
+metropolitan examination graduates (jinshi),promotion to central ministries,1,1,0,1
+metropolitan examination officials,eligibility to serve as metropolitan examiner,0,1,1,-1
+metropolitan graduates (jinshi),eligibility for supervising secretary and censor posts,1,1,0,1
+miao chieftains,hereditary office and autonomous rule,1,1,0,1
+military and commoner donors,eligibility for military office,1,1,0,1
+military commanders,independent command,0,1,1,-1
+military commands,participation in state affairs,1,1,0,1
+military commissioners,summary execution of officers,1,1,0,1
+military conscripts,right to examination for office,1,1,0,1
+military defense officials,dismissal or retirement from office,0,1,1,-1
+military flag officers,right to seek assignments,0,1,1,-1
+military office appointees,appointment to military office,1,1,0,1
+military office holders,hereditary military office,0,1,1,-1
+military office holders,military appointment,0,1,1,-1
+military office holders,military rank,0,1,1,-1
+military office holders,right to return to office,1,1,0,1
+military officer descendants,hereditary military office,1,1,0,1
+military officers,appointment to military office,0,1,1,-1
+military officers,automatic inheritance of military office,0,1,1,-1
+military officers,control over garrison soldiers,0,1,1,-1
+military officers,duty to refrain from supervising granary receipts,0,1,1,-1
+military officers,eligibility for promotion after penal servitude or exile,1,1,0,1
+military officers,exemption from private labour,0,1,1,-1
+military officers,handling of civil administration,0,1,1,-1
+military officers,hereditary replacement without personal appearance,1,1,0,1
+military officers,hereditary succession with one rank increase,1,1,0,1
+military officers,retention in command,0,1,1,-1
+military officers,retention in original guard but no command over troops,0,1,1,-1
+military officers,retention of military office after redemption,1,1,0,1
+military officers,right to retain office after adultery,0,1,1,-1
+military officers,use of torture instruments,0,1,1,-1
+military officers and small flag leaders,restoration of office and inheritance,1,1,0,1
+military officers and soldiers,restoration of office or duty,1,1,0,1
+military officers and squad leaders dismissed and sent to merit service,restoration of office and duty,1,1,0,1
+military officers in the capital,transfer to outer guard,1,1,0,1
+military officers responsible for deserting soldiers,demotion or salary forfeiture,0,1,1,-1
+military officers' heirs with physical defects,right to inherit military office and salary,1,1,0,1
+military officers' sons and brothers,right to inherit military post,1,1,0,1
+"military officers, guardsmen, strongmen, guards, household servants, and surplus males",pardon and restoration of duty,1,1,0,1
+military officials,eligibility for the post of supreme commander (tidu),1,1,0,1
+military officials,prohibition on intervening in civil administration,0,1,1,-1
+military officials,right to hereditary succession to office by payment,1,1,0,1
+military officials,right to participate in civil administration,0,1,1,-1
+military officials on imperial bodyguard duty carrying swords and gold censers,right to carry an ivory tablet,1,1,0,1
+military supervisors,authority to order advances and retreats,0,1,1,-1
+ministers not of hanlin origin,eligibility for appointment to the grand secretariat,0,1,1,-1
+ministers' relatives,appointment to office,0,1,1,-1
+ministry of justice bureau directors,being assigned to huai'an judicial cases and execution reviews,1,1,0,1
+ministry officials,eligibility to serve as assistant examiner,0,1,1,-1
+minor officials and clerks,exemption from annual performance review,0,1,1,-1
+mobile officials (liuguan),appointment to native place,0,1,1,-1
+mongol defectors,right to reside in the capital and hold office,1,1,0,1
+mongol officials in ming service,hereditary official rank,1,1,0,1
+mongol/tatar officials,hereditary official rank,1,1,0,1
+mongols and semu people with ability,eligibility for official appointment,1,1,0,1
+monitor students,applying for distant official posts,0,1,1,-1
+national university students,appointment as teaching official,2,2,0,2
+native chiefs,hereditary native office,0,1,1,-1
+native chieftains,hereditary succession to office,1,1,0,1
+"native clerks of yunnan, guizhou, and sichuan",regular official status and promotion,0,1,1,-1
+native li officials and village chiefs,triennial court attendance duty,1,1,0,1
+native official descendants,right to hereditary native office,1,1,0,1
+native official envoys,audience at court,1,1,0,1
+native official heirs,duty to attend school before succeeding,0,1,1,-1
+native official offices,right to memorialize the throne directly,0,1,1,-1
+"native official offices in yunnan (cheli, mengding, wandian and others)",tribute once every three years instead of annually,0,1,1,-1
+native official tribute missions,acceptance of tribute,0,1,1,-1
+native officials,appointment to office,1,1,0,1
+native officials,authority to conduct inspection tours,0,1,1,-1
+native officials,hereditary co-governance with han officials,1,1,0,1
+native officials,hereditary succession to native office,2,2,0,2
+native officials,inheritance of native office,0,1,1,-1
+native officials,office,1,1,0,1
+native officials,provincial office rank,0,1,1,-1
+native officials,right to promotion,1,1,0,1
+native officials,right to succeed native office,0,1,1,-1
+native officials,tribute mission every three years,0,1,1,-1
+native officials (hereditary local chieftains),hereditary appointment to local office,1,1,0,1
+native officials (tuguan),appointment to local office,1,1,0,1
+native officials and native people,official appointment,1,1,0,1
+native officials and native people,right to have merit reported for promotion and reward,1,1,0,1
+native officials of taiping,hereditary office,1,1,0,1
+native officials of the she clan,hereditary office of pacification commissioner,1,1,0,1
+native officials without heirs,succession by younger brothers or nephews,1,1,0,1
+native prefects,tribute obligation,0,1,1,-1
+"natives of jiang, zhe, suzhou, and songjiang",eligibility for ministry of revenue clerk posts,0,1,1,-1
+"natives of jiangxi, zhejiang, suzhou, and songjiang",eligibility for office in ministry of revenue,0,1,1,-1
+"natives of zhejiang, jiangxi, suzhou and songjiang",appointment as ministry of revenue official,0,1,1,-1
+nephews of imperial princes,right to inherit a princely title,0,1,1,-1
+new entrants to office,appointment as censor,0,1,1,-1
+newly inherited nobles,duty to military training,0,1,1,-1
+nine chief ministers,joint recommendation,1,1,0,1
+non-hereditary military commandants,hereditary succession to military office,0,1,1,-1
+non-jinshi capital officials,selection as censors and supervising secretaries,0,1,1,-1
+non-jinshi degree holders,access to regular official career,0,1,1,-1
+non-jinshi degree holders,appointment to hanlin academy,0,1,1,-1
+north pass haxi,allocation of 300 tribute certificates,1,1,0,1
+northern defectors,right to appointment and housing,1,1,0,1
+northern papers,metropolitan examination quota,0,1,1,-1
+northern scholars,metropolitan examination quota,0,1,1,-1
+northerners,appointment to border prefectural and county posts,1,1,0,1
+officers and soldiers on western ocean voyages,promotion for military merit,1,1,0,1
+officers promoted from hereditary office or military examination,right to hereditary succession,0,1,1,-1
+officers who retreat before the enemy,military rank,0,1,1,-1
+"officers, banner soldiers, and military school cadets",promotion by one grade for capturing robbers,1,1,0,1
+official craftsmen,right to promotion or reward for completing work,0,1,1,-1
+official historians,access to court records and imperial movements,0,1,1,-1
+officials,appointment,0,1,1,-1
+officials,appointment to office in native province,0,1,1,-1
+officials,conducting private foreign relations,0,1,1,-1
+officials,court attendance,0,1,1,-1
+officials,duty to accept complaints,0,1,1,-1
+officials,prohibition on proposing chancellor,0,1,1,-1
+officials,restoration to office after offense,1,1,0,1
+officials,restriction on official posting,0,1,1,-1
+officials,retirement,0,1,1,-1
+officials,right to hear cases,0,1,1,-1
+officials,right to hold office,0,1,1,-1
+officials,right to retire,0,1,1,-1
+officials,right to take office during mourning,0,1,1,-1
+officials allied by marriage to princely houses,holding office in the same city,0,1,1,-1
+officials and artisans,direct petition to emperor,1,1,0,1
+officials and clerks,promotion for reporting improper requests,1,1,0,1
+officials and clerks,right to evade mourning for parents,0,1,1,-1
+officials and clerks,right to retain office after bribery,0,1,1,-1
+officials and commoners,right to speak out on government errors,1,1,0,1
+officials and powerful families,impunity,0,1,1,-1
+officials and soldiers of hami,obedience to one prince,0,1,1,-1
+officials and soldiers who capture bandits,official rank and silver reward,1,1,0,1
+officials and subjects,right to command private troops,0,1,1,-1
+officials and subjects,right to command troops,0,1,1,-1
+officials and subjects,right to private foreign relations,0,1,1,-1
+officials attending court,freedom to associate with capital officials,0,1,1,-1
+officials convicted of corruption,right to redeem punishment and return to office,0,1,1,-1
+officials convicted of crimes,liability to dismissal,0,1,1,-1
+officials dismissed after court evaluation,right to petition for reinstatement,0,1,1,-1
+officials dismissed from office and barred from reappointment,being recommended for office,0,1,1,-1
+officials dismissed in the grand reckoning,eligibility for office,0,1,1,-1
+officials from craft or precedent backgrounds,promotion,0,1,1,-1
+officials from examination degrees,equal promotion with capital officials,1,1,0,1
+"officials from examination, tribute, and recommendation backgrounds",promotion without regard to qualification,1,1,0,1
+officials from non-jinshi backgrounds,promotion to chief minister of court of imperial sacrifices or court of state ceremonial,0,1,1,-1
+officials from non-jinshi channels,appointment to high court office,0,1,1,-1
+officials granted leave,reappointment to office,1,1,0,1
+officials great and small,right to come before the emperor and speak of affairs,1,1,0,1
+officials managing military registers,performance evaluation and promotion,1,1,0,1
+officials married into princely houses,holding office in the same city,0,1,1,-1
+officials of rank 3 and above,yin privilege for descendants,0,1,1,-1
+officials of related kin in the same office,holding office together with kin,0,1,1,-1
+officials on errands,use of post horses and boats,0,1,1,-1
+officials on the dismissed register,reinstatement,1,1,0,1
+officials outside the hanlin academy,appointment as minister of rites,0,1,1,-1
+officials outside the hanlin academy,taking part in compiling the dynastic veritable records,0,1,1,-1
+officials over sixty whose energy is exhausted,right to hold office,0,1,1,-1
+officials previously demoted for direct remonstrance,restoration to office,1,1,0,1
+officials responsible for tax collection,eligibility for selection and promotion,0,1,1,-1
+officials restored to cap and belt after retirement or dismissal as commoners,restoration to office and cap on a grace edict,0,1,1,-1
+officials serving at court,exemption from mourning leave,0,1,1,-1
+officials serving on the frontier,exemption from mourning leave,1,1,0,1
+officials serving outside the capital,marriage alliance with princely houses,0,1,1,-1
+officials who flee due to crime,right to hold office,0,1,1,-1
+officials who had offended by remonstrance,reinstatement,1,1,0,1
+officials who incurred guilt for remonstrance,recall to office and posthumous compensation,1,1,0,1
+officials with examination degrees,office,1,1,0,1
+officials with questionable integrity,transfer to teaching posts,0,1,1,-1
+officials without a jinshi degree,appointment to the hanlin academy,0,1,1,-1
+"officials, soldiers, and commoners",right to reward for capturing robbers,1,1,0,1
+"officials, soldiers, and commoners",right to submit opinions to the throne,1,1,0,1
+oirat envoys,limit on number of envoys,0,1,1,-1
+old and sick military officers,retention in office,0,1,1,-1
+old and sick officials unable to handle affairs,right to remain in office,0,1,1,-1
+old officials,reappointment to office,0,1,1,-1
+old or ill military officers,hereditary succession,1,1,0,1
+old or sick military officers,right to have a son succeed to office,1,1,0,1
+"old, ill, or unfit local officials",dismissal from office to commoner status,0,1,1,-1
+other central secretariat scribes,promotion,0,1,1,-1
+other legitimate and concubine sons of a prince,right to be enfeoffed as commandery prince,1,1,0,1
+other relatives of military title holders,right to inherit military title,0,1,1,-1
+other sons of imperial princes,right to commandery prince title and silver seal,1,1,0,1
+outer officials,appointment to grand secretariat,0,1,1,-1
+outer officials,reappointment to office,0,1,1,-1
+outer officials aged sixty,continued tenure of office,0,1,1,-1
+outsiders,access to memorials and gazettes,0,1,1,-1
+palace envoys (eunuch tax commissioners),power to arrest local officials,1,1,0,1
+palace eunuchs,authority over mining,1,1,0,1
+palace eunuchs,authority to have offenders released,0,1,1,-1
+palace eunuchs,authority to transmit imperial orders,0,1,1,-1
+palace eunuchs,eligibility for merit and political favor,0,1,1,-1
+palace eunuchs,having an imperial order carried out without review,0,1,1,-1
+palace eunuchs,influence over outer court government,0,1,1,-1
+palace eunuchs,office in capital warehouses,0,1,1,-1
+palace eunuchs,participation in government,0,1,1,-1
+palace eunuchs,private search and selection of women,0,1,1,-1
+palace eunuchs (tax commissioners),"power to levy taxes on officials, farmers, and artisans",1,1,0,1
+palace eunuchs in military garrisons,military supervisory office,0,1,1,-1
+palace female officials and female scribes,number of offices,0,1,1,-1
+pass commanders,right to send local products to court,0,1,1,-1
+patrol station bowmen,right to be recruited by prefecture/county,1,1,0,1
+people from zhejiang,eligibility for appointment to the ministry of revenue,0,1,1,-1
+"people from zhejiang, jiangxi, suzhou, and songjiang",appointment to ministry of revenue,0,1,1,-1
+people of jiangxi,exclusion from capital official posts,0,1,1,-1
+people of yuyao,eligibility for capital office,0,1,1,-1
+people of zhejiang and jiangxi,eligibility for appointment to the ministry of revenue,0,1,1,-1
+"people of zhejiang, jiangxi, and susong",appointment to the ministry of revenue,0,1,1,-1
+people-pacifying officials,holding official office,0,1,1,-1
+persons employed under hongwu who were rejected by jianwen,right to restoration of office,1,1,0,1
+persons previously convicted of sexual or corrupting crimes,eligibility for censorate and surveillance clerkships,0,1,1,-1
+persons seeking military office without merit,eligibility for military office,0,1,1,-1
+persons who pay grain for office,eligibility for office by grain payment,0,1,1,-1
+persons with prior offenses,appointment as princely longshi,0,1,1,-1
+physicians,official post,0,1,1,-1
+physicians and astronomers,hereditary professional office,1,1,0,1
+police inspectors,exceptional promotion,1,1,0,1
+powerful nobles,control of military personnel,1,1,0,1
+prefects and magistrates,promotion,1,1,0,1
+"prefects, department magistrates, and county magistrates",promotion and rank increase,1,1,0,1
+prefectural and county education officials,appointment in home province,1,1,0,1
+prefectural and county officials,restriction on coming to court; local performance of thanks ritual,0,1,1,-1
+prefectural and county officials,right to exceptional promotion,1,1,0,1
+prefectural assistants and county vice-magistrates,appointment in home province,0,1,1,-1
+princely affines (yibin),rank and office,1,1,0,1
+princely establishment officials,regular official promotion,1,1,0,1
+princely establishment officials,transfer to external posts,0,1,1,-1
+princely establishments,restriction on princely power,0,1,1,-1
+princely generals and middle lieutenants,duty not to request eunuchs beyond quota,0,1,1,-1
+princely household administration office,jurisdiction to issue orders outside the princely fief,0,1,1,-1
+princely households,control of city gate keys and night opening,0,1,1,-1
+princely households,duty not to employ unauthorized castrated men,0,1,1,-1
+princely households,issuing and executing orders without prior imperial approval,0,1,1,-1
+princely households,right to appoint their own officials,0,1,1,-1
+princely kingdoms,duty not to recruit or associate with strategists,0,1,1,-1
+princes,attendance at new year court,0,1,1,-1
+princes,legal authority over officials,0,1,1,-1
+princes and commandery princes,succession by commoner son,1,1,0,1
+princes outside the capital and civil and military officials,coming to court for mourning,0,1,1,-1
+princes' eldest sons by principal wives,right to be made prince heir,1,1,0,1
+princes' sons by concubines,right to become prince heir,0,1,1,-1
+"princes, generals, and commandants",right to memorialize,0,1,1,-1
+principal eldest sons of commandery princes,right to heir title,1,1,0,1
+principal eldest sons of commandery princes,succession,1,1,0,1
+principal eldest sons of imperial princes,right to heir title and gold seal,1,1,0,1
+principal eldest sons of princes,succession to princely title,1,1,0,1
+probationary censors,right to speak on affairs,0,1,1,-1
+probationary jinshi,right to speak on current politics,0,1,1,-1
+protective local officials,office,0,1,1,-1
+protégés,impeach teacher or patron,0,1,1,-1
+provincial and frontier garrison eunuchs,holding office,0,1,1,-1
+provincial and tribute students (jujian),fair recommendation and appointment,0,1,1,-1
+provincial examination graduates,eligibility for governorship,1,1,0,1
+provincial examination graduates (juren),appointment to office,1,1,0,1
+provincial examination graduates (xianggong),county appointment and rank,0,1,1,-1
+provincial examination officials,eligibility to serve as provincial examiner,0,1,1,-1
+provincial garrison eunuchs,provincial supervisory posts,0,1,1,-1
+provincial governors,right to impeach touring censors,1,1,0,1
+provincial governors and regional officials,freedom to leave post,0,1,1,-1
+"provincial governors, regional commanders, surveillance commissioners, and subordinate officers",military command,0,1,1,-1
+provincial graduates,appointment as prefectural vice-prefect,0,1,1,-1
+provincial officials,use of official post horses,1,1,0,1
+raw li native officials and cave chiefs,obligation to attend court triennially,1,1,0,1
+raw li native officials and cave chiefs,tribute only once every three years,1,1,0,1
+raw tibetans,triennial tribute access,1,1,0,1
+recluses from the mountains and forests,use to office,1,1,0,1
+recommended candidates,appointment without examination,0,1,1,-1
+recommended candidates for office,appointment to office,0,1,1,-1
+redundant officials,holding official office,0,1,1,-1
+redundant officials in capital offices,holding office,0,1,1,-1
+regional commanders,right to command troops in defense and battle,1,1,0,1
+"regional defense, garrison, military preparation, and grain-supply officials",holding office,0,1,1,-1
+regional inspecting censors,authority over subordinate officials,1,1,0,1
+regional inspecting censors,exemption from arbitrary assignment by ministries,1,1,0,1
+regional inspecting censors,military authority,0,1,1,-1
+regional inspectors,report military achievements,0,1,1,-1
+regular military households,eligibility for clerk service,1,1,0,1
+regular military households,eligibility to supply a clerk when the household has five adult males,1,1,0,1
+relatives and household servants of a great military family,holding military command,1,1,0,1
+relatives of princely establishments serving as officials,transfer to inner/capital posts,0,1,1,-1
+remonstrance officials,authority to correct offices and impeach illegal acts,1,1,0,1
+remonstrance officials,protection from dismissal for discussing affairs,1,1,0,1
+remonstrance officials,right to speak fully on affairs,1,1,0,1
+remonstrance officials (censors and supervising secretaries),influence over dismissal of ministers,0,1,1,-1
+remonstrance officials and censors,right to engage in factional dispute,0,1,1,-1
+remonstrance officials from the same native place,consultation over ministry of personnel appointments,1,1,0,1
+remonstrating officials,official rank,1,1,0,1
+remonstrating officials,retention of political office,0,1,1,-1
+remonstrating officials who were dismissed,reuse,1,1,0,1
+responsible officials,right to demand labor and goods,0,1,1,-1
+retired military officials,one rank promotion and generous gifts,1,1,0,1
+retired officials who returned home but remain able,right to temporary reappointment,1,1,0,1
+retired or dismissed officials residing idle,may mourn locally; forbidden to seek reappointment at court,0,1,1,-1
+right provincial administration commissioners,exercise of political authority,0,1,1,-1
+right vice commissioners,authority over provincial administration,0,1,1,-1
+royal in-laws,inner court appointment,0,1,1,-1
+ryukyu tribute envoys,frequency and size of tribute mission,0,1,1,-1
+ryukyu tribute envoys,tribute access,0,1,1,-1
+salt administration officials,appointment to salt administration posts,1,1,0,1
+samarkand tribute envoys,entry for tribute,0,1,1,-1
+same-clan descendants of the merit founder,right to inherit military title,1,1,0,1
+scholar-officials,forming literary-political associations and networks,1,1,0,1
+scholars,access to office,1,1,0,1
+scholars of outstanding literary talent and conduct,recommendation to the capital for appointment,1,1,0,1
+school instructors,liability to demotion,0,1,1,-1
+school officials,official rank and promotion,0,1,1,-1
+school students,eligibility for office,1,1,0,1
+second sons of kings,right to royal succession,0,1,1,-1
+second-class examination graduates (yibang),access to high office,0,1,1,-1
+secondary legitimate and concubine sons of imperial princes,enfeoffment as commandery prince,1,1,0,1
+secondary principal and concubine sons of princes,enfeoffment,1,1,0,1
+secondary sons and descendants of commandery princes,enfeoffment rank,1,1,0,1
+secret police (eastern depot and imperial guards),right to conduct secret surveillance,1,1,0,1
+selected officials and students,right to borrow and collect at post,0,1,1,-1
+self-castrated office seekers,eligibility for office and exemption from punishment,0,1,1,-1
+semu people,employment as interpreters,0,1,1,-1
+senior grand secretary,wielding the brush in the grand secretariat,1,1,0,1
+senior instructors from tribute-student background,appointment as principal prefectural or county official,1,1,0,1
+senior kitchen servants,selection as princely establishment food officer,1,1,0,1
+senior supervising secretaries of the six offices,rotation between inner and outer posts,1,1,0,1
+senior zhanshifu officials of the sixth rank and above,exemption from triennial evaluation,1,1,0,1
+sincere surrendering rebels,appointment and land,1,1,0,1
+six ministries,control over administrative affairs,1,1,0,1
+six offices,receiving and transmitting edicts,1,1,0,1
+soldiers,reward of office or silver for enemy heads,1,1,0,1
+soldiers,right to petition without travel,1,1,0,1
+soldiers and commoners,recommendation and appointment to office,1,1,0,1
+soldiers and commoners,right to speak directly about grievances,1,1,0,1
+soldiers and commoners,right to submit policy proposals,1,1,0,1
+soldiers and commoners with strategic intelligence and martial skill,recommendation to the capital,1,1,0,1
+soldiers on campaign,promotion and reward for battlefield merit,1,1,0,1
+sons and grandsons of commandery princes,appointment to office,1,1,0,1
+sons and nephews of military officers,hereditary succession to military office,1,1,0,1
+sons and younger brothers of executed criminals,eligibility for recommendation,1,1,0,1
+sons inheriting military merit posts,full salary and office contingent on test,0,1,1,-1
+sons of commanders eligible to inherit,salary and training or office,1,1,0,1
+sons of deceased military officers,inheritance of military office,1,1,0,1
+sons of deceased military officers,right to inherit father's military office,1,1,0,1
+sons of deceased military officers,right to inherit military office,1,1,0,1
+sons of families allied to princely houses,capital office,0,1,1,-1
+sons of guilty military officers,right to inherit military office,0,1,1,-1
+sons of high officials,eligibility for censorial and remonstrance posts,0,1,1,-1
+sons of meritorious military officers,right to inherit military office,1,1,0,1
+sons of meritorious nobles and eunuchs,access to capital garrison military office,1,1,0,1
+sons of meritorious officials,appointment by hereditary privilege (yin),1,1,0,1
+sons of military officers due to inherit,duty to military training,0,1,1,-1
+sons of military officers eligible to inherit,inheritance of military office and salary,1,1,0,1
+sons of officers killed in battle,hereditary rank plus one grade,1,1,0,1
+sons of posthumously enfeoffed prince heirs,inheriting a princely title,0,1,1,-1
+"sons, brothers, clansmen, wives, daughters, sons-in-law, and nephews of native chieftains",right to succeed native chieftain office,1,1,0,1
+south pass haxi,allocation of 699 tribute certificates,1,1,0,1
+southern papers,metropolitan examination quota,1,1,0,1
+southern scholars,metropolitan examination quota,1,1,0,1
+southerners,eligibility for chancellorship,0,1,1,-1
+"station, military-support, and horse-raising households",eligibility for clerk service,1,1,0,1
+subordinate offices,right to execute documents,0,1,1,-1
+successful military examination candidates,official rank,1,1,0,1
+superior candidates,appointment to hanlin academy,1,1,0,1
+supervising officials,right to lend or pawn in jurisdiction,0,1,1,-1
+supervising secretaries and censors,exemption from evaluation,0,1,1,-1
+supervising secretaries of the six offices,participation in policy deliberation,1,1,0,1
+supervisors of the capital garrison,command over patrol troops,0,1,1,-1
+supplementary list juren,appointment to teaching posts,1,1,0,1
+surrendered mongol officers,hereditary office with salary,1,1,0,1
+surrendered mongols and tatars,right to official post according to rank,1,1,0,1
+surrendering bandits,pardon and official appointment,1,1,0,1
+surrendering northern mongols,"official posts, stipends, and good land",1,1,0,1
+talented officials stuck in low posts,recommendation for promotion,1,1,0,1
+taoist priests,appointment as music official in court of imperial sacrifices,1,1,0,1
+tax officials,duty not to over-tax,0,1,1,-1
+tax-collecting eunuchs,right to collect commercial tax,0,1,1,-1
+teaching officials,appointment as assistant examiner,1,1,0,1
+teaching officials,eligibility for metropolitan examination,1,1,0,1
+temple community,self-appointment of abbot,0,1,1,-1
+territorial princes and civil and military officials,freedom to leave office during mourning,0,1,1,-1
+the three uriangkhai guards,court audience and border trade,1,1,0,1
+those not passing the examinations,eligibility for official appointment,0,1,1,-1
+"three guards (doyan, fuyu, taining)",tribute three times a year via xifengkou,1,1,0,1
+"three tibetan princes (chanhwa, chanjiao, fujiao)",triennial tribute with large quota and rewards,1,1,0,1
+tibetan chiefs,hereditary military office,1,1,0,1
+"tibetan clans of xining, minzhou, and taozhou",annual tribute and imperial banquet rewards,1,1,0,1
+tibetan dharma king's tribute monks,frequency and size of tribute mission,0,1,1,-1
+tibetan monks,right to be sent to capital,0,1,1,-1
+tibetan monks on tribute missions,tribute access,0,1,1,-1
+"tibetan princes, longhexi, and dongbu hanhu",tribute access,0,1,1,-1
+tibetan tribal people (fan),unified command over all fan tribes,0,1,1,-1
+tibetan tribute monks,access to the capital for tribute,0,1,1,-1
+touring censors,duty to complete inspection before social intercourse,0,1,1,-1
+touring censors,right to impeach provincial governors,1,1,0,1
+touring censors and provincial surveillance commissions,judicial authority,0,1,1,-1
+tribute and school graduates (gongju),receiving official recommendations,0,1,1,-1
+tribute students,appointment as prefect,0,1,1,-1
+tribute students,appointment to office,0,1,1,-1
+tribute-student county magistrates,selection as censors and capital promotion,1,1,0,1
+turpan,closed border and no tribute,0,1,1,-1
+uncles and brothers of consorts,right to seek official posts,0,1,1,-1
+unfilial persons,holding office,0,1,1,-1
+vice commissioners,subordination to supreme commander,0,1,1,-1
+victory-reporting supernumerary soldiers and others,appointment as trial zhenfu,1,1,0,1
+village elders,authority to mediate disputes,1,1,0,1
+village elders,eligibility for appointment as village elder,1,1,0,1
+village elders,office of village elder,1,1,0,1
+village elders and li heads,authority to adjudicate minor civil disputes,1,1,0,1
+voluntarily retired officials not impeached,eligibility for reappointment,1,1,0,1
+wealthy and righteous households,duty to manage tax collection,1,1,0,1
+western regions tribute envoys,permission to enter the capital and use post horses,0,1,1,-1
+wives of officials,right to see the empress,0,1,1,-1
+worthy and talented men,appointment to office,1,1,0,1
+"yamen runners, soldiers, and urban residents",eligibility for clerk service,0,1,1,-1
+yan and mencius descendants,office,1,1,0,1
+yang hui and his sons,prohibition on cross-border incitement,0,1,1,-1
+yang lineage,right to succeed to the yang office,1,1,0,1
+yao chiefs and elders who surrender,eligibility for native inspector post and market trade,1,1,0,1
+yin-yang diviners,right to tell fortunes in officials' homes,0,1,1,-1
+young heirs of officials who died in the jingnan campaign,right to inherit office and full salary,1,1,0,1
+young hereditary military heirs,salary and training before office,1,1,0,1
+young hereditary military officers,independent command,0,1,1,-1
+young hereditary military officers under twenty,right to command troops,0,1,1,-1
+young hereditary military officers under twenty in capital guards,command of troops,0,1,1,-1
+yunnan government clerks,eligibility for official appointment,1,1,0,1
+yunnan instructors,appointment within own province,1,1,0,1
+yunnan native officials,clerical staff,1,1,0,1
+yunnan provincial and prefectural officials,attendance at triennial court audience,0,1,1,-1
+zengzi descendants,office,1,1,0,1
+zhongshu scribes (central secretariat calligraphers),drafting posthumous patent edicts,1,1,0,1
