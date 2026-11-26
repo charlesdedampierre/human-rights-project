@@ -1,0 +1,16 @@
+right,materiality,generality,persistence,kept,note
+Right to hold office,2,4,4,yes,any civil post
+Right to hold high office,2,3,4,yes,capital ministries Hanlin censorate rank 4 and above; replaces Promotion
+Right to hold clerical office,2,3,3,yes,eligibility for clerk service
+Right to pass office or rank to heirs,2,3,5,yes,hereditary office and yin privilege merged
+Right to a noble title,3,3,5,yes,title with seal estate or stipend
+Right to military office and command,2,3,3,yes,military appointment and command merged
+Right to govern,1,4,3,yes,administrative authority court deliberation regency
+Right to judge and discipline,1,3,3,yes,judicial and censorial authority merged
+Right to address the throne,1,3,3,yes,memorials petitions court audience
+Right to sit the examinations,1,4,4,yes,civil or military examinations and quotas
+Right to self-rule,2,3,5,yes,native chieftains and tribes
+Right to send tribute missions,3,2,2,no,foreigners only and periodic
+Right to promotion,2,3,2,no,follows from holding office
+Right to yin privilege (alone),2,2,4,no,merged into pass office or rank to heirs
+Right to impeach (alone),1,2,3,no,merged into judge and discipline

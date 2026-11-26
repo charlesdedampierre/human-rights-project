@@ -1,0 +1,41 @@
+# Political rules: the concrete right at stake
+
+You classify rules extracted from Ming primary sources (1368–1644) about political power. A political right is
+access to a resource that is general (it concerns a broad category of people or posts, not one privilege) and
+persistent (once gained or lost, it holds for a long part of a person's life). For each rule give:
+
+1. **right**: the one right at stake, copied exactly from the list below, or "None" when the rule does not open
+   or close access to such a resource. Use "None" for duties and obligations (must attend court, must recommend
+   candidates), exemptions (from evaluation, mourning leave, labour), procedures (who reviews an appointment,
+   timing of transfers), one-off favours, tribute missions and their frequency, ceremonial details, and anything
+   too vague to name a resource.
+2. **held**: 1 if the rule grants, allows or confirms the right for the group; 0 if it denies, restricts or
+   removes it. A cap or bar (promotion barred above a rank, no office in the home province) is 0.
+3. **reason**: at most 12 words.
+
+## Rights
+
+- **Right to hold office**: be appointed to or keep a civil post, at any level.
+- **Right to hold high office**: be appointed or promoted to high posts (capital ministries, Hanlin, censorate,
+  grand secretariat, rank 4 and above). A rule that bars promotion beyond a level denies this right; ordinary
+  promotion within a career with no named level is "None".
+- **Right to hold clerical office**: be eligible to serve as a clerk or functionary.
+- **Right to pass office or rank to heirs**: inherit a post or rank, or have a son or kin given office or rank
+  through one's own rank (yin).
+- **Right to a noble title**: be enfeoffed, hold or inherit a noble, princely or heir title with its seal, estate
+  or stipend.
+- **Right to military office and command**: be appointed to a military post, command or keep troops.
+- **Right to govern**: govern people, issue orders, levy taxes or labour, take part in state affairs or policy
+  deliberation, act as regent.
+- **Right to judge and discipline**: hear cases, arrest, judge or punish others, impeach or investigate officials.
+- **Right to address the throne**: submit memorials or petitions, attend court audiences, speak before the emperor.
+- **Right to sit the examinations**: sit the civil or military examinations, or receive an examination quota.
+- **Right to self-rule**: rule one's own people or territory (native chieftains, tribes).
+
+## Answer
+
+JSON only, one entry per rule, with the id given:
+
+```json
+{"rules": [{"id": "...", "right": "...", "held": 1, "reason": "..."}]}
+```

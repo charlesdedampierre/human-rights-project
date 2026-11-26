@@ -98,22 +98,35 @@ class MentionedPolityTime(BaseModel):
     field_provenance: dict[str, Provenance] = Field({}, description=PROVENANCE)
 
 
+MATERIALITY = "How concretely material the resource is, 1 immaterial (a voice before the throne) to 5 material (land, money, slaves)."
+GENERALITY = "How broad or structural the resource is, 1 hyper-specific (one post, one privilege) to 5 structural (any office, the protection of the law). A resource at 1 or 2 is too narrow to compare groups on."
+PERSISTENCE = "How long, in a member's life, the resource holds once gained or lost, 1 momentary (one audience, one gift) to 5 for life or inherited (a hereditary title). A resource at 1 or 2 is too fleeting to compare groups on."
+MIN_SCORE = 3  # a right enters the comparison only with generality and persistence at MIN_SCORE or above
+
+
 class Resource(BaseModel):
     """What a rule gives or withholds, e.g. Protection from arbitrary dismissal, Right to citizenship, Access to education."""
 
     name: str = Field(..., description="What the group gains or loses, 'Protection from arbitrary dismissal'.")
     canonical_resource: str | None = Field(None, description="The canonical resource the resource label falls under, named 'Right to X' or 'Protection from X'. Answered once per distinct resource label.")
     resource_types: tuple[str, ...] = Field((), description="The broad kinds of resource canonical_resource is, from the use case's fixed set — Bodily Autonomy, Legal Standing, Material Wealth, Education, Political Power, Honor, Religious Standing, … — or ['UNCLASSIFIABLE'].")
-    materiality: int | None = Field(None, description="How material the resource is, 1 symbolic to 5 material.")
-    generality: int | None = Field(None, description="How much of life the resource spans, 1 narrow to 5 general.")
-    persistence: int | None = Field(None, description="How lasting the resource is, 1 momentary to 5 permanent.")
+    materiality: int | None = Field(None, description=MATERIALITY)
+    generality: int | None = Field(None, description=GENERALITY)
+    persistence: int | None = Field(None, description=PERSISTENCE)
     field_provenance: dict[str, Provenance] = Field({}, description=PROVENANCE)
 
 
 class Right(BaseModel):
-    """A specific right, finer than a resource's category, e.g. Voting in the assembly, Eligibility for public office, Right to a dowry."""
+    """A right to a resource, neither too specific nor too broad, e.g. Right to hold office, Right to a noble title, Right to a dowry.
 
-    name: str | None = Field(None, description="The right, at a finer grain than Resource.canonical_resource, 'Eligibility for public office'.")
+    A right is kept for comparing groups only when its generality and persistence are both at MIN_SCORE or above:
+    a hyper-specific or fleeting resource (a tribute mission, a promotion) says little about a group's standing.
+    """
+
+    name: str | None = Field(None, description="The right, named 'Right to X' after the resource it opens, at a finer grain than Resource.canonical_resource, 'Right to hold office', 'Right to a noble title'.")
+    materiality: int | None = Field(None, description=MATERIALITY)
+    generality: int | None = Field(None, description=GENERALITY)
+    persistence: int | None = Field(None, description=PERSISTENCE)
     canonical_resource: str | None = Field(None, description="The canonical resource that right sits under.")
     is_new_right: bool | None = Field(None, description="True when the model coined the right rather than picking an existing one.")
     category: Literal["Political", "Legal", "Economic", "Religious & family", "Military"] | None = Field(None, description="The kind of right, one of five: voting or office is Political, standing before the law and protection of the body Legal, property and trade Economic, cult, marriage and household Religious & family, arms and service Military. Empty when none of the five fits or the right has not been classified.")
